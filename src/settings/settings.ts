@@ -48,16 +48,14 @@ export interface Settings {
   /** named colour presets saved by the user */
   savedThemes: { name: string; theme: Settings['theme'] }[];
   savedMenuLooks: { name: string; look: MenuPreset }[];
-  /** outline widths on the 2D maps (multiplier of the default width) */
-  prefStroke: number;
-  muniStroke: number;
-  /** study map: show prefecture / municipality outlines, and their opacity (0..1) */
-  prefLines: boolean;
-  muniLines: boolean;
-  prefOpacity: number;
-  muniOpacity: number;
+  /** study map: border width (multiplier of the default width, municipalities and prefectures alike) */
+  borderStroke: number;
+  /** study map: show the borders (municipalities and prefectures together) */
+  borderLines: boolean;
   /** study map: draw the surrounding prefectures darkened around the studied area */
   studyContext: boolean;
+  /** how dark the surrounding prefectures are: 0 = invisible … 1 = black */
+  contextOpacity: number;
   /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
@@ -142,13 +140,10 @@ export const DEFAULT_SETTINGS: Settings = {
   menuLook: DEFAULT_MENU_LOOK,
   savedThemes: [],
   savedMenuLooks: [],
-  prefStroke: 1,
-  muniStroke: 1,
-  prefLines: true,
-  muniLines: true,
-  prefOpacity: 1,
-  muniOpacity: 1,
+  borderStroke: 1,
+  borderLines: true,
   studyContext: false,
+  contextOpacity: 0.3,
   activePrefs: [],
   prefReview: {},
   settingsVersion: 3,

@@ -8,7 +8,7 @@ import { exportAll, importAll, clearAll, deleteMeta } from '../storage/store';
 import { OTHERS_KEY, reloadStudyTime } from '../stats/studyTime';
 import { cancelDesktopSignIn, eraseCloudProgress, signIn, signOut, syncNow, syncState, useSync } from '../sync/sync';
 import { formatReading } from '../i18n/kana';
-import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, STROKE_RANGE, type Settings } from '../settings/settings';
+import { DEFAULT_SETTINGS, SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, STROKE_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
 import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
@@ -30,13 +30,15 @@ export function SettingsView({ back }: { back?: Route | null }) {
   return (
     <div className="settings-view enter">
       <div className="settings-inner">
-        {back && (
+        {back && back.name !== 'study' && (
           <button className="back-link settings-back" onClick={() => navigate(back)}>
-            ← {back.name === 'study' ? t('backToStudy') : t('back')}
+            ← {t('back')}
           </button>
         )}
         <h1 className="lobby-title">{t('settingsTitle')}</h1>
 
+        {/* ---------------- general ---------------- */}
+        <Section id="general" title={t('secGeneral')}>
         {isDesktop && (
           <Group title={t('updates')}>
             <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
@@ -53,7 +55,6 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Group>
         )}
 
-        <h2 className="set-section">{t('secGeneral')}</h2>
         <Group title={t('language')}>
           <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
         </Group>
@@ -96,56 +97,79 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Row>
         </Group>
 
+        </Section>
+
+        {/* ---------------- review ---------------- */}
+        <Section id="review" title={t('secReview')}>
+        <Group title={t('review')}>
+          <ReviewLimits />
+          <p className="muted small">{t('rlDefaultsNote')}</p>
+          <PrefReviewList />
+        </Group>
+
+        <Group title={t('defaultScope')}>
+          <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
+        </Group>
+
+        <Group title={t('categories')}>
+          {(['city', 'town', 'village', 'specialWard', 'cityWard'] as Category[]).map((k) => (
+            <Row key={k} label={t(`cat_${k}` as any)}>
+              <Toggle on={settings.categories[k]} onChange={(v) => set('categories', { ...settings.categories, [k]: v })} />
+            </Row>
+          ))}
+          <Row label={t('includeNorthern')}>
+            <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
+          </Row>
+          <p className="muted small">{t('categoriesNote')}</p>
+        </Group>
+        </Section>
+
         {/* ---------------- main menu appearance ---------------- */}
-        <h2 className="set-section">{t('secMenu')}</h2>
+        <Section id="menu" title={t('secMenu')}>
         <Group title={t('appearance')}>
           <AppearanceControls />
         </Group>
+        </Section>
 
         {/* ---------------- study screen appearance ---------------- */}
-        <h2 className="set-section">{t('secStudyLook')}</h2>
+        <Section id="study" title={t('secStudyLook')}>
         <Group title={t('theme')}>
           <ThemeEditor />
         </Group>
 
         <Group title={t('outlines')}>
-          <Row label={t('studyContext')}>
-            <Toggle on={settings.studyContext} onChange={(v) => set('studyContext', v)} />
-          </Row>
-          {(['pref', 'muni'] as const).map((k) => {
-            const on = k === 'pref' ? settings.prefLines : settings.muniLines;
-            const width = k === 'pref' ? settings.prefStroke : settings.muniStroke;
-            const opacity = k === 'pref' ? settings.prefOpacity : settings.muniOpacity;
-            return (
-              <div className="outline-block" key={k}>
-                <Row label={t(k === 'pref' ? 'prefStroke' : 'muniStroke')}>
-                  <Toggle on={on} onChange={(v) => set(k === 'pref' ? 'prefLines' : 'muniLines', v)} />
-                </Row>
-                <div className={`set-row ${on ? '' : 'disabled'}`}>
-                  <span>
-                    {t('lineWidth')}: {Math.round(width * 100)}%
-                  </span>
-                  <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={width} disabled={!on} onChange={(e) => set(k === 'pref' ? 'prefStroke' : 'muniStroke', Number(e.target.value))} />
-                </div>
-                <div className={`set-row ${on ? '' : 'disabled'}`}>
-                  <span>
-                    {t('lineOpacity')}: {Math.round(opacity * 100)}%
-                  </span>
-                  <input type="range" min={0.05} max={1} step={0.05} value={opacity} disabled={!on} onChange={(e) => set(k === 'pref' ? 'prefOpacity' : 'muniOpacity', Number(e.target.value))} />
-                </div>
-              </div>
-            );
-          })}
+          <div className="outline-block">
+            <Row label={t('studyContext')}>
+              <Toggle on={settings.studyContext} onChange={(v) => set('studyContext', v)} />
+            </Row>
+            <div className={`set-row ${settings.studyContext ? '' : 'disabled'}`}>
+              <span>
+                {t('contextOpacity')}: {Math.round(settings.contextOpacity * 100)}%
+              </span>
+              <input type="range" min={0} max={1} step={0.05} value={settings.contextOpacity} disabled={!settings.studyContext} onChange={(e) => set('contextOpacity', Number(e.target.value))} />
+            </div>
+          </div>
+          <div className="outline-block">
+            <Row label={t('borders')}>
+              <Toggle on={settings.borderLines} onChange={(v) => set('borderLines', v)} />
+            </Row>
+            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+              <span>
+                {t('lineWidth')}: {Math.round(settings.borderStroke * 100)}%
+              </span>
+              <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.borderStroke} disabled={!settings.borderLines} onChange={(e) => set('borderStroke', Number(e.target.value))} />
+            </div>
+          </div>
           <div className="stroke-preview" aria-hidden>
             <svg viewBox="0 0 220 70" width="220" height="70">
               {settings.studyContext && <path className="sp-context" d="M0 58 C 60 48, 150 64, 220 53 L 220 70 L 0 70 Z" />}
-              <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 65 M60 31 L 55 5" />
+              <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 52 M60 31 L 55 5" />
               <path className="sp-pref" d="M0 58 C 60 48, 150 64, 220 53" />
             </svg>
           </div>
           <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.prefStroke !== 1 || settings.muniStroke !== 1 || settings.prefOpacity !== 1 || settings.muniOpacity !== 1 || !settings.prefLines || !settings.muniLines) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, prefStroke: 1, muniStroke: 1, prefOpacity: 1, muniOpacity: 1, prefLines: true, muniLines: true })}>
+          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity })}>
               {t('resetDefault')}
             </button>
           )}
@@ -184,33 +208,10 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Row>
           <p className="muted small">{t('reviewAutoZoomNote')}</p>
         </Group>
-
-        {/* ---------------- review ---------------- */}
-        <h2 className="set-section">{t('secReview')}</h2>
-        <Group title={t('review')}>
-          <ReviewLimits />
-          <p className="muted small">{t('rlDefaultsNote')}</p>
-          <PrefReviewList />
-        </Group>
-
-        <Group title={t('defaultScope')}>
-          <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
-        </Group>
-
-        <Group title={t('categories')}>
-          {(['city', 'town', 'village', 'specialWard', 'cityWard'] as Category[]).map((k) => (
-            <Row key={k} label={t(`cat_${k}` as any)}>
-              <Toggle on={settings.categories[k]} onChange={(v) => set('categories', { ...settings.categories, [k]: v })} />
-            </Row>
-          ))}
-          <Row label={t('includeNorthern')}>
-            <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
-          </Row>
-          <p className="muted small">{t('categoriesNote')}</p>
-        </Group>
+        </Section>
 
         {/* ---------------- data ---------------- */}
-        <h2 className="set-section">{t('secData')}</h2>
+        <Section id="data" title={t('secData')}>
         <Group title={t('data')}>
           <div className="row-gap">
             <button
@@ -282,8 +283,48 @@ export function SettingsView({ back }: { back?: Route | null }) {
             {db.meta.source} · {db.meta.readingsSource}
           </p>
         </Group>
+        </Section>
       </div>
     </div>
+  );
+}
+
+// ---------- collapsible sections (the collapsed ones are remembered on this device) ----------
+const COLLAPSE_KEY = 'kyouchi.settingsCollapsed';
+function loadCollapsed(): Set<string> {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(COLLAPSE_KEY) ?? '[]'));
+  } catch {
+    return new Set();
+  }
+}
+function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  const [open, setOpen] = useState(() => !loadCollapsed().has(id));
+  const toggle = () => {
+    const next = !open;
+    setOpen(next);
+    play('tap');
+    const s = loadCollapsed();
+    if (next) s.delete(id);
+    else s.add(id);
+    try {
+      localStorage.setItem(COLLAPSE_KEY, JSON.stringify([...s]));
+    } catch {
+      /* ignore */
+    }
+  };
+  return (
+    <section className={`set-sec ${open ? 'open' : 'closed'}`}>
+      <h2 className="set-section">
+        <button className="set-section-toggle" onClick={toggle} aria-expanded={open} aria-controls={`sec-${id}`}>
+          <span>{title}</span>
+          <span className="chev" aria-hidden>
+            ▾
+          </span>
+        </button>
+      </h2>
+      {open && <div id={`sec-${id}`}>{children}</div>}
+    </section>
   );
 }
 

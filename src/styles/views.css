@@ -1864,6 +1864,29 @@
   padding-bottom: 6px;
   border-bottom: 2px solid var(--ai);
 }
+.set-section-toggle {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.set-section-toggle:focus-visible {
+  outline: 2px solid var(--ai);
+  outline-offset: 3px;
+}
+.set-section .chev {
+  font-size: 15px;
+  transition: transform 0.2s;
+}
+.set-sec.closed .chev {
+  transform: rotate(-90deg);
+}
+.set-sec.closed .set-section {
+  opacity: 0.75;
+}
 .set-row.disabled,
 .color-row.disabled {
   opacity: 0.45;
@@ -1893,16 +1916,20 @@
 }
 .stroke-preview .sp-muni {
   stroke: var(--map-stroke);
-  stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
-  stroke-opacity: var(--muni-stroke-o, 1);
+  stroke-width: calc(1.2px * var(--border-k, 1));
+  stroke-opacity: var(--border-o, 1);
 }
 .stroke-preview .sp-pref {
   stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
-  stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
-  stroke-opacity: var(--pref-stroke-o, 1);
+  stroke-width: calc(1.6px * var(--border-k, 1));
+  stroke-opacity: var(--border-o, 1);
+}
+.stroke-preview .sp-land {
+  fill: var(--map-tone-1);
 }
 .stroke-preview .sp-context {
-  fill: color-mix(in srgb, var(--map-tone-1) 74%, var(--ink));
+  fill: #000;
+  fill-opacity: var(--context-o, 0.3);
 }
 .outline-block {
   display: flex;
@@ -2023,6 +2050,20 @@
 .ui-scale button:disabled {
   opacity: 0.4;
   cursor: default;
+}
+
+/* "I don't know": quiet, below the answers */
+.dont-know {
+  display: block;
+  margin: 12px 0 0 auto;
+  padding: 5px 14px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  border-color: var(--line-soft);
+}
+.dont-know:hover {
+  color: var(--shu);
+  border-color: var(--shu);
 }
 
 /* study session: what is left today (Anki-style: new · learning · due) */
@@ -2213,6 +2254,22 @@
   }
   .view {
     padding-bottom: env(safe-area-inset-bottom);
+  }
+  .nav-back {
+    padding: 3px 8px;
+    margin-right: 2px;
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .nav nav a {
+    white-space: nowrap;
+  }
+  /* room for the back-to-study button: the logo steps aside while it is shown */
+  .nav.has-back .brand {
+    display: none;
+  }
+  .nav.has-back {
+    justify-content: flex-end;
   }
   /* study: a little more room for the answers, a little less for the map */
   .session {

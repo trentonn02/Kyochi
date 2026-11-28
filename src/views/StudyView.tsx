@@ -633,6 +633,13 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; u
         </>
       )}
 
+      {/* give up without guessing: counts as a wrong answer and shows the solution */}
+      {!answer && (
+        <button className="btn ghost dont-know" onClick={() => onPick(null)}>
+          {t('dontKnow')}
+        </button>
+      )}
+
       {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} />}
     </div>
   );

@@ -202,6 +202,24 @@ ruby rt {
   color: var(--ai);
   border-bottom-color: var(--ai);
 }
+.nav nav {
+  align-items: center;
+}
+.nav-back {
+  border: 1px solid var(--ai);
+  background: var(--ai);
+  color: var(--on-primary);
+  border-radius: var(--radius);
+  padding: 4px 12px;
+  margin-right: 10px;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.nav-back:hover {
+  background: var(--ai-hover);
+}
 
 /* ---------- ambient background ---------- */
 .ambient {
@@ -437,25 +455,23 @@ select.select {
 }
 /* Settings → outlines (width, on/off, opacity): apply to the study screen's map only */
 .session-map .atlas-map .unit {
-  stroke-width: calc(0.6px * var(--muni-stroke-k, 1));
-  stroke-opacity: var(--muni-stroke-o, 1);
+  stroke-width: calc(0.6px * var(--border-k, 1));
+  stroke-opacity: var(--border-o, 1);
 }
 .session-map .atlas-map .aggregate-outline {
-  stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
-  stroke-opacity: var(--muni-stroke-o, 1);
+  stroke-width: calc(1.2px * var(--border-k, 1));
+  stroke-opacity: var(--border-o, 1);
 }
 .session-map .atlas-map .pref-outline {
-  stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
-  stroke-opacity: var(--pref-stroke-o, 1);
+  stroke-width: calc(1.6px * var(--border-k, 1));
+  stroke-opacity: var(--border-o, 1);
 }
-/* surrounding prefectures (study map option): darkened, behind the studied area, not interactive */
+/* surrounding prefectures (study map option): a black veil whose opacity is the setting
+   (0 = nothing, 1 = solid black), behind the studied area, not interactive */
 .atlas-map .context-pref {
-  fill: color-mix(in srgb, var(--map-tone-1) 74%, var(--ink));
-  stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
-  stroke-width: calc(1.2px * var(--pref-stroke-k, 1));
-  stroke-opacity: calc(0.6 * var(--pref-stroke-o, 1));
-  vector-effect: non-scaling-stroke;
-  stroke-linejoin: round;
+  fill: #000;
+  fill-opacity: var(--context-o, 0.3);
+  stroke: none;
   pointer-events: none;
 }
 .atlas-map .hl {

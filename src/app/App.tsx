@@ -48,7 +48,7 @@ export function App() {
   return (
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
-      <Nav route={route} />
+      <Nav route={route} backToStudy={route.name === 'settings' && settingsFrom?.name === 'study' ? settingsFrom : null} />
       <UpdateBanner />
       <main className="view">
         {(homeBuilt || route.name === 'home') && (
@@ -69,7 +69,7 @@ export function App() {
   );
 }
 
-function Nav({ route }: { route: Route }) {
+function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }) {
   const t = useT();
   const items: [Route['name'], string, Route][] = [
     ['home', t('navHome'), { name: 'home' }],
@@ -79,12 +79,18 @@ function Nav({ route }: { route: Route }) {
   ];
   const active = route.name === 'pref' ? 'home' : route.name;
   return (
-    <header className="nav">
+    <header className={`nav${backToStudy ? ' has-back' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
         <span className="brand-mark">郷知</span>
         <span className="brand-roman">Kyouchi</span>
       </a>
       <nav>
+        {/* opened from a study session: always reachable, however far down Settings is scrolled */}
+        {backToStudy && (
+          <button className="nav-back" onClick={() => (play('tap'), navigate(backToStudy))}>
+            ← {t('backToStudy')}
+          </button>
+        )}
         {items.map(([k, label, r]) => (
           <a key={k} href={'#/' + (k === 'home' ? '' : k)} className={active === k ? 'active' : ''} onClick={(e) => (e.preventDefault(), play('tap'), navigate(r))}>
             {label}

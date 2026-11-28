@@ -43,11 +43,11 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
   }, [settings.sideWidth]);
   // outline widths on the study screen's map (multipliers used by the CSS)
   useEffect(() => {
-    document.documentElement.style.setProperty('--pref-stroke-k', String(settings.prefStroke));
-    document.documentElement.style.setProperty('--muni-stroke-k', String(settings.muniStroke));
-    document.documentElement.style.setProperty('--pref-stroke-o', String(settings.prefLines ? settings.prefOpacity : 0));
-    document.documentElement.style.setProperty('--muni-stroke-o', String(settings.muniLines ? settings.muniOpacity : 0));
-  }, [settings.prefStroke, settings.muniStroke, settings.prefLines, settings.muniLines, settings.prefOpacity, settings.muniOpacity]);
+    const root = document.documentElement.style;
+    root.setProperty('--border-k', String(settings.borderStroke));
+    root.setProperty('--border-o', settings.borderLines ? '1' : '0');
+    root.setProperty('--context-o', String(settings.contextOpacity));
+  }, [settings.borderStroke, settings.borderLines, settings.contextOpacity]);
   useEffect(() => configureSound(settings.sound, settings.soundVolume), [settings.sound, settings.soundVolume]);
   const value = useMemo(() => ({ db, progress, facts, settings, setSettings }), [db, progress, facts, settings, setSettings]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
