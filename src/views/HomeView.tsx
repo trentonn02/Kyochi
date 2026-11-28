@@ -38,6 +38,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
           lush: settingsRef.current.lushMenu,
           animations: settings.animations,
           look: lookRef.current,
+          colors: settingsRef.current.menuLook,
           onHover: (pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null),
           onSelect: (pref) => {
             setHover(null);
@@ -72,6 +73,11 @@ export function HomeView({ active = true }: { active?: boolean }) {
   useEffect(() => {
     reliefRef.current?.setLush(settings.lushMenu);
   }, [settings.lushMenu]);
+  // main-menu colours (debounced: colour pickers fire continuously while dragging)
+  useEffect(() => {
+    const id = window.setTimeout(() => reliefRef.current?.setColors(settings.menuLook), 50);
+    return () => clearTimeout(id);
+  }, [settings.menuLook]);
   // The menu stays mounted while other screens are open (no rebuild/loading when coming back):
   // pause rendering while hidden; on return, clear the selection and glide back out to the overview.
   const wasActive = useRef(active);

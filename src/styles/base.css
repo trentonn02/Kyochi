@@ -103,7 +103,8 @@ ruby rt {
   font-family: var(--sans-ja);
   font-size: 0.462em; /* furigana: 10% larger than the original 0.42em */
   letter-spacing: 0.02em;
-  color: var(--ink-soft);
+  /* a little darker than the soft ink so the readings stay legible */
+  color: color-mix(in srgb, var(--ink-soft) 55%, var(--ink));
   font-weight: 400;
 }
 .place-name {
@@ -406,7 +407,7 @@ select.select {
 }
 .atlas-map .unit {
   stroke: var(--map-stroke);
-  stroke-width: 0.6px;
+  stroke-width: calc(0.6px * var(--muni-stroke-k, 1));
   vector-effect: non-scaling-stroke;
   stroke-linejoin: round;
   cursor: pointer;
@@ -426,13 +427,13 @@ select.select {
 .atlas-map .pref-outline {
   fill: none;
   stroke: color-mix(in srgb, var(--map-stroke) 60%, var(--ink));
-  stroke-width: 1.2px;
+  stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
 .atlas-map .pref-outline {
   stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
-  stroke-width: 1.6px;
+  stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
 }
 .atlas-map .hl {
   pointer-events: none;

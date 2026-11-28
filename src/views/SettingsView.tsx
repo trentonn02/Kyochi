@@ -8,9 +8,9 @@ import { exportAll, importAll, clearAll, deleteMeta } from '../storage/store';
 import { OTHERS_KEY, reloadStudyTime } from '../stats/studyTime';
 import { cancelDesktopSignIn, eraseCloudProgress, signIn, signOut, syncNow, syncState, useSync } from '../sync/sync';
 import { formatReading } from '../i18n/kana';
-import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, type Settings } from '../settings/settings';
+import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, STROKE_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
-import { UNLIMITED } from '../quiz/planner';
+import { ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
@@ -53,6 +53,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Group>
         )}
 
+        <h2 className="set-section">{t('secGeneral')}</h2>
         <Group title={t('language')}>
           <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
         </Group>
@@ -85,14 +86,6 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <Seg value={settings.animations} options={[['full', t('anim_full')], ['reduced', t('anim_reduced')], ['off', t('anim_off')]]} onChange={(v) => set('animations', v)} />
         </Group>
 
-        <Group title={t('appearance')}>
-          <AppearanceControls />
-        </Group>
-
-        <Group title={t('theme')}>
-          <ThemeEditor />
-        </Group>
-
         <Group title={t('sound')}>
           <Row label={t('soundEffects')}>
             <Toggle on={settings.sound} onChange={(v) => { set('sound', v); if (v) setTimeout(() => play('correct'), 50); }} />
@@ -103,30 +96,54 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Row>
         </Group>
 
-        {!narrow && <Group title={t('layout')}>
-          <Row label={t('studySide')}>
-            <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
+        {/* ---------------- main menu appearance ---------------- */}
+        <h2 className="set-section">{t('secMenu')}</h2>
+        <Group title={t('appearance')}>
+          <AppearanceControls />
+        </Group>
+
+        {/* ---------------- study screen appearance ---------------- */}
+        <h2 className="set-section">{t('secStudyLook')}</h2>
+        <Group title={t('theme')}>
+          <ThemeEditor />
+        </Group>
+
+        <Group title={t('outlines')}>
+          <Row label={`${t('prefStroke')}: ${Math.round(settings.prefStroke * 100)}%`}>
+            <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.prefStroke} onChange={(e) => set('prefStroke', Number(e.target.value))} />
           </Row>
+          <Row label={`${t('muniStroke')}: ${Math.round(settings.muniStroke * 100)}%`}>
+            <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.muniStroke} onChange={(e) => set('muniStroke', Number(e.target.value))} />
+          </Row>
+          <div className="stroke-preview" aria-hidden>
+            <svg viewBox="0 0 220 70" width="220" height="70">
+              <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 65 M60 31 L 55 5" />
+              <path className="sp-pref" d="M10 60 C 60 50, 150 66, 210 55" />
+            </svg>
+          </div>
+          {(settings.prefStroke !== 1 || settings.muniStroke !== 1) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, prefStroke: 1, muniStroke: 1 })}>
+              {t('resetDefault')}
+            </button>
+          )}
+        </Group>
+
+        {!narrow && <Group title={t('layout')}>
           <Row label={t('studyFloat')}>
             <Toggle on={settings.studyFloat} onChange={(v) => set('studyFloat', v)} />
           </Row>
-          <div className={`layout-preview side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}`} aria-hidden>
-            <span className="lp-map" />
-            <span className="lp-panel" />
-          </div>
           <p className="muted small">{t('studyFloatNote')}</p>
           {settings.studyFloat && settings.floatBox && (
             <button className="btn ghost" onClick={() => set('floatBox', null)}>
               {t('floatReset')}
             </button>
           )}
+          <Row label={t('studySide')}>
+            <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
+          </Row>
           <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
             <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
           </Row>
-          <div className="side-preview" aria-hidden>
-            <span className="sp-map" />
-            <span className="sp-side" style={{ width: `calc(${settings.sideWidth / 6}px)` }} />
-          </div>
           {settings.sideWidth !== SIDE_WIDTH_DEFAULT && (
             <button className="btn ghost" onClick={() => set('sideWidth', SIDE_WIDTH_DEFAULT)}>
               {t('resetDefault')}
@@ -145,6 +162,12 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <p className="muted small">{t('reviewAutoZoomNote')}</p>
         </Group>
 
+        {/* ---------------- review ---------------- */}
+        <h2 className="set-section">{t('secReview')}</h2>
+        <Group title={t('review')}>
+          <ReviewLimits retention />
+        </Group>
+
         <Group title={t('defaultScope')}>
           <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
         </Group>
@@ -161,19 +184,8 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <p className="muted small">{t('categoriesNote')}</p>
         </Group>
 
-        <Group title={t('review')}>
-          {/* far right of each slider = no limit (stored as -1) */}
-          <Row label={`${t('newPerDay')}: ${settings.newPerDay < 0 ? '∞ ' + t('unlimited') : settings.newPerDay}`}>
-            <LimitSlider value={settings.newPerDay} min={0} max={200} step={5} onChange={(v) => set('newPerDay', v)} />
-          </Row>
-          <Row label={`${t('sessionSize')}: ${settings.sessionSize < 0 ? '∞ ' + t('unlimited') : settings.sessionSize}`}>
-            <LimitSlider value={settings.sessionSize} min={5} max={200} step={5} onChange={(v) => set('sessionSize', v)} />
-          </Row>
-          <Row label={`${t('retentionTarget')}: ${Math.round(settings.desiredRetention * 100)}%`}>
-            <input type="range" min={0.8} max={0.97} step={0.01} value={settings.desiredRetention} onChange={(e) => set('desiredRetention', Number(e.target.value))} />
-          </Row>
-        </Group>
-
+        {/* ---------------- data ---------------- */}
+        <h2 className="set-section">{t('secData')}</h2>
         <Group title={t('data')}>
           <div className="row-gap">
             <button
@@ -420,24 +432,6 @@ function DesktopFile({ onMsg }: { onMsg: (m: string) => void }) {
       </div>
       <p className="muted small">{t('progressFileNote')}</p>
     </div>
-  );
-}
-
-/** A range slider whose last position (one step past max) means "no limit" (-1). */
-function LimitSlider({ value, min, max, step, onChange }: { value: number; min: number; max: number; step: number; onChange: (v: number) => void }) {
-  const top = max + step;
-  return (
-    <input
-      type="range"
-      min={min}
-      max={top}
-      step={step}
-      value={value < 0 ? top : Math.min(value, max)}
-      onChange={(e) => {
-        const v = Number(e.target.value);
-        onChange(v >= top ? UNLIMITED : v);
-      }}
-    />
   );
 }
 

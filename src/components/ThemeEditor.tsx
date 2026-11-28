@@ -2,6 +2,7 @@ import { useApp, useT } from '../app/context';
 import { COLOR_KEYS, PRESETS, contrast, onColor, resolveTheme, type ThemeColors } from '../theme/theme';
 import { play } from '../sound/sound';
 import type { Settings } from '../settings/settings';
+import { SavedPresets } from './SavedPresets';
 
 /** Theme presets + per-colour customisation. Changes apply instantly and persist with the other settings. */
 export function ThemeEditor() {
@@ -78,6 +79,16 @@ export function ThemeEditor() {
           {t('resetTheme')}
         </button>
       </div>
+      <SavedPresets<Settings['theme']>
+        items={settings.savedThemes.map((p) => ({ name: p.name, value: p.theme }))}
+        current={() => ({ preset: settings.theme.preset, custom: { ...settings.theme.custom } })}
+        onChange={(items) => setSettings({ ...settings, savedThemes: items.map((i) => ({ name: i.name, theme: i.value })) })}
+        onApply={(th) => setTheme({ preset: th.preset, custom: { ...th.custom } })}
+        swatches={(th) => {
+          const c = resolveTheme(th).colors;
+          return [c.background, c.surface, c.primary, c.accent, c.sea];
+        }}
+      />
     </div>
   );
 }

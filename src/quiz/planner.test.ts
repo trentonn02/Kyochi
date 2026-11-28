@@ -34,11 +34,12 @@ describe('new-places limit', () => {
       const cards = new MemCards();
       const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, newPerDay }, cards);
       let n = 0;
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < 300; i++) {
         const it = p.next(now);
-        if (!it || it.kind !== 'intro') break;
-        cards.answer(it.unit, 'recognize', 3, now);
-        n++;
+        if (!it) break;
+        if (it.kind === 'intro') n++;
+        cards.answer(it.unit, it.kind === 'locate' ? 'locate' : 'recognize', 3, now);
+        p.noteAnswered();
       }
       return { n, left: p.summary(now).newLeft };
     };
@@ -46,6 +47,31 @@ describe('new-places limit', () => {
     const unl = introduce(UNLIMITED);
     expect(unl.n).toBeGreaterThan(20);
     expect(Number.isFinite(unl.left)).toBe(true);
+  });
+});
+
+describe('mixing new places into the pool', () => {
+  it('practises recently introduced places between introductions instead of introducing them all at once', () => {
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '13' }, settings, cards, 5);
+    let now = Date.UTC(2026, 0, 1);
+    const kinds: string[] = [];
+    for (let i = 0; i < 40; i++) {
+      const it = p.next(now);
+      if (!it) break;
+      kinds.push(it.kind);
+      if (it.kind === 'intro') {
+        // the app follows each introduction with a first recognition question (counted as an answer)
+        cards.answer(it.unit, 'recognize', 3, now);
+      } else cards.answer(it.unit, it.kind === 'locate' ? 'locate' : 'recognize', 3, now);
+      p.noteAnswered();
+      now += 20_000;
+    }
+    const intros = kinds.filter((k) => k === 'intro').length;
+    expect(intros).toBeGreaterThan(5); // new places keep coming…
+    expect(intros).toBeLessThan(kinds.length * 0.6); // …but mixed with practice
+    // never four introductions in a row
+    expect(kinds.join(',')).not.toContain('intro,intro,intro,intro');
   });
 });
 

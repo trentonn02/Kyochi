@@ -36,7 +36,7 @@ const ALL_CATS: CatFilter = { city: true, town: true, village: true, specialWard
 const EXCLUDED_FILL = '#ece8df';
 
 export function StatsView() {
-  const { db, progress, settings } = useApp();
+  const { db, progress, settings, setSettings } = useApp();
   const t = useT();
   const version = useProgressVersion();
   const [scope, setScope] = useState<Scope>({ type: 'japan' });
@@ -123,7 +123,14 @@ export function StatsView() {
   );
   const expand = useCallback((e: string) => db.drawnCodes(e), [db]);
 
-  const prefRank = useMemo(() => prefRanking(db, cats, progress).filter((r) => prefCodes.includes(r.id)), [db, cats, progress, prefCodes, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const prefRankAll = useMemo(() => prefRanking(db, cats, progress), [db, cats, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const prefRank = useMemo(() => prefRankAll.filter((r) => prefCodes.includes(r.id)), [prefRankAll, prefCodes]);
+  // "actively studying" prefectures (shown on the study screen)
+  const isActive = (c: string) => settings.activePrefs.includes(c);
+  const toggleActive = (c: string) => {
+    play('tap');
+    setSettings({ ...settings, activePrefs: isActive(c) ? settings.activePrefs.filter((x) => x !== c) : [...settings.activePrefs, c] });
+  };
   const best = [...prefRank].filter((r) => r.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
   const worst = [...prefRank].sort((a, b) => a.score - b.score).slice(0, 5);
   const regions = useMemo(() => regionRanking(db, cats, progress), [db, cats, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -194,6 +201,11 @@ export function StatsView() {
     <div className="stats-view enter">
       <div className="stats-filters">
         <ScopePicker scope={scope} onChange={(s) => { setScope(s); setSelected(null); }} />
+        {scope.type === 'pref' && (
+          <button className={`active-toggle ${isActive(scope.code) ? 'on' : ''}`} onClick={() => toggleActive(scope.code)} aria-pressed={isActive(scope.code)}>
+            <span aria-hidden>{isActive(scope.code) ? '★' : '☆'}</span> {isActive(scope.code) ? t('activeMarked') : t('activeMark')}
+          </button>
+        )}
         <div className="period-filter">
           <span className="label-small">{t('period')}</span>
           <div className="seg">
@@ -249,7 +261,6 @@ export function StatsView() {
         <Panel
           className="dash-activity"
           title={actView === 'heatmap' ? t('heatmap') : `${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`}
-          wide
           actions={
             <div className="seg small act-switch" role="tablist">
               <button className={actView === 'heatmap' ? 'on' : ''} onClick={() => setActView('heatmap')} title={t('heatmap')} aria-label={t('heatmap')}>
@@ -265,6 +276,41 @@ export function StatsView() {
         </Panel>
 
         <div className="stats-panels">
+        <Panel title={t('activePrefs')} className="active-panel">
+          {settings.activePrefs.length === 0 ? (
+            <p className="muted small">{t('activeNoneStats')}</p>
+          ) : (
+            <ol className="rank">
+              {settings.activePrefs.filter((c) => db.pref(c)).map((c) => {
+                const r = prefRankAll.find((x) => x.id === c);
+                return (
+                  <li key={c} className="click" onClick={() => setScope({ type: 'pref', code: c })}>
+                    <span className="rank-name">★ {prefName(c)}</span>
+                    <span className="rank-bar"><span style={{ width: `${(r?.score ?? 0) * 100}%` }} /></span>
+                    <span className="rank-val">
+                      {Math.round((r?.score ?? 0) * 100)}%
+                      <button className="mini" title={t('presetDelete')} aria-label={t('presetDelete')} onClick={(e) => (e.stopPropagation(), toggleActive(c))}>
+                        ×
+                      </button>
+                    </span>
+                  </li>
+                );
+              })}
+            </ol>
+          )}
+          <select className="select small" value="" onChange={(e) => e.target.value && toggleActive(e.target.value)}>
+            <option value="">{t('activeAdd')}</option>
+            {db.regions.map((rg) => (
+              <optgroup key={rg.id} label={ja ? rg.name : rg.en}>
+                {rg.prefs.filter((c) => !settings.activePrefs.includes(c)).map((c) => (
+                  <option key={c} value={c}>
+                    {prefName(c)}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </Panel>
         <Panel title={t('history')}>
           <HistoryChart snaps={snaps} />
         </Panel>
@@ -470,11 +516,11 @@ function Heatmap({ counts }: { counts: Map<string, number> }) {
     else if (i === days.length - 1) continue;
     else break;
   }
-  // cells sized so the year fills the panel width (between 10 and 26 px per day)
+  // compact: cells sized so the year fits the (narrow) panel width, between 6 and 13 px per day
   const [wrap, width] = useWidth<HTMLDivElement>();
-  const L = 30, T = 18;
+  const L = 24, T = 16;
   const cols = days[days.length - 1].col + 1;
-  const C = Math.max(10, Math.min(26, Math.floor(((width || 740) - L) / cols)));
+  const C = Math.max(6, Math.min(13, Math.floor(((width || 400) - L) / cols)));
   const G = Math.max(2, Math.round(C * 0.18));
   const W = L + cols * C, H = T + 7 * C;
   const monthNames = ja ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

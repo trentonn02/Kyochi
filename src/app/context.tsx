@@ -41,6 +41,12 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
     document.documentElement.style.setProperty('--side-w', `${w}px`);
     document.documentElement.style.setProperty('--side-scale', String(w / SIDE_WIDTH_DEFAULT));
   }, [settings.sideWidth]);
+  // outline widths on the 2D maps (multipliers; read by the CSS and by the canvas map)
+  useEffect(() => {
+    document.documentElement.style.setProperty('--pref-stroke-k', String(settings.prefStroke));
+    document.documentElement.style.setProperty('--muni-stroke-k', String(settings.muniStroke));
+    window.dispatchEvent(new Event('kyouchi-strokes'));
+  }, [settings.prefStroke, settings.muniStroke]);
   useEffect(() => configureSound(settings.sound, settings.soundVolume), [settings.sound, settings.soundVolume]);
   const value = useMemo(() => ({ db, progress, facts, settings, setSettings }), [db, progress, facts, settings, setSettings]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

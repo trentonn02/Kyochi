@@ -1,14 +1,50 @@
 import { useApp, useT } from '../app/context';
-import { TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE } from '../settings/settings';
+import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, type MenuLook, type MenuPreset } from '../settings/settings';
+import { DEFAULT_OCEAN, DEFAULT_SHALLOW, OCEAN_HORIZON } from '../three/JapanRelief';
+import { resolveTheme } from '../theme/theme';
+import { SavedPresets } from './SavedPresets';
+
+// built-in colours shown in the pickers while a colour is unset (paper table / Lush Menu)
+const LAND_DEFAULT = { paper: '#ebe6d3', lush: '#aac78d' };
+const SIDE_DEFAULT = { paper: '#cdbf9f', lush: '#4a4c35' };
 
 /**
- * Main-menu map appearance: Lush Menu (independent of the theme), terrain exaggeration and island thickness.
- * Used both in Settings and in the quick panel on the 3D map, so changes can be watched live.
+ * Main-menu map appearance: Lush Menu (independent of the theme), terrain exaggeration, island thickness and the
+ * map's colours. Used both in Settings (with saved presets) and in the quick panel on the 3D map, so changes can
+ * be watched live.
  */
 export function AppearanceControls({ compact }: { compact?: boolean }) {
   const { settings, setSettings } = useApp();
   const t = useT();
   const isDefault = settings.terrainExaggeration === TERRAIN_DEFAULT && settings.islandThickness === THICKNESS_DEFAULT;
+  const look = settings.menuLook;
+  const mode = settings.lushMenu ? 'lush' : 'paper';
+  const setLook = (patch: Partial<MenuLook>) => setSettings({ ...settings, menuLook: { ...look, ...patch } });
+  const unset = (k: keyof MenuLook) => {
+    const next = { ...look };
+    delete next[k];
+    setSettings({ ...settings, menuLook: next });
+  };
+  const paperSky = resolveTheme(settings.theme).colors.background;
+  const colorRow = (k: 'land' | 'ocean' | 'shallow' | 'side' | 'sky', label: string, fallback: string, lushOnly = false) => {
+    const disabled = lushOnly && !settings.lushMenu;
+    return (
+      <label key={k} className={`color-row ${disabled ? 'disabled' : ''}`} title={disabled ? t('lushOnly') : undefined}>
+        <input type="color" value={look[k] ?? fallback} disabled={disabled} onChange={(e) => setLook({ [k]: e.target.value })} />
+        <span>
+          {label}
+          {lushOnly && !compact && <small className="muted"> · {t('lushOnly')}</small>}
+        </span>
+        {look[k] && (
+          <button className="mini" title={t('resetColor')} onClick={() => unset(k)}>
+            ↺
+          </button>
+        )}
+      </label>
+    );
+  };
+  const customColours = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0;
+
   return (
     <div className={`appearance ${compact ? 'compact' : ''}`}>
       <label className="set-row">
@@ -50,6 +86,39 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
         <button className="btn ghost small-btn" onClick={() => setSettings({ ...settings, terrainExaggeration: TERRAIN_DEFAULT, islandThickness: THICKNESS_DEFAULT })}>
           {t('resetDefault')} (×{TERRAIN_DEFAULT} / {THICKNESS_DEFAULT} km)
         </button>
+      )}
+
+      <div className="label-small menu-colors-head">{t('menuColors')}</div>
+      <div className="color-grid menu-colors">
+        {colorRow('land', t('colLand'), LAND_DEFAULT[mode])}
+        {colorRow('side', t('colSide'), SIDE_DEFAULT[mode])}
+        {colorRow('sky', t('colSky'), settings.lushMenu ? OCEAN_HORIZON : paperSky)}
+        {colorRow('ocean', t('colOcean'), DEFAULT_OCEAN, true)}
+        {colorRow('shallow', t('colShallow'), DEFAULT_SHALLOW, true)}
+      </div>
+      <label className={`set-row ${settings.lushMenu ? '' : 'disabled'}`}>
+        <span>
+          {t('shelfKm')} <b className="val">{look.shelfKm ? `${look.shelfKm} km` : '—'}</b>
+        </span>
+        <input type="range" min={SHELF_RANGE[0]} max={SHELF_RANGE[1]} step={2} value={look.shelfKm} disabled={!settings.lushMenu} onChange={(e) => setLook({ shelfKm: Number(e.target.value) })} />
+      </label>
+      {customColours && (
+        <button className="btn ghost small-btn" onClick={() => setSettings({ ...settings, menuLook: { ...DEFAULT_MENU_LOOK } })}>
+          {t('resetCustom')}
+        </button>
+      )}
+
+      {!compact && (
+        <SavedPresets<MenuPreset>
+          items={settings.savedMenuLooks.map((p) => ({ name: p.name, value: p.look }))}
+          current={() => ({ lushMenu: settings.lushMenu, terrainExaggeration: settings.terrainExaggeration, islandThickness: settings.islandThickness, menuLook: { ...look } })}
+          onChange={(items) => setSettings({ ...settings, savedMenuLooks: items.map((i) => ({ name: i.name, look: i.value })) })}
+          onApply={(p) => setSettings({ ...settings, lushMenu: p.lushMenu, terrainExaggeration: p.terrainExaggeration, islandThickness: p.islandThickness, menuLook: { ...DEFAULT_MENU_LOOK, ...p.menuLook } })}
+          swatches={(p) => {
+            const m = p.lushMenu ? 'lush' : 'paper';
+            return [p.menuLook.land ?? LAND_DEFAULT[m], p.menuLook.side ?? SIDE_DEFAULT[m], p.menuLook.sky ?? (p.lushMenu ? OCEAN_HORIZON : paperSky), ...(p.lushMenu ? [p.menuLook.ocean ?? DEFAULT_OCEAN] : [])];
+          }}
+        />
       )}
     </div>
   );

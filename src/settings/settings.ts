@@ -42,9 +42,44 @@ export interface Settings {
   showIslands: boolean;
   /** desktop app: look for a new version when the app starts */
   autoCheckUpdates: boolean;
+  /** main-menu 3D map colours (undefined = built-in colour) */
+  menuLook: MenuLook;
+  /** named colour presets saved by the user */
+  savedThemes: { name: string; theme: Settings['theme'] }[];
+  savedMenuLooks: { name: string; look: MenuPreset }[];
+  /** outline widths on the 2D maps (multiplier of the default width) */
+  prefStroke: number;
+  muniStroke: number;
+  /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
+  activePrefs: string[];
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
+
+/** Main-menu map colours. Every colour is optional: unset = the built-in colour for the current mode. */
+export interface MenuLook {
+  /** island surface (lowland tint; mountains follow it) */
+  land?: string;
+  /** open sea (Lush Menu) */
+  ocean?: string;
+  /** water near the coast (Lush Menu) and how far it reaches (km, 0 = off) */
+  shallow?: string;
+  shelfKm: number;
+  /** island thickness (the cut sides) */
+  side?: string;
+  /** background sky */
+  sky?: string;
+}
+/** Everything a saved main-menu preset restores. */
+export interface MenuPreset {
+  lushMenu: boolean;
+  terrainExaggeration: number;
+  islandThickness: number;
+  menuLook: MenuLook;
+}
+export const DEFAULT_MENU_LOOK: MenuLook = { shelfKm: 0 };
+export const SHELF_RANGE: [number, number] = [0, 120];
+export const STROKE_RANGE: [number, number] = [0.25, 4];
 
 export const SIDE_WIDTH_DEFAULT = 380;
 /** Terrain exaggeration (×) — mountain height only. */
@@ -82,6 +117,12 @@ export const DEFAULT_SETTINGS: Settings = {
   floatBox: null,
   showIslands: true,
   autoCheckUpdates: true,
+  menuLook: DEFAULT_MENU_LOOK,
+  savedThemes: [],
+  savedMenuLooks: [],
+  prefStroke: 1,
+  muniStroke: 1,
+  activePrefs: [],
   settingsVersion: 3,
 };
 
@@ -124,6 +165,10 @@ function merge(s: Partial<Settings>): Settings {
     ...s,
     categories: { ...DEFAULT_SETTINGS.categories, ...(s.categories ?? {}) },
     theme: { preset: s.theme?.preset ?? DEFAULT_SETTINGS.theme.preset, custom: { ...(s.theme?.custom ?? {}) } },
+    menuLook: { ...DEFAULT_MENU_LOOK, ...(s.menuLook ?? {}) },
+    savedThemes: Array.isArray(s.savedThemes) ? s.savedThemes : [],
+    savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
+    activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),

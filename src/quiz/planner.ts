@@ -15,6 +15,10 @@ import { cardLevel } from '../srs/mastery';
 
 /** Recognition level (per unit) at which multiple choice gives way to typed answers: the first green tier. */
 export const TYPED_THRESHOLD = 3;
+/** at least this many other questions between two introductions while new places are still being learned */
+export const NEW_GAP = 2;
+/** at most this many places in their first learning steps before another one is introduced */
+export const MAX_IN_FLIGHT = 6;
 
 export interface PlannerSettings {
   categories: Record<Category, boolean>;
@@ -38,6 +42,8 @@ export class Planner {
   private unitSet: Set<string>;
   private recent: string[] = [];
   private answered = 0;
+  /** value of `answered` when the last new place was introduced */
+  private lastNewAt = -Infinity;
   private rng: () => number;
 
   constructor(private db: AtlasDB, readonly scope: Scope, private settings: PlannerSettings, private cards: CardSource, seed = Date.now(), private order: Record<string, number> = {}) {
@@ -95,26 +101,44 @@ export class Planner {
     }
 
     const newLeft = limitOf(this.settings.newPerDay) - this.cards.newIntroducedToday(now);
+    const soonList = learningSoon.filter((x) => x.due - now < 10 * 60_000);
+    // New places are mixed into the pool rather than introduced back to back: while recently introduced places
+    // are still in their first learning steps, at least NEW_GAP other questions come between two introductions,
+    // and no more than MAX_IN_FLIGHT places are in those first steps at once.
+    const inFlight = learningDue.length + soonList.length;
+    const spaced = inFlight === 0 || (this.answered - this.lastNewAt >= NEW_GAP && inFlight < MAX_IN_FLIGHT);
+    const introduce = (): QuizItem | null => {
+      const u = this.chooseNew(fresh);
+      if (!u) return null;
+      this.lastNewAt = this.answered;
+      return { kind: 'intro', unit: u.code };
+    };
     const pick = (): QuizItem | null => {
       // 1. learning steps that are due
       const l = learningDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
       if (l) return this.make(l.u, l.dir, now);
       // 2. reviews (lowest recall probability first), interleaved with new material
       const reviews = reviewDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.r - b.r);
-      const wantNew = fresh.length > 0 && newLeft > 0 && (reviews.length === 0 || this.answered % 4 === 3);
+      const canNew = fresh.length > 0 && newLeft > 0;
+      const wantNew = canNew && spaced && (reviews.length === 0 || this.answered % 4 === 3);
       if (reviews.length && !wantNew) return this.make(reviews[0].u, reviews[0].dir, now);
       // 3. newly unlocked map skill (guided)
       const unlock = unlockLocate.filter(this.notRecent);
       if (unlock.length && (!wantNew || this.rng() < 0.5)) return { kind: 'locate', unit: unlock[0], guided: true };
       // 4. a brand-new unit
       if (wantNew) {
-        const u = this.chooseNew(fresh);
-        if (u) return { kind: 'intro', unit: u.code };
+        const item = introduce();
+        if (item) return item;
       }
       if (reviews.length) return this.make(reviews[0].u, reviews[0].dir, now);
-      // 5. learning cards coming due within 10 minutes — keep the steps moving inside the session
-      const soon = learningSoon.filter((x) => this.notRecent(x.u) && x.due - now < 10 * 60_000).sort((a, b) => a.due - b.due)[0];
+      // 5. learning cards coming due within 10 minutes — practise the new places again between introductions
+      const soon = soonList.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
       if (soon) return this.make(soon.u, soon.dir, now);
+      // 6. nothing else to practise right now: introduce the next place after all
+      if (canNew) {
+        const item = introduce();
+        if (item) return item;
+      }
       if (opts.practiceAhead) return this.practiceAhead(now);
       return null;
     };

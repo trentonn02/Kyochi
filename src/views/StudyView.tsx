@@ -15,6 +15,8 @@ import { PlaceNotes } from '../components/PlaceNotes';
 import { PREF_INSETS } from '../geo/insets';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
+import { ReviewLimits } from '../components/ReviewLimits';
+import { SIDE_WIDTH_RANGE } from '../settings/settings';
 
 export function parseScope(s: string | undefined): Scope | null {
   if (!s) return null;
@@ -65,6 +67,10 @@ function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: 
         <div className="lobby-bar" title={`${Math.round(mastery * 100)}%`}>
           <span style={{ width: `${mastery * 100}%` }} />
         </div>
+        <div className="lobby-limits">
+          <div className="label-small">{t('sessionSettings')}</div>
+          <ReviewLimits />
+        </div>
         {s.total === 0 ? (
           <p className="muted">{t('emptyScope')}</p>
         ) : (
@@ -72,13 +78,60 @@ function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: 
             {t('start')}
           </button>
         )}
+        <ActivePrefs scope={scope} onPick={(code) => {
+          const sc: Scope = { type: 'pref', code };
+          setScope(sc);
+          history.replaceState(null, '', `#/study/${scopeKey(sc)}`);
+        }} />
         <p className="lobby-note">
           {settings.lang === 'ja'
-            ? '初めての区域は、まず場所と名前を確認してから四択で覚えます。慣れてきたら地図上で場所を答える問題が加わり、二つの方向は別々に記録されます。'
-            : 'New places are introduced first and practised with four-option questions. Once familiar, map questions are added; the two directions are scheduled independently.'}
+            ? '初めての区域は、まず場所と名前を確認してから四択で覚えます。新しい区域は少しずつ復習の間に混ざって出てきます。慣れてきたら地図上で場所を答える問題が加わり、二つの方向は別々に記録されます。'
+            : 'New places are introduced first and practiced with four-option questions; they are mixed in a few at a time between your other questions. Once familiar, map questions are added; the two directions are scheduled independently.'}
         </p>
       </div>
     </div>
+  );
+}
+
+/** Prefectures marked as "actively studying" (Progress screen), each with its reviews due now. Click = study it. */
+function ActivePrefs({ scope, onPick }: { scope: Scope; onPick: (code: string) => void }) {
+  const { db, progress, settings, facts } = useApp();
+  const t = useT();
+  const version = useProgressVersion();
+  const rows = useMemo(
+    () =>
+      settings.activePrefs
+        .filter((c) => db.pref(c))
+        .map((code) => {
+          const s = new Planner(db, { type: 'pref', code }, settings, progress, 1, facts.order).summary();
+          return { code, due: s.due, learning: s.learning, fresh: s.fresh };
+        }),
+    [db, progress, settings, facts, version] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  const ja = settings.lang === 'ja';
+  return (
+    <section className="active-prefs">
+      <div className="label-small">{t('activePrefs')}</div>
+      {rows.length === 0 ? (
+        <p className="muted small">{t('activeNone')}</p>
+      ) : (
+        <ul>
+          {rows.map((r) => {
+            const p = db.pref(r.code)!;
+            const on = scope.type === 'pref' && scope.code === r.code;
+            return (
+              <li key={r.code}>
+                <button className={`active-pref ${on ? 'on' : ''}`} onClick={() => onPick(r.code)}>
+                  <span className="ap-name">{ja ? p.name : p.en}</span>
+                  <span className={`ap-due ${r.due ? 'has' : ''}`}>{t('activeDue', { n: r.due })}</span>
+                  {r.fresh > 0 && <span className="ap-new">{t('activeNew', { n: r.fresh })}</span>}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
   );
 }
 function Stat({ n, label, accent }: { n: number; label: string; accent?: boolean }) {
@@ -343,6 +396,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
             <button className="back-link" onClick={onExit}>
               ← {t('endSession')}
             </button>
+            <UiScale />
             <div className="session-count">
               {practice ? '∞' : settings.sessionSize < 0 ? `${count.answered + (phase.answer ? 0 : 1)} / ∞` : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
             </div>
@@ -360,6 +414,25 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
           </div>
         )}
       </aside>
+    </div>
+  );
+}
+
+/** Subtle − / + buttons that scale the question panel (the same setting as Settings → panel width). */
+function UiScale() {
+  const { settings, setSettings } = useApp();
+  const t = useT();
+  const STEP = 20;
+  const [lo, hi] = SIDE_WIDTH_RANGE;
+  const set = (d: number) => setSettings({ ...settings, sideWidth: Math.max(lo, Math.min(hi, settings.sideWidth + d)) });
+  return (
+    <div className="ui-scale" role="group" aria-label={`${t('uiSmaller')} / ${t('uiBigger')}`}>
+      <button onClick={() => set(-STEP)} disabled={settings.sideWidth <= lo} title={t('uiSmaller')} aria-label={t('uiSmaller')}>
+        −
+      </button>
+      <button onClick={() => set(STEP)} disabled={settings.sideWidth >= hi} title={t('uiBigger')} aria-label={t('uiBigger')}>
+        +
+      </button>
     </div>
   );
 }

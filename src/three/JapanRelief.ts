@@ -41,7 +41,20 @@ export interface ReliefOptions {
   onSelect: (pref: string) => void;
   onReady?: () => void;
   look: ReliefLook;
+  colors?: ReliefColors;
 }
+
+/** User colours for the main-menu map (Settings → Main menu appearance). Unset = built-in colour. */
+export interface ReliefColors {
+  land?: string;
+  ocean?: string;
+  shallow?: string;
+  shelfKm: number;
+  side?: string;
+  sky?: string;
+}
+export const DEFAULT_OCEAN = '#3f8199';
+export const DEFAULT_SHALLOW = '#6fb6bd';
 
 export interface ReliefLook {
   hover: string; // highlight colour (theme accent)
@@ -69,6 +82,7 @@ export class JapanRelief {
   private vs: number;
   private thick: number;
   private lush: boolean;
+  private colors: ReliefColors;
   private idRT!: THREE.WebGLRenderTarget;
   private uniforms = {
     uIdTex: { value: null as THREE.Texture | null },
@@ -115,6 +129,7 @@ export class JapanRelief {
     this.vs = opts.exaggeration / 1000;
     this.thick = opts.thickness;
     this.lush = opts.lush;
+    this.colors = opts.colors ?? { shelfKm: 0 };
     this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.shadowMap.enabled = true;
@@ -351,7 +366,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   private updateTerrainColors() {
     const c = this.terrainGeo.getAttribute('color') as THREE.BufferAttribute;
     const tint = new THREE.Color();
-    const pal = this.lush ? LUSH_STOP_COLORS : STOP_COLORS;
+    const pal = landPalette(this.lush ? LUSH_STOP_COLORS : STOP_COLORS, this.colors.land);
     for (let i = 0; i < this.terrainElev.length; i++) {
       hypsometric(this.terrainElev[i], tint, pal);
       c.setXYZ(i, tint.r, tint.g, tint.b);
@@ -388,6 +403,13 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     const lush = this.lush;
     // Lush: dark cliffs that shade into the sea colour at the waterline (no light rim between land and water)
     const top = new THREE.Color(lush ? '#4a4c35' : '#cdbf9f'), mid = new THREE.Color(lush ? '#2a4a50' : '#e4d9c2'), bot = new THREE.Color(lush ? '#24505e' : '#efe7d6');
+    if (this.colors.side) {
+      // custom side colour at the top edge; lower down it shades into the sea (Lush) or lightens (paper table)
+      top.set(this.colors.side);
+      const toward = lush ? new THREE.Color(this.colors.ocean ?? DEFAULT_OCEAN).multiplyScalar(0.7) : new THREE.Color('#ffffff');
+      mid.copy(top).lerp(toward, lush ? 0.45 : 0.3);
+      bot.copy(top).lerp(toward, lush ? 0.8 : 0.5);
+    }
     const T = this.thick;
     const m = T * 0.62;
     for (const { ring, flip } of this.coastRings) {
@@ -574,13 +596,37 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     if (this.lush) {
       if (!this.water) this.buildWater();
       this.water!.visible = true;
-      this.renderer.setClearColor(OCEAN_HORIZON, 1);
       if (this.floor) this.floor.visible = false;
     } else {
       if (this.water) this.water.visible = false;
-      this.renderer.setClearColor(0x000000, 0);
       if (this.floor) this.floor.visible = true;
     }
+    this.applySkyAndWater();
+  }
+
+  /** Sky (clear colour) and the Lush sea's colours, from the user's colour settings. */
+  private applySkyAndWater() {
+    const c = this.colors;
+    if (this.lush) this.renderer.setClearColor(c.sky ?? OCEAN_HORIZON, 1);
+    else if (c.sky) this.renderer.setClearColor(c.sky, 1);
+    else this.renderer.setClearColor(0x000000, 0); // the page shows through (paper + ambient light)
+    const u = this.waterUniforms;
+    if (u) {
+      (u.uDeep.value as THREE.Color).set(c.ocean ?? DEFAULT_OCEAN);
+      (u.uHorizon.value as THREE.Color).set(c.sky ?? OCEAN_HORIZON);
+      (u.uShallow.value as THREE.Color).set(c.shallow ?? DEFAULT_SHALLOW);
+      u.uShelf.value = c.shelfKm;
+    }
+  }
+
+  /** Live colour changes from Settings → Main menu appearance. */
+  setColors(colors: ReliefColors) {
+    const prev = this.colors;
+    this.colors = colors;
+    if (!this.ready) return;
+    if (prev.land !== colors.land) this.updateTerrainColors();
+    if (prev.side !== colors.side || (colors.side && prev.ocean !== colors.ocean)) this.buildWalls();
+    this.applySkyAndWater();
   }
 
   /**
@@ -593,32 +639,14 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     const { x0, y0, width: W, height: H, res } = this.meta;
     const cell = 2;
     const dw = Math.ceil(W / cell), dh = Math.ceil(H / cell);
-    const dist = new Float32Array(dw * dh).fill(1e9);
+    // exact Euclidean distance to the nearest land cell (Felzenszwalb–Huttenlocher), so bands of equal distance —
+    // the optional coastal-water colour — follow the coastline smoothly instead of forming octagons
+    const INF = 1e12;
+    const dist = new Float32Array(dw * dh).fill(INF);
     for (let j = 0; j < H; j++)
       for (let i = 0; i < W; i++) if (this.idRaster[j * W + i]) dist[Math.floor(j / cell) * dw + Math.floor(i / cell)] = 0;
-    const a = 1, b = Math.SQRT2;
-    for (let j = 0; j < dh; j++)
-      for (let i = 0; i < dw; i++) {
-        let v = dist[j * dw + i];
-        if (i > 0) v = Math.min(v, dist[j * dw + i - 1] + a);
-        if (j > 0) {
-          v = Math.min(v, dist[(j - 1) * dw + i] + a);
-          if (i > 0) v = Math.min(v, dist[(j - 1) * dw + i - 1] + b);
-          if (i < dw - 1) v = Math.min(v, dist[(j - 1) * dw + i + 1] + b);
-        }
-        dist[j * dw + i] = v;
-      }
-    for (let j = dh - 1; j >= 0; j--)
-      for (let i = dw - 1; i >= 0; i--) {
-        let v = dist[j * dw + i];
-        if (i < dw - 1) v = Math.min(v, dist[j * dw + i + 1] + a);
-        if (j < dh - 1) {
-          v = Math.min(v, dist[(j + 1) * dw + i] + a);
-          if (i < dw - 1) v = Math.min(v, dist[(j + 1) * dw + i + 1] + b);
-          if (i > 0) v = Math.min(v, dist[(j + 1) * dw + i - 1] + b);
-        }
-        dist[j * dw + i] = v;
-      }
+    edt2d(dist, dw, dh);
+    for (let k = 0; k < dist.length; k++) dist[k] = Math.sqrt(dist[k]);
     const kmPerCell = cell * res;
     const data = new Uint8Array(dw * dh);
     for (let k = 0; k < data.length; k++) data[k] = Math.min(255, Math.round((dist[k] * kmPerCell) / 2));
@@ -636,8 +664,10 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
       uDist: { value: tex },
       uExtent: { value: new THREE.Vector4(x0, y0, x0 + dw * cell * res, y0 + dh * cell * res) },
       uSun: { value: new THREE.Vector3(-0.5, 0.75, -0.4).normalize() },
-      uDeep: { value: new THREE.Color('#3f8199') },
-      uHorizon: { value: new THREE.Color(OCEAN_HORIZON) },
+      uDeep: { value: new THREE.Color(this.colors.ocean ?? DEFAULT_OCEAN) },
+      uHorizon: { value: new THREE.Color(this.colors.sky ?? OCEAN_HORIZON) },
+      uShallow: { value: new THREE.Color(this.colors.shallow ?? DEFAULT_SHALLOW) },
+      uShelf: { value: this.colors.shelfKm },
     };
     const mat = new THREE.ShaderMaterial({
       uniforms: this.waterUniforms,
@@ -650,7 +680,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
         }`,
       fragmentShader: `
         uniform float uTime; uniform sampler2D uDist; uniform vec4 uExtent; uniform vec3 uSun;
-        uniform vec3 uDeep; uniform vec3 uHorizon;
+        uniform vec3 uDeep; uniform vec3 uHorizon; uniform vec3 uShallow; uniform float uShelf;
         varying vec3 vWorld;
         float wave(vec2 p, vec2 dir, float freq, float speed) { return sin(dot(p, dir) * freq + uTime * speed); }
         void main() {
@@ -674,6 +704,8 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
           // matching the shaded cliff walls.
           vec3 col = mix(uDeep, uDeep * 0.92, smoothstep(80.0, 400.0, dkm) * 0.5);
           col *= mix(0.86, 1.0, smoothstep(0.0, 12.0, dkm));
+          // optional coastal water: its own colour near the land, blending into the open sea over uShelf km
+          if (uShelf > 0.0) col = mix(uShallow, col, smoothstep(0.0, uShelf, dkm));
           col *= 0.96 + 0.04 * sin(p.x * 0.012 + p.y * 0.009 + uTime * 0.15);
           // reflections: sky sheen and sun glints, toned down
           col = mix(col, vec3(0.95, 0.97, 0.97), fres * 0.2) + spec * 0.15;
@@ -1025,6 +1057,54 @@ const LUSH_STOPS: [number, string][] = [
   [3800, '#f0eee8'],
 ];
 const LUSH_STOP_COLORS = LUSH_STOPS.map(([, c]) => new THREE.Color(c));
+/** In-place 2D squared Euclidean distance transform (0 = feature cell, large = background). */
+function edt2d(g: Float32Array, w: number, h: number) {
+  const n = Math.max(w, h);
+  const f = new Float64Array(n), d = new Float64Array(n), z = new Float64Array(n + 1);
+  const v = new Int32Array(n);
+  const pass = (len: number, get: (i: number) => number, put: (i: number, x: number) => void) => {
+    for (let i = 0; i < len; i++) f[i] = get(i);
+    let k = 0;
+    v[0] = 0;
+    z[0] = -Infinity;
+    z[1] = Infinity;
+    for (let q = 1; q < len; q++) {
+      let s = (f[q] + q * q - (f[v[k]] + v[k] * v[k])) / (2 * q - 2 * v[k]);
+      while (s <= z[k]) {
+        k--;
+        s = (f[q] + q * q - (f[v[k]] + v[k] * v[k])) / (2 * q - 2 * v[k]);
+      }
+      k++;
+      v[k] = q;
+      z[k] = s;
+      z[k + 1] = Infinity;
+    }
+    k = 0;
+    for (let q = 0; q < len; q++) {
+      while (z[k + 1] < q) k++;
+      d[q] = (q - v[k]) * (q - v[k]) + f[v[k]];
+    }
+    for (let i = 0; i < len; i++) put(i, d[i]);
+  };
+  for (let x = 0; x < w; x++) pass(h, (i) => g[i * w + x], (i, val) => (g[i * w + x] = val));
+  for (let y = 0; y < h; y++) pass(w, (i) => g[y * w + i], (i, val) => (g[y * w + i] = val));
+}
+
+/**
+ * Elevation palette tinted toward a chosen island colour: the lowland stop becomes that colour and the stops
+ * above it shift by the same hue/saturation/lightness difference, fading out toward the bare peaks.
+ */
+function landPalette(base: THREE.Color[], land: string | undefined): THREE.Color[] {
+  if (!land) return base;
+  const want = new THREE.Color(land).getHSL({ h: 0, s: 0, l: 0 });
+  const ref = base[1].getHSL({ h: 0, s: 0, l: 0 });
+  const dh = ((want.h - ref.h + 1.5) % 1) - 0.5, ds = want.s - ref.s, dl = want.l - ref.l;
+  return base.map((c, i) => {
+    const h = STOPS[i][0];
+    const w = h <= 1500 ? 1 : Math.max(0, 1 - (h - 1500) / 1400);
+    return c.clone().offsetHSL(dh * w, ds * w, dl * w);
+  });
+}
 function hypsometric(h: number, out: THREE.Color, colors: THREE.Color[]) {
   if (h <= STOPS[0][0]) return out.copy(colors[0]);
   for (let i = 1; i < STOPS.length; i++) {
