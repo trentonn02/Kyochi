@@ -112,6 +112,12 @@ export async function saveSettings(s: Settings): Promise<void> {
   await setMeta('settings', s);
 }
 
+/** Settings that depend on this screen/computer and are not copied between devices by cloud sync. */
+export const LOCAL_ONLY_SETTINGS: (keyof Settings)[] = ['sideWidth', 'studySide', 'studyFloat', 'floatBox', 'autoCheckUpdates'];
+
+/** Fill in defaults / migrate (used for settings received from another device). */
+export const normalizeSettings = (s: Partial<Settings>): Settings => merge(s);
+
 function merge(s: Partial<Settings>): Settings {
   const out: Settings = {
     ...DEFAULT_SETTINGS,

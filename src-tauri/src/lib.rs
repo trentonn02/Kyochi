@@ -8,8 +8,13 @@
 // frontend restores from this file.
 
 use std::fs;
+use std::io::{Read, Write};
+use std::net::{TcpListener, TcpStream};
 use std::path::PathBuf;
-use tauri::{AppHandle, Manager};
+use std::sync::atomic::{AtomicU64, Ordering};
+use std::time::{Duration, Instant};
+use tauri::{AppHandle, Emitter, Manager};
+use tauri_plugin_opener::OpenerExt;
 
 const FILE: &str = "progress.json";
 const PREV: &str = "progress.prev.json";
@@ -71,9 +76,175 @@ fn open_data_folder(app: AppHandle) -> Result<(), String> {
   Ok(())
 }
 
+// ---------- cloud-sync sign-in hand-off ----------
+// Google sign-in doesn't work reliably inside the WebView, so the app opens the web version's sign-in page
+// in the normal browser. That page posts the Google token back to a one-time listener on 127.0.0.1, which
+// checks the random `state` the app generated and passes the token to the frontend ("auth-callback" event).
+
+static AUTH_GEN: AtomicU64 = AtomicU64::new(0);
+
+#[derive(Clone, serde::Serialize)]
+#[serde(rename_all = "camelCase")]
+struct AuthTokens {
+  id_token: String,
+  access_token: String,
+}
+
+/// Start listening for the sign-in page's callback; returns the port. Stops after 10 minutes,
+/// after one valid callback, or when auth_stop / another auth_listen is called.
+#[tauri::command]
+fn auth_listen(app: AppHandle, state: String) -> Result<u16, String> {
+  let listener = TcpListener::bind("127.0.0.1:0").map_err(|e| e.to_string())?;
+  let port = listener.local_addr().map_err(|e| e.to_string())?.port();
+  listener.set_nonblocking(true).map_err(|e| e.to_string())?;
+  let generation = AUTH_GEN.fetch_add(1, Ordering::SeqCst) + 1;
+  std::thread::spawn(move || {
+    let deadline = Instant::now() + Duration::from_secs(600);
+    while Instant::now() < deadline && AUTH_GEN.load(Ordering::SeqCst) == generation {
+      match listener.accept() {
+        Ok((stream, _)) => {
+          if let Some(tokens) = handle_auth_request(stream, &state) {
+            let _ = app.emit("auth-callback", tokens);
+            if let Some(w) = app.get_webview_window("main") {
+              let _ = w.unminimize();
+              let _ = w.set_focus();
+            }
+            break;
+          }
+        }
+        Err(e) if e.kind() == std::io::ErrorKind::WouldBlock => std::thread::sleep(Duration::from_millis(100)),
+        Err(_) => break,
+      }
+    }
+  });
+  Ok(port)
+}
+
+#[tauri::command]
+fn auth_stop() {
+  AUTH_GEN.fetch_add(1, Ordering::SeqCst);
+}
+
+/// Open the sign-in page in the default browser (only the app's own web pages).
+#[tauri::command]
+fn open_login_page(app: AppHandle, url: String) -> Result<(), String> {
+  let allowed = url.starts_with("https://trentonn02.github.io/Kyouchi/?") || url.starts_with("http://localhost:5173/?");
+  if !allowed {
+    return Err("unexpected sign-in URL".into());
+  }
+  app.opener().open_url(url, None::<&str>).map_err(|e| e.to_string())
+}
+
+fn respond(stream: &mut TcpStream, status: &str, body: &str) {
+  let page = format!(
+    "<!doctype html><html lang=\"ja\"><meta charset=\"utf-8\"><title>Kyouchi</title>\
+     <body style=\"font-family:sans-serif;background:#f6f2e9;color:#2b2a26;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center\">\
+     <div><div style=\"font-size:40px;margin-bottom:12px\">郷知</div>{body}</div></body></html>"
+  );
+  let _ = write!(
+    stream,
+    "HTTP/1.1 {status}\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: {}\r\nConnection: close\r\nCache-Control: no-store\r\n\r\n{page}",
+    page.len()
+  );
+  let _ = stream.flush();
+}
+
+/// Read one HTTP request; on a valid POST /callback return the tokens.
+fn handle_auth_request(mut stream: TcpStream, state: &str) -> Option<AuthTokens> {
+  let _ = stream.set_nonblocking(false);
+  let _ = stream.set_read_timeout(Some(Duration::from_secs(5)));
+  let mut buf = Vec::new();
+  let mut chunk = [0u8; 4096];
+  let header_end = loop {
+    let n = stream.read(&mut chunk).ok()?;
+    if n == 0 {
+      return None;
+    }
+    buf.extend_from_slice(&chunk[..n]);
+    if let Some(i) = buf.windows(4).position(|w| w == b"\r\n\r\n") {
+      break i + 4;
+    }
+    if buf.len() > 32 * 1024 {
+      return None;
+    }
+  };
+  let head = String::from_utf8_lossy(&buf[..header_end]).to_string();
+  let mut lines = head.split("\r\n");
+  let request_line = lines.next().unwrap_or("");
+  let mut parts = request_line.split_whitespace();
+  let (method, path) = (parts.next().unwrap_or(""), parts.next().unwrap_or(""));
+  if method != "POST" || path != "/callback" {
+    respond(&mut stream, "404 Not Found", "<p>Not found</p>");
+    return None;
+  }
+  let len: usize = lines
+    .filter_map(|l| l.split_once(':'))
+    .find(|(k, _)| k.trim().eq_ignore_ascii_case("content-length"))
+    .and_then(|(_, v)| v.trim().parse().ok())
+    .unwrap_or(0);
+  if len > 64 * 1024 {
+    return None;
+  }
+  while buf.len() < header_end + len {
+    let n = stream.read(&mut chunk).ok()?;
+    if n == 0 {
+      break;
+    }
+    buf.extend_from_slice(&chunk[..n]);
+  }
+  let body = String::from_utf8_lossy(&buf[header_end..buf.len().min(header_end + len)]).to_string();
+  let mut got_state = String::new();
+  let mut tokens = AuthTokens { id_token: String::new(), access_token: String::new() };
+  for pair in body.split('&') {
+    let (k, v) = pair.split_once('=').unwrap_or((pair, ""));
+    let v = form_decode(v);
+    match k {
+      "state" => got_state = v,
+      "idToken" => tokens.id_token = v,
+      "accessToken" => tokens.access_token = v,
+      _ => {}
+    }
+  }
+  if got_state != state || tokens.id_token.is_empty() {
+    respond(&mut stream, "400 Bad Request", "<p>This sign-in link has expired. Please start again from the app.<br>このサインインは無効です。アプリからもう一度お試しください。</p>");
+    return None;
+  }
+  respond(
+    &mut stream,
+    "200 OK",
+    "<p style=\"font-size:18px\">サインインしました。Kyouchiアプリに戻ってください。<br>Signed in — you can close this tab and return to Kyouchi.</p>",
+  );
+  Some(tokens)
+}
+
+/// application/x-www-form-urlencoded value → text
+fn form_decode(s: &str) -> String {
+  let b = s.as_bytes();
+  let mut out = Vec::with_capacity(b.len());
+  let mut i = 0;
+  while i < b.len() {
+    match b[i] {
+      b'+' => out.push(b' '),
+      b'%' if i + 2 < b.len() => {
+        match u8::from_str_radix(std::str::from_utf8(&b[i + 1..i + 3]).unwrap_or("zz"), 16) {
+          Ok(v) => {
+            out.push(v);
+            i += 2;
+          }
+          Err(_) => out.push(b'%'),
+        }
+      }
+      c => out.push(c),
+    }
+    i += 1;
+  }
+  String::from_utf8_lossy(&out).into_owned()
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
   tauri::Builder::default()
+    .plugin(tauri_plugin_opener::init())
     // in-app updates: signed releases from GitHub (see plugins.updater in tauri.conf.json)
     .plugin(tauri_plugin_updater::Builder::new().build())
     .plugin(tauri_plugin_process::init())
@@ -87,7 +258,15 @@ pub fn run() {
       }
       Ok(())
     })
-    .invoke_handler(tauri::generate_handler![save_progress, load_progress, progress_path, open_data_folder])
+    .invoke_handler(tauri::generate_handler![
+      save_progress,
+      load_progress,
+      progress_path,
+      open_data_folder,
+      auth_listen,
+      auth_stop,
+      open_login_page
+    ])
     .run(tauri::generate_context!())
     .expect("error while building tauri application");
 }

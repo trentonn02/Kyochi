@@ -13,11 +13,14 @@ import { Boot } from './app/Boot';
 import { applyTheme } from './theme/theme';
 import { bootSettings } from './settings/settings';
 import { isDesktop } from './desktop/desktop';
+import { DesktopLoginPage, desktopLoginParams } from './sync/DesktopLoginPage';
 
 // apply the saved theme before first paint (no flash of the default colours)
 applyTheme(bootSettings().theme);
 
-createRoot(document.getElementById('root')!).render(<Boot />);
+// ?desktop-login=… : the desktop app's sign-in page (opened in the normal browser), not the app itself
+const login = desktopLoginParams();
+createRoot(document.getElementById('root')!).render(login ? <DesktopLoginPage {...login} /> : <Boot />);
 
 // Offline support: cache app shell + data after first load (production web builds only;
 // the desktop app ships its files locally and doesn't need a service worker).

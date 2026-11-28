@@ -7,6 +7,7 @@ import { applyTheme } from '../theme/theme';
 import { configureSound } from '../sound/sound';
 import { fmt, STRINGS, type StringKey } from '../i18n/strings';
 import type { FactsDB } from '../facts/facts';
+import { onRemoteSettings } from '../sync/sync';
 
 interface AppCtx {
   db: AtlasDB;
@@ -23,6 +24,11 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
   const setSettings = useCallback((s: Settings) => {
     setS(s);
     void saveSettings(s);
+  }, []);
+  // settings changed on another device (cloud sync has already saved them locally)
+  useEffect(() => {
+    onRemoteSettings(setS);
+    return () => onRemoteSettings(null);
   }, []);
   useEffect(() => {
     document.documentElement.lang = settings.lang;

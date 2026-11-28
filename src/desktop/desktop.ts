@@ -5,7 +5,7 @@
 //   • after any write, a debounced export is sent to the shell and written atomically;
 //   • on start, if IndexedDB is empty (fresh install, cleared WebView data) and the
 //     file exists, progress is restored from it before anything else loads.
-import { exportAll, importAll, isEmpty, setWriteHook, type ExportFile } from '../storage/store';
+import { exportAll, importAll, isEmpty, onWrite, type ExportFile } from '../storage/store';
 
 export const isDesktop = typeof window !== 'undefined' && '__TAURI_INTERNALS__' in window;
 
@@ -61,7 +61,7 @@ export async function initDesktop(): Promise<{ restored: boolean }> {
   } catch (e) {
     console.error('Kyouchi: could not restore progress file', e);
   }
-  setWriteHook(scheduleSave);
+  onWrite(scheduleSave);
   // flush promptly when the window is hidden/minimised or closing
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden' && timer !== undefined) {

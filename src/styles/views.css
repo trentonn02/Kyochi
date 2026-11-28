@@ -1887,3 +1887,13 @@
 .home.lush .relief-help {
   color: #f4f8f8;
 }
+
+/* ---------- cloud sync ---------- */
+.sync-panel { display: flex; flex-direction: column; gap: 8px; }
+.sync-panel > .btn { align-self: flex-start; }
+.sync-panel .set-row { gap: 12px; flex-wrap: wrap; }
+
+/* desktop app sign-in page (opened in the normal browser) */
+.desktop-login { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px 16px; text-align: center; background: var(--paper, #f4efe4); }
+.desktop-login h1 { font-size: 1.4rem; margin: 0; }
+.desktop-login p { max-width: 460px; margin: 0; }

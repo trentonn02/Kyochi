@@ -5,7 +5,8 @@ import { navigate, useApp, useT, type Route } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
 import { exportAll, importAll, clearAll, deleteMeta } from '../storage/store';
-import { reloadStudyTime } from '../stats/studyTime';
+import { OTHERS_KEY, reloadStudyTime } from '../stats/studyTime';
+import { cancelDesktopSignIn, eraseCloudProgress, signIn, signOut, syncNow, syncState, useSync } from '../sync/sync';
 import { formatReading } from '../i18n/kana';
 import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
@@ -38,6 +39,10 @@ export function SettingsView({ back }: { back?: Route | null }) {
             <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
           </Group>
         )}
+
+        <Group title={t('syncTitle')}>
+          <SyncPanel />
+        </Group>
 
         <Group title={t('language')}>
           <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
@@ -200,9 +205,19 @@ export function SettingsView({ back }: { back?: Route | null }) {
             <button
               className="btn ghost danger"
               onClick={async () => {
-                if (!confirm(t('resetConfirm'))) return;
+                const signedIn = !!syncState().user;
+                if (!confirm(t(signedIn ? 'resetConfirmSync' : 'resetConfirm'))) return;
+                if (signedIn) {
+                  try {
+                    await eraseCloudProgress(); // first, so nothing gets synced back
+                  } catch (err) {
+                    setMsg(t('syncError', { e: String(err) }));
+                    return;
+                  }
+                }
                 await clearAll();
                 await deleteMeta('studyTime'); // study time is part of the learning record (notes are kept)
+                await deleteMeta(OTHERS_KEY);
                 reloadStudyTime();
                 await progress.reload();
               }}
@@ -222,6 +237,72 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </p>
         </Group>
       </div>
+    </div>
+  );
+}
+
+/** Google sign-in and cloud sync status. */
+function SyncPanel() {
+  const t = useT();
+  const { settings } = useApp();
+  const s = useSync();
+  const [, tick] = useState(0);
+  useEffect(() => {
+    const id = window.setInterval(() => tick((n) => n + 1), 30_000); // keep "last synced" fresh
+    return () => clearInterval(id);
+  }, []);
+  const when = (ms: number) => {
+    const min = Math.round((Date.now() - ms) / 60_000);
+    if (min < 1) return settings.lang === 'ja' ? 'たった今' : 'just now';
+    if (min < 60) return settings.lang === 'ja' ? `${min}分前` : `${min} min ago`;
+    return new Date(ms).toLocaleString(settings.lang === 'ja' ? 'ja-JP' : 'en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+  };
+
+  if (!s.user) {
+    return (
+      <div className="sync-panel">
+        <p className="small">{t('syncIntro')}</p>
+        {s.phase === 'signingIn' ? (
+          <>
+            <p className="small">{isDesktop ? t('syncBrowserWait') : t('syncSigningIn')}</p>
+            {isDesktop && (
+              <button className="btn ghost" onClick={cancelDesktopSignIn}>
+                {t('syncCancel')}
+              </button>
+            )}
+          </>
+        ) : (
+          <button className="btn primary" disabled={s.phase === 'loading'} onClick={() => void signIn()}>
+            {t('syncSignIn')}
+          </button>
+        )}
+        {s.error && <p className="small danger-text">{t('syncError', { e: s.error })}</p>}
+      </div>
+    );
+  }
+  return (
+    <div className="sync-panel">
+      <div className="set-row">
+        <span>{t('syncSignedInAs', { who: s.user.email ?? s.user.name ?? '—' })}</span>
+        <span className="row-gap">
+          <button className="btn" disabled={s.phase === 'syncing'} onClick={() => void syncNow()}>
+            {t('syncNow')}
+          </button>
+          <button
+            className="btn ghost"
+            onClick={() => {
+              if (confirm(t('syncSignOutConfirm'))) void signOut();
+            }}
+          >
+            {t('syncSignOut')}
+          </button>
+        </span>
+      </div>
+      <p className="small muted">
+        {s.phase === 'syncing' ? t('syncSyncing') : s.lastSync ? t('syncLast', { t: when(s.lastSync) }) : t('syncNever')}
+      </p>
+      {s.phase === 'error' && <p className="small danger-text">{s.error === 'offline' ? t('syncOffline') : t('syncError', { e: s.error ?? '' })}</p>}
+      <p className="small muted">{t('syncNote')}</p>
     </div>
   );
 }

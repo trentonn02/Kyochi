@@ -2,7 +2,14 @@
 
 Status: **item 1 done (2026-11-28)** — live at https://trentonn02.github.io/Kyouchi/ via
 `.github/workflows/pages.yml` (runs on every `v*` tag pushed by release.ps1, or manually; the
-`github-pages` environment allows branch `main` + tags `v*`). Next: item 2 (user creates Firebase project).
+`github-pages` environment allows branch `main` + tags `v*`).
+**Items 2–5 implemented in 1.3.0** — Firebase project `kyouchi` (config in src/sync/firebase.ts),
+code in `src/sync/` (sync.ts = state/triggers, engine.ts = Firestore pull/merge/push, merge.ts = tested rules,
+desktopAuth.ts + DesktopLoginPage.tsx + src-tauri auth_listen = desktop sign-in via system browser).
+Security rules: `firestore.rules` (pasted into the console by the user). Item 6 = user testing.
+Notes: only notes (`note:*`) and settings sync from meta; screen-dependent settings stay local
+(LOCAL_ONLY_SETTINGS); "erase progress" while signed in erases the cloud and sets users/{uid}.resetAt so
+other devices erase too.
 
 ## Decisions
 - **Web version:** host the existing Vite build on **GitHub Pages** (repo `trentonn02/Kyouchi` is public).

@@ -1,4 +1,4 @@
-// Persistent storage (IndexedDB). Learning progress lives here — never only in React state.
+﻿// Persistent storage (IndexedDB). Learning progress lives here — never only in React state.
 // Schema is versioned; upgrades must migrate, never drop, existing stores.
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Card, ReviewLog } from '../srs/types';
@@ -22,12 +22,16 @@ const DB_NAME = 'kyouchi';
 const DB_VERSION = 1;
 let dbp: Promise<IDBPDatabase<KyouchiSchema>> | null = null;
 
-/** Called after every write (the desktop app uses it to mirror progress to a file). */
-let writeHook: (() => void) | null = null;
-export function setWriteHook(fn: (() => void) | null): void {
-  writeHook = fn;
+/** What was written: a store (and for meta, the key). 'all' = bulk import/erase. */
+export type WriteEvent = { store: 'cards' | 'log' | 'meta' | 'snapshots' | 'all'; key?: string };
+type WriteListener = (e: WriteEvent) => void;
+const writeListeners = new Set<WriteListener>();
+/** Called after every write (desktop: mirror to the progress file; sync: note changed notes/settings). */
+export function onWrite(fn: WriteListener): () => void {
+  writeListeners.add(fn);
+  return () => void writeListeners.delete(fn);
 }
-const wrote = () => writeHook?.();
+const wrote = (e: WriteEvent) => writeListeners.forEach((f) => f(e));
 
 export function db(): Promise<IDBPDatabase<KyouchiSchema>> {
   dbp ??= openDB<KyouchiSchema>(DB_NAME, DB_VERSION, {
@@ -51,12 +55,12 @@ export async function getAllCards(): Promise<Card[]> {
 }
 export async function putCard(c: Card): Promise<void> {
   await (await db()).put('cards', c);
-  wrote();
+  wrote({ store: 'cards' });
 }
 export async function addLog(l: ReviewLog): Promise<void> {
   const { id: _omit, ...rest } = l;
   await (await db()).add('log', rest as ReviewLog);
-  wrote();
+  wrote({ store: 'log' });
 }
 export async function getAllLogs(): Promise<ReviewLog[]> {
   return (await db()).getAll('log');
@@ -66,15 +70,18 @@ export async function getMeta<T>(key: string): Promise<T | undefined> {
 }
 export async function setMeta(key: string, value: unknown): Promise<void> {
   await (await db()).put('meta', { key, value });
-  wrote();
+  wrote({ store: 'meta', key });
+}
+export async function getMetaKeys(): Promise<string[]> {
+  return (await db()).getAllKeys('meta');
 }
 export async function deleteMeta(key: string): Promise<void> {
   await (await db()).delete('meta', key);
-  wrote();
+  wrote({ store: 'meta', key });
 }
 export async function putSnapshot(s: Snapshot): Promise<void> {
   await (await db()).put('snapshots', s);
-  wrote();
+  wrote({ store: 'snapshots' });
 }
 export async function getSnapshots(): Promise<Snapshot[]> {
   return (await db()).getAll('snapshots');
@@ -122,7 +129,7 @@ export async function importAll(f: ExportFile): Promise<void> {
   for (const m of f.meta) await tx.objectStore('meta').put(m);
   for (const s of f.snapshots) await tx.objectStore('snapshots').put(s);
   await tx.done;
-  wrote();
+  wrote({ store: 'all', key: 'import' });
 }
 
 /** True when nothing has been stored yet (no cards, no review log, no settings). */
@@ -137,5 +144,31 @@ export async function clearAll(): Promise<void> {
   const tx = d.transaction(['cards', 'log', 'snapshots'], 'readwrite');
   await Promise.all([tx.objectStore('cards').clear(), tx.objectStore('log').clear(), tx.objectStore('snapshots').clear()]);
   await tx.done;
-  wrote();
+  wrote({ store: 'all', key: 'erase' });
+}
+
+// ---- bulk writes used by cloud sync (merged-in data from other devices) ----
+export async function putCards(cards: Card[]): Promise<void> {
+  if (!cards.length) return;
+  const tx = (await db()).transaction('cards', 'readwrite');
+  for (const c of cards) void tx.store.put(c);
+  await tx.done;
+  wrote({ store: 'cards' });
+}
+export async function addLogs(logs: ReviewLog[]): Promise<void> {
+  if (!logs.length) return;
+  const tx = (await db()).transaction('log', 'readwrite');
+  for (const l of logs) {
+    const { id: _omit, ...rest } = l;
+    void tx.store.add(rest as ReviewLog);
+  }
+  await tx.done;
+  wrote({ store: 'log' });
+}
+export async function putSnapshots(snaps: Snapshot[]): Promise<void> {
+  if (!snaps.length) return;
+  const tx = (await db()).transaction('snapshots', 'readwrite');
+  for (const s of snaps) void tx.store.put(s);
+  await tx.done;
+  wrote({ store: 'snapshots' });
 }
