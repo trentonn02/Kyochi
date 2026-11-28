@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
+import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../desktop/updates';
 import { useApp, useT } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
@@ -24,6 +25,12 @@ export function SettingsView() {
     <div className="settings-view enter">
       <div className="settings-inner">
         <h1 className="lobby-title">{t('settingsTitle')}</h1>
+
+        {isDesktop && (
+          <Group title={t('updates')}>
+            <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
+          </Group>
+        )}
 
         <Group title={t('language')}>
           <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
@@ -186,6 +193,57 @@ export function SettingsView() {
             {db.meta.source} · {db.meta.readingsSource}
           </p>
         </Group>
+      </div>
+    </div>
+  );
+}
+
+/** Desktop app only: current version, check for updates, install. */
+function UpdatesPanel({ autoCheck, onAutoCheck }: { autoCheck: boolean; onAutoCheck: (v: boolean) => void }) {
+  const t = useT();
+  const u = useUpdates();
+  useEffect(() => {
+    void currentVersion();
+  }, []);
+  const busy = u.status === 'checking' || u.status === 'downloading' || u.status === 'installing';
+  return (
+    <div className="updates">
+      <div className="set-row">
+        <span>{t('updCurrent', { v: u.current ?? '…' })}</span>
+        <button className="btn" disabled={busy} onClick={() => void checkForUpdates()}>
+          {t('updCheck')}
+        </button>
+      </div>
+      {u.status === 'checking' && <p className="small muted">{t('updChecking')}</p>}
+      {u.status === 'none' && <p className="small">{t('updNone')} ✓</p>}
+      {u.status === 'error' && <p className="small danger-text">{t('updError', { e: u.error ?? '' })}</p>}
+      {(u.status === 'available' || u.status === 'downloading' || u.status === 'installing') && (
+        <div className="update-card">
+          <div className="update-title">{t('updAvailable', { v: u.version ?? '' })}</div>
+          {u.notes && (
+            <>
+              <div className="small muted">{t('updWhatsNew')}</div>
+              <pre className="update-notes small">{u.notes}</pre>
+            </>
+          )}
+          {u.status === 'available' ? (
+            <button className="btn primary" onClick={() => void installUpdate()}>
+              {t('updInstall')}
+            </button>
+          ) : (
+            <>
+              <div className="update-progress">
+                <span style={{ width: `${Math.round((u.progress ?? 0.05) * 100)}%` }} />
+              </div>
+              <p className="small">{u.status === 'installing' ? t('updInstalling') : t('updDownloading', { pct: u.progress != null ? Math.round(u.progress * 100) + '%' : '…' })}</p>
+            </>
+          )}
+          <p className="small muted">{t('updNote')}</p>
+        </div>
+      )}
+      <div className="set-row">
+        <span>{t('updAutoCheck')}</span>
+        <Toggle on={autoCheck} onChange={onAutoCheck} />
       </div>
     </div>
   );

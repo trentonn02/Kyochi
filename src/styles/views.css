@@ -1030,6 +1030,87 @@
 .about {
   line-height: 1.9;
 }
+/* ---- in-app updates (desktop) ---- */
+.update-banner {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 32px);
+  padding: 10px 12px 10px 18px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--ai);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+  font-size: 13.5px;
+  animation: fade-up 0.35s ease both;
+}
+.update-banner .btn.small {
+  padding: 5px 12px;
+  font-size: 12.5px;
+}
+.update-close {
+  border: 0;
+  background: none;
+  color: inherit;
+  opacity: 0.55;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+.update-close:hover {
+  opacity: 1;
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+}
+.updates {
+  display: grid;
+  gap: 10px;
+}
+.update-card {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--ai);
+  border-radius: 8px;
+}
+.update-title {
+  font-weight: 600;
+}
+.update-notes {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: inherit;
+  max-height: 180px;
+  overflow: auto;
+}
+.update-progress {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--line-soft);
+  overflow: hidden;
+}
+.update-progress span {
+  display: block;
+  height: 100%;
+  background: var(--ai);
+  transition: width 0.2s;
+}
+.danger-text {
+  color: var(--shu);
+}
 .desktop-file {
   margin-top: 14px;
   padding-top: 12px;

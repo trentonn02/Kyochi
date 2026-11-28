@@ -6,6 +6,8 @@ import { StudyView } from '../views/StudyView';
 import { StatsView } from '../views/StatsView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
+import { isDesktop } from '../desktop/desktop';
+import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
 export function App() {
   const route = useRoute();
@@ -19,10 +21,17 @@ export function App() {
       unsub();
     };
   }, [progress, db]);
+  // desktop app: quiet update check shortly after start (no-op in a browser)
+  useEffect(() => {
+    if (!isDesktop || !settings.autoCheckUpdates) return;
+    const id = window.setTimeout(() => void checkForUpdates(true), 4000);
+    return () => clearTimeout(id);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
       <Nav route={route} />
+      <UpdateBanner />
       <main className="view">
         {route.name === 'home' && <HomeView />}
         {route.name === 'pref' && <PrefectureView code={route.code} unit={route.unit} key={route.code} />}
@@ -57,6 +66,34 @@ function Nav({ route }: { route: Route }) {
         ))}
       </nav>
     </header>
+  );
+}
+
+/** Small notice when a new version is available (desktop app). */
+function UpdateBanner() {
+  const u = useUpdates();
+  const t = useT();
+  if (u.dismissed || !['available', 'downloading', 'installing'].includes(u.status)) return null;
+  const busy = u.status !== 'available';
+  return (
+    <div className="update-banner" role="status">
+      <span>
+        {busy ? (u.status === 'installing' ? t('updInstalling') : t('updDownloading', { pct: u.progress != null ? Math.round(u.progress * 100) + '%' : '…' })) : t('updAvailable', { v: u.version ?? '' })}
+      </span>
+      {!busy && (
+        <>
+          <button className="btn primary small" onClick={() => void installUpdate()}>
+            {t('updInstall')}
+          </button>
+          <button className="btn ghost small" onClick={() => navigate({ name: 'settings' })}>
+            {t('updDetails')}
+          </button>
+          <button className="update-close" aria-label="×" onClick={dismissUpdateBanner}>
+            ×
+          </button>
+        </>
+      )}
+    </div>
   );
 }
 

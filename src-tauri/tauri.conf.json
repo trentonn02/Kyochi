@@ -28,9 +28,17 @@
       "csp": null
     }
   },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDU5NTFDN0UxOEY0NzA4NzMKUldSekNFZVA0Y2RSV1J0dmNNT2VKc0VWaHJKTHZOR242NFFaSUtYV1pNRzhTRFJ3WnRvZitEV1oK",
+      "endpoints": ["https://github.com/trentonn02/Kyouchi/releases/latest/download/latest.json"],
+      "windows": { "installMode": "passive" }
+    }
+  },
   "bundle": {
     "active": true,
     "targets": ["nsis"],
+    "createUpdaterArtifacts": true,
     "category": "Education",
     "shortDescription": "郷知 Kyouchi — an atlas for learning Japan's municipalities",
     "copyright": "Map data: 国土数値情報 (MLIT), 国土地理院, 総務省, Wikidata (CC0)",
