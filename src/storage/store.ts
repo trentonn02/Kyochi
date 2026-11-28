@@ -68,6 +68,10 @@ export async function setMeta(key: string, value: unknown): Promise<void> {
   await (await db()).put('meta', { key, value });
   wrote();
 }
+export async function deleteMeta(key: string): Promise<void> {
+  await (await db()).delete('meta', key);
+  wrote();
+}
 export async function putSnapshot(s: Snapshot): Promise<void> {
   await (await db()).put('snapshots', s);
   wrote();

@@ -687,6 +687,41 @@
   background: var(--paper);
   border-left: 2px solid var(--kin);
 }
+.place-notes {
+  margin-top: 12px;
+}
+.notes-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.notes-saved {
+  color: var(--ink-faint);
+}
+.place-notes textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 64px;
+  resize: vertical;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.place-notes textarea:focus {
+  border-color: var(--ai);
+}
+.place-notes textarea::placeholder {
+  color: var(--ink-faint);
+}
 .fact-card p {
   margin: 4px 0 6px;
   font-size: 14px;
@@ -1030,6 +1065,17 @@
 .about {
   line-height: 1.9;
 }
+/* study screen kept alive (hidden) while Settings is open */
+.view-keep {
+  display: contents;
+}
+.view-keep[hidden] {
+  display: none;
+}
+.settings-back {
+  margin-bottom: 6px;
+}
+
 /* ---- in-app updates (desktop) ---- */
 .update-banner {
   position: fixed;

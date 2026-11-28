@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { navigate, useApp, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
@@ -12,6 +12,19 @@ import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from 
 export function App() {
   const route = useRoute();
   const { progress, db, settings } = useApp();
+  // Remember where Settings was opened from. Coming from Study, the study screen (and any running
+  // session) stays mounted but hidden, so "back" returns to exactly the same question.
+  const prevRef = useRef<Route>(route);
+  const [settingsFrom, setSettingsFrom] = useState<Route | null>(null);
+  const lastStudy = useRef<Route & { name: 'study' }>({ name: 'study' });
+  if (route.name === 'study') lastStudy.current = route;
+  useEffect(() => {
+    if (route.name === 'settings') {
+      if (prevRef.current.name !== 'settings') setSettingsFrom(prevRef.current);
+    } else setSettingsFrom(null);
+    prevRef.current = route;
+  }, [route]);
+  const keepStudy = route.name === 'study' || (route.name === 'settings' && (settingsFrom?.name === 'study' || prevRef.current.name === 'study'));
   // one mastery snapshot per day (for the history chart), over all learning units
   useEffect(() => {
     const codes = db.units.filter((u) => u.kind !== 'unassigned').map((u) => u.code);
@@ -35,9 +48,13 @@ export function App() {
       <main className="view">
         {route.name === 'home' && <HomeView />}
         {route.name === 'pref' && <PrefectureView code={route.code} unit={route.unit} key={route.code} />}
-        {route.name === 'study' && <StudyView scopeParam={route.scope} />}
+        {keepStudy && (
+          <div className="view-keep" hidden={route.name !== 'study'}>
+            <StudyView scopeParam={lastStudy.current.scope} active={route.name === 'study'} />
+          </div>
+        )}
         {route.name === 'stats' && <StatsView />}
-        {route.name === 'settings' && <SettingsView />}
+        {route.name === 'settings' && <SettingsView back={settingsFrom} />}
       </main>
     </div>
   );

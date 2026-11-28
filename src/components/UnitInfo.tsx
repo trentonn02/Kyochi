@@ -3,6 +3,7 @@ import type { Unit } from '../data/types';
 import { PlaceName, EnName } from './PlaceName';
 import { kindLabel } from './labels';
 import { renderFact } from '../facts/facts';
+import { PlaceNotes } from './PlaceNotes';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { CardStats } from './CardStats';
 
@@ -132,6 +133,7 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
           </ul>
         </div>
       )}
+      {!compact && unit.kind !== 'unassigned' && <PlaceNotes code={unit.code} />}
     </div>
   );
 }

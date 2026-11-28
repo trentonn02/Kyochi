@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
 import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../desktop/updates';
-import { useApp, useT } from '../app/context';
+import { navigate, useApp, useT, type Route } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
 import { exportAll, importAll, clearAll } from '../storage/store';
@@ -11,7 +11,7 @@ import { ThemeEditor } from '../components/ThemeEditor';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 
-export function SettingsView() {
+export function SettingsView({ back }: { back?: Route | null }) {
   const { settings, setSettings, progress, db } = useApp();
   const t = useT();
   const fileRef = useRef<HTMLInputElement>(null);
@@ -24,6 +24,11 @@ export function SettingsView() {
   return (
     <div className="settings-view enter">
       <div className="settings-inner">
+        {back && (
+          <button className="back-link settings-back" onClick={() => navigate(back)}>
+            ← {back.name === 'study' ? t('backToStudy') : t('back')}
+          </button>
+        )}
         <h1 className="lobby-title">{t('settingsTitle')}</h1>
 
         {isDesktop && (

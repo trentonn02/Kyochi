@@ -101,7 +101,7 @@ h3 {
 }
 ruby rt {
   font-family: var(--sans-ja);
-  font-size: 0.42em;
+  font-size: 0.462em; /* furigana: 10% larger than the original 0.42em */
   letter-spacing: 0.02em;
   color: var(--ink-soft);
   font-weight: 400;

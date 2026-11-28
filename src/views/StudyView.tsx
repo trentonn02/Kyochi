@@ -11,6 +11,7 @@ import { gradeAnswer, DEFAULT_OPTIONS } from '../srs/scheduler';
 import { renderFact, type Fact } from '../facts/facts';
 import { ScopePicker } from '../components/ScopePicker';
 import { TypedAnswer } from '../components/TypedAnswer';
+import { PlaceNotes } from '../components/PlaceNotes';
 import { play } from '../sound/sound';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -22,7 +23,7 @@ export function parseScope(s: string | undefined): Scope | null {
   return null;
 }
 
-export function StudyView({ scopeParam }: { scopeParam?: string }) {
+export function StudyView({ scopeParam, active = true }: { scopeParam?: string; active?: boolean }) {
   const { settings } = useApp();
   const initial = parseScope(scopeParam) ?? settings.defaultScope;
   const [scope, setScope] = useState<Scope>(initial);
@@ -32,7 +33,7 @@ export function StudyView({ scopeParam }: { scopeParam?: string }) {
     if (p) setScope(p);
   }, [scopeParam]);
   if (!running) return <StudyLobby scope={scope} setScope={setScope} onStart={() => setRunning(true)} />;
-  return <Session scope={scope} onExit={() => setRunning(false)} />;
+  return <Session scope={scope} active={active} onExit={() => setRunning(false)} />;
 }
 
 // ------------------------------------------------------------------ lobby
@@ -90,7 +91,7 @@ function Stat({ n, label, accent }: { n: number; label: string; accent?: boolean
 // ------------------------------------------------------------------ session
 type Phase = { item: QuizItem; shownAt: number; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string } };
 
-function Session({ scope, onExit }: { scope: Scope; onExit: () => void }) {
+function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onExit: () => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
   const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -177,6 +178,7 @@ function Session({ scope, onExit }: { scope: Scope; onExit: () => void }) {
 
   // keyboard: 1-4 to answer, Enter/Space to continue
   useEffect(() => {
+    if (!active) return; // session kept alive in the background while Settings is open
     const on = (e: KeyboardEvent) => {
       if (!phase) return;
       // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
@@ -191,7 +193,7 @@ function Session({ scope, onExit }: { scope: Scope; onExit: () => void }) {
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [phase, next, submit]);
+  }, [phase, next, submit, active]);
 
   if (done)
     return (
@@ -306,13 +308,18 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
   }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom]);
 
+  // After answering, only the answered place is named on the map (the other names would give away
+  // later questions). A designated city is drawn as its wards, so its single label hangs on its first ward.
+  const onlyTarget = answered && item.kind !== 'intro';
+  const labelHost = useMemo(() => (unit.kind === 'designated-city' ? db.units.find((u) => u.parent === target)?.code ?? target : target), [db, unit, target]);
   const labelFor = useCallback(
     (c: string) => {
-      const u = db.unit(c);
+      if (onlyTarget && c !== labelHost && c !== target) return null;
+      const u = onlyTarget ? unit : db.unit(c);
       if (!u || u.kind === 'unassigned') return null;
       return { text: settings.lang === 'en' ? u.en ?? u.name : u.name, lon: u.label[0], lat: u.label[1] };
     },
-    [db, settings.lang]
+    [db, settings.lang, onlyTarget, labelHost, target, unit]
   );
   const showLabels = answered || item.kind === 'intro';
 
@@ -467,6 +474,7 @@ function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNulla
         </div>
       </div>
       <FactCard unit={unit} fact={answer.fact} />
+      <PlaceNotes code={unit.code} />
       <button ref={ref} className="btn primary wide" onClick={onNext}>
         {t('next')} <kbd>Enter</kbd>
       </button>
