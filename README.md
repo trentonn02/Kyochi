@@ -5,10 +5,10 @@ prefecture maps, two kinds of quiz questions, and an FSRS-based spaced-repetitio
 
 ## Running
 
-Node.js is bundled portably in `tools/node` (this machine had none installed).
+Node.js and Git are bundled portably in `tools/node` and `tools/git` (this machine had neither installed; `tools/` is not committed).
 
 ```powershell
-$env:Path = "$PWD\tools\node;$env:Path"
+$env:Path = "$PWD\tools\node;$PWD\tools\git\cmd;$env:Path"
 npm run dev        # http://localhost:5173
 npm test           # unit tests (SRS, planner against the real data, furigana)
 npm run build      # production build in dist/ (works offline after first load via a service worker)
