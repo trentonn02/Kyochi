@@ -1,6 +1,8 @@
 # Web version + progress sync — agreed plan (2026-11-28)
 
-Status: **decided, not started.** Next step: publish the website, then Firebase sync.
+Status: **item 1 done (2026-11-28)** — live at https://trentonn02.github.io/Kyouchi/ via
+`.github/workflows/pages.yml` (runs on every `v*` tag pushed by release.ps1, or manually; the
+`github-pages` environment allows branch `main` + tags `v*`). Next: item 2 (user creates Firebase project).
 
 ## Decisions
 - **Web version:** host the existing Vite build on **GitHub Pages** (repo `trentonn02/Kyouchi` is public).
