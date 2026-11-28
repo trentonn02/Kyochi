@@ -32,6 +32,10 @@ export interface Settings {
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
   reviewAutoZoom: boolean;
+  /** study screen: which side the question/answer panel is on */
+  studySide: 'right' | 'left';
+  /** study screen (experimental): the panel floats as a card beside the map instead of filling the edge */
+  studyFloat: boolean;
   /** maps with an island layout (Tokyo): show the island boxes */
   showIslands: boolean;
   /** desktop app: look for a new version when the app starts */
@@ -71,6 +75,8 @@ export const DEFAULT_SETTINGS: Settings = {
   lushMenu: false,
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
+  studySide: 'right',
+  studyFloat: false,
   showIslands: true,
   autoCheckUpdates: true,
   settingsVersion: 3,

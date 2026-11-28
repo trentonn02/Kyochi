@@ -90,6 +90,17 @@ export function SettingsView({ back }: { back?: Route | null }) {
         </Group>
 
         <Group title={t('layout')}>
+          <Row label={t('studySide')}>
+            <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
+          </Row>
+          <Row label={t('studyFloat')}>
+            <Toggle on={settings.studyFloat} onChange={(v) => set('studyFloat', v)} />
+          </Row>
+          <div className={`layout-preview side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}`} aria-hidden>
+            <span className="lp-map" />
+            <span className="lp-panel" />
+          </div>
+          <p className="muted small">{t('studyFloatNote')}</p>
           <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
             <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
           </Row>

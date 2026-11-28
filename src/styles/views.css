@@ -737,6 +737,127 @@
 .quiz-locate svg {
   cursor: crosshair;
 }
+
+/* ---- study layout: panel on the left ---- */
+.session.side-left {
+  grid-template-columns: calc(var(--side-w) + 40px) 1fr;
+}
+.session.side-left .session-panel {
+  order: -1;
+  border-left: 0;
+  border-right: 1px solid var(--line);
+}
+
+/* ---- study layout (experimental): floating card beside the map ----
+   The card floats a little way in from the screen edge; the map is centred in the space beside it, and the
+   sea colour runs under both, so the card reads as a sheet laid on the map rather than a sidebar. */
+@media (min-width: 861px) {
+  .session.floating {
+    --fg: clamp(28px, 5.5vw, 110px); /* gap between the card and the screen edge */
+    --fw: calc(var(--side-w) + 24px); /* card width */
+    display: block;
+    background: var(--sea);
+  }
+  .session.floating .session-map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: calc(var(--fg) + var(--fw));
+  }
+  .session.floating.side-left .session-map {
+    left: calc(var(--fg) + var(--fw));
+    right: 0;
+  }
+  .session.floating .session-panel {
+    position: absolute;
+    right: var(--fg);
+    top: clamp(22px, 9vh, 96px);
+    width: var(--fw);
+    max-height: calc(100% - clamp(22px, 9vh, 96px) - 22px);
+    padding: 18px 26px 22px;
+    background: color-mix(in srgb, var(--card) 94%, transparent);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--ai);
+    border-radius: 16px;
+    box-shadow:
+      0 24px 60px -18px rgba(25, 35, 50, 0.28),
+      0 3px 10px rgba(25, 35, 50, 0.07);
+    animation: float-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  .session.floating.side-left .session-panel {
+    right: auto;
+    left: var(--fg);
+  }
+  .session.floating .session-progress {
+    margin: 10px -26px 22px;
+  }
+  .session.floating .option {
+    border-radius: 10px;
+  }
+}
+@keyframes float-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+}
+
+/* settings: little picture of the chosen study layout */
+.layout-preview {
+  position: relative;
+  width: 168px;
+  height: 92px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--sea);
+  overflow: hidden;
+}
+.layout-preview .lp-map {
+  position: absolute;
+  inset: 0 52px 0 0;
+  background: radial-gradient(ellipse 42% 30% at 50% 50%, var(--map-tone-0) 96%, transparent 100%);
+}
+.layout-preview .lp-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 52px;
+  background: var(--card);
+  border-left: 1px solid var(--line);
+}
+.layout-preview.side-left .lp-map {
+  inset: 0 0 0 52px;
+}
+.layout-preview.side-left .lp-panel {
+  right: auto;
+  left: 0;
+  border-left: 0;
+  border-right: 1px solid var(--line);
+}
+.layout-preview.floating .lp-map {
+  inset: 0 64px 0 0;
+}
+.layout-preview.floating .lp-panel {
+  top: 12px;
+  bottom: auto;
+  height: 56px;
+  right: 12px;
+  width: 46px;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--ai);
+  border-radius: 5px;
+  box-shadow: 0 6px 14px -6px rgba(25, 35, 50, 0.35);
+}
+.layout-preview.floating.side-left .lp-map {
+  inset: 0 0 0 64px;
+}
+.layout-preview.floating.side-left .lp-panel {
+  right: auto;
+  left: 12px;
+}
 @media (max-width: 860px) {
   .session {
     grid-template-columns: 1fr;
@@ -749,6 +870,14 @@
   }
   .question {
     font-size: 21px;
+  }
+  /* narrow screens: always map on top, panel below */
+  .session.side-left {
+    grid-template-columns: 1fr;
+  }
+  .session.side-left .session-panel {
+    order: 0;
+    border-right: 0;
   }
 }
 

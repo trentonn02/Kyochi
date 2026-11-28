@@ -261,7 +261,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   if (!phase || !unit) return <div className="map-loading">{t('loading')}</div>;
 
   return (
-    <div className="session">
+    <div className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}`}>
       <div className="session-map">
         {geo && geo.prefs.join(',') === mapKey ? (
           <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} onPick={(c) => submit(c)} />
