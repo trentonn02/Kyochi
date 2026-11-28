@@ -29,13 +29,6 @@ export function CanvasMap(p: Props) {
   const [t, setT] = useState<ZoomTransform>(zoomIdentity);
   const [hover, setHover] = useState<string | null>(null);
   const down = useRef<{ x: number; y: number } | null>(null);
-  // redraw when the outline widths change in Settings
-  const [strokeVer, setStrokeVer] = useState(0);
-  useEffect(() => {
-    const on = () => setStrokeVer((v) => v + 1);
-    window.addEventListener('kyouchi-strokes', on);
-    return () => window.removeEventListener('kyouchi-strokes', on);
-  }, []);
 
   useEffect(() => {
     const ro = new ResizeObserver(([e]) => setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) }));
@@ -108,13 +101,10 @@ export function CanvasMap(p: Props) {
       ctx.fillStyle = p.fill(it.code);
       ctx.fill(it.path);
     }
-    // outline width multipliers from Settings (CSS variables set by the app)
-    const css = getComputedStyle(document.documentElement);
-    const muniK = Number(css.getPropertyValue('--muni-stroke-k')) || 1, prefK = Number(css.getPropertyValue('--pref-stroke-k')) || 1;
-    ctx.lineWidth = (Math.min(0.5, 0.18 * t.k) * muniK) / t.k;
+    ctx.lineWidth = Math.min(0.5, 0.18 * t.k) / t.k;
     ctx.strokeStyle = 'rgba(120,108,85,0.45)';
     for (const it of paths.items) ctx.stroke(it.path);
-    ctx.lineWidth = (0.9 * prefK) / t.k;
+    ctx.lineWidth = 0.9 / t.k;
     ctx.strokeStyle = 'rgba(90,80,62,0.8)';
     for (const pp of paths.prefs) ctx.stroke(pp);
     const outline = (entity: string, color: string, w: number) => {
@@ -129,7 +119,7 @@ export function CanvasMap(p: Props) {
     if (hover) outline(hover, '#a07a32', 2);
     if (p.selected) outline(p.selected, '#2f4560', 2.4);
     ctx.restore();
-  }, [size, paths, t, hover, p.selected, p.fill, p.version, strokeVer]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [size, paths, t, hover, p.selected, p.fill, p.version]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hit = (e: React.MouseEvent): string | null => {
     if (!paths) return null;

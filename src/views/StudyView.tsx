@@ -3,7 +3,7 @@ import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
 import { loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
-import { Planner, limitOf, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
 import { kindLabel, suffixWord } from '../components/labels';
@@ -16,7 +16,7 @@ import { PREF_INSETS } from '../geo/insets';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
 import { ReviewLimits } from '../components/ReviewLimits';
-import { SIDE_WIDTH_RANGE } from '../settings/settings';
+import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
 
 export function parseScope(s: string | undefined): Scope | null {
   if (!s) return null;
@@ -69,7 +69,7 @@ function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: 
         </div>
         <div className="lobby-limits">
           <div className="label-small">{t('sessionSettings')}</div>
-          <ReviewLimits />
+          <ReviewLimits pref={scope.type === 'pref' ? scope.code : null} />
         </div>
         {s.total === 0 ? (
           <p className="muted">{t('emptyScope')}</p>
@@ -264,7 +264,9 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt, responseMs: Date.now() - phase.shownAt, dir });
       const levelBefore = progress.level(item.unit);
       // extra practice is real recall too, so it is recorded and scheduled like any other review
-      await progress.answer(item.unit, dir, grade, { responseMs: Date.now() - phase.shownAt, scope: scopeKey(scope) }, { ...DEFAULT_OPTIONS, desiredRetention: settings.desiredRetention });
+      // each prefecture can have its own retention target
+      const retention = reviewFor(settings, target.pref).desiredRetention;
+      await progress.answer(item.unit, dir, grade, { responseMs: Date.now() - phase.shownAt, scope: scopeKey(scope) }, { ...DEFAULT_OPTIONS, desiredRetention: retention });
       planner.noteAnswered();
       const levelAfter = progress.level(item.unit);
       play(correct ? (levelAfter > levelBefore && levelAfter >= 3 ? 'levelUp' : 'correct') : 'incorrect');
@@ -272,7 +274,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed } });
       busy.current = false;
     },
-    [phase, db, progress, planner, facts, scope, settings.desiredRetention]
+    [phase, db, progress, planner, facts, scope, settings]
   );
 
   const next = useCallback(() => {
@@ -282,13 +284,9 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       setPhase({ item: { kind: 'recognize', unit: phase.item.unit, options: planner.options(phase.item.unit), firstTime: true, typed: false }, shownAt: Date.now() });
       return;
     }
-    if (count.answered >= limitOf(settings.sessionSize) && !practice) {
-      setDone(true);
-      setPhase(null);
-      return;
-    }
+    // Anki-style: no fixed session length — keep going until nothing is left for today
     advance();
-  }, [phase, planner, advance, count.answered, settings.sessionSize, practice]);
+  }, [phase, planner, advance]);
 
   useEffect(() => {
     if (done && count.answered > 0) play('complete');
@@ -375,6 +373,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       </div>
     );
   if (!phase || !unit) return <div className="map-loading">{t('loading')}</div>;
+  const left = planner.summary();
 
   return (
     <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}`}>
@@ -397,12 +396,19 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
               ← {t('endSession')}
             </button>
             <UiScale />
-            <div className="session-count">
-              {practice ? '∞' : settings.sessionSize < 0 ? `${count.answered + (phase.answer ? 0 : 1)} / ∞` : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
-            </div>
+            {practice ? (
+              <div className="session-count">∞</div>
+            ) : (
+              // remaining today, like Anki: new · learning · due
+              <div className="session-remaining" title={`${t('newToday')} · ${t('learning')} · ${t('dueNow')}`}>
+                <span className="r-new">{left.newLeft}</span>
+                <span className="r-learn">{left.learning}</span>
+                <span className="r-due">{left.due}</span>
+              </div>
+            )}
           </div>
           <div className="session-progress">
-            <span style={{ width: `${practice ? 100 : settings.sessionSize < 0 ? 0 : (count.answered / settings.sessionSize) * 100}%` }} />
+            <span style={{ width: `${practice ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
           <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
         </div>

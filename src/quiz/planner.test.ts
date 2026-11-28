@@ -18,8 +18,8 @@ class MemCards {
   get(u: string, d: Direction) {
     return this.m.get(cardId(u, d));
   }
-  newIntroducedToday() {
-    return [...this.m.values()].filter((c) => c.dir === 'recognize').length;
+  newIntroducedToday(_now: number, pref: string) {
+    return [...this.m.values()].filter((c) => c.dir === 'recognize' && c.unit.slice(0, 2) === pref).length;
   }
   answer(u: string, d: Direction, g: 1 | 3, now: number) {
     const c = this.get(u, d) ?? newCard(u, d, now);
@@ -47,6 +47,46 @@ describe('new-places limit', () => {
     const unl = introduce(UNLIMITED);
     expect(unl.n).toBeGreaterThan(20);
     expect(Number.isFinite(unl.left)).toBe(true);
+  });
+});
+
+describe('per-prefecture review settings', () => {
+  it('each prefecture has its own daily new-place allowance', () => {
+    const now = Date.now();
+    const cards = new MemCards();
+    // Kanto region: Tokyo limited to 2, Chiba to 3, the other prefectures use the default (0 here)
+    const p = new Planner(db, { type: 'region', id: db.regionOfPref('13').id }, { ...settings, newPerDay: 0, prefReview: { '13': { newPerDay: 2 }, '12': { newPerDay: 3 } } }, cards);
+    const byPref: Record<string, number> = {};
+    for (let i = 0; i < 200; i++) {
+      const it = p.next(now);
+      if (!it) break;
+      if (it.kind === 'intro') byPref[db.unit(it.unit)!.pref] = (byPref[db.unit(it.unit)!.pref] ?? 0) + 1;
+      cards.answer(it.unit, it.kind === 'locate' ? 'locate' : 'recognize', 3, now);
+      p.noteAnswered();
+    }
+    expect(byPref).toEqual({ '13': 2, '12': 3 });
+  });
+});
+
+describe('Anki-style sessions', () => {
+  it('runs until nothing is left for today, then stops', () => {
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, newPerDay: 5 }, cards, 9);
+    let now = Date.UTC(2026, 0, 1, 9);
+    let n = 0;
+    for (; n < 500; n++) {
+      const it = p.next(now);
+      if (!it) break;
+      cards.answer(it.unit, it.kind === 'locate' ? 'locate' : 'recognize', 3, now);
+      p.noteAnswered();
+      now += 15_000;
+    }
+    expect(n).toBeLessThan(500); // the session ends by itself
+    const s = p.summary(now);
+    expect(s.newLeft).toBe(0);
+    expect(s.due).toBe(0);
+    // every introduced place has finished its learning steps (learned ahead within the session)
+    expect(s.learning).toBe(0);
   });
 });
 

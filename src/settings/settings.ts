@@ -18,6 +18,7 @@ export interface Settings {
   includeNorthern: boolean;
   newPerDay: number;
   desiredRetention: number;
+  /** no longer used: sessions now run until nothing is due (Anki-style); kept so old settings files still load */
   sessionSize: number;
   /** sound effects */
   sound: boolean;
@@ -52,6 +53,8 @@ export interface Settings {
   muniStroke: number;
   /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
   activePrefs: string[];
+  /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
+  prefReview: Record<string, ReviewPrefs>;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -78,6 +81,18 @@ export interface MenuPreset {
   menuLook: MenuLook;
 }
 export const DEFAULT_MENU_LOOK: MenuLook = { shelfKm: 0 };
+
+/** Review settings that can differ per prefecture. */
+export interface ReviewPrefs {
+  /** new places per day (-1 = no limit) */
+  newPerDay: number;
+  desiredRetention: number;
+}
+/** The review settings in effect for a prefecture: its own, or the defaults. */
+export function reviewFor(s: Pick<Settings, 'newPerDay' | 'desiredRetention' | 'prefReview'>, pref: string): ReviewPrefs & { custom: boolean } {
+  const own = s.prefReview?.[pref];
+  return own ? { ...own, custom: true } : { newPerDay: s.newPerDay, desiredRetention: s.desiredRetention, custom: false };
+}
 export const SHELF_RANGE: [number, number] = [0, 120];
 export const STROKE_RANGE: [number, number] = [0.25, 4];
 
@@ -123,6 +138,7 @@ export const DEFAULT_SETTINGS: Settings = {
   prefStroke: 1,
   muniStroke: 1,
   activePrefs: [],
+  prefReview: {},
   settingsVersion: 3,
 };
 
@@ -169,6 +185,7 @@ function merge(s: Partial<Settings>): Settings {
     savedThemes: Array.isArray(s.savedThemes) ? s.savedThemes : [],
     savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
+    prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),

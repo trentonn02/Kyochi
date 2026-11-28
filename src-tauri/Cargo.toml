@@ -1,6 +1,6 @@
 [package]
 name = "kyouchi"
-version = "1.4.0"
+version = "1.5.0"
 description = "郷知 Kyouchi — Japan municipality geography atlas (desktop shell)"
 authors = ["Trentonn02"]
 license = ""

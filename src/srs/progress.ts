@@ -94,11 +94,12 @@ export class ProgressStore {
     await putSnapshot({ date: localDate(now), introduced, familiar, mastered, score });
   }
 
-  /** Units first introduced today (for the daily new limit). */
-  newIntroducedToday(now = Date.now()): number {
+  /** Units first introduced today (for the daily new limit), optionally only those of one prefecture. */
+  newIntroducedToday(now = Date.now(), pref?: string): number {
     const today = localDate(now);
     let n = 0;
-    for (const c of this.cards.values()) if (c.dir === 'recognize' && localDate(c.firstSeen) === today) n++;
+    for (const c of this.cards.values())
+      if (c.dir === 'recognize' && localDate(c.firstSeen) === today && (!pref || c.unit.slice(0, 2) === pref)) n++;
     return n;
   }
 

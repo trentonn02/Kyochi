@@ -10,7 +10,7 @@ import { cancelDesktopSignIn, eraseCloudProgress, signIn, signOut, syncNow, sync
 import { formatReading } from '../i18n/kana';
 import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, STROKE_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
-import { ReviewLimits } from '../components/ReviewLimits';
+import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
@@ -121,6 +121,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
               <path className="sp-pref" d="M10 60 C 60 50, 150 66, 210 55" />
             </svg>
           </div>
+          <p className="muted small">{t('outlinesNote')}</p>
           {(settings.prefStroke !== 1 || settings.muniStroke !== 1) && (
             <button className="btn ghost" onClick={() => setSettings({ ...settings, prefStroke: 1, muniStroke: 1 })}>
               {t('resetDefault')}
@@ -165,7 +166,9 @@ export function SettingsView({ back }: { back?: Route | null }) {
         {/* ---------------- review ---------------- */}
         <h2 className="set-section">{t('secReview')}</h2>
         <Group title={t('review')}>
-          <ReviewLimits retention />
+          <ReviewLimits />
+          <p className="muted small">{t('rlDefaultsNote')}</p>
+          <PrefReviewList />
         </Group>
 
         <Group title={t('defaultScope')}>

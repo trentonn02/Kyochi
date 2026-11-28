@@ -23,8 +23,17 @@ export const MAX_IN_FLIGHT = 6;
 export interface PlannerSettings {
   categories: Record<Category, boolean>;
   includeNorthern: boolean;
+  /** default new places per day, per prefecture (-1 = no limit) */
   newPerDay: number;
+  /** prefectures with their own review settings */
+  prefReview?: Record<string, { newPerDay: number }>;
 }
+
+/**
+ * Anki-style "learn ahead": when nothing else is due, learning steps coming due within this window are shown
+ * early so the session can finish; anything later waits for its time.
+ */
+export const LEARN_AHEAD_MS = 20 * 60_000;
 
 export type QuizItem =
   | { kind: 'intro'; unit: string }
@@ -34,7 +43,8 @@ export type QuizItem =
 
 export interface CardSource {
   get(unit: string, dir: Direction): Card | undefined;
-  newIntroducedToday(now?: number): number;
+  /** units introduced today, in one prefecture */
+  newIntroducedToday(now: number, pref: string): number;
 }
 
 export class Planner {
@@ -68,8 +78,21 @@ export class Planner {
       // locate skill unlocked but not yet started also counts as due work
       if (rec?.state === 'review' && !this.cards.get(u.code, 'locate')?.reps) due++;
     }
-    const newLeft = Math.min(fresh, Math.max(0, limitOf(this.settings.newPerDay) - this.cards.newIntroducedToday(now)));
+    // new places still allowed today: each prefecture has its own daily allowance
+    const freshByPref = new Map<string, number>();
+    for (const u of this.units) if (!this.cards.get(u.code, 'recognize')?.reps) freshByPref.set(u.pref, (freshByPref.get(u.pref) ?? 0) + 1);
+    let newLeft = 0;
+    for (const [pref, n] of freshByPref) newLeft += Math.min(n, Math.max(0, this.newLeftIn(pref, now)));
     return { total: this.units.length, due, learning, fresh, seen, newLeft };
+  }
+
+  /** daily new-place limit of a prefecture (its own setting, or the default) */
+  newLimit(pref: string): number {
+    return limitOf(this.settings.prefReview?.[pref]?.newPerDay ?? this.settings.newPerDay);
+  }
+  /** how many more new places of this prefecture may be introduced today */
+  private newLeftIn(pref: string, now: number): number {
+    return this.newLimit(pref) - this.cards.newIntroducedToday(now, pref);
   }
 
   private notRecent = (code: string) => !this.recent.slice(-2).includes(code);
@@ -100,15 +123,20 @@ export class Planner {
       if (rec.state === 'review' && (!loc || loc.reps === 0)) unlockLocate.push(u.code);
     }
 
-    const newLeft = limitOf(this.settings.newPerDay) - this.cards.newIntroducedToday(now);
-    const soonList = learningSoon.filter((x) => x.due - now < 10 * 60_000);
+    // only places whose prefecture still has new-place allowance today
+    const allowance = new Map<string, number>();
+    const freshOk = fresh.filter((u) => {
+      if (!allowance.has(u.pref)) allowance.set(u.pref, this.newLeftIn(u.pref, now));
+      return allowance.get(u.pref)! > 0;
+    });
+    const soonList = learningSoon.filter((x) => x.due - now < LEARN_AHEAD_MS);
     // New places are mixed into the pool rather than introduced back to back: while recently introduced places
     // are still in their first learning steps, at least NEW_GAP other questions come between two introductions,
     // and no more than MAX_IN_FLIGHT places are in those first steps at once.
     const inFlight = learningDue.length + soonList.length;
     const spaced = inFlight === 0 || (this.answered - this.lastNewAt >= NEW_GAP && inFlight < MAX_IN_FLIGHT);
     const introduce = (): QuizItem | null => {
-      const u = this.chooseNew(fresh);
+      const u = this.chooseNew(freshOk);
       if (!u) return null;
       this.lastNewAt = this.answered;
       return { kind: 'intro', unit: u.code };
@@ -119,19 +147,21 @@ export class Planner {
       if (l) return this.make(l.u, l.dir, now);
       // 2. reviews (lowest recall probability first), interleaved with new material
       const reviews = reviewDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.r - b.r);
-      const canNew = fresh.length > 0 && newLeft > 0;
+      const canNew = freshOk.length > 0;
       const wantNew = canNew && spaced && (reviews.length === 0 || this.answered % 4 === 3);
       if (reviews.length && !wantNew) return this.make(reviews[0].u, reviews[0].dir, now);
       // 3. newly unlocked map skill (guided)
       const unlock = unlockLocate.filter(this.notRecent);
       if (unlock.length && (!wantNew || this.rng() < 0.5)) return { kind: 'locate', unit: unlock[0], guided: true };
+      if (!unlock.length && unlockLocate.length && !reviews.length && !wantNew && !learningDue.length && !soonList.length && !canNew)
+        return { kind: 'locate', unit: unlockLocate[0], guided: true }; // last one left, even if just shown
       // 4. a brand-new unit
       if (wantNew) {
         const item = introduce();
         if (item) return item;
       }
       if (reviews.length) return this.make(reviews[0].u, reviews[0].dir, now);
-      // 5. learning cards coming due within 10 minutes — practise the new places again between introductions
+      // 5. learning steps coming due soon (learn ahead) — practise the new places again between introductions
       const soon = soonList.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
       if (soon) return this.make(soon.u, soon.dir, now);
       // 6. nothing else to practise right now: introduce the next place after all
@@ -139,6 +169,9 @@ export class Planner {
         const item = introduce();
         if (item) return item;
       }
+      // 7. only the place just shown is left: show it again rather than ending while work remains
+      const last = [...learningDue, ...soonList].sort((a, b) => a.due - b.due)[0] ?? reviewDue[0];
+      if (last) return this.make(last.u, last.dir, now);
       if (opts.practiceAhead) return this.practiceAhead(now);
       return null;
     };

@@ -407,7 +407,7 @@ select.select {
 }
 .atlas-map .unit {
   stroke: var(--map-stroke);
-  stroke-width: calc(0.6px * var(--muni-stroke-k, 1));
+  stroke-width: 0.6px;
   vector-effect: non-scaling-stroke;
   stroke-linejoin: round;
   cursor: pointer;
@@ -427,12 +427,22 @@ select.select {
 .atlas-map .pref-outline {
   fill: none;
   stroke: color-mix(in srgb, var(--map-stroke) 60%, var(--ink));
-  stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
+  stroke-width: 1.2px;
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
 .atlas-map .pref-outline {
   stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
+  stroke-width: 1.6px;
+}
+/* Settings → outline width: applies to the study screen's map only */
+.session-map .atlas-map .unit {
+  stroke-width: calc(0.6px * var(--muni-stroke-k, 1));
+}
+.session-map .atlas-map .aggregate-outline {
+  stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
+}
+.session-map .atlas-map .pref-outline {
   stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
 }
 .atlas-map .hl {

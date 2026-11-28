@@ -2006,6 +2006,66 @@
   cursor: default;
 }
 
+/* study session: what is left today (Anki-style: new · learning · due) */
+.session-remaining {
+  display: inline-flex;
+  gap: 10px;
+  font-family: var(--serif-en);
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.session-remaining .r-new {
+  color: var(--ai);
+}
+.session-remaining .r-learn {
+  color: var(--shu);
+}
+.session-remaining .r-due {
+  color: var(--matcha);
+}
+
+/* review settings: whose settings are being edited */
+.rl-scope {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-bottom: 2px;
+}
+.rl-badge {
+  color: var(--ink-soft);
+}
+.rl-badge.own {
+  color: var(--ai);
+  font-weight: 600;
+}
+.pref-review-list {
+  width: 100%;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+.pref-review-list ul {
+  list-style: none;
+  margin: 6px 0 8px;
+  padding: 0;
+}
+.pref-review-list li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.prl-name {
+  font-family: var(--serif-ja);
+  min-width: 5em;
+}
+.prl-val {
+  flex: 1;
+}
+
 /* study lobby: amount + actively studied prefectures */
 .lobby-limits {
   margin: 4px 0 22px;
