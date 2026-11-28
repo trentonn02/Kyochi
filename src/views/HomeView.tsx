@@ -6,6 +6,7 @@ import { PrefName } from '../components/PlaceName';
 import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
 import { AppearanceControls } from '../components/AppearanceControls';
+import { isTouch } from '../app/install';
 
 export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress } = useApp();
@@ -120,7 +121,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
       <div className="relief-host" ref={hostRef} />
       {!ready && !error && <div className="relief-loading">{t('loadingTerrain')}</div>}
       {error && <div className="relief-loading error">WebGL: {error}</div>}
-      {ready && <div className="relief-help">{t('homeDrag')}</div>}
+      {ready && <div className="relief-help">{isTouch() ? t('touchHint') : t('homeDrag')}</div>}
       {hp && hover && (
         <div className="tooltip pref-tooltip" style={{ left: hover.x + 16, top: hover.y + 14 }}>
           <div className="tt-name">

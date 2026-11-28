@@ -11,6 +11,11 @@ Notes: only notes (`note:*`) and settings sync from meta; screen-dependent setti
 (LOCAL_ONLY_SETTINGS); "erase progress" while signed in erases the cloud and sets users/{uid}.resetAt so
 other devices erase too.
 
+**Phones (1.3.1):** chose an installable web app (PWA) over a Tauri Android APK — public/manifest.webmanifest +
+public/icons/, Settings → "アプリとしてインストール" (src/app/install.ts, beforeinstallprompt), phone/touch CSS at
+the end of src/styles/views.css, portrait camera framing in JapanRelief (computeHome). An APK would need the
+Android SDK/JDK, a different sign-in flow and manual APK updates; it can reuse this layout work later.
+
 ## Decisions
 - **Web version:** host the existing Vite build on **GitHub Pages** (repo `trentonn02/Kyouchi` is public).
   URL will be `https://trentonn02.github.io/Kyouchi/`. Add a GitHub Actions workflow so publishing a

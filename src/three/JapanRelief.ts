@@ -52,6 +52,10 @@ export interface ReliefLook {
 const ID_TEX_W = 4096;
 /** the camera always stays at least this far (world units ≈ km) above the ground/sea below it */
 const MIN_CLEARANCE = 25;
+// home camera on portrait (phone) screens
+const PORTRAIT_AZ = -0.62;
+const PORTRAIT_POLAR = 0.6;
+const PORTRAIT_DIST = 3000;
 export const OCEAN_HORIZON = '#a7cbd2';
 
 export class JapanRelief {
@@ -688,18 +692,28 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   }
 
   // ---------------------------------------------------------------- camera
-  private setupCamera() {
-    // frame the main archipelago (Kyushu–Hokkaido + Okinawa), viewed obliquely from the south-east (Pacific side)
-    const c = this.proj([136.8, 36.2])!;
+  private isPortrait() {
+    return this.container.clientWidth < this.container.clientHeight * 0.85;
+  }
+  /** The overview camera for the current screen shape (sets homeCam / homeTarget). */
+  private computeHome() {
+    // frame the main archipelago (Kyushu–Hokkaido + Okinawa), viewed obliquely from the south-east (Pacific side).
+    // Portrait screens (phones): view from the south-west and more from above, so the archipelago runs up the
+    // screen instead of across it and fills the narrow viewport.
+    const portrait = (this.homePortrait = this.isPortrait());
+    const c = this.proj(portrait ? [135.2, 34.6] : [136.8, 36.2])!;
     const target = new THREE.Vector3(c[0], this.thick, c[1]);
-    const az = 0.32; // radians east of south
-    const polar = 0.86; // radians from vertical
-    const dist = 3350;
-    const pos = new THREE.Vector3(target.x + dist * Math.sin(polar) * Math.sin(az), target.y + dist * Math.cos(polar), target.z + dist * Math.sin(polar) * Math.cos(az));
-    this.camera.position.copy(pos);
-    this.controls.target.copy(target);
-    this.homeCam.copy(pos);
+    const az = portrait ? PORTRAIT_AZ : 0.32; // radians east of south
+    const polar = portrait ? PORTRAIT_POLAR : 0.86; // radians from vertical
+    const dist = portrait ? PORTRAIT_DIST : 3350;
+    this.homeCam.set(target.x + dist * Math.sin(polar) * Math.sin(az), target.y + dist * Math.cos(polar), target.z + dist * Math.sin(polar) * Math.cos(az));
     this.homeTarget.copy(target);
+  }
+  private homePortrait = false;
+  private setupCamera() {
+    this.computeHome();
+    this.camera.position.copy(this.homeCam);
+    this.controls.target.copy(this.homeTarget);
     this.controls.enableDamping = true;
     this.controls.dampingFactor = 0.08;
     this.controls.rotateSpeed = 0.45;
@@ -897,6 +911,11 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     const aspect = w / h;
     this.camera.fov = Math.min(60, Math.max(24, (2 * Math.atan((Math.tan((12 * Math.PI) / 180) * 1.66) / aspect) * 180) / Math.PI));
     this.camera.updateProjectionMatrix();
+    // phone turned between portrait and landscape: switch to that shape's overview
+    if (this.ready && this.isPortrait() !== this.homePortrait) {
+      this.computeHome();
+      if (!this.paused && !this.flight) this.resetView();
+    }
   };
 
   private loop = () => {

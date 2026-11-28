@@ -3,8 +3,8 @@
 // - Hashed build files (assets/…) never change, so they're served from cache.
 // - Everything else (geographic data, fonts) is served from cache immediately and refreshed in the
 //   background, so data updated in a release reaches the browser on the next visit.
-const CACHE = 'kyouchi-v2';
-const CORE = ['./', './index.html', './data/units.json', './data/japan.topo.json', './data/facts.json', './data/order.json', './data/terrain/terrain.json', './data/terrain/height.png'];
+const CACHE = 'kyouchi-v3';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png','./data/units.json', './data/japan.topo.json', './data/facts.json', './data/order.json', './data/terrain/terrain.json', './data/terrain/height.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

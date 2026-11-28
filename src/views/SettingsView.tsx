@@ -13,6 +13,7 @@ import { ThemeEditor } from '../components/ThemeEditor';
 import { UNLIMITED } from '../quiz/planner';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
+import { promptInstall, useInstall, useNarrow } from '../app/install';
 
 export function SettingsView({ back }: { back?: Route | null }) {
   const { settings, setSettings, progress, db } = useApp();
@@ -23,6 +24,8 @@ export function SettingsView({ back }: { back?: Route | null }) {
   const sample = db.unit('01101')!; // 札幌市中央区 → preview of furigana formatting
   const tokyo = db.pref('13')!;
   const fo = { script: settings.furiganaScript, longVowelMark: settings.longVowelMark };
+  // the layout options (side, floating card, panel width) only apply to wide screens
+  const narrow = useNarrow();
 
   return (
     <div className="settings-view enter">
@@ -43,6 +46,12 @@ export function SettingsView({ back }: { back?: Route | null }) {
         <Group title={t('syncTitle')}>
           <SyncPanel />
         </Group>
+
+        {!isDesktop && (
+          <Group title={t('installTitle')}>
+            <InstallPanel />
+          </Group>
+        )}
 
         <Group title={t('language')}>
           <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
@@ -94,7 +103,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
           </Row>
         </Group>
 
-        <Group title={t('layout')}>
+        {!narrow && <Group title={t('layout')}>
           <Row label={t('studySide')}>
             <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
           </Row>
@@ -124,7 +133,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
             </button>
           )}
           <p className="muted small">{t('sideWidthNote')}</p>
-        </Group>
+        </Group>}
 
         <Group title={settings.lang === 'ja' ? '地図' : 'Maps'}>
           <Row label={t('mapLabels')}>
@@ -303,6 +312,30 @@ function SyncPanel() {
       </p>
       {s.phase === 'error' && <p className="small danger-text">{s.error === 'offline' ? t('syncOffline') : t('syncError', { e: s.error ?? '' })}</p>}
       <p className="small muted">{t('syncNote')}</p>
+    </div>
+  );
+}
+
+/** Web version: install as a home-screen app (Android Chrome, desktop Chrome/Edge). */
+function InstallPanel() {
+  const t = useT();
+  const state = useInstall();
+  return (
+    <div className="install-panel">
+      {state === 'installed' ? (
+        <p className="small">{t('installDone')}</p>
+      ) : (
+        <>
+          <p className="muted small">{t('installIntro')}</p>
+          {state === 'available' ? (
+            <button className="btn primary" onClick={() => void promptInstall()}>
+              {t('installButton')}
+            </button>
+          ) : (
+            <p className="small">{t('installManual')}</p>
+          )}
+        </>
+      )}
     </div>
   );
 }
