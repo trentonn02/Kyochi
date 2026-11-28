@@ -95,6 +95,10 @@ export function SettingsView() {
           <Row label={t('mapLabels')}>
             <Seg value={settings.mapLabels} options={[['auto', t('labels_auto')], ['all', t('labels_all')], ['none', t('labels_none')]]} onChange={(v) => set('mapLabels', v)} />
           </Row>
+          <Row label={t('reviewAutoZoom')}>
+            <Toggle on={settings.reviewAutoZoom} onChange={(v) => set('reviewAutoZoom', v)} />
+          </Row>
+          <p className="muted small">{t('reviewAutoZoomNote')}</p>
         </Group>
 
         <Group title={t('defaultScope')}>

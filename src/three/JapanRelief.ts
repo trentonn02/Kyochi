@@ -382,7 +382,8 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     const nor: number[] = [];
     const col: number[] = [];
     const lush = this.lush;
-    const top = new THREE.Color(lush ? '#8f8060' : '#cdbf9f'), mid = new THREE.Color(lush ? '#c3b48e' : '#e4d9c2'), bot = new THREE.Color(lush ? '#e0d6bd' : '#efe7d6');
+    // Lush: dark cliffs that shade into the sea colour at the waterline (no light rim between land and water)
+    const top = new THREE.Color(lush ? '#4a4c35' : '#cdbf9f'), mid = new THREE.Color(lush ? '#2a4a50' : '#e4d9c2'), bot = new THREE.Color(lush ? '#24505e' : '#efe7d6');
     const T = this.thick;
     const m = T * 0.62;
     for (const { ring, flip } of this.coastRings) {
@@ -581,7 +582,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   /**
    * Lush Menu ocean: one plane at sea level that covers the entire view, so the archipelago sits in a continuous
    * sea. Coast distance comes from a coarse distance field (2 km cells) computed once from the land mask; the
-   * shader adds shallow-water tint, a soft surf line, slowly moving ripples/reflections and fades into the horizon
+   * shader darkens the water slightly at the coast (no light halo), adds slowly moving ripples/subdued reflections and fades into the horizon
    * colour (which is also the clear colour), so there is no visible edge.
    */
   private buildWater() {
@@ -632,8 +633,6 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
       uExtent: { value: new THREE.Vector4(x0, y0, x0 + dw * cell * res, y0 + dh * cell * res) },
       uSun: { value: new THREE.Vector3(-0.5, 0.75, -0.4).normalize() },
       uDeep: { value: new THREE.Color('#3f8199') },
-      uShallow: { value: new THREE.Color('#8fcac7') },
-      uFoam: { value: new THREE.Color('#f4f7f2') },
       uHorizon: { value: new THREE.Color(OCEAN_HORIZON) },
     };
     const mat = new THREE.ShaderMaterial({
@@ -647,7 +646,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
         }`,
       fragmentShader: `
         uniform float uTime; uniform sampler2D uDist; uniform vec4 uExtent; uniform vec3 uSun;
-        uniform vec3 uDeep; uniform vec3 uShallow; uniform vec3 uFoam; uniform vec3 uHorizon;
+        uniform vec3 uDeep; uniform vec3 uHorizon;
         varying vec3 vWorld;
         float wave(vec2 p, vec2 dir, float freq, float speed) { return sin(dot(p, dir) * freq + uTime * speed); }
         void main() {
@@ -666,14 +665,14 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
           vec3 n = normalize(vec3(ra * (r1 + 0.7 * r2) + 0.008 * sw, 1.0, ra * (r3 - 0.6 * r2) + 0.008 * sw));
           float fres = pow(1.0 - max(dot(n, v), 0.0), 3.0);
           float spec = pow(max(dot(reflect(-uSun, n), v), 0.0), 90.0);
-          // shallow shelf near the coasts, deeper blue offshore, gently deepening with distance
-          float shallow = smoothstep(40.0, 0.0, dkm);
-          vec3 col = mix(uDeep, uShallow, shallow);
-          col = mix(col, uDeep * 0.92, smoothstep(80.0, 400.0, dkm) * 0.5);
+          // open-sea colour, gently deepening offshore. No bright shallow shelf or surf line at the coast
+          // (they read as a glow around the land); the water right at the coast is slightly darker instead,
+          // matching the shaded cliff walls.
+          vec3 col = mix(uDeep, uDeep * 0.92, smoothstep(80.0, 400.0, dkm) * 0.5);
+          col *= mix(0.86, 1.0, smoothstep(0.0, 12.0, dkm));
           col *= 0.96 + 0.04 * sin(p.x * 0.012 + p.y * 0.009 + uTime * 0.15);
-          col = mix(col, vec3(0.95, 0.97, 0.97), fres * 0.3) + spec * 0.25;
-          float surf = smoothstep(3.5, 0.5, dkm) * (0.6 + 0.4 * sin(uTime * 0.7 - dkm * 1.6));
-          col = mix(col, uFoam, surf * 0.5);
+          // reflections: sky sheen and sun glints, toned down
+          col = mix(col, vec3(0.95, 0.97, 0.97), fres * 0.2) + spec * 0.15;
           // atmospheric fade toward the horizon colour (= clear colour) so the sea has no visible edge
           col = mix(col, uHorizon, smoothstep(4500.0, 16000.0, camD));
           gl_FragColor = vec4(col, 1.0);

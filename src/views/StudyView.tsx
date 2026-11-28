@@ -294,14 +294,17 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
   }, [item, unit]);
 
   const focus = useMemo(() => {
+    // auto-zoom off (default): fit the prefecture/region once and then leave the view alone between
+    // questions, so the map never zooms in by itself (the key only changes when the map's area changes)
+    if (!settings.reviewAutoZoom) return { codes: [] as string[], key: 'all' + prefs.join(), maxZoom: 1 };
     if (item.kind === 'locate' && !answered) {
       if (item.guided) return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'g' + target + phase.shownAt, maxZoom: 4 };
-      return { codes: [...prefs], key: 'p' + prefs.join() + phase.shownAt, maxZoom: 1 };
+      return { codes: [] as string[], key: 'all' + prefs.join() + phase.shownAt, maxZoom: 1 };
     }
     if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 5 };
     // recognition / intro: show the unit in its surroundings
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
-  }, [item, answered, phase, target, unit, db, prefs]);
+  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom]);
 
   const labelFor = useCallback(
     (c: string) => {

@@ -30,6 +30,8 @@ export interface Settings {
   lushMenu: boolean;
   /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
   islandThickness: number;
+  /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
+  reviewAutoZoom: boolean;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -64,6 +66,7 @@ export const DEFAULT_SETTINGS: Settings = {
   sideWidth: SIDE_WIDTH_DEFAULT,
   lushMenu: false,
   islandThickness: THICKNESS_DEFAULT,
+  reviewAutoZoom: false,
   settingsVersion: 3,
 };
 

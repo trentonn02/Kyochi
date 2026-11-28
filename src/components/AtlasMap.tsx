@@ -262,6 +262,11 @@ export function AtlasMap(props: AtlasMapProps) {
   // focus on codes — only when the focus key changes (never as a side effect of hover re-renders)
   useEffect(() => {
     if (!props.focus || !panels || !svgRef.current || !zoomRef.current) return;
+    // no codes = show the whole map exactly as laid out (all panels / island boxes)
+    if (props.focus.codes.length === 0) {
+      select(svgRef.current).transition().duration(animMs).call(zoomRef.current.transform, zoomIdentity);
+      return;
+    }
     const main = panels[0];
     const path = geoPath(main.proj);
     let b = [Infinity, Infinity, -Infinity, -Infinity];
