@@ -108,6 +108,120 @@ export function mostReviewed(units: Unit[], progress: ProgressStore, n = 10): Ra
     .slice(0, n);
 }
 
+// ------------------------------------------------------------------ period-based stats (from the review log)
+
+export type Period = '30d' | '12m' | 'all';
+
+/** First local date (YYYY-MM-DD) included in a period ('' = everything). */
+export function periodStart(p: Period, now = Date.now()): string {
+  if (p === 'all') return '';
+  const d = new Date(now);
+  if (p === '30d') d.setDate(d.getDate() - 29);
+  else {
+    d.setMonth(d.getMonth() - 11, 1); // 12 calendar months including the current one
+  }
+  return localDate(d.getTime());
+}
+
+export function logsInPeriod(logs: ReviewLog[], unitFilter: Set<string>, from: string): ReviewLog[] {
+  return logs.filter((l) => unitFilter.has(l.unit) && (!from || localDate(l.ts) >= from));
+}
+
+export interface PeriodSummary {
+  reviews: number;
+  correct: number;
+  accuracy: number | null; // null when there are no answers
+}
+export function periodSummary(logs: ReviewLog[]): PeriodSummary {
+  const correct = logs.reduce((a, l) => a + (l.correct ? 1 : 0), 0);
+  return { reviews: logs.length, correct, accuracy: logs.length ? correct / logs.length : null };
+}
+
+export interface ActivityBucket {
+  key: string; // YYYY-MM-DD (daily) or YYYY-MM (monthly)
+  reviews: number;
+  correct: number;
+  ms: number;
+}
+/** 30d → one bucket per day; 12m → 12 months; all → every month from the first review (at least 12). */
+export function activitySeries(logs: ReviewLog[], period: Period, timeByDay: Map<string, number>, now = Date.now()): ActivityBucket[] {
+  const daily = period === '30d';
+  const keyOf = (date: string) => (daily ? date : date.slice(0, 7));
+  const map = new Map<string, ActivityBucket>();
+  const get = (k: string) => {
+    let b = map.get(k);
+    if (!b) map.set(k, (b = { key: k, reviews: 0, correct: 0, ms: 0 }));
+    return b;
+  };
+  for (const l of logs) {
+    const b = get(keyOf(localDate(l.ts)));
+    b.reviews++;
+    if (l.correct) b.correct++;
+  }
+  const from = periodStart(period, now);
+  for (const [day, ms] of timeByDay) if (!from || day >= from) get(keyOf(day)).ms += ms;
+  const keys: string[] = [];
+  if (daily) {
+    for (let i = 29; i >= 0; i--) keys.push(localDate(now - i * 86_400_000));
+  } else {
+    const end = new Date(now);
+    let months = 12;
+    if (period === 'all' && map.size) {
+      const first = [...map.keys()].sort()[0];
+      const [y, m] = first.split('-').map(Number);
+      months = Math.max(12, (end.getFullYear() - y) * 12 + (end.getMonth() + 1 - m) + 1);
+    }
+    for (let i = months - 1; i >= 0; i--) {
+      const d = new Date(end.getFullYear(), end.getMonth() - i, 1);
+      keys.push(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`);
+    }
+  }
+  return keys.map((k) => map.get(k) ?? { key: k, reviews: 0, correct: 0, ms: 0 });
+}
+
+/** Reviews per local day (for the heatmap). */
+export function reviewsByDay(logs: ReviewLog[], unitFilter: Set<string>): Map<string, number> {
+  const m = new Map<string, number>();
+  for (const l of logs) {
+    if (!unitFilter.has(l.unit)) continue;
+    const d = localDate(l.ts);
+    m.set(d, (m.get(d) ?? 0) + 1);
+  }
+  return m;
+}
+
+/** Most-answered places in the given (already filtered) logs. */
+export function mostReviewedFromLogs(logs: ReviewLog[], n = 8): Ranked[] {
+  const m = new Map<string, { n: number; ok: number }>();
+  for (const l of logs) {
+    const e = m.get(l.unit) ?? { n: 0, ok: 0 };
+    e.n++;
+    if (l.correct) e.ok++;
+    m.set(l.unit, e);
+  }
+  return [...m.entries()]
+    .map(([id, e]) => ({ id, score: e.n, detail: `${Math.round((e.ok / e.n) * 100)}% · ${e.n}` }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, n);
+}
+
+/** Prefectures with the highest error rate in the given logs (at least 8 answers). */
+export function difficultyFromLogs(db: AtlasDB, logs: ReviewLog[]): Ranked[] {
+  const m = new Map<string, { n: number; bad: number }>();
+  for (const l of logs) {
+    const p = db.unit(l.unit)?.pref;
+    if (!p) continue;
+    const e = m.get(p) ?? { n: 0, bad: 0 };
+    e.n++;
+    if (!l.correct) e.bad++;
+    m.set(p, e);
+  }
+  return [...m.entries()]
+    .filter(([, e]) => e.n >= 8)
+    .map(([id, e]) => ({ id, score: e.bad / e.n, detail: `${Math.round((e.bad / e.n) * 100)}%` }))
+    .sort((a, b) => b.score - a.score);
+}
+
 export function dailyActivity(logs: ReviewLog[], days = 42, unitFilter?: Set<string>, now = Date.now()): { date: string; reviews: number; correct: number }[] {
   const map = new Map<string, { reviews: number; correct: number }>();
   for (const l of logs) {

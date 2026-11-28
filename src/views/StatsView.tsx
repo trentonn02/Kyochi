@@ -9,7 +9,25 @@ import { UnitInfo } from '../components/UnitInfo';
 import { UnitTooltip } from './PrefectureView';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { play } from '../sound/sound';
-import { dailyActivity, difficultyRanking, filteredUnits, mostReviewed, prefRanking, regionRanking, summarize, type CatFilter, type Ranked } from '../stats/stats';
+import {
+  activitySeries,
+  difficultyFromLogs,
+  filteredUnits,
+  logsInPeriod,
+  mostReviewedFromLogs,
+  periodStart,
+  periodSummary,
+  prefRanking,
+  regionRanking,
+  reviewsByDay,
+  summarize,
+  type ActivityBucket,
+  type CatFilter,
+  type Period,
+  type Ranked,
+} from '../stats/stats';
+import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscribeStudyTime, totalStudyTime, type StudyTime } from '../stats/studyTime';
+import { localDate } from '../srs/progress';
 import type { ReviewLog } from '../srs/types';
 import type { Snapshot } from '../storage/store';
 
@@ -28,6 +46,16 @@ export function StatsView() {
   const [hover, setHover] = useState<{ code: string; x: number; y: number } | null>(null);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   const [snaps, setSnaps] = useState<Snapshot[]>([]);
+  const [period, setPeriod] = useState<Period>('30d');
+  const [time, setTime] = useState<StudyTime>({});
+  const [timeVer, setTimeVer] = useState(0);
+  useEffect(() => {
+    void flushStudyTime().then(loadStudyTime).then((d) => setTime({ ...d }));
+    return subscribeStudyTime(() => {
+      setTimeVer((v) => v + 1);
+      void loadStudyTime().then((d) => setTime({ ...d }));
+    });
+  }, []);
 
   useEffect(() => {
     loadNational(db).then(setNational);
@@ -77,9 +105,17 @@ export function StatsView() {
   const best = [...prefRank].filter((r) => r.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
   const worst = [...prefRank].sort((a, b) => a.score - b.score).slice(0, 5);
   const regions = useMemo(() => regionRanking(db, cats, progress), [db, cats, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
-  const difficult = useMemo(() => difficultyRanking(db, cats, progress).filter((r) => prefCodes.includes(r.id)).slice(0, 5), [db, cats, progress, prefCodes, version]); // eslint-disable-line react-hooks/exhaustive-deps
-  const reviewed = useMemo(() => mostReviewed(units, progress, 8), [units, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
-  const activity = useMemo(() => dailyActivity(logs, 42, unitSet), [logs, unitSet]);
+  // review-based figures follow the selected period
+  const from = periodStart(period);
+  const prefSet = useMemo(() => new Set(prefCodes), [prefCodes]);
+  const plogs = useMemo(() => logsInPeriod(logs, unitSet, from), [logs, unitSet, from]);
+  const ps = useMemo(() => periodSummary(plogs), [plogs]);
+  const timeByDay = useMemo(() => studyTimeByDay(time, prefSet), [time, prefSet, timeVer]); // eslint-disable-line react-hooks/exhaustive-deps
+  const timeTotal = useMemo(() => totalStudyTime(time, prefSet, from), [time, prefSet, from, timeVer]); // eslint-disable-line react-hooks/exhaustive-deps
+  const difficult = useMemo(() => difficultyFromLogs(db, plogs).filter((r) => prefCodes.includes(r.id)).slice(0, 5), [db, plogs, prefCodes]);
+  const reviewed = useMemo(() => mostReviewedFromLogs(plogs, 8), [plogs]);
+  const activity = useMemo(() => activitySeries(plogs, period, timeByDay), [plogs, period, timeByDay]);
+  const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
 
   const ja = settings.lang === 'ja';
   const prefName = (c: string) => (ja ? db.pref(c)!.name : db.pref(c)!.en);
@@ -98,6 +134,16 @@ export function StatsView() {
     <div className="stats-view enter">
       <div className="stats-filters">
         <ScopePicker scope={scope} onChange={(s) => { setScope(s); setSelected(null); }} />
+        <div className="period-filter">
+          <span className="label-small">{t('period')}</span>
+          <div className="seg">
+            {(['30d', '12m', 'all'] as Period[]).map((p) => (
+              <button key={p} className={period === p ? 'on' : ''} onClick={() => setPeriod(p)}>
+                {t(`p${p}` as any)}
+              </button>
+            ))}
+          </div>
+        </div>
         <div className="cat-filter">
           <span className="label-small">{t('filter')}</span>
           {catKeys.map((k) => (
@@ -144,21 +190,30 @@ export function StatsView() {
                 <Kpi n={summary.introduced} of={summary.total} label={t('introduced')} />
                 <Kpi n={summary.familiar} of={summary.total} label={t('familiar')} />
                 <Kpi n={summary.mastered} of={summary.total} label={t('mastered')} />
-                <Kpi n={summary.reviews} label={t('totalReviews')} />
-                <Kpi n={summary.correct} label={t('totalCorrect')} />
-                <Kpi n={summary.incorrect} label={t('totalIncorrect')} />
                 <Kpi n={summary.due} label={t('workload')} />
               </div>
               <LevelBar levels={summary.levels} total={summary.total} />
               <p className="muted small">{ja ? '「長期記憶」は、二つの方向の両方で記憶の安定度が30日以上かつ現在の想起確率が85%以上の区域です。一度の正解では到達しません。' : '“Mastered” requires memory stability ≥ 30 days in BOTH directions and current recall ≥ 85% — never a single correct answer.'}</p>
+              <div className="kpi-period-head label-small">
+                {t(`p${period}` as any)}
+                {scope.type === 'pref' ? ` · ${prefName(scope.code)}` : scope.type === 'region' ? ` · ${ja ? db.region(scope.id)!.name : db.region(scope.id)!.en}` : ja ? ' · 全国' : ' · All of Japan'}
+              </div>
+              <div className="kpis">
+                <Kpi n={formatDuration(timeTotal, settings.lang)} label={t('timeSpent')} big />
+                <Kpi n={ps.accuracy == null ? '—' : `${Math.round(ps.accuracy * 100)}%`} label={t('accuracy')} />
+                <Kpi n={ps.reviews} label={t('reviewsCount')} />
+              </div>
             </>
           )}
         </aside>
       </div>
 
       <div className="stats-panels">
-        <Panel title={t('dailyActivity')}>
-          <ActivityChart data={activity} />
+        <Panel title={`${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`} wide>
+          <ActivityChart data={activity} daily={period === '30d'} />
+        </Panel>
+        <Panel title={t('heatmap')} wide>
+          <Heatmap counts={heat} />
         </Panel>
         <Panel title={t('history')}>
           <HistoryChart snaps={snaps} />
@@ -182,7 +237,7 @@ export function StatsView() {
           <RankList items={difficult} name={prefName} detailLabel={ja ? '誤答率' : 'errors'} />
         </Panel>
         <Panel title={t('rankReviewed')}>
-          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正解/回答' : 'correct/total'} onClick={setSelected} />
+          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率 · 回答数' : 'accuracy · answers'} onClick={setSelected} />
         </Panel>
       </div>
     </div>
@@ -226,9 +281,9 @@ function Legend() {
   );
 }
 
-function Panel({ title, children }: { title: string; children: React.ReactNode }) {
+function Panel({ title, children, wide }: { title: string; children: React.ReactNode; wide?: boolean }) {
   return (
-    <section className="panel">
+    <section className={`panel ${wide ? 'wide' : ''}`}>
       <h3>{title}</h3>
       {children}
     </section>
@@ -252,34 +307,143 @@ function RankList({ items, name, pct, detailLabel, onClick }: { items: Ranked[];
   );
 }
 
-/** Reviews per day, last 6 weeks. Single series → no legend; hover tooltip per bar. */
-function ActivityChart({ data }: { data: { date: string; reviews: number; correct: number }[] }) {
+/** Answers per day (last 30 days) or per month. Single series → no legend; hover tooltip per bar. */
+function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean }) {
+  const { settings } = useApp();
+  const t = useT();
   const [hov, setHov] = useState<number | null>(null);
-  const W = 420, H = 120, pad = 18;
+  const W = 840, H = 120, pad = 26;
   const max = Math.max(5, ...data.map((d) => d.reviews));
   const bw = (W - pad) / data.length;
+  const ja = settings.lang === 'ja';
+  const label = (k: string) => (daily ? k.slice(5).replace('-', '/') : ja ? `${k.slice(0, 4)}年${Number(k.slice(5))}月` : new Date(Number(k.slice(0, 4)), Number(k.slice(5)) - 1, 1).toLocaleDateString('en', { month: 'short', year: 'numeric' }));
+  const tickEvery = daily ? 7 : Math.ceil(data.length / 8);
+  const d = hov != null ? data[hov] : null;
   return (
     <div className="chart">
       <svg viewBox={`0 0 ${W} ${H + 18}`} onMouseLeave={() => setHov(null)}>
         <line x1={pad} x2={W} y1={H} y2={H} className="axis" />
         <text x={0} y={10} className="tick">{max}</text>
-        {data.map((d, i) => {
-          const h = (d.reviews / max) * (H - 14);
+        {data.map((b, i) => {
+          const h = (b.reviews / max) * (H - 14);
           return (
-            <g key={d.date} onMouseEnter={() => setHov(i)}>
+            <g key={b.key} onMouseEnter={() => setHov(i)}>
               <rect x={pad + i * bw} y={0} width={bw} height={H} fill="transparent" />
-              {d.reviews > 0 && <rect x={pad + i * bw + 1} y={H - h} width={Math.max(1, bw - 2)} height={h} rx={1.5} className={`bar ${hov === i ? 'hov' : ''}`} />}
+              {b.reviews > 0 && <rect x={pad + i * bw + 1} y={H - h} width={Math.max(1, bw - 2)} height={h} rx={1.5} className={`bar ${hov === i ? 'hov' : ''}`} />}
+              {(data.length - 1 - i) % tickEvery === 0 && (
+                <text x={pad + i * bw + bw / 2} y={H + 14} className="tick" textAnchor="middle">
+                  {daily ? b.key.slice(5).replace('-', '/') : b.key.slice(2).replace('-', '/')}
+                </text>
+              )}
             </g>
           );
         })}
-        <text x={pad} y={H + 14} className="tick">{data[0].date.slice(5)}</text>
-        <text x={W} y={H + 14} className="tick" textAnchor="end">{data[data.length - 1].date.slice(5)}</text>
       </svg>
-      {hov != null && (
+      {d && (
         <div className="chart-tip">
-          {data[hov].date} · {data[hov].reviews} ({data[hov].correct} ○)
+          {label(d.key)} · {d.reviews} {ja ? '問' : 'answers'}
+          {d.reviews > 0 && ` · ${t('accuracy')} ${Math.round((d.correct / d.reviews) * 100)}%`}
+          {d.ms > 0 && ` · ${formatDuration(d.ms, settings.lang)}`}
         </div>
       )}
+    </div>
+  );
+}
+
+/**
+ * Anki-style study calendar: the last 53 weeks, one cell per day (columns = weeks, Sunday on top),
+ * coloured by the number of answers that day.
+ */
+function Heatmap({ counts }: { counts: Map<string, number> }) {
+  const { settings } = useApp();
+  const t = useT();
+  const [hov, setHov] = useState<{ d: string; n: number; x: number; y: number } | null>(null);
+  const ja = settings.lang === 'ja';
+  const today = new Date();
+  today.setHours(12, 0, 0, 0);
+  const start = new Date(today);
+  start.setDate(start.getDate() - 7 * 52 - today.getDay()); // Sunday, 52 full weeks back
+  const days: { d: string; n: number; col: number; row: number; month: number; date: number }[] = [];
+  for (let i = 0, cur = new Date(start); cur <= today; i++, cur.setDate(cur.getDate() + 1)) {
+    const d = localDate(cur.getTime());
+    days.push({ d, n: counts.get(d) ?? 0, col: Math.floor(i / 7), row: cur.getDay(), month: cur.getMonth(), date: cur.getDate() });
+  }
+  const studied = days.filter((x) => x.n > 0);
+  const max = Math.max(1, ...days.map((x) => x.n));
+  // 4 intensity steps scaled to this learner's busiest day
+  const shade = (n: number) => (n === 0 ? 0 : n <= max * 0.25 ? 1 : n <= max * 0.5 ? 2 : n <= max * 0.75 ? 3 : 4);
+  const fills = ['var(--heat-0)', 'var(--heat-1)', 'var(--heat-2)', 'var(--heat-3)', 'var(--heat-4)'];
+  // streaks (a day with no answers yet today doesn't break the current streak)
+  let best = 0, run = 0;
+  for (const x of days) {
+    run = x.n > 0 ? run + 1 : 0;
+    best = Math.max(best, run);
+  }
+  let now = 0;
+  for (let i = days.length - 1; i >= 0; i--) {
+    if (days[i].n > 0) now++;
+    else if (i === days.length - 1) continue;
+    else break;
+  }
+  const C = 13, G = 3, L = 26, T = 16;
+  const cols = days[days.length - 1].col + 1;
+  const W = L + cols * C, H = T + 7 * C;
+  const monthNames = ja ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const dayNames = ja ? ['', '月', '', '水', '', '金', ''] : ['', 'Mon', '', 'Wed', '', 'Fri', ''];
+  return (
+    <div className="heatmap">
+      <div className="heatmap-scroll">
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
+          {days
+            .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
+            .map((x) => (
+              <text key={'m' + x.d} x={L + x.col * C} y={10} className="tick">
+                {monthNames[x.month]}
+              </text>
+            ))}
+          {dayNames.map((n, r) =>
+            n ? (
+              <text key={'d' + r} x={0} y={T + r * C + C - 4} className="tick">
+                {n}
+              </text>
+            ) : null
+          )}
+          {days.map((x) => (
+            <rect
+              key={x.d}
+              x={L + x.col * C}
+              y={T + x.row * C}
+              width={C - G}
+              height={C - G}
+              rx={2}
+              fill={fills[shade(x.n)]}
+              className={x.d === localDate(Date.now()) ? 'today' : ''}
+              onMouseEnter={(e) => {
+                const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect();
+                const b = e.currentTarget.getBoundingClientRect();
+                setHov({ d: x.d, n: x.n, x: b.left - r.left + b.width / 2, y: b.top - r.top });
+              }}
+            />
+          ))}
+        </svg>
+        {hov && (
+          <div className="heatmap-tip" style={{ left: hov.x, top: hov.y }}>
+            {t('hmTip', { d: hov.d.replace(/-/g, '/'), n: hov.n })}
+          </div>
+        )}
+      </div>
+      <div className="heatmap-foot small">
+        <span>{t('daysStudied', { n: studied.length, of: days.length, pct: `${Math.round((studied.length / days.length) * 100)}%` })}</span>
+        <span>{t('streakNow', { n: now })}</span>
+        <span>{t('streakBest', { n: best })}</span>
+        <span className="heatmap-legend">
+          {t('heatmapLess')}
+          {fills.map((f, i) => (
+            <i key={i} style={{ background: f }} />
+          ))}
+          {t('heatmapMore')}
+        </span>
+      </div>
     </div>
   );
 }

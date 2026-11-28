@@ -4,7 +4,8 @@ import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../d
 import { navigate, useApp, useT, type Route } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
-import { exportAll, importAll, clearAll } from '../storage/store';
+import { exportAll, importAll, clearAll, deleteMeta } from '../storage/store';
+import { reloadStudyTime } from '../stats/studyTime';
 import { formatReading } from '../i18n/kana';
 import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
@@ -172,6 +173,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
                 if (!f) return;
                 try {
                   await importAll(JSON.parse(await f.text()));
+                  reloadStudyTime();
                   await progress.reload();
                   setMsg(t('importDone'));
                 } catch (err) {
@@ -184,6 +186,8 @@ export function SettingsView({ back }: { back?: Route | null }) {
               onClick={async () => {
                 if (!confirm(t('resetConfirm'))) return;
                 await clearAll();
+                await deleteMeta('studyTime'); // study time is part of the learning record (notes are kept)
+                reloadStudyTime();
                 await progress.reload();
               }}
             >

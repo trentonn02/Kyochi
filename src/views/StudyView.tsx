@@ -13,6 +13,7 @@ import { ScopePicker } from '../components/ScopePicker';
 import { TypedAnswer } from '../components/TypedAnswer';
 import { PlaceNotes } from '../components/PlaceNotes';
 import { PREF_INSETS } from '../geo/insets';
+import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -176,6 +177,34 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   useEffect(() => {
     if (done && count.answered > 0) play('complete');
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // time spent in the review screen, attributed to the current question's prefecture. Counts only while the
+  // session is on screen, the window is visible and focused, and there was input in the last 2 minutes.
+  const timePref = unit?.pref ?? null;
+  useEffect(() => {
+    if (!active || !timePref) return;
+    let last = Date.now();
+    let lastInput = Date.now();
+    const onInput = () => (lastInput = Date.now());
+    const tick = () => {
+      const now = Date.now();
+      const counting = document.visibilityState === 'visible' && document.hasFocus() && now - lastInput < 120_000;
+      if (counting) addStudyTime(timePref, Math.min(now - last, 5_000), now);
+      last = now;
+    };
+    const id = window.setInterval(tick, 1_000);
+    const evs = ['pointerdown', 'pointermove', 'keydown', 'wheel'] as const;
+    evs.forEach((e) => window.addEventListener(e, onInput, { passive: true }));
+    const onHide = () => document.visibilityState === 'hidden' && void flushStudyTime();
+    document.addEventListener('visibilitychange', onHide);
+    return () => {
+      tick();
+      clearInterval(id);
+      evs.forEach((e) => window.removeEventListener(e, onInput));
+      document.removeEventListener('visibilitychange', onHide);
+      void flushStudyTime();
+    };
+  }, [active, timePref]);
 
   // keyboard: 1-4 to answer, Enter/Space to continue
   useEffect(() => {
