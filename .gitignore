@@ -11,6 +11,9 @@ data/raw/
 data/work/
 data/*.log
 
+# built installers (rebuild with: npx tauri build)
+Kyouchi_*-setup.exe
+
 # machine-specific
 Kyouchi.lnk
 .claude/settings.local.json

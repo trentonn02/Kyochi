@@ -1,4 +1,5 @@
-import { useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
 import { useApp, useT } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
@@ -172,6 +173,7 @@ export function SettingsView() {
             </button>
           </div>
           {msg && <p className="small">{msg}</p>}
+          {isDesktop && <DesktopFile onMsg={setMsg} />}
         </Group>
 
         <Group title={t('about')}>
@@ -181,6 +183,30 @@ export function SettingsView() {
           </p>
         </Group>
       </div>
+    </div>
+  );
+}
+
+/** Desktop app only: where the auto-saved progress file lives. */
+function DesktopFile({ onMsg }: { onMsg: (m: string) => void }) {
+  const t = useT();
+  const [path, setPath] = useState<string>('');
+  useEffect(() => {
+    progressFilePath().then(setPath, () => setPath('—'));
+  }, []);
+  return (
+    <div className="desktop-file">
+      <div className="small">{t('progressFile')}</div>
+      <code className="small path">{path}</code>
+      <div className="row-gap">
+        <button className="btn ghost" onClick={() => void openDataFolder()}>
+          {t('openFolder')}
+        </button>
+        <button className="btn ghost" onClick={() => saveProgressFile().then(() => onMsg(t('saved')), (e) => onMsg(String(e)))}>
+          {t('saveNow')}
+        </button>
+      </div>
+      <p className="muted small">{t('progressFileNote')}</p>
     </div>
   );
 }

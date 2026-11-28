@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#25456b"/>
+      <stop offset="1" stop-color="#16304f"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="200" fill="url(#bg)"/>
+  <rect x="72" y="72" width="880" height="880" rx="166" fill="none" stroke="#f3ecdc" stroke-opacity="0.22" stroke-width="6"/>
+  <text x="512" y="680" text-anchor="middle" font-family="Yu Mincho, YuMincho, MS Mincho, serif" font-weight="600" font-size="540" fill="#f3ecdc">郷</text>
+  <circle cx="828" cy="824" r="48" fill="#c8402f"/>
+</svg>

@@ -1,7 +1,7 @@
 {
   "name": "kyouchi",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "郷知 Kyouchi — Japan municipality geography learning atlas",
   "type": "module",
   "scripts": {
@@ -9,6 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "tauri": "tauri",
     "data:geo": "node --max-old-space-size=20000 scripts/build-geo.mjs",
     "data:dem": "node scripts/fetch-dem.mjs && node --max-old-space-size=8000 scripts/build-terrain.mjs",
     "data:facts": "node scripts/fetch-wikidata.mjs && node scripts/build-facts.mjs",
@@ -18,6 +19,7 @@
     "@fontsource/cormorant-garamond": "^5.1.0",
     "@fontsource/shippori-mincho": "^5.1.0",
     "@fontsource/zen-kaku-gothic-new": "^5.1.0",
+    "@tauri-apps/api": "^2.12.5",
     "d3-geo": "^3.1.1",
     "d3-interpolate": "^3.0.1",
     "d3-selection": "^3.0.0",
@@ -30,6 +32,7 @@
     "topojson-client": "^3.1.0"
   },
   "devDependencies": {
+    "@tauri-apps/cli": "^2.12.6",
     "@types/d3-geo": "^3.1.0",
     "@types/d3-interpolate": "^3.0.4",
     "@types/d3-selection": "^3.0.11",

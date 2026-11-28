@@ -22,6 +22,13 @@ const DB_NAME = 'kyouchi';
 const DB_VERSION = 1;
 let dbp: Promise<IDBPDatabase<KyouchiSchema>> | null = null;
 
+/** Called after every write (the desktop app uses it to mirror progress to a file). */
+let writeHook: (() => void) | null = null;
+export function setWriteHook(fn: (() => void) | null): void {
+  writeHook = fn;
+}
+const wrote = () => writeHook?.();
+
 export function db(): Promise<IDBPDatabase<KyouchiSchema>> {
   dbp ??= openDB<KyouchiSchema>(DB_NAME, DB_VERSION, {
     upgrade(d, oldVersion) {
@@ -44,10 +51,12 @@ export async function getAllCards(): Promise<Card[]> {
 }
 export async function putCard(c: Card): Promise<void> {
   await (await db()).put('cards', c);
+  wrote();
 }
 export async function addLog(l: ReviewLog): Promise<void> {
   const { id: _omit, ...rest } = l;
   await (await db()).add('log', rest as ReviewLog);
+  wrote();
 }
 export async function getAllLogs(): Promise<ReviewLog[]> {
   return (await db()).getAll('log');
@@ -57,9 +66,11 @@ export async function getMeta<T>(key: string): Promise<T | undefined> {
 }
 export async function setMeta(key: string, value: unknown): Promise<void> {
   await (await db()).put('meta', { key, value });
+  wrote();
 }
 export async function putSnapshot(s: Snapshot): Promise<void> {
   await (await db()).put('snapshots', s);
+  wrote();
 }
 export async function getSnapshots(): Promise<Snapshot[]> {
   return (await db()).getAll('snapshots');
@@ -107,6 +118,14 @@ export async function importAll(f: ExportFile): Promise<void> {
   for (const m of f.meta) await tx.objectStore('meta').put(m);
   for (const s of f.snapshots) await tx.objectStore('snapshots').put(s);
   await tx.done;
+  wrote();
+}
+
+/** True when nothing has been stored yet (no cards, no review log, no settings). */
+export async function isEmpty(): Promise<boolean> {
+  const d = await db();
+  const [c, l, m] = await Promise.all([d.count('cards'), d.count('log'), d.count('meta')]);
+  return c === 0 && l === 0 && m === 0;
 }
 
 export async function clearAll(): Promise<void> {
@@ -114,4 +133,5 @@ export async function clearAll(): Promise<void> {
   const tx = d.transaction(['cards', 'log', 'snapshots'], 'readwrite');
   await Promise.all([tx.objectStore('cards').clear(), tx.objectStore('log').clear(), tx.objectStore('snapshots').clear()]);
   await tx.done;
+  wrote();
 }

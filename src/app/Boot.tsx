@@ -4,6 +4,7 @@ import { ProgressStore } from '../srs/progress';
 import { FactsDB } from '../facts/facts';
 import { bootSettings, loadSettings, type Settings } from '../settings/settings';
 import { requestPersistence } from '../storage/store';
+import { initDesktop } from '../desktop/desktop';
 import { AppProvider } from './context';
 import { App } from './App';
 import { STRINGS } from '../i18n/strings';
@@ -20,6 +21,7 @@ export function Boot() {
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
     (async () => {
+      await initDesktop(); // desktop app: restore from / mirror to the progress file (no-op in a browser)
       const progress = new ProgressStore();
       const [db, facts, settings] = await Promise.all([loadDB(), FactsDB.load(), loadSettings(), progress.load()]);
       void requestPersistence();

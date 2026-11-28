@@ -14,6 +14,22 @@ npm test           # unit tests (SRS, planner against the real data, furigana)
 npm run build      # production build in dist/ (works offline after first load via a service worker)
 ```
 
+## Desktop app (Tauri, Windows)
+
+The same web app wrapped in a native window (WebView2) with a Windows installer. Building needs Rust
+(`rustup`, stable MSVC toolchain) and Visual Studio Build Tools with the C++ workload; users of the installer need neither.
+
+```powershell
+.\scripts\desktop-dev.ps1          # desktop window in dev mode (live reload)
+$env:Path = "$PWD\tools\node;$env:USERPROFILE\.cargo\bin;$env:Path"
+npx tauri build                    # → src-tauri\target\release\bundle\nsis\Kyouchi_<version>_x64-setup.exe
+```
+
+* `src-tauri/` holds the shell (`src/lib.rs`), config (`tauri.conf.json`, identifier `app.kyouchi.desktop`) and icons (generated from `icons/source.svg` with `npx tauri icon`).
+* **Progress file**: IndexedDB stays the live store, and after every change the full export is written (debounced, atomically) to `%APPDATA%\app.kyouchi.desktop\progress.json` (previous copy: `progress.prev.json`). On start, if IndexedDB is empty (fresh install / cleared WebView data) the app restores from that file. Settings → Data shows the path with *Open folder* / *Save now*. See `src/desktop/desktop.ts`.
+* Browser progress does not carry over automatically: Export in the browser version, Import in the desktop app.
+* The installer is per-user (no admin) and unsigned, so Windows SmartScreen shows "unknown publisher" on first run (More info → Run anyway).
+
 ## Data pipeline (all reproducible)
 
 | Step | Command | Source |

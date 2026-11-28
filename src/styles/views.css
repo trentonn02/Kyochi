@@ -1030,6 +1030,20 @@
 .about {
   line-height: 1.9;
 }
+.desktop-file {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 8px;
+}
+.desktop-file .path {
+  font-family: ui-monospace, Consolas, monospace;
+  word-break: break-all;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--paper-2, rgba(0, 0, 0, 0.04));
+}
 @media (max-width: 860px) {
   .stats-grid {
     grid-template-columns: 1fr;
