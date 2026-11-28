@@ -1,0 +1,256 @@
+// Question generation driven by the SRS state. Pure logic (no React), unit-tested in planner.test.ts.
+//
+// Progressive learning:
+//   1. A unit's first encounter is an INTRODUCTION (name + location + reading) followed by a 4-option
+//      recognition question (location → name).
+//   2. The harder skill — locating a named unit on the map — is only scheduled once recognition has graduated
+//      out of the learning steps. Its first appearance is GUIDED (the general area is marked; graded at most "Hard").
+//   3. After that both skills are scheduled independently by FSRS.
+import type { AtlasDB } from '../data/db';
+import type { Category, Scope, Unit } from '../data/types';
+import { categoryOf } from '../data/types';
+import type { Card, Direction } from '../srs/types';
+import { currentRetrievability } from '../srs/scheduler';
+import { cardLevel } from '../srs/mastery';
+
+/** Recognition level (per unit) at which multiple choice gives way to typed answers: the first green tier. */
+export const TYPED_THRESHOLD = 3;
+
+export interface PlannerSettings {
+  categories: Record<Category, boolean>;
+  includeNorthern: boolean;
+  newPerDay: number;
+}
+
+export type QuizItem =
+  | { kind: 'intro'; unit: string }
+  /** typed = the unit's recognition skill has reached the first green tier → answer by typing instead of 4 options */
+  | { kind: 'recognize'; unit: string; options: string[]; firstTime: boolean; typed: boolean }
+  | { kind: 'locate'; unit: string; guided: boolean };
+
+export interface CardSource {
+  get(unit: string, dir: Direction): Card | undefined;
+  newIntroducedToday(now?: number): number;
+}
+
+export class Planner {
+  readonly units: Unit[];
+  private unitSet: Set<string>;
+  private recent: string[] = [];
+  private answered = 0;
+  private rng: () => number;
+
+  constructor(private db: AtlasDB, readonly scope: Scope, private settings: PlannerSettings, private cards: CardSource, seed = Date.now(), private order: Record<string, number> = {}) {
+    this.units = db.learningUnits(scope, settings.categories, settings.includeNorthern);
+    this.unitSet = new Set(this.units.map((u) => u.code));
+    this.rng = mulberry32(seed);
+  }
+
+  /** Counts for the session header. */
+  summary(now = Date.now()) {
+    let due = 0, learning = 0, fresh = 0, seen = 0;
+    for (const u of this.units) {
+      const rec = this.cards.get(u.code, 'recognize');
+      if (!rec || rec.reps === 0) fresh++;
+      else seen++;
+      for (const dir of ['recognize', 'locate'] as Direction[]) {
+        const c = this.cards.get(u.code, dir);
+        if (!c || c.reps === 0) continue;
+        if (c.state === 'learning' || c.state === 'relearning') learning++;
+        else if (c.due <= now) due++;
+      }
+      // locate skill unlocked but not yet started also counts as due work
+      if (rec?.state === 'review' && !this.cards.get(u.code, 'locate')?.reps) due++;
+    }
+    const newLeft = Math.max(0, this.settings.newPerDay - this.cards.newIntroducedToday(now));
+    return { total: this.units.length, due, learning, fresh, seen, newLeft };
+  }
+
+  private notRecent = (code: string) => !this.recent.slice(-2).includes(code);
+
+  /** Choose the next question. Returns null when there is nothing useful left right now. */
+  next(now = Date.now(), opts: { practiceAhead?: boolean } = {}): QuizItem | null {
+    const learningDue: { u: string; dir: Direction; due: number }[] = [];
+    const reviewDue: { u: string; dir: Direction; r: number }[] = [];
+    const unlockLocate: string[] = [];
+    const learningSoon: { u: string; dir: Direction; due: number }[] = [];
+    const fresh: Unit[] = [];
+
+    for (const u of this.units) {
+      const rec = this.cards.get(u.code, 'recognize');
+      if (!rec || rec.reps === 0) {
+        fresh.push(u);
+        continue;
+      }
+      for (const dir of ['recognize', 'locate'] as Direction[]) {
+        const c = this.cards.get(u.code, dir);
+        if (!c || c.reps === 0) continue;
+        const inLearning = c.state === 'learning' || c.state === 'relearning';
+        if (inLearning && c.due <= now) learningDue.push({ u: u.code, dir, due: c.due });
+        else if (inLearning) learningSoon.push({ u: u.code, dir, due: c.due });
+        else if (c.due <= now) reviewDue.push({ u: u.code, dir, r: currentRetrievability(c, now) });
+      }
+      const loc = this.cards.get(u.code, 'locate');
+      if (rec.state === 'review' && (!loc || loc.reps === 0)) unlockLocate.push(u.code);
+    }
+
+    const newLeft = this.settings.newPerDay - this.cards.newIntroducedToday(now);
+    const pick = (): QuizItem | null => {
+      // 1. learning steps that are due
+      const l = learningDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
+      if (l) return this.make(l.u, l.dir, now);
+      // 2. reviews (lowest recall probability first), interleaved with new material
+      const reviews = reviewDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.r - b.r);
+      const wantNew = fresh.length > 0 && newLeft > 0 && (reviews.length === 0 || this.answered % 4 === 3);
+      if (reviews.length && !wantNew) return this.make(reviews[0].u, reviews[0].dir, now);
+      // 3. newly unlocked map skill (guided)
+      const unlock = unlockLocate.filter(this.notRecent);
+      if (unlock.length && (!wantNew || this.rng() < 0.5)) return { kind: 'locate', unit: unlock[0], guided: true };
+      // 4. a brand-new unit
+      if (wantNew) {
+        const u = this.chooseNew(fresh);
+        if (u) return { kind: 'intro', unit: u.code };
+      }
+      if (reviews.length) return this.make(reviews[0].u, reviews[0].dir, now);
+      // 5. learning cards coming due within 10 minutes — keep the steps moving inside the session
+      const soon = learningSoon.filter((x) => this.notRecent(x.u) && x.due - now < 10 * 60_000).sort((a, b) => a.due - b.due)[0];
+      if (soon) return this.make(soon.u, soon.dir, now);
+      if (opts.practiceAhead) return this.practiceAhead(now);
+      return null;
+    };
+    const item = pick();
+    if (item) {
+      this.recent.push(item.unit);
+      if (this.recent.length > 6) this.recent.shift();
+    }
+    return item;
+  }
+
+  noteAnswered() {
+    this.answered++;
+  }
+
+  private make(code: string, dir: Direction, now: number): QuizItem {
+    if (dir === 'locate') return { kind: 'locate', unit: code, guided: false };
+    return { kind: 'recognize', unit: code, options: this.options(code), firstTime: false, typed: this.isTyped(code, now) };
+  }
+
+  /** Per-unit switch from multiple choice to typed answers, based on that unit's own recognition progress. */
+  isTyped(code: string, now = Date.now()): boolean {
+    return cardLevel(this.cards.get(code, 'recognize'), now) >= TYPED_THRESHOLD;
+  }
+
+  /** Extra practice when nothing is due: weakest seen units first. */
+  private practiceAhead(now: number): QuizItem | null {
+    const cands: { u: string; dir: Direction; r: number }[] = [];
+    for (const u of this.units)
+      for (const dir of ['recognize', 'locate'] as Direction[]) {
+        const c = this.cards.get(u.code, dir);
+        if (c && c.reps > 0 && this.notRecent(u.code)) cands.push({ u: u.code, dir, r: currentRetrievability(c, now) });
+      }
+    cands.sort((a, b) => a.r - b.r);
+    const top = cands.slice(0, 8);
+    if (!top.length) return null;
+    const x = top[Math.floor(this.rng() * top.length)];
+    return this.make(x.u, x.dir, now);
+  }
+
+  /**
+   * Order for introducing new units: designated cities before their wards, then by population (larger/more familiar
+   * places first), keeping some geographic locality by preferring neighbours of recently introduced units.
+   */
+  private chooseNew(fresh: Unit[]): Unit | null {
+    const cand = fresh.filter((u) => this.notRecent(u.code) && !(u.parent && fresh.some((p) => p.code === u.parent)));
+    if (!cand.length) return null;
+    const recentSet = new Set(this.recent);
+    const score = (u: Unit) => (this.order[u.code] ?? 0) * (u.neighbors.some((n) => recentSet.has(n)) ? 1.6 : 1);
+    cand.sort((a, b) => score(b) - score(a) || a.code.localeCompare(b.code));
+    return cand[0];
+  }
+
+  /**
+   * Four options for a recognition question: the answer + 3 plausible distractors.
+   * Distractors: same kind first (so 「何市」 has four 市), neighbours preferred, same prefecture next, then the scope.
+   * Never two options with the same displayed name; never the answer's parent/children.
+   */
+  options(code: string): string[] {
+    const target = this.db.unit(code)!;
+    const group = kindGroup(target);
+    const excluded = new Set<string>([code, ...(target.children ?? []), ...(target.parent ? [target.parent] : [])]);
+    const usedNames = new Set<string>([displayName(this.db, target)]);
+    const chosen: string[] = [];
+    const take = (pool: Unit[], max: number) => {
+      const shuffled = shuffle(pool, this.rng);
+      for (const u of shuffled) {
+        if (chosen.length >= 3 || max <= 0) break;
+        const n = displayName(this.db, u);
+        if (excluded.has(u.code) || usedNames.has(n)) continue;
+        chosen.push(u.code);
+        usedNames.add(n);
+        excluded.add(u.code);
+        max--;
+      }
+    };
+    const eligible = (u: Unit) => u.kind !== 'unassigned' && !u.northern && categoryOf(u) !== null;
+    const sameGroup = (u: Unit) => kindGroup(u) === group;
+    const neighbours = target.neighbors.map((c) => this.db.unit(c)!).filter((u) => u && eligible(u) && sameGroup(u) && u.pref === target.pref);
+    const inScope = (u: Unit) => this.unitSet.has(u.code);
+    const samePref = this.db.units.filter((u) => u.pref === target.pref && eligible(u) && sameGroup(u));
+    take(neighbours.filter(inScope), 2);
+    take(samePref.filter(inScope), 3);
+    take(samePref, 3);
+    if (chosen.length < 3) take(this.units.filter(sameGroup), 3);
+    if (chosen.length < 3) take(this.db.units.filter((u) => u.pref === target.pref && eligible(u)), 3);
+    if (chosen.length < 3) take(this.units, 3);
+    return shuffle([code, ...chosen], this.rng);
+  }
+}
+
+/** Distractor/suffix grouping: 市 incl. 政令市, 町+村 together, 区 (either kind of ward). */
+export function kindGroup(u: Unit): string {
+  switch (u.kind) {
+    case 'city':
+    case 'designated-city':
+      return 'city';
+    case 'town':
+      return 'town';
+    case 'village':
+      return 'village';
+    case 'special-ward':
+      return 'special-ward';
+    case 'city-ward':
+      return 'city-ward:' + u.parent;
+    default:
+      return u.kind;
+  }
+}
+
+export function displayName(db: AtlasDB, u: Unit): string {
+  return u.fullName ?? db.unit(u.code)!.name;
+}
+
+export function shuffle<T>(a: T[], rng: () => number): T[] {
+  const r = [...a];
+  for (let i = r.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [r[i], r[j]] = [r[j], r[i]];
+  }
+  return r;
+}
+
+export function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Which map to show for a question: the prefecture (pref scope) or the region (region / Japan scope). */
+export function mapPrefsFor(db: AtlasDB, scope: Scope, unit: Unit): string[] {
+  if (scope.type === 'pref') return [scope.code];
+  return db.regionOfPref(unit.pref).prefs;
+}

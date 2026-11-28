@@ -1,0 +1,126 @@
+// Planner tests against the REAL geographic database (public/data/units.json).
+import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
+import { AtlasDB } from '../data/db';
+import { Planner } from './planner';
+import { applyReview, newCard } from '../srs/scheduler';
+import type { Card, Direction } from '../srs/types';
+import { cardId } from '../srs/types';
+
+const raw = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../public/data/units.json'), 'utf8'));
+const db = new AtlasDB(raw);
+const ALL = { city: true, town: true, village: true, specialWard: true, cityWard: true };
+const settings = { categories: ALL, includeNorthern: false, newPerDay: 20 };
+
+class MemCards {
+  m = new Map<string, Card>();
+  get(u: string, d: Direction) {
+    return this.m.get(cardId(u, d));
+  }
+  newIntroducedToday() {
+    return [...this.m.values()].filter((c) => c.dir === 'recognize').length;
+  }
+  answer(u: string, d: Direction, g: 1 | 3, now: number) {
+    const c = this.get(u, d) ?? newCard(u, d, now);
+    this.m.set(c.id, applyReview(c, g, now));
+  }
+}
+
+describe('scope', () => {
+  it('prefecture scope contains exactly that prefecture’s learning units', () => {
+    const p = new Planner(db, { type: 'pref', code: '12' }, settings, new MemCards());
+    expect(p.units.every((u) => u.pref === '12')).toBe(true);
+    expect(p.units.length).toBe(60); // 37 市 (incl. 千葉市) + 6 区 + 16 町 + 1 村
+  });
+  it('category toggles filter without touching progress', () => {
+    const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, categories: { ...ALL, specialWard: false } }, new MemCards());
+    expect(p.units.some((u) => u.kind === 'special-ward')).toBe(false);
+  });
+  it('japan scope = all learning units (northern territories excluded by default)', () => {
+    const p = new Planner(db, { type: 'japan' }, settings, new MemCards());
+    expect(p.units.length).toBe(1912);
+  });
+});
+
+describe('progressive learning', () => {
+  it('first encounter is an introduction; locate questions only appear after recognition graduates', () => {
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '12' }, settings, cards, 1);
+    let now = Date.UTC(2026, 0, 1);
+    const first = p.next(now)!;
+    expect(first.kind).toBe('intro');
+    // simulate the user answering everything correctly for a while
+    let sawLocate = false;
+    for (let i = 0; i < 120; i++) {
+      const it = p.next(now);
+      if (!it) {
+        now += 60_000;
+        continue;
+      }
+      if (it.kind === 'intro') {
+        cards.answer(it.unit, 'recognize', 3, now);
+      } else if (it.kind === 'locate') {
+        const rec = cards.get(it.unit, 'recognize')!;
+        expect(rec.state).toBe('review'); // never before recognition graduated
+        if (!cards.get(it.unit, 'locate')) expect(it.guided).toBe(true);
+        sawLocate = true;
+        cards.answer(it.unit, 'locate', 3, now);
+      } else cards.answer(it.unit, 'recognize', 3, now);
+      p.noteAnswered();
+      now += 45_000;
+    }
+    expect(sawLocate).toBe(true);
+  });
+
+  it('an incorrect answer brings the unit back sooner than a correct one', () => {
+    const a = new MemCards(), b = new MemCards();
+    const t = Date.UTC(2026, 0, 1);
+    for (const c of [a, b]) {
+      c.answer('12204', 'recognize', 3, t);
+      c.answer('12204', 'recognize', 3, t + 600_000);
+    }
+    const due = a.get('12204', 'recognize')!.due;
+    a.answer('12204', 'recognize', 1, due);
+    b.answer('12204', 'recognize', 3, due);
+    expect(a.get('12204', 'recognize')!.due).toBeLessThan(b.get('12204', 'recognize')!.due);
+  });
+});
+
+describe('typed answers threshold', () => {
+  it('switches per unit once recognition reaches the first green tier', () => {
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '12' }, settings, cards, 3);
+    const t0 = Date.UTC(2026, 0, 1);
+    cards.answer('12204', 'recognize', 3, t0);
+    cards.answer('12204', 'recognize', 3, t0 + 600_000); // graduated, S ≈ 3 d
+    expect(p.isTyped('12204', t0 + 700_000)).toBe(true === cards.get('12204', 'recognize')!.stability >= 3);
+    cards.answer('12204', 'recognize', 3, cards.get('12204', 'recognize')!.due);
+    const now = cards.get('12204', 'recognize')!.lastReview! + 1000;
+    expect(p.isTyped('12204', now)).toBe(true); // stability ≥ 3 days → typed
+    expect(p.isTyped('12203', now)).toBe(false); // other units unaffected
+    cards.answer('12203', 'recognize', 3, t0);
+    expect(p.isTyped('12203', now)).toBe(false); // still learning → multiple choice
+  });
+});
+
+describe('distractors', () => {
+  const p = new Planner(db, { type: 'japan' }, settings, new MemCards(), 7);
+  it('four distinct options, one correct, no duplicate names, same prefecture preferred', () => {
+    for (const code of ['12204', '01233', '07213', '21404', '14101', '13101', '47382', '01101']) {
+      const opts = p.options(code);
+      expect(opts).toHaveLength(4);
+      expect(new Set(opts).size).toBe(4);
+      expect(opts.filter((o) => o === code)).toHaveLength(1);
+      const names = opts.map((o) => db.unit(o)!.fullName);
+      expect(new Set(names).size).toBe(4);
+      const t = db.unit(code)!;
+      expect(opts.filter((o) => db.unit(o)!.pref === t.pref).length).toBeGreaterThanOrEqual(3);
+      expect(opts).not.toContain(t.parent);
+    }
+  });
+  it('ward options are wards of the same designated city', () => {
+    const opts = p.options('01101');
+    expect(opts.every((o) => db.unit(o)!.parent === '01100')).toBe(true);
+  });
+});

@@ -1,0 +1,4 @@
+{
+  "_comment": "Manually verified reading/name notes keyed by 5-digit code. 'kana' overrides the 総務省 reading. 'nameVariant' documents glyph variants between N03 and 総務省 (N03 spelling is kept as authoritative).",
+  "39405": { "nameVariant": "梼原町 (総務省) / 檮原町 (N03): same municipality, glyph variant of ゆす" }
+}

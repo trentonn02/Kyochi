@@ -1,0 +1,221 @@
+import { useRef, useState, type ReactNode } from 'react';
+import { useApp, useT } from '../app/context';
+import type { Category } from '../data/types';
+import { ScopePicker } from '../components/ScopePicker';
+import { exportAll, importAll, clearAll } from '../storage/store';
+import { formatReading } from '../i18n/kana';
+import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, type Settings } from '../settings/settings';
+import { ThemeEditor } from '../components/ThemeEditor';
+import { AppearanceControls } from '../components/AppearanceControls';
+import { play } from '../sound/sound';
+
+export function SettingsView() {
+  const { settings, setSettings, progress, db } = useApp();
+  const t = useT();
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [msg, setMsg] = useState<string | null>(null);
+  const set = <K extends keyof Settings>(k: K, v: Settings[K]) => setSettings({ ...settings, [k]: v });
+  const sample = db.unit('01101')!; // 札幌市中央区 → preview of furigana formatting
+  const tokyo = db.pref('13')!;
+  const fo = { script: settings.furiganaScript, longVowelMark: settings.longVowelMark };
+
+  return (
+    <div className="settings-view enter">
+      <div className="settings-inner">
+        <h1 className="lobby-title">{t('settingsTitle')}</h1>
+
+        <Group title={t('language')}>
+          <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
+        </Group>
+
+        <Group title={t('furigana')}>
+          <Row label={t('furigana')}>
+            <Seg value={settings.furigana ? 'on' : 'off'} options={[['on', t('furiganaOn')], ['off', t('furiganaOff')]]} onChange={(v) => set('furigana', v === 'on')} />
+          </Row>
+          <Row label={t('furiganaScript')}>
+            <Seg value={settings.furiganaScript} options={[['hiragana', t('script_hiragana')], ['katakana', t('script_katakana')], ['romaji', t('script_romaji')]]} onChange={(v) => set('furiganaScript', v)} />
+          </Row>
+          <Row label={t('longVowel')}>
+            <Toggle on={settings.longVowelMark} onChange={(v) => set('longVowelMark', v)} />
+          </Row>
+          <div className="preview" lang="ja">
+            <ruby>東京<rt>{formatReading(tokyo.stemKana, fo)}</rt></ruby>
+            <ruby>都<rt>{formatReading(tokyo.suffixKana, fo)}</rt></ruby>
+            <span className="muted"> / </span>
+            <ruby>札幌<rt>{formatReading('さっぽろ', fo)}</rt></ruby>
+            <ruby>市<rt>{formatReading('し', fo)}</rt></ruby>
+            <ruby>中央<rt>{formatReading(sample.stemKana!, fo)}</rt></ruby>
+            <ruby>区<rt>{formatReading(sample.suffixKana!, fo)}</rt></ruby>
+          </div>
+          <Row label={t('showEnglish')}>
+            <Toggle on={settings.showEnglish} onChange={(v) => set('showEnglish', v)} />
+          </Row>
+        </Group>
+
+        <Group title={t('animations')}>
+          <Seg value={settings.animations} options={[['full', t('anim_full')], ['reduced', t('anim_reduced')], ['off', t('anim_off')]]} onChange={(v) => set('animations', v)} />
+        </Group>
+
+        <Group title={t('appearance')}>
+          <AppearanceControls />
+        </Group>
+
+        <Group title={t('theme')}>
+          <ThemeEditor />
+        </Group>
+
+        <Group title={t('sound')}>
+          <Row label={t('soundEffects')}>
+            <Toggle on={settings.sound} onChange={(v) => { set('sound', v); if (v) setTimeout(() => play('correct'), 50); }} />
+          </Row>
+          <Row label={`${t('volume')}: ${Math.round(settings.soundVolume * 100)}%`}>
+            <input type="range" min={0.1} max={1} step={0.05} value={settings.soundVolume} disabled={!settings.sound}
+              onChange={(e) => set('soundVolume', Number(e.target.value))} onPointerUp={() => play('select')} />
+          </Row>
+        </Group>
+
+        <Group title={t('layout')}>
+          <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
+            <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
+          </Row>
+          <div className="side-preview" aria-hidden>
+            <span className="sp-map" />
+            <span className="sp-side" style={{ width: `calc(${settings.sideWidth / 6}px)` }} />
+          </div>
+          {settings.sideWidth !== SIDE_WIDTH_DEFAULT && (
+            <button className="btn ghost" onClick={() => set('sideWidth', SIDE_WIDTH_DEFAULT)}>
+              {t('resetDefault')}
+            </button>
+          )}
+          <p className="muted small">{t('sideWidthNote')}</p>
+        </Group>
+
+        <Group title={settings.lang === 'ja' ? '地図' : 'Maps'}>
+          <Row label={t('mapLabels')}>
+            <Seg value={settings.mapLabels} options={[['auto', t('labels_auto')], ['all', t('labels_all')], ['none', t('labels_none')]]} onChange={(v) => set('mapLabels', v)} />
+          </Row>
+        </Group>
+
+        <Group title={t('defaultScope')}>
+          <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
+        </Group>
+
+        <Group title={t('categories')}>
+          {(['city', 'town', 'village', 'specialWard', 'cityWard'] as Category[]).map((k) => (
+            <Row key={k} label={t(`cat_${k}` as any)}>
+              <Toggle on={settings.categories[k]} onChange={(v) => set('categories', { ...settings.categories, [k]: v })} />
+            </Row>
+          ))}
+          <Row label={t('includeNorthern')}>
+            <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
+          </Row>
+          <p className="muted small">{t('categoriesNote')}</p>
+        </Group>
+
+        <Group title={t('review')}>
+          <Row label={`${t('newPerDay')}: ${settings.newPerDay}`}>
+            <input type="range" min={0} max={60} step={5} value={settings.newPerDay} onChange={(e) => set('newPerDay', Number(e.target.value))} />
+          </Row>
+          <Row label={`${t('sessionSize')}: ${settings.sessionSize}`}>
+            <input type="range" min={10} max={60} step={5} value={settings.sessionSize} onChange={(e) => set('sessionSize', Number(e.target.value))} />
+          </Row>
+          <Row label={`${t('retentionTarget')}: ${Math.round(settings.desiredRetention * 100)}%`}>
+            <input type="range" min={0.8} max={0.97} step={0.01} value={settings.desiredRetention} onChange={(e) => set('desiredRetention', Number(e.target.value))} />
+          </Row>
+        </Group>
+
+        <Group title={t('data')}>
+          <div className="row-gap">
+            <button
+              className="btn"
+              onClick={async () => {
+                const data = await exportAll();
+                const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = `kyouchi-progress-${new Date().toISOString().slice(0, 10)}.json`;
+                a.click();
+                URL.revokeObjectURL(a.href);
+              }}
+            >
+              {t('exportData')}
+            </button>
+            <button className="btn" onClick={() => fileRef.current?.click()}>
+              {t('importData')}
+            </button>
+            <input
+              ref={fileRef}
+              type="file"
+              accept="application/json"
+              hidden
+              onChange={async (e) => {
+                const f = e.target.files?.[0];
+                if (!f) return;
+                try {
+                  await importAll(JSON.parse(await f.text()));
+                  await progress.reload();
+                  setMsg(t('importDone'));
+                } catch (err) {
+                  setMsg(String(err));
+                }
+              }}
+            />
+            <button
+              className="btn ghost danger"
+              onClick={async () => {
+                if (!confirm(t('resetConfirm'))) return;
+                await clearAll();
+                await progress.reload();
+              }}
+            >
+              {t('resetData')}
+            </button>
+          </div>
+          {msg && <p className="small">{msg}</p>}
+        </Group>
+
+        <Group title={t('about')}>
+          <p className="small muted about">{t('aboutBody')}</p>
+          <p className="small muted">
+            {db.meta.source} · {db.meta.readingsSource}
+          </p>
+        </Group>
+      </div>
+    </div>
+  );
+}
+
+function Group({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="set-group">
+      <h3>{title}</h3>
+      <div className="set-body">{children}</div>
+    </section>
+  );
+}
+function Row({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <div className="set-row">
+      <span>{label}</span>
+      {children}
+    </div>
+  );
+}
+function Seg<T extends string>({ value, options, onChange }: { value: T; options: [T, string][]; onChange: (v: T) => void }) {
+  return (
+    <div className="seg">
+      {options.map(([v, l]) => (
+        <button key={v} className={value === v ? 'on' : ''} onClick={() => onChange(v)}>
+          {l}
+        </button>
+      ))}
+    </div>
+  );
+}
+function Toggle({ on, onChange }: { on: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <button className={`toggle ${on ? 'on' : ''}`} role="switch" aria-checked={on} onClick={() => onChange(!on)}>
+      <span />
+    </button>
+  );
+}

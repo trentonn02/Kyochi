@@ -1,0 +1,3 @@
+{
+  "_comment": "Hand-curated facts keyed by 5-digit 団体コード. Each entry: { ja, en, category, sourceName, sourceUrl, verified }. Only add facts you have checked against the cited source; set verified=false for anything awaiting checking (it is then labelled as such in the app). Rebuild with `npm run data:facts` (or `node scripts/build-facts.mjs`)."
+}

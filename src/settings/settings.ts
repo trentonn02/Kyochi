@@ -1,0 +1,117 @@
+import type { Category, Scope } from '../data/types';
+import type { FuriganaScript } from '../i18n/kana';
+import type { Lang } from '../i18n/strings';
+import { getMeta, setMeta } from '../storage/store';
+import type { ThemeColors } from '../theme/theme';
+
+export interface Settings {
+  lang: Lang;
+  furigana: boolean;
+  furiganaScript: FuriganaScript;
+  longVowelMark: boolean;
+  showEnglish: boolean;
+  animations: 'full' | 'reduced' | 'off';
+  terrainExaggeration: number;
+  mapLabels: 'auto' | 'all' | 'none';
+  defaultScope: Scope;
+  categories: Record<Category, boolean>;
+  includeNorthern: boolean;
+  newPerDay: number;
+  desiredRetention: number;
+  sessionSize: number;
+  /** sound effects */
+  sound: boolean;
+  soundVolume: number; // 0..1
+  /** visual theme: a preset id plus optional per-colour overrides */
+  theme: { preset: string; custom: Partial<ThemeColors> };
+  /** width of the side panels (prefecture info, quiz panel, statistics) in px at 100% */
+  sideWidth: number;
+  /** main-menu 3D map: greener islands + animated ocean background (independent of the theme) */
+  lushMenu: boolean;
+  /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
+  islandThickness: number;
+  /** settings schema version, for one-time migrations */
+  settingsVersion: number;
+}
+
+export const SIDE_WIDTH_DEFAULT = 380;
+/** Terrain exaggeration (×) — mountain height only. */
+export const TERRAIN_DEFAULT = 5;
+export const TERRAIN_RANGE: [number, number] = [1, 20];
+/** Island thickness (km). The previous fixed slab thickness was 10; the new default is half of it. */
+export const THICKNESS_DEFAULT = 5;
+export const THICKNESS_RANGE: [number, number] = [1, 20];
+export const SIDE_WIDTH_RANGE: [number, number] = [300, 600];
+
+export const DEFAULT_SETTINGS: Settings = {
+  lang: 'ja',
+  furigana: true,
+  furiganaScript: 'hiragana',
+  longVowelMark: false,
+  showEnglish: true,
+  animations: 'full',
+  terrainExaggeration: TERRAIN_DEFAULT,
+  mapLabels: 'auto',
+  defaultScope: { type: 'pref', code: '13' },
+  categories: { city: true, town: true, village: true, specialWard: true, cityWard: true },
+  includeNorthern: false,
+  newPerDay: 20,
+  desiredRetention: 0.9,
+  sessionSize: 20,
+  sound: true,
+  soundVolume: 0.6,
+  theme: { preset: 'washi', custom: {} },
+  sideWidth: SIDE_WIDTH_DEFAULT,
+  lushMenu: false,
+  islandThickness: THICKNESS_DEFAULT,
+  settingsVersion: 3,
+};
+
+const LS_KEY = 'kyouchi.settings';
+
+/** Synchronous boot value (localStorage mirror) so the first paint uses the right language. */
+export function bootSettings(): Settings {
+  try {
+    const raw = localStorage.getItem(LS_KEY);
+    if (raw) return merge(JSON.parse(raw));
+  } catch {
+    /* ignore */
+  }
+  return { ...DEFAULT_SETTINGS };
+}
+
+export async function loadSettings(): Promise<Settings> {
+  const s = await getMeta<Partial<Settings>>('settings');
+  return s ? merge(s) : bootSettings();
+}
+
+export async function saveSettings(s: Settings): Promise<void> {
+  try {
+    localStorage.setItem(LS_KEY, JSON.stringify(s));
+  } catch {
+    /* ignore */
+  }
+  await setMeta('settings', s);
+}
+
+function merge(s: Partial<Settings>): Settings {
+  const out: Settings = {
+    ...DEFAULT_SETTINGS,
+    ...s,
+    categories: { ...DEFAULT_SETTINGS.categories, ...(s.categories ?? {}) },
+    theme: { preset: s.theme?.preset ?? DEFAULT_SETTINGS.theme.preset, custom: { ...(s.theme?.custom ?? {}) } },
+  };
+  const v = s.settingsVersion ?? 1;
+  // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),
+  // island thickness becomes a setting, and the former 'lush' theme preset becomes the independent Lush Menu toggle.
+  if (v < 3) {
+    if (s.terrainExaggeration === 14 || s.terrainExaggeration === 10 || s.terrainExaggeration == null) out.terrainExaggeration = TERRAIN_DEFAULT;
+    out.islandThickness = s.islandThickness ?? THICKNESS_DEFAULT;
+    if (s.theme?.preset === 'lush') {
+      out.lushMenu = true;
+      out.theme = { preset: 'mizuho', custom: out.theme.custom }; // same colours as the old preset
+    }
+    out.settingsVersion = 3;
+  }
+  return out;
+}

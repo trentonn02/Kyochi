@@ -1,0 +1,1 @@
+{"x0":-1545,"y0":-1208,"x1":1842,"y1":1770,"width":3387,"height":2978,"res":1,"encoding":"elev_m = (R*256+G)/4 - 500; B=255 where DEM has data","source":"国土地理院 標高タイル (dem_png, z8)","maxElevation":3523.336992588905}

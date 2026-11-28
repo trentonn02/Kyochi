@@ -1,0 +1,491 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { navigate, useApp, useT, useProgressVersion } from '../app/context';
+import type { Scope, Unit } from '../data/types';
+import { scopeKey } from '../data/types';
+import { loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
+import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { AtlasMap, type Highlight } from '../components/AtlasMap';
+import { PlaceName, EnName } from '../components/PlaceName';
+import { kindLabel, suffixWord } from '../components/labels';
+import { gradeAnswer, DEFAULT_OPTIONS } from '../srs/scheduler';
+import { renderFact, type Fact } from '../facts/facts';
+import { ScopePicker } from '../components/ScopePicker';
+import { TypedAnswer } from '../components/TypedAnswer';
+import { play } from '../sound/sound';
+
+export function parseScope(s: string | undefined): Scope | null {
+  if (!s) return null;
+  if (s === 'japan') return { type: 'japan' };
+  const [t, id] = s.split(':');
+  if (t === 'region' && id) return { type: 'region', id };
+  if (t === 'pref' && /^\d\d$/.test(id ?? '')) return { type: 'pref', code: id };
+  return null;
+}
+
+export function StudyView({ scopeParam }: { scopeParam?: string }) {
+  const { settings } = useApp();
+  const initial = parseScope(scopeParam) ?? settings.defaultScope;
+  const [scope, setScope] = useState<Scope>(initial);
+  const [running, setRunning] = useState(false);
+  useEffect(() => {
+    const p = parseScope(scopeParam);
+    if (p) setScope(p);
+  }, [scopeParam]);
+  if (!running) return <StudyLobby scope={scope} setScope={setScope} onStart={() => setRunning(true)} />;
+  return <Session scope={scope} onExit={() => setRunning(false)} />;
+}
+
+// ------------------------------------------------------------------ lobby
+function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: Scope) => void; onStart: () => void }) {
+  const { db, progress, settings, facts } = useApp();
+  const t = useT();
+  useProgressVersion();
+  const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope, settings, progress, facts]);
+  const s = planner.summary();
+  const mastery = planner.units.length ? planner.units.reduce((a, u) => a + progress.level(u.code), 0) / (planner.units.length * 5) : 0;
+  return (
+    <div className="study-lobby enter">
+      <div className="lobby-inner">
+        <div className="label-small">{t('studyTitle')}</div>
+        <h1 className="lobby-title">{t('scope')}</h1>
+        <ScopePicker scope={scope} onChange={(sc) => {
+          setScope(sc);
+          history.replaceState(null, '', `#/study/${scopeKey(sc)}`);
+        }} />
+        <div className="lobby-stats">
+          <Stat n={s.total} label={t('inScope')} />
+          <Stat n={s.due} label={t('dueNow')} accent />
+          <Stat n={s.learning} label={t('learning')} />
+          <Stat n={s.fresh} label={t('newAvailable')} />
+          <Stat n={s.newLeft} label={t('newToday')} />
+        </div>
+        <div className="lobby-bar" title={`${Math.round(mastery * 100)}%`}>
+          <span style={{ width: `${mastery * 100}%` }} />
+        </div>
+        {s.total === 0 ? (
+          <p className="muted">{t('emptyScope')}</p>
+        ) : (
+          <button className="btn primary big" onClick={onStart}>
+            {t('start')}
+          </button>
+        )}
+        <p className="lobby-note">
+          {settings.lang === 'ja'
+            ? '初めての区域は、まず場所と名前を確認してから四択で覚えます。慣れてきたら地図上で場所を答える問題が加わり、二つの方向は別々に記録されます。'
+            : 'New places are introduced first and practised with four-option questions. Once familiar, map questions are added; the two directions are scheduled independently.'}
+        </p>
+      </div>
+    </div>
+  );
+}
+function Stat({ n, label, accent }: { n: number; label: string; accent?: boolean }) {
+  return (
+    <div className={`stat ${accent ? 'accent' : ''}`}>
+      <div className="stat-n">{n.toLocaleString()}</div>
+      <div className="stat-l">{label}</div>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------------ session
+type Phase = { item: QuizItem; shownAt: number; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string } };
+
+function Session({ scope, onExit }: { scope: Scope; onExit: () => void }) {
+  const { db, progress, settings, facts } = useApp();
+  const t = useT();
+  const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [phase, setPhase] = useState<Phase | null>(null);
+  const [done, setDone] = useState(false);
+  const [practice, setPractice] = useState(false);
+  const [count, setCount] = useState({ answered: 0, correct: 0 });
+  const [geo, setGeo] = useState<{ prefs: string[]; g: UnitGeometry } | null>(null);
+  const busy = useRef(false);
+
+  const advance = useCallback(
+    (practiceAhead = practice) => {
+      const item = planner.next(Date.now(), { practiceAhead });
+      if (!item) {
+        setDone(true);
+        setPhase(null);
+        return;
+      }
+      if (item.kind === 'intro') {
+        void progress.ensureCard(item.unit, 'recognize');
+        play('reveal');
+      }
+      setPhase({ item, shownAt: Date.now() });
+    },
+    [planner, progress, practice]
+  );
+  useEffect(() => advance(false), []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const unit = phase ? db.unit(phase.item.unit)! : null;
+  const mapPrefs = unit ? mapPrefsFor(db, scope, unit) : null;
+  const mapKey = mapPrefs?.join(',');
+  useEffect(() => {
+    if (!mapPrefs) return;
+    if (geo && geo.prefs.join(',') === mapKey) return;
+    let alive = true;
+    loadPrefsGeometry(db, mapPrefs).then((g) => alive && setGeo({ prefs: mapPrefs, g }));
+    return () => {
+      alive = false;
+    };
+  }, [mapKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const submit = useCallback(
+    async (picked: string | null, extra: { typed?: string; secondAttempt?: boolean } = {}) => {
+      if (!phase || phase.answer || busy.current) return;
+      const item = phase.item;
+      if (item.kind === 'intro') return;
+      busy.current = true;
+      const target = db.unit(item.unit)!;
+      const correct = picked != null && (picked === target.code || (target.kind === 'designated-city' && db.unit(picked)?.parent === target.code));
+      const dir = item.kind === 'locate' ? 'locate' : 'recognize';
+      // a guided map question, or a typed answer that needed the 惜しい second try, counts as 'Hard' at best
+      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt, responseMs: Date.now() - phase.shownAt, dir });
+      const levelBefore = progress.level(item.unit);
+      // extra practice is real recall too, so it is recorded and scheduled like any other review
+      await progress.answer(item.unit, dir, grade, { responseMs: Date.now() - phase.shownAt, scope: scopeKey(scope) }, { ...DEFAULT_OPTIONS, desiredRetention: settings.desiredRetention });
+      planner.noteAnswered();
+      const levelAfter = progress.level(item.unit);
+      play(correct ? (levelAfter > levelBefore && levelAfter >= 3 ? 'levelUp' : 'correct') : 'incorrect');
+      setCount((c) => ({ answered: c.answered + 1, correct: c.correct + (correct ? 1 : 0) }));
+      setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed } });
+      busy.current = false;
+    },
+    [phase, db, progress, planner, facts, scope, settings.desiredRetention]
+  );
+
+  const next = useCallback(() => {
+    if (!phase) return;
+    if (phase.item.kind === 'intro') {
+      // the introduction is immediately followed by a recognition question for the same unit
+      setPhase({ item: { kind: 'recognize', unit: phase.item.unit, options: planner.options(phase.item.unit), firstTime: true, typed: false }, shownAt: Date.now() });
+      return;
+    }
+    if (count.answered >= settings.sessionSize && !practice) {
+      setDone(true);
+      setPhase(null);
+      return;
+    }
+    advance();
+  }, [phase, planner, advance, count.answered, settings.sessionSize, practice]);
+
+  useEffect(() => {
+    if (done && count.answered > 0) play('complete');
+  }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // keyboard: 1-4 to answer, Enter/Space to continue
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (!phase) return;
+      // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
+      const tg = e.target as HTMLElement;
+      if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'BUTTON' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT')) return;
+      if ((e.key === 'Enter' || e.key === ' ') && (phase.answer || phase.item.kind === 'intro')) {
+        e.preventDefault();
+        next();
+      } else if (phase.item.kind === 'recognize' && !phase.item.typed && !phase.answer && /^[1-4]$/.test(e.key)) {
+        submit(phase.item.options[Number(e.key) - 1]);
+      }
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, [phase, next, submit]);
+
+  if (done)
+    return (
+      <div className="study-lobby enter">
+        <div className="lobby-inner">
+          <h1 className="lobby-title">{t('sessionDone')}</h1>
+          <p className="muted">{t('sessionDoneBody')}</p>
+          <div className="lobby-stats">
+            <Stat n={count.answered} label={t('totalReviews')} />
+            <Stat n={count.correct} label={t('totalCorrect')} accent />
+            <Stat n={count.answered - count.correct} label={t('totalIncorrect')} />
+          </div>
+          <div className="row-gap">
+            <button
+              className="btn primary"
+              onClick={() => {
+                setDone(false);
+                setPractice(true);
+                setCount({ answered: 0, correct: 0 });
+                advance(true);
+              }}
+            >
+              {t('practiceMore')}
+            </button>
+            <button className="btn" onClick={onExit}>
+              {t('endSession')}
+            </button>
+            <button className="btn ghost" onClick={() => navigate({ name: 'stats' })}>
+              {t('navStats')} →
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  if (!phase || !unit) return <div className="map-loading">{t('loading')}</div>;
+
+  return (
+    <div className="session">
+      <div className="session-map">
+        {geo && geo.prefs.join(',') === mapKey ? (
+          <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} onPick={(c) => submit(c)} />
+        ) : (
+          <div className="map-loading">{t('loading')}</div>
+        )}
+      </div>
+      <aside className="session-panel">
+        <div className="session-top">
+          <button className="back-link" onClick={onExit}>
+            ← {t('endSession')}
+          </button>
+          <div className="session-count">
+            {practice ? '∞' : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
+          </div>
+        </div>
+        <div className="session-progress">
+          <span style={{ width: `${practice ? 100 : (count.answered / settings.sessionSize) * 100}%` }} />
+        </div>
+        <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
+      </aside>
+    </div>
+  );
+}
+
+// ------------------------------------------------------------------ map for a question
+function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit; geo: UnitGeometry; prefs: string[]; onPick: (c: string | null) => void }) {
+  const { db, settings } = useApp();
+  const item = phase.item;
+  const answered = !!phase.answer;
+  const target = unit.code;
+
+  // hits resolve to the entity granularity of the question (a designated city is answered by clicking any of its wards)
+  const resolve = useCallback(
+    (c: string) => {
+      const u = db.unit(c);
+      if (!u || u.kind === 'unassigned') return null;
+      if (unit.kind === 'designated-city' && u.parent) return u.parent;
+      return c;
+    },
+    [db, unit]
+  );
+
+  const highlights = useMemo<Highlight[]>(() => {
+    if (item.kind === 'intro') return [{ code: target, kind: 'reveal' }];
+    if (item.kind === 'recognize') return answered ? [{ code: target, kind: phase.answer!.correct ? 'correct' : 'reveal' }] : [{ code: target, kind: 'target' }];
+    // locate
+    if (!answered) return [];
+    const hs: Highlight[] = [{ code: target, kind: 'correct' }];
+    if (!phase.answer!.correct && phase.answer!.picked) hs.unshift({ code: phase.answer!.picked, kind: 'wrong' });
+    return hs;
+  }, [item, answered, phase.answer, target]);
+
+  const hint = useMemo(() => {
+    if (item.kind !== 'locate' || !item.guided) return null;
+    const r = Math.max(6, Math.sqrt(unit.areaKm2) * 1.6);
+    // offset the circle so the answer isn't simply its centre
+    let h = 0;
+    for (const ch of unit.code) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const a = (h % 360) * (Math.PI / 180), d = (r * 0.45) / 111;
+    return { lon: unit.label[0] + (Math.cos(a) * d) / Math.cos((unit.label[1] * Math.PI) / 180), lat: unit.label[1] + Math.sin(a) * d, rKm: r };
+  }, [item, unit]);
+
+  const focus = useMemo(() => {
+    if (item.kind === 'locate' && !answered) {
+      if (item.guided) return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'g' + target + phase.shownAt, maxZoom: 4 };
+      return { codes: [...prefs], key: 'p' + prefs.join() + phase.shownAt, maxZoom: 1 };
+    }
+    if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 5 };
+    // recognition / intro: show the unit in its surroundings
+    return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
+  }, [item, answered, phase, target, unit, db, prefs]);
+
+  const labelFor = useCallback(
+    (c: string) => {
+      const u = db.unit(c);
+      if (!u || u.kind === 'unassigned') return null;
+      return { text: settings.lang === 'en' ? u.en ?? u.name : u.name, lon: u.label[0], lat: u.label[1] };
+    },
+    [db, settings.lang]
+  );
+  const showLabels = answered || item.kind === 'intro';
+
+  return (
+    <AtlasMap
+      geometry={geo}
+      prefCodes={prefs}
+      resolve={resolve}
+      highlights={highlights}
+      hover={item.kind === 'locate' && !answered}
+      onSelect={(c) => {
+        if (item.kind === 'locate' && !answered && c) onPick(c);
+      }}
+      labels={showLabels ? settings.mapLabels : 'none'}
+      labelFor={labelFor}
+      focus={focus}
+      hint={answered ? null : hint}
+      className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}
+    />
+  );
+}
+
+// ------------------------------------------------------------------ question panel
+function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: { typed?: string; secondAttempt?: boolean }) => void; onNext: () => void }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  const item = phase.item;
+  const pref = db.pref(unit.pref)!;
+  const showPref = scope.type !== 'pref' || db.isAmbiguousName(unit);
+
+  if (item.kind === 'intro')
+    return (
+      <div className="qpanel enter">
+        <div className="label-small">{t('introTitle')}</div>
+        <p className="muted small">{t('introBody')}</p>
+        <div className="answer-card">
+          <div className="answer-name">
+            <PlaceName unit={unit} furigana={true} />
+          </div>
+          <div className="answer-en">
+            <EnName unit={unit} />
+          </div>
+          <div className="answer-meta">
+            {kindLabel(unit, t)} · {settings.lang === 'ja' ? pref.name : pref.en}
+            {unit.parent && <> · {t('parentCity', { city: db.unit(unit.parent)!.name })}</>}
+            {unit.gun && <> · {unit.gun}</>}
+          </div>
+        </div>
+        <button className="btn primary wide" onClick={onNext} autoFocus>
+          {t('introGotIt')} <kbd>Enter</kbd>
+        </button>
+      </div>
+    );
+
+  const answer = phase.answer;
+  const optionsAllSameSuffix = item.kind === 'recognize' && (item.typed || item.options.every((c) => suffixWord(db.unit(c)!) === suffixWord(unit)));
+  return (
+    <div className="qpanel" key={item.unit + phase.shownAt}>
+      {item.kind === 'recognize' ? (
+        <>
+          <div className="label-small">{item.typed ? t('dirRecognizeTyped') : t('dirRecognize')}{item.firstTime ? ' · ' + t('introTitle') : ''}</div>
+          <h2 className="question">
+            {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
+            {optionsAllSameSuffix ? t('qRecognize', { suffix: settings.lang === 'ja' ? suffixWord(unit) : suffixEn(unit) }) : t('qRecognizeGeneric')}
+          </h2>
+          {item.typed ? (
+            <TypedAnswer unit={unit} done={!!answer} onDone={(ok, text, second) => onPick(ok ? unit.code : null, { typed: text, secondAttempt: second })} />
+          ) : (
+          <div className="options">
+            {item.options.map((c, i) => {
+              const o = db.unit(c)!;
+              const state = !answer ? '' : c === unit.code ? 'is-correct' : c === answer.picked ? 'is-wrong' : 'is-dim';
+              return (
+                <button key={c} className={`option ${state}`} disabled={!!answer} onClick={() => onPick(c)}>
+                  <span className="opt-key">{i + 1}</span>
+                  <span className="opt-name">
+                    <PlaceName unit={o} />
+                    {db.isAmbiguousName(o) && <span className="opt-pref">（{db.pref(o.pref)!.name}）</span>}
+                  </span>
+                  {answer && settings.lang === 'en' && <span className="opt-en">{o.en}</span>}
+                </button>
+              );
+            })}
+          </div>
+          )}
+        </>
+      ) : (
+        <>
+          <div className="label-small">{t('dirLocate')}</div>
+          <h2 className="question locate">
+            {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
+            {settings.lang === 'ja' ? (
+              <>
+                <span className="q-name">
+                  <PlaceName unit={unit} />
+                </span>
+                はどこ？
+              </>
+            ) : (
+              <>
+                Where is{' '}
+                <span className="q-name">
+                  <PlaceName unit={unit} />
+                </span>
+                ?
+              </>
+            )}
+          </h2>
+          {settings.lang === 'en' && <div className="q-en"><EnName unit={unit} /></div>}
+          {!answer && <p className="muted small">{item.guided ? t('guided') : t('qLocateHint')}</p>}
+        </>
+      )}
+
+      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} />}
+    </div>
+  );
+}
+
+function suffixEn(u: Unit): string {
+  return u.kind === 'town' ? 'town' : u.kind === 'village' ? 'village' : u.kind === 'special-ward' || u.kind === 'city-ward' ? 'ward' : 'city';
+}
+
+function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  const picked = answer.picked ? db.unit(answer.picked) : null;
+  const ref = useRef<HTMLButtonElement>(null);
+  useEffect(() => ref.current?.focus(), []);
+  return (
+    <div className={`feedback ${answer.correct ? 'ok' : 'ng'}`}>
+      <div className="fb-verdict">{answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}</div>
+      {!answer.correct && answer.typed != null && (
+        <div className="fb-yours">
+          {t('yourAnswer')}: <span className="place-name">{answer.typed || '—'}</span>
+        </div>
+      )}
+      {!answer.correct && item.kind === 'locate' && picked && (
+        <div className="fb-yours">
+          {t('yourAnswer')}: <PlaceName unit={picked} furigana={false} /> <span className="muted">({kindLabel(picked, t)})</span>
+        </div>
+      )}
+      <div className="answer-card">
+        <div className="answer-name">
+          <PlaceName unit={unit} furigana={settings.furigana} />
+        </div>
+        <div className="answer-en">
+          <EnName unit={unit} />
+        </div>
+        <div className="answer-meta">
+          {kindLabel(unit, t)} · {settings.lang === 'ja' ? db.pref(unit.pref)!.name : db.pref(unit.pref)!.en}
+          {unit.parent && <> · {t('parentCity', { city: db.unit(unit.parent)!.name })}</>}
+        </div>
+      </div>
+      <FactCard unit={unit} fact={answer.fact} />
+      <button ref={ref} className="btn primary wide" onClick={onNext}>
+        {t('next')} <kbd>Enter</kbd>
+      </button>
+    </div>
+  );
+}
+
+function FactCard({ unit, fact }: { unit: Unit; fact: Fact | null }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  if (!fact) return <div className="fact-card muted">{t('noFacts')}</div>;
+  return (
+    <div className="fact-card">
+      <div className="label-small">{t('funFact')}</div>
+      <p>{renderFact(fact, settings.lang, db, unit.code)}</p>
+      <div className="fact-src">
+        {t('source')}:{' '}
+        <a href={fact.source.url} target="_blank" rel="noreferrer">
+          {fact.source.name}
+        </a>{' '}
+        · <span>{t(`verification_${fact.verification}` as any)}</span>
+      </div>
+    </div>
+  );
+}

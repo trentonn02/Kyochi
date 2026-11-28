@@ -1,0 +1,22 @@
+# dependencies and build output (regenerable: npm install / npm run build)
+node_modules/
+dist/
+
+# portable tools (Node, Git) — downloaded, not source
+tools/
+
+# large source data (803 MB zip + extracted/intermediate files; see README "Data pipeline")
+N03-*.zip
+data/raw/
+data/work/
+data/*.log
+
+# machine-specific
+Kyouchi.lnk
+.claude/settings.local.json
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log

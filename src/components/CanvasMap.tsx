@@ -1,0 +1,173 @@
+// Canvas map for many units (national statistics). One Path2D per administrative code (all of its polygons),
+// so hit-testing any island returns the same code and fills are shared by all its parts.
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { geoPath, type GeoProjection } from 'd3-geo';
+import { select } from 'd3-selection';
+import { zoom as d3zoom, zoomIdentity, type ZoomTransform } from 'd3-zoom';
+import type { AreaFeature } from '../data/geometry';
+import { nationalProjection } from '../geo/projection';
+
+interface Props {
+  units: Map<string, AreaFeature>;
+  prefs: Map<string, AreaFeature>;
+  fill: (code: string) => string;
+  /** map-level code → entity (e.g. ward → designated city) */
+  resolve?: (code: string) => string | null;
+  /** entity → map codes to outline */
+  expand?: (entity: string) => string[];
+  selected?: string | null;
+  onHover?: (entity: string | null, client?: { x: number; y: number }) => void;
+  onSelect?: (entity: string | null) => void;
+  bbox?: [number, number, number, number];
+  version?: number;
+}
+
+export function CanvasMap(p: Props) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  const [t, setT] = useState<ZoomTransform>(zoomIdentity);
+  const [hover, setHover] = useState<string | null>(null);
+  const down = useRef<{ x: number; y: number } | null>(null);
+
+  useEffect(() => {
+    const ro = new ResizeObserver(([e]) => setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) }));
+    ro.observe(wrap.current!);
+    return () => ro.disconnect();
+  }, []);
+
+  const proj = useMemo<GeoProjection | null>(() => {
+    if (!size) return null;
+    const b = p.bbox ?? [122.8, 24.0, 146.0, 45.6];
+    return nationalProjection().fitExtent(
+      [
+        [20, 20],
+        [size.w - 20, size.h - 20],
+      ],
+      { type: 'MultiPoint', coordinates: [[b[0], b[1]], [b[2], b[3]], [b[0], b[3]], [b[2], b[1]]] } as any
+    );
+  }, [size, p.bbox]);
+
+  const paths = useMemo(() => {
+    if (!proj) return null;
+    const gp = geoPath(proj);
+    const items: { code: string; path: Path2D; b: number[] }[] = [];
+    p.units.forEach((f, code) => {
+      const d = gp(f as any);
+      if (!d) return;
+      const [[x0, y0], [x1, y1]] = gp.bounds(f as any);
+      items.push({ code, path: new Path2D(d), b: [x0, y0, x1, y1] });
+    });
+    const prefs: Path2D[] = [];
+    p.prefs.forEach((f) => {
+      const d = gp(f as any);
+      if (d) prefs.push(new Path2D(d));
+    });
+    return { items, prefs, byCode: new Map(items.map((i) => [i.code, i])) };
+  }, [proj, p.units, p.prefs]);
+
+  // zoom
+  useEffect(() => {
+    const c = canvas.current;
+    if (!c || !size) return;
+    const z = d3zoom<HTMLCanvasElement, unknown>()
+      .scaleExtent([1, 40])
+      .translateExtent([
+        [-size.w * 0.2, -size.h * 0.2],
+        [size.w * 1.2, size.h * 1.2],
+      ])
+      .on('zoom', (e) => setT(e.transform));
+    select(c).call(z);
+    return () => {
+      select(c).on('.zoom', null);
+    };
+  }, [size]);
+
+  // draw
+  useEffect(() => {
+    const c = canvas.current;
+    if (!c || !size || !paths) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    c.width = size.w * dpr;
+    c.height = size.h * dpr;
+    const ctx = c.getContext('2d')!;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, size.w, size.h);
+    ctx.save();
+    ctx.translate(t.x, t.y);
+    ctx.scale(t.k, t.k);
+    ctx.lineJoin = 'round';
+    for (const it of paths.items) {
+      ctx.fillStyle = p.fill(it.code);
+      ctx.fill(it.path);
+    }
+    ctx.lineWidth = Math.min(0.5, 0.18 * t.k) / t.k;
+    ctx.strokeStyle = 'rgba(120,108,85,0.45)';
+    for (const it of paths.items) ctx.stroke(it.path);
+    ctx.lineWidth = 0.9 / t.k;
+    ctx.strokeStyle = 'rgba(90,80,62,0.8)';
+    for (const pp of paths.prefs) ctx.stroke(pp);
+    const outline = (entity: string, color: string, w: number) => {
+      const codes = p.expand?.(entity) ?? [entity];
+      ctx.lineWidth = w / t.k;
+      ctx.strokeStyle = color;
+      for (const code of codes) {
+        const it = paths.byCode.get(code);
+        if (it) ctx.stroke(it.path);
+      }
+    };
+    if (hover) outline(hover, '#a07a32', 2);
+    if (p.selected) outline(p.selected, '#2f4560', 2.4);
+    ctx.restore();
+  }, [size, paths, t, hover, p.selected, p.fill, p.version]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const hit = (e: React.MouseEvent): string | null => {
+    if (!paths) return null;
+    const r = canvas.current!.getBoundingClientRect();
+    const x = (e.clientX - r.left - t.x) / t.k, y = (e.clientY - r.top - t.y) / t.k;
+    const ctx = canvas.current!.getContext('2d')!;
+    ctx.save();
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    let found: string | null = null;
+    const pad = 3 / t.k;
+    // smallest matching unit wins (enclaves inside larger units)
+    let best = Infinity;
+    for (const it of paths.items) {
+      if (x < it.b[0] - pad || x > it.b[2] + pad || y < it.b[1] - pad || y > it.b[3] + pad) continue;
+      if (ctx.isPointInPath(it.path, x, y)) {
+        const a = (it.b[2] - it.b[0]) * (it.b[3] - it.b[1]);
+        if (a < best) {
+          best = a;
+          found = it.code;
+        }
+      }
+    }
+    ctx.restore();
+    return found && p.resolve ? p.resolve(found) : found;
+  };
+
+  return (
+    <div ref={wrap} className="canvas-map">
+      <canvas
+        ref={canvas}
+        style={{ width: size?.w, height: size?.h }}
+        onMouseMove={(e) => {
+          if (e.buttons) return;
+          const c = hit(e);
+          if (c !== hover) setHover(c);
+          p.onHover?.(c, { x: e.clientX, y: e.clientY });
+        }}
+        onMouseLeave={() => {
+          setHover(null);
+          p.onHover?.(null);
+        }}
+        onMouseDown={(e) => (down.current = { x: e.clientX, y: e.clientY })}
+        onClick={(e) => {
+          const d = down.current;
+          if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 5) return;
+          p.onSelect?.(hit(e));
+        }}
+      />
+    </div>
+  );
+}

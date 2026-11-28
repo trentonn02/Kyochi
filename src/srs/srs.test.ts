@@ -1,0 +1,81 @@
+import { describe, expect, it } from 'vitest';
+import { applyReview, newCard, DEFAULT_OPTIONS } from './scheduler';
+import { retrievability, nextInterval } from './fsrs';
+import { cardLevel, unitLevel } from './mastery';
+
+const DAY = 86_400_000;
+const T0 = Date.UTC(2026, 0, 1);
+
+describe('FSRS core', () => {
+  it('R(S,S) = 0.9 and interval at 90% retention equals stability', () => {
+    expect(retrievability(10, 10)).toBeCloseTo(0.9, 5);
+    expect(nextInterval(10, 0.9)).toBeCloseTo(10, 5);
+  });
+});
+
+describe('scheduler', () => {
+  it('correct answers lengthen intervals; long-term retention grows', () => {
+    let c = newCard('12204', 'recognize', T0);
+    c = applyReview(c, 3, T0); // learning step 1 (10 min)
+    expect(c.state).toBe('learning');
+    c = applyReview(c, 3, T0 + 10 * 60_000); // graduates
+    expect(c.state).toBe('review');
+    const i1 = c.intervalDays;
+    c = applyReview(c, 3, c.due);
+    const i2 = c.intervalDays;
+    c = applyReview(c, 3, c.due);
+    const i3 = c.intervalDays;
+    expect(i2).toBeGreaterThan(i1);
+    expect(i3).toBeGreaterThan(i2);
+  });
+
+  it('an incorrect review brings the card back soon and counts a lapse', () => {
+    let c = newCard('12204', 'locate', T0);
+    c = applyReview(c, 3, T0);
+    c = applyReview(c, 3, T0 + 600_000);
+    c = applyReview(c, 3, c.due);
+    const before = c.stability;
+    const t = c.due;
+    c = applyReview(c, 1, t);
+    expect(c.state).toBe('relearning');
+    expect(c.lapses).toBe(1);
+    expect(c.due - t).toBeLessThanOrEqual(10 * 60_000);
+    expect(c.stability).toBeLessThan(before);
+    expect(c.streak).toBe(0);
+  });
+
+  it('tracks counters', () => {
+    let c = newCard('x', 'recognize', T0);
+    c = applyReview(c, 1, T0);
+    c = applyReview(c, 3, T0 + 60_000);
+    expect(c.correct).toBe(1);
+    expect(c.incorrect).toBe(1);
+    expect(c.reps).toBe(2);
+    expect(c.streak).toBe(1);
+  });
+});
+
+describe('mastery', () => {
+  it('is never "mastered" after a single correct answer', () => {
+    let rec = newCard('x', 'recognize', T0);
+    rec = applyReview(rec, 4, T0); // Easy → graduates immediately
+    let loc = newCard('x', 'locate', T0);
+    loc = applyReview(loc, 4, T0);
+    expect(unitLevel(rec, loc, T0 + 1000)).toBeLessThan(5);
+  });
+  it('recognition alone caps at level 2', () => {
+    let rec = newCard('x', 'recognize', T0);
+    for (let i = 0; i < 8; i++) rec = applyReview(rec, 3, i === 0 ? T0 : rec.due);
+    expect(cardLevel(rec, rec.lastReview!)).toBe(5);
+    expect(unitLevel(rec, undefined, rec.lastReview!)).toBe(2);
+  });
+  it('reaches level 5 only with long stability in both directions', () => {
+    let rec = newCard('x', 'recognize', T0), loc = newCard('x', 'locate', T0);
+    for (let i = 0; i < 9; i++) {
+      rec = applyReview(rec, 3, i === 0 ? T0 : rec.due, DEFAULT_OPTIONS);
+      loc = applyReview(loc, 3, i === 0 ? T0 : loc.due, DEFAULT_OPTIONS);
+    }
+    const now = Math.max(rec.lastReview!, loc.lastReview!) + DAY;
+    expect(unitLevel(rec, loc, now)).toBe(5);
+  });
+});
