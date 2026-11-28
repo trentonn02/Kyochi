@@ -189,6 +189,7 @@ export function SettingsView() {
 
         <Group title={t('about')}>
           <p className="small muted about">{t('aboutBody')}</p>
+          {isDesktop && <AppVersion />}
           <p className="small muted">
             {db.meta.source} · {db.meta.readingsSource}
           </p>
@@ -196,6 +197,14 @@ export function SettingsView() {
       </div>
     </div>
   );
+}
+
+function AppVersion() {
+  const u = useUpdates();
+  useEffect(() => {
+    void currentVersion();
+  }, []);
+  return <p className="small muted">郷知 Kyouchi {u.current ?? ''}</p>;
 }
 
 /** Desktop app only: current version, check for updates, install. */
