@@ -865,6 +865,27 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     this.startFlight({ from: this.camera.position.clone(), to: this.homeCam.clone(), tFrom: this.controls.target.clone(), tTo: this.homeTarget.clone(), dur });
   }
 
+  /**
+   * Pause/resume rendering. The main menu keeps its relief alive while other screens are shown (so returning
+   * is instant); while hidden it draws nothing and uses no GPU time.
+   */
+  setActive(on: boolean) {
+    if (this.disposed || on === !this.paused) return;
+    this.paused = !on;
+    if (on) {
+      this.resize();
+      this.clock.getDelta(); // don't count the paused time as one huge frame
+      cancelAnimationFrame(this.raf);
+      this.raf = requestAnimationFrame(this.loop);
+    } else {
+      cancelAnimationFrame(this.raf);
+      this.pointer = null;
+      this.hoverTarget = 0;
+      this.pointerDirty = true;
+    }
+  }
+  private paused = false;
+
   private resize = () => {
     const w = this.container.clientWidth, h = this.container.clientHeight;
     if (!w || !h) return;
@@ -879,7 +900,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   };
 
   private loop = () => {
-    if (this.disposed) return;
+    if (this.disposed || this.paused) return;
     this.raf = requestAnimationFrame(this.loop);
     const dt = Math.min(0.05, this.clock.getDelta());
     const time = this.clock.elapsedTime;

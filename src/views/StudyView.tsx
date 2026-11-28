@@ -446,6 +446,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       focus={focus}
       hint={answered ? null : hint}
       forceIslands={!!PREF_INSETS[unit.pref]?.insetOnly.includes(unit.code)}
+      minZoom={0.35}
       className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}
     />
   );

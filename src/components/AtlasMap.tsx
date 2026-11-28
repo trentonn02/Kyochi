@@ -45,6 +45,8 @@ export interface AtlasMapProps {
   className?: string;
   /** keep the island boxes of a mosaic layout visible even if the user has hidden them (e.g. the question is about an island) */
   forceIslands?: boolean;
+  /** smallest zoom factor (default 1 = the fitted view); below 1 lets the user zoom out past the fit */
+  minZoom?: number;
 }
 
 interface Panel {
@@ -227,11 +229,14 @@ export function AtlasMap(props: AtlasMapProps) {
     const svg = svgRef.current;
     if (!svg || !panels) return;
     const main = panels[0].rect;
+    const minK = props.minZoom ?? 1;
+    // when zooming out past the fit is allowed, give the pan area matching slack
+    const slack = minK < 1 ? 0.25 + (1 / minK - 1) / 2 : 0.25;
     const z = d3zoom<SVGSVGElement, unknown>()
-      .scaleExtent([1, 60])
+      .scaleExtent([minK, 60])
       .translateExtent([
-        [main[0] - main[2] * 0.25, main[1] - main[3] * 0.25],
-        [main[0] + main[2] * 1.25, main[1] + main[3] * 1.25],
+        [main[0] - main[2] * slack, main[1] - main[3] * slack],
+        [main[0] + main[2] * (1 + slack), main[1] + main[3] * (1 + slack)],
       ])
       // Only real gestures zoom: wheel, primary-button drag, touch. Never pointer moves, never other buttons.
       .filter((ev: any) => {
@@ -594,6 +599,9 @@ function buildMosaic(m: Mosaic, w: number, h: number, mainBbox: [number, number,
   const f = Math.min(w / cw, h / ch);
   const ox = (w - cw * f) / 2, oy = (h - ch * f) / 2;
   const R = (r: [number, number, number, number]): [number, number, number, number] => [ox + r[0] * f, oy + r[1] * f, r[2] * f, r[3] * f];
+  // island boxes hug the left edge when the window is wider than the layout (the mainland stays centred)
+  const oxB = Math.min(ox, 10);
+  const RB = (r: [number, number, number, number]): [number, number, number, number] => [oxB + r[0] * f, oy + r[1] * f, r[2] * f, r[3] * f];
   const ml = R(m.mainland);
   const pad = 10 * f;
   const mainProj = geoMercator().fitExtent(
@@ -611,7 +619,7 @@ function buildMosaic(m: Mosaic, w: number, h: number, mainBbox: [number, number,
     { id: 'main', rect: [0, 0, w, h], proj: mainProj, codes: drawCodes, inset: false, scaleBar: { x: ox + m.scaleBar.x * f, y: oy + m.scaleBar.y * f, km: m.scaleBar.km, pxPerKm } },
   ];
   for (const box of m.boxes) {
-    const rect = R(box.rect);
+    const rect = RB(box.rect);
     let proj: GeoProjection;
     let bbox: [number, number, number, number];
     if (box.anchor) {

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
 import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
@@ -47,6 +48,13 @@ export function StatsView() {
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   const [snaps, setSnaps] = useState<Snapshot[]>([]);
   const [period, setPeriod] = useState<Period>('30d');
+  const [mapFull, setMapFull] = useState(false);
+  useEffect(() => {
+    if (!mapFull) return;
+    const on = (e: KeyboardEvent) => e.key === 'Escape' && setMapFull(false);
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, [mapFull]);
   const [actView, setActView] = useState<'heatmap' | 'bars'>(() => {
     try {
       return localStorage.getItem('kyouchi.actView') === 'bars' ? 'bars' : 'heatmap';
@@ -144,6 +152,44 @@ export function StatsView() {
   const hu = hover ? db.unit(hover.code) : null;
   const catKeys: Category[] = ['city', 'town', 'village', 'specialWard', 'cityWard'];
 
+  // the map section (also shown full-window in an overlay when the fullscreen button is pressed)
+  const mapSection = (
+        <section className="stats-map-wrap">
+          <div className="stats-map">
+            <button className="map-fullscreen" onClick={() => setMapFull(!mapFull)} title={mapFull ? t('exitFullscreen') : t('fullscreen')} aria-label={mapFull ? t('exitFullscreen') : t('fullscreen')}>
+              {mapFull ? (
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
+                  <path d="M6 2v4H2M10 2v4h4M6 14v-4H2M10 14v-4h4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              ) : (
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
+                  <path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              )}
+            </button>
+            {scope.type === 'japan' ? (
+              national ? (
+                <CanvasMap units={national.units} prefs={national.prefs} fill={fill} resolve={resolve} expand={expand} selected={selected} version={version + units.length}
+                  onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} />
+              ) : <div className="map-loading">{t('loading')}</div>
+            ) : detail ? (
+              <AtlasMap key={prefCodes.join()} geometry={detail} prefCodes={prefCodes} fill={fill} resolve={resolve}
+                highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
+                onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} labels="none" showWardBoundaries />
+            ) : <div className="map-loading">{t('loading')}</div>}
+            <Legend />
+          </div>
+          {hu && hover && (
+            <div className="tooltip-wrap">
+              <UnitTooltip unit={hu} x={hover.x} y={hover.y} />
+              <div className="tooltip" style={{ left: Math.min(hover.x + 16, window.innerWidth - 300), top: hover.y + 104, minWidth: 0 }}>
+                <span className="swatch" style={{ background: LEVEL_COLORS[progress.level(hu.code)] }} /> {t(`level${progress.level(hu.code)}` as any)}
+              </div>
+            </div>
+          )}
+        </section>
+  );
+
   return (
     <div className="stats-view enter">
       <div className="stats-filters">
@@ -169,30 +215,9 @@ export function StatsView() {
         </div>
       </div>
 
-      <div className="stats-grid">
-        <section className="stats-map-wrap">
-          <div className="stats-map">
-            {scope.type === 'japan' ? (
-              national ? (
-                <CanvasMap units={national.units} prefs={national.prefs} fill={fill} resolve={resolve} expand={expand} selected={selected} version={version + units.length}
-                  onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} />
-              ) : <div className="map-loading">{t('loading')}</div>
-            ) : detail ? (
-              <AtlasMap key={prefCodes.join()} geometry={detail} prefCodes={prefCodes} fill={fill} resolve={resolve}
-                highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
-                onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} labels="none" showWardBoundaries />
-            ) : <div className="map-loading">{t('loading')}</div>}
-            <Legend />
-          </div>
-          {hu && hover && (
-            <div className="tooltip-wrap">
-              <UnitTooltip unit={hu} x={hover.x} y={hover.y} />
-              <div className="tooltip" style={{ left: Math.min(hover.x + 16, window.innerWidth - 300), top: hover.y + 104, minWidth: 0 }}>
-                <span className="swatch" style={{ background: LEVEL_COLORS[progress.level(hu.code)] }} /> {t(`level${progress.level(hu.code)}` as any)}
-              </div>
-            </div>
-          )}
-        </section>
+      <div className="stats-dash">
+        {mapFull ? <section className="stats-map-wrap" /> : mapSection}
+        {mapFull && createPortal(<div className="stats-map-overlay">{mapSection}</div>, document.body)}
 
         <aside className="stats-side">
           {su ? (
@@ -220,10 +245,9 @@ export function StatsView() {
             </>
           )}
         </aside>
-      </div>
 
-      <div className="stats-panels">
         <Panel
+          className="dash-activity"
           title={actView === 'heatmap' ? t('heatmap') : `${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`}
           wide
           actions={
@@ -239,6 +263,8 @@ export function StatsView() {
         >
           {actView === 'heatmap' ? <Heatmap counts={heat} /> : <ActivityChart data={activity} daily={period === '30d'} />}
         </Panel>
+
+        <div className="stats-panels">
         <Panel title={t('history')}>
           <HistoryChart snaps={snaps} />
         </Panel>
@@ -263,6 +289,7 @@ export function StatsView() {
         <Panel title={t('rankReviewed')}>
           <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率 · 回答数' : 'accuracy · answers'} onClick={setSelected} />
         </Panel>
+        </div>
       </div>
     </div>
   );
@@ -334,9 +361,9 @@ function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] {
   return [ref, w];
 }
 
-function Panel({ title, children, wide, actions }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode }) {
+function Panel({ title, children, wide, actions, className }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode; className?: string }) {
   return (
-    <section className={`panel ${wide ? 'wide' : ''}`}>
+    <section className={`panel ${wide ? 'wide' : ''} ${className ?? ''}`}>
       <div className="panel-head">
         <h3>{title}</h3>
         {actions}

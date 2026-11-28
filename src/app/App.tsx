@@ -24,7 +24,12 @@ export function App() {
     } else setSettingsFrom(null);
     prevRef.current = route;
   }, [route]);
-  const keepStudy = route.name === 'study' || (route.name === 'settings' && (settingsFrom?.name === 'study' || prevRef.current.name === 'study'));
+  // the 3D main menu is built once and then kept (paused) while other screens are open
+  const [homeBuilt, setHomeBuilt] = useState(route.name === 'home');
+  useEffect(() => {
+    if (route.name === 'home') setHomeBuilt(true);
+  }, [route.name]);
+  const keepStudy =route.name === 'study' || (route.name === 'settings' && (settingsFrom?.name === 'study' || prevRef.current.name === 'study'));
   // one mastery snapshot per day (for the history chart), over all learning units
   useEffect(() => {
     const codes = db.units.filter((u) => u.kind !== 'unassigned').map((u) => u.code);
@@ -46,7 +51,11 @@ export function App() {
       <Nav route={route} />
       <UpdateBanner />
       <main className="view">
-        {route.name === 'home' && <HomeView />}
+        {(homeBuilt || route.name === 'home') && (
+          <div className="view-keep" hidden={route.name !== 'home'}>
+            <HomeView active={route.name === 'home'} />
+          </div>
+        )}
         {route.name === 'pref' && <PrefectureView code={route.code} unit={route.unit} key={route.code} />}
         {keepStudy && (
           <div className="view-keep" hidden={route.name !== 'study'}>

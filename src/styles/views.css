@@ -1000,11 +1000,157 @@
   accent-color: var(--ai);
   margin: 0;
 }
-.stats-grid {
+/* default (narrow / portrait windows): scrolling page — map + side, then activity, then the ranking panels */
+.stats-dash {
   display: grid;
-  grid-template-columns: 1fr calc(var(--side-w) - 40px);
+  grid-template-columns: minmax(0, 1fr) calc(var(--side-w) - 40px);
+  grid-template-areas:
+    'map side'
+    'act act'
+    'panels panels';
   gap: 20px;
+}
+.stats-dash > .stats-map-wrap {
+  grid-area: map;
   height: min(68vh, 640px);
+}
+.stats-dash > .stats-side {
+  grid-area: side;
+  max-height: min(68vh, 640px);
+}
+.stats-dash > .panel.dash-activity {
+  grid-area: act;
+}
+.stats-dash > .stats-panels {
+  grid-area: panels;
+  margin-top: 0;
+}
+/* map fullscreen: the same map in an overlay covering the whole window */
+.map-fullscreen {
+  position: absolute;
+  z-index: 3;
+  right: 10px;
+  top: 10px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.map-fullscreen:hover {
+  color: var(--ai);
+  background: var(--paper-2);
+}
+.stats-map-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  padding: 14px;
+  background: var(--paper);
+  animation: fade-in 0.2s ease both;
+}
+.stats-map-overlay .stats-map-wrap {
+  height: 100%;
+}
+
+/* wide landscape windows (16:9 and similar): everything on one screen, no page scrolling.
+   map | numbers | rankings (2 columns) — with the calendar/activity chart under the map + numbers. */
+@media (min-width: 1100px) and (min-aspect-ratio: 3/2) {
+  .stats-view {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px 20px 14px;
+  }
+  .stats-filters {
+    flex: none;
+    margin-bottom: 10px;
+    gap: 8px 22px;
+  }
+  .stats-dash {
+    flex: 1 1 auto;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.6fr) 250px minmax(470px, 0.85fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'map side panels'
+      'act act panels';
+    gap: 12px 16px;
+  }
+  .stats-dash > .stats-map-wrap {
+    height: auto;
+    min-height: 0;
+  }
+  .stats-dash > .stats-side {
+    max-height: none;
+    min-height: 0;
+    padding: 10px 14px;
+  }
+  .stats-dash > .dash-activity {
+    min-height: 0;
+    padding-top: 6px;
+  }
+  .stats-dash > .stats-panels {
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    align-content: start;
+    gap: 10px 16px;
+  }
+  /* denser type */
+  .stats-dash .panel {
+    padding-top: 6px;
+  }
+  .stats-dash .panel h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  .stats-dash .rank li {
+    padding: 2px 0;
+    font-size: 12.5px;
+    gap: 8px;
+    grid-template-columns: 1.4fr 1fr 44px;
+  }
+  .stats-dash .kpi {
+    padding: 4px 0;
+  }
+  .stats-dash .kpi-n {
+    font-size: 20px;
+  }
+  .stats-dash .kpi.big .kpi-n {
+    font-size: 32px;
+  }
+  .stats-dash .kpi-of {
+    font-size: 12px;
+  }
+  .stats-dash .kpi-l {
+    font-size: 10.5px;
+  }
+  .stats-dash .level-bar {
+    margin: 10px 0 6px;
+  }
+  .stats-dash .stats-side .muted.small {
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 4px 0;
+  }
+  .stats-dash .kpi-period-head {
+    margin-top: 8px;
+    padding-top: 6px;
+  }
+  .stats-dash .heatmap-foot {
+    margin-top: 4px;
+  }
+  .map-legend {
+    font-size: 10.5px;
+    padding: 6px 8px;
+  }
 }
 .stats-map-wrap {
   position: relative;
@@ -1470,9 +1616,16 @@
   background: var(--paper-2, rgba(0, 0, 0, 0.04));
 }
 @media (max-width: 860px) {
-  .stats-grid {
+  .stats-dash {
     grid-template-columns: 1fr;
-    height: auto;
+    grid-template-areas:
+      'map'
+      'side'
+      'act'
+      'panels';
+  }
+  .stats-dash > .stats-side {
+    max-height: none;
   }
   .stats-map {
     height: 60vh;

@@ -7,7 +7,7 @@ import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
 import { AppearanceControls } from '../components/AppearanceControls';
 
-export function HomeView() {
+export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress } = useApp();
   const t = useT();
   useProgressVersion();
@@ -48,7 +48,10 @@ export function HomeView() {
           onReady: () => setReady(true),
         });
         reliefRef.current = relief;
-        return relief.init();
+        // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
+        return relief.init().then(() => {
+          if (!wasActive.current) relief?.setActive(false);
+        });
       })
       .catch((e) => {
         console.error(e);
@@ -68,6 +71,24 @@ export function HomeView() {
   useEffect(() => {
     reliefRef.current?.setLush(settings.lushMenu);
   }, [settings.lushMenu]);
+  // The menu stays mounted while other screens are open (no rebuild/loading when coming back):
+  // pause rendering while hidden; on return, clear the selection and glide back out to the overview.
+  const wasActive = useRef(active);
+  useEffect(() => {
+    const r = reliefRef.current;
+    if (active === wasActive.current) return;
+    wasActive.current = active;
+    if (!r) return;
+    if (!active) {
+      r.setActive(false);
+      return;
+    }
+    setLeaving(false);
+    setHover(null);
+    r.setSelected(null);
+    r.setActive(true);
+    r.resetView();
+  }, [active]);
   useEffect(() => {
     reliefRef.current?.setLook(look);
   }, [look.hover, look.border]); // eslint-disable-line react-hooks/exhaustive-deps
