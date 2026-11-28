@@ -793,6 +793,84 @@
   .session.floating .session-progress {
     margin: 10px -26px 22px;
   }
+  /* the card is a frame (grip + scrolling body + resize corner); content scrolls without a visible scrollbar */
+  .session.floating .session-panel {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+  }
+  .session.floating .session-panel-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 4px 26px 22px;
+    scrollbar-width: none;
+  }
+  .session.floating .session-panel-body::-webkit-scrollbar {
+    display: none;
+  }
+  .session.floating .session-top {
+    cursor: grab;
+  }
+  .session.floating .session-top .back-link {
+    cursor: pointer;
+  }
+  .float-grip {
+    flex: none;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+    touch-action: none;
+  }
+  .float-grip span {
+    width: 38px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--line);
+    transition: background 0.15s;
+  }
+  .float-grip:hover span {
+    background: var(--ink-faint);
+  }
+  .float-resize {
+    position: absolute;
+    right: 3px;
+    bottom: 3px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-faint);
+    cursor: nwse-resize;
+    border-radius: 6px;
+    touch-action: none;
+  }
+  .float-resize:hover {
+    color: var(--ai);
+    background: var(--paper-2);
+  }
+  /* once moved/resized by hand, the card can sit anywhere, so the map uses the whole area */
+  .session.floating.custom-box .session-map {
+    left: 0;
+    right: 0;
+  }
+  .session.floating.custom-box .session-panel {
+    animation: none;
+  }
+  body.dragging-card,
+  body.dragging-card * {
+    cursor: grabbing !important;
+    user-select: none !important;
+  }
+  body.resizing-card,
+  body.resizing-card * {
+    cursor: nwse-resize !important;
+    user-select: none !important;
+  }
   .session.floating .option {
     border-radius: 10px;
   }
@@ -1025,6 +1103,29 @@
 }
 .panel.wide {
   grid-column: 1 / -1;
+}
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.panel-head h3 {
+  margin-bottom: 10px;
+}
+.act-switch {
+  margin-bottom: 8px;
+}
+.act-switch button {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  line-height: 0;
+}
+.panel.wide .chart svg {
+  width: auto;
+  max-width: 100%;
+  display: block;
 }
 .period-filter {
   display: flex;
@@ -1384,7 +1485,7 @@
 
 /* side panels scale their whole content with the chosen width (text, buttons, icons stay proportional) */
 .pref-side > *,
-.session-panel > *,
+.session-panel > .session-panel-body,
 .stats-side > * {
   zoom: var(--side-scale);
 }

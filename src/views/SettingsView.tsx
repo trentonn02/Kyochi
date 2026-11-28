@@ -101,6 +101,11 @@ export function SettingsView({ back }: { back?: Route | null }) {
             <span className="lp-panel" />
           </div>
           <p className="muted small">{t('studyFloatNote')}</p>
+          {settings.studyFloat && settings.floatBox && (
+            <button className="btn ghost" onClick={() => set('floatBox', null)}>
+              {t('floatReset')}
+            </button>
+          )}
           <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
             <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
           </Row>

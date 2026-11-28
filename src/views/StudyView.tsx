@@ -90,6 +90,68 @@ function Stat({ n, label, accent }: { n: number; label: string; accent?: boolean
   );
 }
 
+// ------------------------------------------------------------------ floating card (experimental layout)
+type Box = { x: number; y: number; w: number; h: number };
+const MIN_W = 300, MIN_H = 220;
+
+/**
+ * Drag (by the card's top) and resize (by its corner) for the floating study card. The live box is local state
+ * while dragging; it is saved to settings on release, so it is remembered. Double-clicking the top resets it.
+ */
+function useFloatCard(enabled: boolean) {
+  const { settings, setSettings } = useApp();
+  const hostRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const [box, setBox] = useState<Box | null>(settings.floatBox);
+  useEffect(() => setBox(settings.floatBox), [settings.floatBox]);
+  const latest = useRef(settings);
+  latest.current = settings;
+
+  const clamp = useCallback((b: Box): Box => {
+    const host = hostRef.current;
+    if (!host) return b;
+    const W = host.clientWidth, H = host.clientHeight;
+    const w = Math.min(Math.max(MIN_W, b.w), W - 16), h = Math.min(Math.max(MIN_H, b.h), H - 16);
+    return { w, h, x: Math.min(Math.max(8, b.x), W - w - 8), y: Math.min(Math.max(8, b.y), H - h - 8) };
+  }, []);
+  // keep the card on screen when the window shrinks
+  useEffect(() => {
+    if (!enabled) return;
+    const on = () => setBox((b) => (b ? clamp(b) : b));
+    window.addEventListener('resize', on);
+    return () => window.removeEventListener('resize', on);
+  }, [enabled, clamp]);
+
+  const start = (mode: 'move' | 'resize') => (e: React.PointerEvent) => {
+    if (!enabled || e.button !== 0) return;
+    if (mode === 'move' && (e.target as HTMLElement).closest('button, a, input, textarea, select')) return;
+    const host = hostRef.current, panel = panelRef.current;
+    if (!host || !panel) return;
+    e.preventDefault();
+    const hr = host.getBoundingClientRect(), pr = panel.getBoundingClientRect();
+    const from: Box = { x: pr.left - hr.left, y: pr.top - hr.top, w: pr.width, h: pr.height };
+    const px = e.clientX, py = e.clientY;
+    let cur = from;
+    document.body.classList.add(mode === 'move' ? 'dragging-card' : 'resizing-card');
+    const move = (ev: PointerEvent) => {
+      const dx = ev.clientX - px, dy = ev.clientY - py;
+      cur = clamp(mode === 'move' ? { ...from, x: from.x + dx, y: from.y + dy } : { ...from, w: from.w + dx, h: from.h + dy });
+      setBox(cur);
+    };
+    const up = () => {
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      document.body.classList.remove('dragging-card', 'resizing-card');
+      if (cur !== from) setSettings({ ...latest.current, floatBox: cur });
+    };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+  };
+  const reset = () => setSettings({ ...latest.current, floatBox: null });
+  const style: React.CSSProperties | undefined = enabled && box ? { left: box.x, top: box.y, width: box.w, height: box.h, right: 'auto', maxHeight: 'none' } : undefined;
+  return { hostRef, panelRef, custom: enabled && !!box, style, onMove: start('move'), onResize: start('resize'), reset };
+}
+
 // ------------------------------------------------------------------ session
 type Phase = { item: QuizItem; shownAt: number; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string } };
 
@@ -103,6 +165,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   const [count, setCount] = useState({ answered: 0, correct: 0 });
   const [geo, setGeo] = useState<{ prefs: string[]; g: UnitGeometry } | null>(null);
   const busy = useRef(false);
+  const card = useFloatCard(settings.studyFloat);
 
   const advance = useCallback(
     (practiceAhead = practice) => {
@@ -261,7 +324,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   if (!phase || !unit) return <div className="map-loading">{t('loading')}</div>;
 
   return (
-    <div className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}`}>
+    <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}`}>
       <div className="session-map">
         {geo && geo.prefs.join(',') === mapKey ? (
           <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} onPick={(c) => submit(c)} />
@@ -269,19 +332,33 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
           <div className="map-loading">{t('loading')}</div>
         )}
       </div>
-      <aside className="session-panel">
-        <div className="session-top">
-          <button className="back-link" onClick={onExit}>
-            ← {t('endSession')}
-          </button>
-          <div className="session-count">
-            {practice ? '∞' : settings.sessionSize < 0 ? `${count.answered + (phase.answer ? 0 : 1)} / ∞` : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
+      <aside className="session-panel" ref={card.panelRef} style={card.style}>
+        {settings.studyFloat && (
+          <div className="float-grip" onPointerDown={card.onMove} onDoubleClick={card.reset} title={t('floatGrip')}>
+            <span />
           </div>
+        )}
+        <div className="session-panel-body">
+          <div className="session-top" onPointerDown={card.onMove} onDoubleClick={settings.studyFloat ? card.reset : undefined}>
+            <button className="back-link" onClick={onExit}>
+              ← {t('endSession')}
+            </button>
+            <div className="session-count">
+              {practice ? '∞' : settings.sessionSize < 0 ? `${count.answered + (phase.answer ? 0 : 1)} / ∞` : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
+            </div>
+          </div>
+          <div className="session-progress">
+            <span style={{ width: `${practice ? 100 : settings.sessionSize < 0 ? 0 : (count.answered / settings.sessionSize) * 100}%` }} />
+          </div>
+          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
         </div>
-        <div className="session-progress">
-          <span style={{ width: `${practice ? 100 : settings.sessionSize < 0 ? 0 : (count.answered / settings.sessionSize) * 100}%` }} />
-        </div>
-        <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
+        {settings.studyFloat && (
+          <div className="float-resize" onPointerDown={card.onResize} title={t('floatResize')} aria-label={t('floatResize')}>
+            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden>
+              <path d="M3 11 L11 3 M7.5 3 H11 V6.5 M3 7.5 V11 H6.5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </div>
+        )}
       </aside>
     </div>
   );

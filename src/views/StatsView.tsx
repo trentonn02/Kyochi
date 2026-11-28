@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
 import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
@@ -47,6 +47,20 @@ export function StatsView() {
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   const [snaps, setSnaps] = useState<Snapshot[]>([]);
   const [period, setPeriod] = useState<Period>('30d');
+  const [actView, setActView] = useState<'heatmap' | 'bars'>(() => {
+    try {
+      return localStorage.getItem('kyouchi.actView') === 'bars' ? 'bars' : 'heatmap';
+    } catch {
+      return 'heatmap';
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem('kyouchi.actView', actView);
+    } catch {
+      /* ignore */
+    }
+  }, [actView]);
   const [time, setTime] = useState<StudyTime>({});
   const [timeVer, setTimeVer] = useState(0);
   useEffect(() => {
@@ -209,11 +223,21 @@ export function StatsView() {
       </div>
 
       <div className="stats-panels">
-        <Panel title={`${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`} wide>
-          <ActivityChart data={activity} daily={period === '30d'} />
-        </Panel>
-        <Panel title={t('heatmap')} wide>
-          <Heatmap counts={heat} />
+        <Panel
+          title={actView === 'heatmap' ? t('heatmap') : `${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`}
+          wide
+          actions={
+            <div className="seg small act-switch" role="tablist">
+              <button className={actView === 'heatmap' ? 'on' : ''} onClick={() => setActView('heatmap')} title={t('heatmap')} aria-label={t('heatmap')}>
+                <HeatIcon />
+              </button>
+              <button className={actView === 'bars' ? 'on' : ''} onClick={() => setActView('bars')} title={t('dailyActivity')} aria-label={t('dailyActivity')}>
+                <BarsIcon />
+              </button>
+            </div>
+          }
+        >
+          {actView === 'heatmap' ? <Heatmap counts={heat} /> : <ActivityChart data={activity} daily={period === '30d'} />}
         </Panel>
         <Panel title={t('history')}>
           <HistoryChart snaps={snaps} />
@@ -281,10 +305,42 @@ function Legend() {
   );
 }
 
-function Panel({ title, children, wide }: { title: string; children: React.ReactNode; wide?: boolean }) {
+function HeatIcon() {
+  return (
+    <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden>
+      {[0, 1, 2, 3].map((c) => [0, 1, 2].map((r) => <rect key={`${c}${r}`} x={c * 4} y={r * 4} width="3" height="3" rx="0.6" fill="currentColor" opacity={[0.35, 0.7, 1, 0.5][(c + r) % 4]} />))}
+    </svg>
+  );
+}
+function BarsIcon() {
+  return (
+    <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden>
+      {[5, 9, 3, 11, 7].map((h, i) => <rect key={i} x={i * 3.2} y={12 - h} width="2.4" height={h} rx="0.5" fill="currentColor" />)}
+    </svg>
+  );
+}
+
+/** Width of an element in CSS px (re-measured on resize). */
+function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] {
+  const ref = useRef<T>(null);
+  const [w, setW] = useState(0);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setW(Math.round(e.contentRect.width)));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  return [ref, w];
+}
+
+function Panel({ title, children, wide, actions }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode }) {
   return (
     <section className={`panel ${wide ? 'wide' : ''}`}>
-      <h3>{title}</h3>
+      <div className="panel-head">
+        <h3>{title}</h3>
+        {actions}
+      </div>
       {children}
     </section>
   );
@@ -312,7 +368,9 @@ function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean
   const { settings } = useApp();
   const t = useT();
   const [hov, setHov] = useState<number | null>(null);
-  const W = 840, H = 120, pad = 26;
+  const [wrap, width] = useWidth<HTMLDivElement>();
+  // drawn at the panel's real width (1 unit = 1 px), so text stays its normal size on any screen
+  const W = Math.max(320, width || 840), H = Math.round(Math.min(220, Math.max(130, W * 0.16))), pad = 26;
   const max = Math.max(5, ...data.map((d) => d.reviews));
   const bw = (W - pad) / data.length;
   const ja = settings.lang === 'ja';
@@ -320,8 +378,8 @@ function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean
   const tickEvery = daily ? 7 : Math.ceil(data.length / 8);
   const d = hov != null ? data[hov] : null;
   return (
-    <div className="chart">
-      <svg viewBox={`0 0 ${W} ${H + 18}`} onMouseLeave={() => setHov(null)}>
+    <div className="chart" ref={wrap}>
+      <svg viewBox={`0 0 ${W} ${H + 18}`} width={W} height={H + 18} onMouseLeave={() => setHov(null)}>
         <line x1={pad} x2={W} y1={H} y2={H} className="axis" />
         <text x={0} y={10} className="tick">{max}</text>
         {data.map((b, i) => {
@@ -385,25 +443,29 @@ function Heatmap({ counts }: { counts: Map<string, number> }) {
     else if (i === days.length - 1) continue;
     else break;
   }
-  const C = 13, G = 3, L = 26, T = 16;
+  // cells sized so the year fills the panel width (between 10 and 26 px per day)
+  const [wrap, width] = useWidth<HTMLDivElement>();
+  const L = 30, T = 18;
   const cols = days[days.length - 1].col + 1;
+  const C = Math.max(10, Math.min(26, Math.floor(((width || 740) - L) / cols)));
+  const G = Math.max(2, Math.round(C * 0.18));
   const W = L + cols * C, H = T + 7 * C;
   const monthNames = ja ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const dayNames = ja ? ['', '月', '', '水', '', '金', ''] : ['', 'Mon', '', 'Wed', '', 'Fri', ''];
   return (
-    <div className="heatmap">
+    <div className="heatmap" ref={wrap}>
       <div className="heatmap-scroll">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
           {days
             .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
             .map((x) => (
-              <text key={'m' + x.d} x={L + x.col * C} y={10} className="tick">
+              <text key={'m' + x.d} x={L + x.col * C} y={T - 6} className="tick">
                 {monthNames[x.month]}
               </text>
             ))}
           {dayNames.map((n, r) =>
             n ? (
-              <text key={'d' + r} x={0} y={T + r * C + C - 4} className="tick">
+              <text key={'d' + r} x={0} y={T + r * C + (C - G) / 2 + 3.5} className="tick">
                 {n}
               </text>
             ) : null
@@ -415,7 +477,7 @@ function Heatmap({ counts }: { counts: Map<string, number> }) {
               y={T + x.row * C}
               width={C - G}
               height={C - G}
-              rx={2}
+              rx={Math.max(2, C * 0.16)}
               fill={fills[shade(x.n)]}
               className={x.d === localDate(Date.now()) ? 'today' : ''}
               onMouseEnter={(e) => {

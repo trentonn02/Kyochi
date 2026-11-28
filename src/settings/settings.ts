@@ -36,6 +36,8 @@ export interface Settings {
   studySide: 'right' | 'left';
   /** study screen (experimental): the panel floats as a card beside the map instead of filling the edge */
   studyFloat: boolean;
+  /** floating card's position/size (px in the study area) after the user moved/resized it; null = default placement */
+  floatBox: { x: number; y: number; w: number; h: number } | null;
   /** maps with an island layout (Tokyo): show the island boxes */
   showIslands: boolean;
   /** desktop app: look for a new version when the app starts */
@@ -77,6 +79,7 @@ export const DEFAULT_SETTINGS: Settings = {
   reviewAutoZoom: false,
   studySide: 'right',
   studyFloat: false,
+  floatBox: null,
   showIslands: true,
   autoCheckUpdates: true,
   settingsVersion: 3,
