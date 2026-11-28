@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
 import { AtlasDB } from '../data/db';
-import { Planner } from './planner';
+import { Planner, UNLIMITED } from './planner';
 import { applyReview, newCard } from '../srs/scheduler';
 import type { Card, Direction } from '../srs/types';
 import { cardId } from '../srs/types';
@@ -26,6 +26,28 @@ class MemCards {
     this.m.set(c.id, applyReview(c, g, now));
   }
 }
+
+describe('new-places limit', () => {
+  it('stops introducing at newPerDay, and never with "no limit" (-1)', () => {
+    const now = Date.now();
+    const introduce = (newPerDay: number) => {
+      const cards = new MemCards();
+      const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, newPerDay }, cards);
+      let n = 0;
+      for (let i = 0; i < 80; i++) {
+        const it = p.next(now);
+        if (!it || it.kind !== 'intro') break;
+        cards.answer(it.unit, 'recognize', 3, now);
+        n++;
+      }
+      return { n, left: p.summary(now).newLeft };
+    };
+    expect(introduce(5).n).toBe(5);
+    const unl = introduce(UNLIMITED);
+    expect(unl.n).toBeGreaterThan(20);
+    expect(Number.isFinite(unl.left)).toBe(true);
+  });
+});
 
 describe('scope', () => {
   it('prefecture scope contains exactly that prefecture’s learning units', () => {

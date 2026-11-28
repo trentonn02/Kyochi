@@ -580,6 +580,21 @@ select.select {
 .map-zoom button:hover {
   background: var(--paper-2);
 }
+/* show/hide the island boxes (Tokyo): a separate small key under ＋ － ⟲ */
+.map-zoom button.islands-toggle {
+  border-top: 2px solid var(--line);
+  font-family: var(--serif-ja);
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+.map-zoom button.islands-toggle.on {
+  color: var(--ai);
+  font-weight: 600;
+}
+.map-zoom button.islands-toggle:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
 .atlas-map .inset-title.mosaic-title {
   font-family: var(--serif-ja);
   font-size: 14px;

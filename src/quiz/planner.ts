@@ -62,7 +62,7 @@ export class Planner {
       // locate skill unlocked but not yet started also counts as due work
       if (rec?.state === 'review' && !this.cards.get(u.code, 'locate')?.reps) due++;
     }
-    const newLeft = Math.max(0, this.settings.newPerDay - this.cards.newIntroducedToday(now));
+    const newLeft = Math.min(fresh, Math.max(0, limitOf(this.settings.newPerDay) - this.cards.newIntroducedToday(now)));
     return { total: this.units.length, due, learning, fresh, seen, newLeft };
   }
 
@@ -94,7 +94,7 @@ export class Planner {
       if (rec.state === 'review' && (!loc || loc.reps === 0)) unlockLocate.push(u.code);
     }
 
-    const newLeft = this.settings.newPerDay - this.cards.newIntroducedToday(now);
+    const newLeft = limitOf(this.settings.newPerDay) - this.cards.newIntroducedToday(now);
     const pick = (): QuizItem | null => {
       // 1. learning steps that are due
       const l = learningDue.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
@@ -250,6 +250,12 @@ export function mulberry32(seed: number): () => number {
 }
 
 /** Which map to show for a question: the prefecture (pref scope) or the region (region / Japan scope). */
+/** Settings store "no limit" as -1 (JSON can't hold Infinity). */
+export const UNLIMITED = -1;
+export function limitOf(n: number): number {
+  return n < 0 ? Infinity : n;
+}
+
 export function mapPrefsFor(db: AtlasDB, scope: Scope, unit: Unit): string[] {
   if (scope.type === 'pref') return [scope.code];
   return db.regionOfPref(unit.pref).prefs;

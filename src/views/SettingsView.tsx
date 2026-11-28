@@ -8,6 +8,7 @@ import { exportAll, importAll, clearAll } from '../storage/store';
 import { formatReading } from '../i18n/kana';
 import { SIDE_WIDTH_DEFAULT, SIDE_WIDTH_RANGE, type Settings } from '../settings/settings';
 import { ThemeEditor } from '../components/ThemeEditor';
+import { UNLIMITED } from '../quiz/planner';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 
@@ -130,11 +131,12 @@ export function SettingsView({ back }: { back?: Route | null }) {
         </Group>
 
         <Group title={t('review')}>
-          <Row label={`${t('newPerDay')}: ${settings.newPerDay}`}>
-            <input type="range" min={0} max={60} step={5} value={settings.newPerDay} onChange={(e) => set('newPerDay', Number(e.target.value))} />
+          {/* far right of each slider = no limit (stored as -1) */}
+          <Row label={`${t('newPerDay')}: ${settings.newPerDay < 0 ? '∞ ' + t('unlimited') : settings.newPerDay}`}>
+            <LimitSlider value={settings.newPerDay} min={0} max={200} step={5} onChange={(v) => set('newPerDay', v)} />
           </Row>
-          <Row label={`${t('sessionSize')}: ${settings.sessionSize}`}>
-            <input type="range" min={10} max={60} step={5} value={settings.sessionSize} onChange={(e) => set('sessionSize', Number(e.target.value))} />
+          <Row label={`${t('sessionSize')}: ${settings.sessionSize < 0 ? '∞ ' + t('unlimited') : settings.sessionSize}`}>
+            <LimitSlider value={settings.sessionSize} min={5} max={200} step={5} onChange={(v) => set('sessionSize', v)} />
           </Row>
           <Row label={`${t('retentionTarget')}: ${Math.round(settings.desiredRetention * 100)}%`}>
             <input type="range" min={0.8} max={0.97} step={0.01} value={settings.desiredRetention} onChange={(e) => set('desiredRetention', Number(e.target.value))} />
@@ -284,6 +286,24 @@ function DesktopFile({ onMsg }: { onMsg: (m: string) => void }) {
       </div>
       <p className="muted small">{t('progressFileNote')}</p>
     </div>
+  );
+}
+
+/** A range slider whose last position (one step past max) means "no limit" (-1). */
+function LimitSlider({ value, min, max, step, onChange }: { value: number; min: number; max: number; step: number; onChange: (v: number) => void }) {
+  const top = max + step;
+  return (
+    <input
+      type="range"
+      min={min}
+      max={top}
+      step={step}
+      value={value < 0 ? top : Math.min(value, max)}
+      onChange={(e) => {
+        const v = Number(e.target.value);
+        onChange(v >= top ? UNLIMITED : v);
+      }}
+    />
   );
 }
 

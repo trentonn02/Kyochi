@@ -43,6 +43,8 @@ export interface AtlasMapProps {
   hint?: { lon: number; lat: number; rKm: number } | null;
   showWardBoundaries?: boolean;
   className?: string;
+  /** keep the island boxes of a mosaic layout visible even if the user has hidden them (e.g. the question is about an island) */
+  forceIslands?: boolean;
 }
 
 interface Panel {
@@ -116,7 +118,7 @@ function layoutInsets(insets: Inset[], area: [number, number, number, number], v
 }
 
 export function AtlasMap(props: AtlasMapProps) {
-  const { db, settings } = useApp();
+  const { db, settings, setSettings } = useApp();
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const mainRef = useRef<SVGGElement>(null);
@@ -144,6 +146,9 @@ export function AtlasMap(props: AtlasMapProps) {
   const prefKey = props.prefCodes.join(',');
   const drawKey = props.drawCodes?.join(',') ?? '';
   const drawCodes = useMemo(() => props.drawCodes ?? [...props.geometry.units.keys()], [drawKey, props.geometry]); // eslint-disable-line react-hooks/exhaustive-deps
+  // island boxes (Tokyo's mosaic layout): shown unless the user hid them with the 島 button
+  const hasMosaic = !prefKey.includes(',') && !!PREF_MOSAIC[prefKey];
+  const islandsShown = !hasMosaic || settings.showIslands || !!props.forceIslands;
 
   // ---------- panels & projections ----------
   const panels = useMemo<Panel[] | null>(() => {
@@ -164,7 +169,19 @@ export function AtlasMap(props: AtlasMapProps) {
       b = [Math.min(b[0], u.bbox[0]), Math.min(b[1], u.bbox[1]), Math.max(b[2], u.bbox[2]), Math.max(b[3], u.bbox[3])];
     }
     const mosaic = prefKey.includes(',') ? undefined : PREF_MOSAIC[prefKey];
-    if (mosaic) return buildMosaic(mosaic, w, h, b as [number, number, number, number], drawCodes, db);
+    if (mosaic && islandsShown) return buildMosaic(mosaic, w, h, b as [number, number, number, number], drawCodes, db);
+    if (mosaic) {
+      // islands hidden: the mainland alone fills the map (island municipalities aren't drawn)
+      const pad = Math.min(36, Math.min(w, h) * 0.06);
+      const proj = geoMercator().fitExtent(
+        [
+          [pad, pad],
+          [w - pad, h - pad],
+        ],
+        bboxFeature(b as [number, number, number, number]) as any
+      );
+      return [{ id: 'main', rect: [0, 0, w, h], proj, codes: drawCodes.filter((c) => !insetOnly.has(c)), inset: false }];
+    }
     const vertical = w >= 720;
     const colW = insets.length && vertical ? Math.max(240, Math.min(400, w * 0.34)) : 0;
     const rowH = insets.length && !vertical ? Math.min(240, h * 0.36) : 0;
@@ -202,10 +219,10 @@ export function AtlasMap(props: AtlasMapProps) {
       out.push({ id: ins.id, title: { ja: ins.ja, en: ins.en }, rect, proj, codes, inset: true });
     });
     return out;
-  }, [size, drawCodes, prefKey, db]);
+  }, [size, drawCodes, prefKey, db, islandsShown]);
 
   // ---------- zoom (re-created only when the layout itself changes) ----------
-  const layoutKey = panels ? `${size!.w}x${size!.h}|${prefKey}|${drawKey}` : '';
+  const layoutKey = panels ? `${size!.w}x${size!.h}|${prefKey}|${drawKey}|${islandsShown}` : '';
   useEffect(() => {
     const svg = svgRef.current;
     if (!svg || !panels) return;
@@ -390,6 +407,17 @@ export function AtlasMap(props: AtlasMapProps) {
         <button onClick={() => zoomBy(1.6)} aria-label="zoom in">＋</button>
         <button onClick={() => zoomBy(1 / 1.6)} aria-label="zoom out">－</button>
         <button onClick={resetZoom} aria-label="reset">⟲</button>
+        {hasMosaic && (
+          <button
+            className={`islands-toggle ${islandsShown ? 'on' : ''}`}
+            disabled={!!props.forceIslands}
+            aria-pressed={islandsShown}
+            title={settings.lang === 'ja' ? (islandsShown ? '島しょ部を隠す' : '島しょ部を表示') : islandsShown ? 'Hide the islands' : 'Show the islands'}
+            onClick={() => setSettings({ ...settings, showIslands: !settings.showIslands })}
+          >
+            島
+          </button>
+        )}
       </div>
     </div>
   );

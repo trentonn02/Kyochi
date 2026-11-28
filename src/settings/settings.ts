@@ -32,6 +32,8 @@ export interface Settings {
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
   reviewAutoZoom: boolean;
+  /** maps with an island layout (Tokyo): show the island boxes */
+  showIslands: boolean;
   /** desktop app: look for a new version when the app starts */
   autoCheckUpdates: boolean;
   /** settings schema version, for one-time migrations */
@@ -69,6 +71,7 @@ export const DEFAULT_SETTINGS: Settings = {
   lushMenu: false,
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
+  showIslands: true,
   autoCheckUpdates: true,
   settingsVersion: 3,
 };

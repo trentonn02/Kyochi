@@ -3,7 +3,7 @@ import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
 import { loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
-import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { Planner, limitOf, mapPrefsFor, type QuizItem } from '../quiz/planner';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
 import { kindLabel, suffixWord } from '../components/labels';
@@ -12,6 +12,7 @@ import { renderFact, type Fact } from '../facts/facts';
 import { ScopePicker } from '../components/ScopePicker';
 import { TypedAnswer } from '../components/TypedAnswer';
 import { PlaceNotes } from '../components/PlaceNotes';
+import { PREF_INSETS } from '../geo/insets';
 import { play } from '../sound/sound';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -164,7 +165,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       setPhase({ item: { kind: 'recognize', unit: phase.item.unit, options: planner.options(phase.item.unit), firstTime: true, typed: false }, shownAt: Date.now() });
       return;
     }
-    if (count.answered >= settings.sessionSize && !practice) {
+    if (count.answered >= limitOf(settings.sessionSize) && !practice) {
       setDone(true);
       setPhase(null);
       return;
@@ -245,11 +246,11 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
             ← {t('endSession')}
           </button>
           <div className="session-count">
-            {practice ? '∞' : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
+            {practice ? '∞' : settings.sessionSize < 0 ? `${count.answered + (phase.answer ? 0 : 1)} / ∞` : `${Math.min(count.answered + (phase.answer ? 0 : 1), settings.sessionSize)} / ${settings.sessionSize}`}
           </div>
         </div>
         <div className="session-progress">
-          <span style={{ width: `${practice ? 100 : (count.answered / settings.sessionSize) * 100}%` }} />
+          <span style={{ width: `${practice ? 100 : settings.sessionSize < 0 ? 0 : (count.answered / settings.sessionSize) * 100}%` }} />
         </div>
         <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
       </aside>
@@ -308,9 +309,10 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
   }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom]);
 
-  // After answering, only the answered place is named on the map (the other names would give away
-  // later questions). A designated city is drawn as its wards, so its single label hangs on its first ward.
-  const onlyTarget = answered && item.kind !== 'intro';
+  // When a new place is introduced, and after answering, only that place is named on the map (the other
+  // names would give away later questions). A designated city is drawn as its wards, so its single label
+  // hangs on its first ward.
+  const onlyTarget = answered || item.kind === 'intro';
   const labelHost = useMemo(() => (unit.kind === 'designated-city' ? db.units.find((u) => u.parent === target)?.code ?? target : target), [db, unit, target]);
   const labelFor = useCallback(
     (c: string) => {
@@ -337,6 +339,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       labelFor={labelFor}
       focus={focus}
       hint={answered ? null : hint}
+      forceIslands={!!PREF_INSETS[unit.pref]?.insetOnly.includes(unit.code)}
       className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}
     />
   );
