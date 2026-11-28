@@ -51,6 +51,13 @@ export interface Settings {
   /** outline widths on the 2D maps (multiplier of the default width) */
   prefStroke: number;
   muniStroke: number;
+  /** study map: show prefecture / municipality outlines, and their opacity (0..1) */
+  prefLines: boolean;
+  muniLines: boolean;
+  prefOpacity: number;
+  muniOpacity: number;
+  /** study map: draw the surrounding prefectures darkened around the studied area */
+  studyContext: boolean;
   /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
@@ -137,6 +144,11 @@ export const DEFAULT_SETTINGS: Settings = {
   savedMenuLooks: [],
   prefStroke: 1,
   muniStroke: 1,
+  prefLines: true,
+  muniLines: true,
+  prefOpacity: 1,
+  muniOpacity: 1,
+  studyContext: false,
   activePrefs: [],
   prefReview: {},
   settingsVersion: 3,

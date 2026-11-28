@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
-import { loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
+import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
 import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
@@ -509,6 +509,16 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     [db, settings.lang, onlyTarget, labelHost, target, unit]
   );
   const showLabels = answered || item.kind === 'intro';
+  // optional: the surrounding prefectures, darkened (outlines from the national map, loaded once)
+  const [context, setContext] = useState<UnitGeometry['prefs'] | null>(null);
+  useEffect(() => {
+    if (!settings.studyContext) return setContext(null);
+    let alive = true;
+    loadNational(db).then((g) => alive && setContext(g.prefs));
+    return () => {
+      alive = false;
+    };
+  }, [settings.studyContext, db]);
 
   return (
     <AtlasMap
@@ -526,6 +536,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       hint={answered ? null : hint}
       forceIslands={!!PREF_INSETS[unit.pref]?.insetOnly.includes(unit.code)}
       minZoom={0.35}
+      context={context}
       className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}
     />
   );

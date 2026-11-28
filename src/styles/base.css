@@ -435,15 +435,28 @@ select.select {
   stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
   stroke-width: 1.6px;
 }
-/* Settings → outline width: applies to the study screen's map only */
+/* Settings → outlines (width, on/off, opacity): apply to the study screen's map only */
 .session-map .atlas-map .unit {
   stroke-width: calc(0.6px * var(--muni-stroke-k, 1));
+  stroke-opacity: var(--muni-stroke-o, 1);
 }
 .session-map .atlas-map .aggregate-outline {
   stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
+  stroke-opacity: var(--muni-stroke-o, 1);
 }
 .session-map .atlas-map .pref-outline {
   stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
+  stroke-opacity: var(--pref-stroke-o, 1);
+}
+/* surrounding prefectures (study map option): darkened, behind the studied area, not interactive */
+.atlas-map .context-pref {
+  fill: color-mix(in srgb, var(--map-tone-1) 74%, var(--ink));
+  stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
+  stroke-width: calc(1.2px * var(--pref-stroke-k, 1));
+  stroke-opacity: calc(0.6 * var(--pref-stroke-o, 1));
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  pointer-events: none;
 }
 .atlas-map .hl {
   pointer-events: none;

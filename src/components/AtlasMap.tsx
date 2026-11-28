@@ -47,6 +47,8 @@ export interface AtlasMapProps {
   forceIslands?: boolean;
   /** smallest zoom factor (default 1 = the fitted view); below 1 lets the user zoom out past the fit */
   minZoom?: number;
+  /** surrounding prefectures drawn darkened under the map for context (not clickable) */
+  context?: Map<string, AreaFeature> | null;
 }
 
 interface Panel {
@@ -388,7 +390,8 @@ export function AtlasMap(props: AtlasMapProps) {
           <g key={p.id} clipPath={`url(#clip-${p.id})`} className={(p.inset ? 'panel inset' : 'panel main') + (p.mosaic && p.inset && transform.k > 1.15 ? ' hidden' : '')}>
             {p.inset && <rect className="inset-bg" x={p.rect[0]} y={p.rect[1]} width={p.rect[2]} height={p.rect[3]} />}
             <g ref={p.inset ? undefined : mainRef} transform={p.inset ? undefined : tRef.current.toString()}>
-              <BaseLayer panel={p} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} />
+              {!p.inset && props.context && <ContextLayer panel={p} context={props.context} exclude={prefKey} />}
+              <BaseLayer panel={p} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
               <HighlightLayer panel={p} geometry={props.geometry} highlights={highlights} />
               {!p.inset && props.hint && <HintCircle proj={p.proj} {...props.hint} />}
             </g>
@@ -429,7 +432,29 @@ export function AtlasMap(props: AtlasMapProps) {
 }
 
 // ---------- layers ----------
-const BaseLayer = memo(function BaseLayer({ panel, geometry, fill, showWardBoundaries }: { panel: Panel; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean }) {
+/** Darkened neighbouring prefectures around the studied area (context only: no hover, no clicks). */
+const ContextLayer = memo(function ContextLayer({ panel, context, exclude }: { panel: Panel; context: Map<string, AreaFeature>; exclude: string }) {
+  const path = useMemo(() => geoPath(panel.proj), [panel.proj]);
+  const paths = useMemo(() => {
+    const skip = new Set(exclude.split(','));
+    const out: { c: string; d: string }[] = [];
+    context.forEach((f, c) => {
+      if (skip.has(c)) return;
+      const d = path(f as any);
+      if (d) out.push({ c, d });
+    });
+    return out;
+  }, [context, exclude, path]);
+  return (
+    <g className="context" aria-hidden>
+      {paths.map(({ c, d }) => (
+        <path key={c} d={d} className="context-pref" />
+      ))}
+    </g>
+  );
+});
+
+const BaseLayer = memo(function BaseLayer({ panel, geometry, fill, showWardBoundaries, outlineAlways }: { panel: Panel; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean; outlineAlways?: boolean }) {
   const { db } = useApp();
   const path = useMemo(() => geoPath(panel.proj), [panel.proj]);
   const paths = useMemo(
@@ -468,7 +493,7 @@ const BaseLayer = memo(function BaseLayer({ panel, geometry, fill, showWardBound
         <path key={c} d={d} data-code={c} className={`unit kind-${u.kind}${u.northern ? ' northern' : ''}`} style={{ fill: u.kind === 'unassigned' ? 'url(#hatch)' : fill?.(c) ?? toneFor(c) }} />
       ))}
       {showWardBoundaries && aggregates.map(({ c, d }) => <path key={'a' + c} d={d} className="aggregate-outline" />)}
-      {prefOutlines.length > 1 && prefOutlines.map(({ c, d }) => <path key={'p' + c} d={d} className="pref-outline" />)}
+      {(prefOutlines.length > 1 || outlineAlways) && prefOutlines.map(({ c, d }) => <path key={'p' + c} d={d} className="pref-outline" />)}
     </g>
   );
 });

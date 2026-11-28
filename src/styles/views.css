@@ -1894,10 +1894,29 @@
 .stroke-preview .sp-muni {
   stroke: var(--map-stroke);
   stroke-width: calc(1.2px * var(--muni-stroke-k, 1));
+  stroke-opacity: var(--muni-stroke-o, 1);
 }
 .stroke-preview .sp-pref {
   stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
   stroke-width: calc(1.6px * var(--pref-stroke-k, 1));
+  stroke-opacity: var(--pref-stroke-o, 1);
+}
+.stroke-preview .sp-context {
+  fill: color-mix(in srgb, var(--map-tone-1) 74%, var(--ink));
+}
+.outline-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+}
+.outline-block + .outline-block {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-soft);
+}
+.outline-block .set-row.disabled {
+  pointer-events: none;
 }
 
 /* saved colour presets */

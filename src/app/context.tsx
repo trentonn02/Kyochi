@@ -45,7 +45,9 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
   useEffect(() => {
     document.documentElement.style.setProperty('--pref-stroke-k', String(settings.prefStroke));
     document.documentElement.style.setProperty('--muni-stroke-k', String(settings.muniStroke));
-  }, [settings.prefStroke, settings.muniStroke]);
+    document.documentElement.style.setProperty('--pref-stroke-o', String(settings.prefLines ? settings.prefOpacity : 0));
+    document.documentElement.style.setProperty('--muni-stroke-o', String(settings.muniLines ? settings.muniOpacity : 0));
+  }, [settings.prefStroke, settings.muniStroke, settings.prefLines, settings.muniLines, settings.prefOpacity, settings.muniOpacity]);
   useEffect(() => configureSound(settings.sound, settings.soundVolume), [settings.sound, settings.soundVolume]);
   const value = useMemo(() => ({ db, progress, facts, settings, setSettings }), [db, progress, facts, settings, setSettings]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

@@ -109,21 +109,43 @@ export function SettingsView({ back }: { back?: Route | null }) {
         </Group>
 
         <Group title={t('outlines')}>
-          <Row label={`${t('prefStroke')}: ${Math.round(settings.prefStroke * 100)}%`}>
-            <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.prefStroke} onChange={(e) => set('prefStroke', Number(e.target.value))} />
+          <Row label={t('studyContext')}>
+            <Toggle on={settings.studyContext} onChange={(v) => set('studyContext', v)} />
           </Row>
-          <Row label={`${t('muniStroke')}: ${Math.round(settings.muniStroke * 100)}%`}>
-            <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.muniStroke} onChange={(e) => set('muniStroke', Number(e.target.value))} />
-          </Row>
+          {(['pref', 'muni'] as const).map((k) => {
+            const on = k === 'pref' ? settings.prefLines : settings.muniLines;
+            const width = k === 'pref' ? settings.prefStroke : settings.muniStroke;
+            const opacity = k === 'pref' ? settings.prefOpacity : settings.muniOpacity;
+            return (
+              <div className="outline-block" key={k}>
+                <Row label={t(k === 'pref' ? 'prefStroke' : 'muniStroke')}>
+                  <Toggle on={on} onChange={(v) => set(k === 'pref' ? 'prefLines' : 'muniLines', v)} />
+                </Row>
+                <div className={`set-row ${on ? '' : 'disabled'}`}>
+                  <span>
+                    {t('lineWidth')}: {Math.round(width * 100)}%
+                  </span>
+                  <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={width} disabled={!on} onChange={(e) => set(k === 'pref' ? 'prefStroke' : 'muniStroke', Number(e.target.value))} />
+                </div>
+                <div className={`set-row ${on ? '' : 'disabled'}`}>
+                  <span>
+                    {t('lineOpacity')}: {Math.round(opacity * 100)}%
+                  </span>
+                  <input type="range" min={0.05} max={1} step={0.05} value={opacity} disabled={!on} onChange={(e) => set(k === 'pref' ? 'prefOpacity' : 'muniOpacity', Number(e.target.value))} />
+                </div>
+              </div>
+            );
+          })}
           <div className="stroke-preview" aria-hidden>
             <svg viewBox="0 0 220 70" width="220" height="70">
+              {settings.studyContext && <path className="sp-context" d="M0 58 C 60 48, 150 64, 220 53 L 220 70 L 0 70 Z" />}
               <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 65 M60 31 L 55 5" />
-              <path className="sp-pref" d="M10 60 C 60 50, 150 66, 210 55" />
+              <path className="sp-pref" d="M0 58 C 60 48, 150 64, 220 53" />
             </svg>
           </div>
           <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.prefStroke !== 1 || settings.muniStroke !== 1) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, prefStroke: 1, muniStroke: 1 })}>
+          {(settings.prefStroke !== 1 || settings.muniStroke !== 1 || settings.prefOpacity !== 1 || settings.muniOpacity !== 1 || !settings.prefLines || !settings.muniLines) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, prefStroke: 1, muniStroke: 1, prefOpacity: 1, muniOpacity: 1, prefLines: true, muniLines: true })}>
               {t('resetDefault')}
             </button>
           )}
