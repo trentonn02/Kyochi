@@ -735,6 +735,13 @@
 .place-notes textarea::placeholder {
   color: var(--ink-faint);
 }
+.fact-title {
+  margin-top: 4px;
+  font-family: var(--font-serif, inherit);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
 .fact-card p {
   margin: 4px 0 6px;
   font-size: 14px;

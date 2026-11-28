@@ -20,7 +20,8 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
     return u ? (lang === 'en' ? u.en ?? u.name : u.name) : c;
   };
   const level = progress.level(unit.code);
-  const list = facts.of(unit.code).filter((f) => !['neighbors', 'wards', 'parentCity', 'area', 'gun'].includes(f.type));
+  // the panel already shows area, 郡, neighbours and wards, so only list the distinctive facts here
+  const list = facts.of(unit.code).filter((f) => f.tier !== 'basic' && !['neighbors', 'wards', 'parentCity', 'gun', 'population'].includes(f.type));
 
   return (
     <div className="unit-info">

@@ -12,7 +12,7 @@ import { renderFact, type Fact } from '../facts/facts';
 import { ScopePicker } from '../components/ScopePicker';
 import { TypedAnswer } from '../components/TypedAnswer';
 import { PlaceNotes } from '../components/PlaceNotes';
-import { PREF_INSETS } from '../geo/insets';
+import { islandGroupOf } from '../geo/islands';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
 import { ReviewLimits } from '../components/ReviewLimits';
@@ -481,7 +481,18 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     return { lon: unit.label[0] + (Math.cos(a) * d) / Math.cos((unit.label[1] * Math.PI) / 180), lat: unit.label[1] + Math.sin(a) * d, rKm: r };
   }, [item, unit]);
 
+  // a remote island (Tokyo's 伊豆諸島 / 小笠原諸島) lies outside the mainland home view: zoom out to it
+  const island = useMemo(() => islandGroupOf(target), [target]);
   const focus = useMemo(() => {
+    if (island) {
+      // a locate question (and auto-zoom off) shows the mainland together with the whole island chain, so the
+      // answer isn't given away; with auto-zoom, recognition and answers close in on the island itself
+      const overview = { codes: [] as string[], boxes: [island.bbox], withHome: true, key: 'isl' + island.id + prefs.join(), maxZoom: 1 };
+      if (!settings.reviewAutoZoom) return overview;
+      if (item.kind === 'locate' && !answered) return item.guided ? { codes: [target], key: 'g' + target + phase.shownAt, maxZoom: 2.5 } : { ...overview, key: overview.key + phase.shownAt };
+      if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 2.5 };
+      return { codes: [target], key: 'r' + target + phase.shownAt, maxZoom: 2.5 };
+    }
     // auto-zoom off (default): fit the prefecture/region once and then leave the view alone between
     // questions, so the map never zooms in by itself (the key only changes when the map's area changes)
     if (!settings.reviewAutoZoom) return { codes: [] as string[], key: 'all' + prefs.join(), maxZoom: 1 };
@@ -492,7 +503,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 5 };
     // recognition / intro: show the unit in its surroundings
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
-  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom]);
+  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom, island]);
 
   // When a new place is introduced, and after answering, only that place is named on the map (the other
   // names would give away later questions). A designated city is drawn as its wards, so its single label
@@ -534,7 +545,6 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       labelFor={labelFor}
       focus={focus}
       hint={answered ? null : hint}
-      forceIslands={!!PREF_INSETS[unit.pref]?.insetOnly.includes(unit.code)}
       minZoom={0.35}
       context={context}
       className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}
@@ -696,13 +706,23 @@ function FactCard({ unit, fact }: { unit: Unit; fact: Fact | null }) {
   return (
     <div className="fact-card">
       <div className="label-small">{t('funFact')}</div>
+      {fact.title && <div className="fact-title">{settings.lang === 'en' && fact.title.en ? fact.title.en : fact.title.ja}</div>}
       <p>{renderFact(fact, settings.lang, db, unit.code)}</p>
       <div className="fact-src">
         {t('source')}:{' '}
-        <a href={fact.source.url} target="_blank" rel="noreferrer">
+        <a href={fact.source.url} target="_blank" rel="noreferrer" title={fact.type === 'text' ? t('factDerived') : undefined}>
           {fact.source.name}
-        </a>{' '}
+        </a>
+        {fact.more?.map((m) => (
+          <span key={m.url}>
+            {' / '}
+            <a href={m.url} target="_blank" rel="noreferrer">
+              {m.name}
+            </a>
+          </span>
+        ))}{' '}
         · <span>{t(`verification_${fact.verification}` as any)}</span>
+        {fact.period && <> · <span>{typeof fact.period === 'string' ? fact.period : fact.period[settings.lang === 'en' ? 'en' : 'ja']}</span></>}
       </div>
     </div>
   );

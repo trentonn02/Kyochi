@@ -87,8 +87,10 @@ const ja = {
   noFacts: 'この区域の豆知識はまだ登録されていません。',
   verification_dataset: '公的データより算出',
   verification_wikidata: 'Wikidata（要確認の場合あり）',
-  verification_curated: '確認済み',
+  verification_curated: '出典と照合済み',
+  verification_official: '公式記録',
   verification_unverified: '未確認',
+  factDerived: '出典の情報をもとに当アプリが独自に作成した文章です。',
   inPref: '{pref}の',
   emptyScope: 'この範囲には学習できる区域がありません。設定で区分を確認してください。',
   // stats
@@ -314,7 +316,7 @@ const ja = {
   closeBody: 'もう一度どうぞ',
   dirRecognizeTyped: '場所 → 名前（入力）',
   about: 'このアプリについて',
-  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。豆知識：Wikidata ほか。',
+  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。豆知識：観光庁「地域観光資源の多言語解説文データベース」（解説文をもとに当アプリが独自に要約・再構成。原文は観光庁の地域観光資源の多言語解説整備支援事業で作成されたもの）、文化庁「国指定文化財等データベース」、文化遺産オンライン、Wikidata（CC0）ほか。各豆知識に出典を記載しています。',
 };
 
 const en: typeof ja = {
@@ -402,8 +404,10 @@ const en: typeof ja = {
   noFacts: 'No facts recorded for this place yet.',
   verification_dataset: 'Derived from official data',
   verification_wikidata: 'Wikidata (community-sourced)',
-  verification_curated: 'Verified',
+  verification_curated: 'Checked against source',
+  verification_official: 'Official record',
   verification_unverified: 'Awaiting verification',
+  factDerived: 'Written by Kyouchi in its own words, based on the cited source.',
   inPref: '{pref}: ',
   emptyScope: 'No study items in this scope. Check the categories in Settings.',
   statsTitle: 'Progress',
@@ -627,7 +631,7 @@ const en: typeof ja = {
   closeBody: 'Try once more',
   dirRecognizeTyped: 'Place → name (typed)',
   about: 'About',
-  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Facts: Wikidata and others.',
+  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyouchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
 };
 
 export const STRINGS = { ja, en };

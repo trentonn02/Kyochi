@@ -547,55 +547,41 @@ select.select {
   fill: var(--ink-soft);
   pointer-events: none;
 }
-.atlas-map .inset-label {
-  font-size: 10.5px;
-}
-.atlas-map .hit-target {
-  fill: transparent;
-  stroke: var(--kin);
-  stroke-width: 0.8px;
-  stroke-dasharray: 2 2;
-  opacity: 0.55;
+/* remote islands drawn at their true position (Tokyo): when an island is too small to see at the current zoom,
+   a ring marks it (and is clickable), coloured like the highlight it has */
+.atlas-map .island-marker {
+  fill: color-mix(in srgb, var(--kin) 12%, transparent);
+  stroke: var(--ink-soft);
+  stroke-width: 1.3px;
+  vector-effect: non-scaling-stroke;
   cursor: pointer;
 }
-.atlas-map .hit-target:hover {
-  opacity: 1;
-  fill: color-mix(in srgb, var(--kin) 18%, transparent);
+.atlas-map .island-marker:hover,
+.atlas-map .island-marker.hl-hover {
+  fill: var(--hl-hover-fill);
+  stroke: var(--kin);
 }
-.atlas-map .panel.inset {
-  transition: opacity 0.25s;
+.atlas-map .island-marker.hl-target {
+  fill: var(--hl-target-fill);
+  stroke: var(--hl-target-stroke);
+  stroke-width: 2.2px;
 }
-.atlas-map .panel.inset.hidden {
-  opacity: 0;
-  pointer-events: none;
+.atlas-map .island-marker.hl-selected,
+.atlas-map .island-marker.hl-reveal {
+  fill: var(--hl-selected-fill);
+  stroke: var(--ai);
+  stroke-width: 2px;
 }
-.atlas-map .scale-bar rect {
-  fill: var(--ink-2);
+.atlas-map .island-marker.hl-correct {
+  fill: var(--hl-correct-fill);
+  stroke: var(--hl-correct-stroke);
+  stroke-width: 2.2px;
 }
-.atlas-map .scale-bar text {
-  font-family: var(--serif-en);
-  font-size: 13px;
-  fill: var(--ink-2);
-  paint-order: stroke;
-  stroke: var(--label-halo);
-  stroke-width: 3px;
-}
-.atlas-map .inset-bg {
-  fill: var(--sea);
-}
-.atlas-map .inset-frame {
-  fill: none;
-  stroke: var(--ink-faint);
-  stroke-width: 1px;
-  pointer-events: none;
-}
-.atlas-map .inset-title {
-  font-size: 10.5px;
-  fill: var(--ink-soft);
-  letter-spacing: 0.06em;
-  pointer-events: none;
-}
-.map-zoom {
+.atlas-map .island-marker.hl-wrong {
+  fill: var(--hl-wrong-fill);
+  stroke: var(--shu);
+  stroke-width: 2px;
+}.map-zoom {
   position: absolute;
   left: 14px;
   top: 14px;
@@ -620,24 +606,10 @@ select.select {
 .map-zoom button:hover {
   background: var(--paper-2);
 }
-/* show/hide the island boxes (Tokyo): a separate small key under ＋ － ⟲ */
-.map-zoom button.islands-toggle {
+/* "show the islands" (Tokyo): zooms out to the mainland and the island chains */
+.map-zoom button.islands-btn {
   border-top: 2px solid var(--line);
   font-family: var(--serif-ja);
   font-size: 13px;
-  color: var(--ink-faint);
-}
-.map-zoom button.islands-toggle.on {
   color: var(--ai);
-  font-weight: 600;
-}
-.map-zoom button.islands-toggle:disabled {
-  cursor: default;
-  opacity: 0.5;
-}
-.atlas-map .inset-title.mosaic-title {
-  font-family: var(--serif-ja);
-  font-size: 14px;
-  fill: var(--ink);
-  letter-spacing: 0.04em;
 }

@@ -1,0 +1,116 @@
+{
+  "_comment": "Hand-curated facts for 北海道, written in our own words from the cited sources. `about` = Wikidata item of the subject, used by verify-facts.mjs to confirm the subject is located in this municipality (JTA entry addresses are often the tourism board's office, not the attraction).",
+  "01665": [
+    {
+      "id": "01665-mashu-no-rivers",
+      "title": { "ja": "摩周湖", "en": "Lake Mashu" },
+      "ja": "摩周湖には流れ込む川も流れ出る川もなく、水位がほぼ一定に保たれています。アイヌ語では「カムイ・トー」（神の湖）と呼ばれます。",
+      "en": "No river flows into or out of Lake Mashu, so its water level barely changes. In the Ainu language it is called Kamui-to, “the lake of the gods”.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00002.html",
+      "about": "Q1194619",
+      "verified": true
+    },
+    {
+      "id": "01665-mashu-caldera",
+      "title": { "ja": "摩周カルデラ", "en": "Mashu Caldera" },
+      "ja": "摩周湖は約7,000年前の噴火で生まれたカルデラ湖で、周囲を高さ200～300メートルの絶壁に囲まれています。透明度は20メートル前後を保っています。",
+      "en": "Lake Mashu fills a caldera formed by an eruption about 7,000 years ago and is ringed by cliffs 200–300 m high. Its water is so clear that visibility stays at around 20 m.",
+      "category": "nature",
+      "period": { "ja": "約7,000年前", "en": "c. 7,000 years ago" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00002.html",
+      "about": "Q1194619",
+      "verified": true
+    },
+    {
+      "id": "01665-io-sulfur-railway",
+      "title": { "ja": "硫黄山の硫黄採掘", "en": "Sulfur mining on Mt. Io" },
+      "ja": "硫黄山では1877年に硫黄の採掘が始まり、1887年には硫黄を運ぶために北海道で2番目の鉄道が敷かれました。採掘場は1963年に閉鎖されています。",
+      "en": "Sulfur mining began on Mt. Io in 1877, and in 1887 Hokkaido's second railway was built to haul the sulfur away. The mine closed in 1963.",
+      "category": "history",
+      "period": { "ja": "1877〜1963年", "en": "1877–1963" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00003.html",
+      "about": "Q6921465",
+      "verified": true
+    },
+    {
+      "id": "01665-io-fumaroles",
+      "title": { "ja": "硫黄山（アトサヌプリ）", "en": "Mt. Io (Atosa-nupuri)" },
+      "ja": "アイヌ語で「裸の山」を意味するアトサヌプリ（硫黄山）は標高508メートルの火山で、大小約1,500の噴気孔から噴煙が上がります。その地熱が川湯温泉の源です。",
+      "en": "Atosa-nupuri (Mt. Io) — “bare mountain” in Ainu — is a 508 m volcano where some 1,500 fumaroles vent steam. Its geothermal heat feeds the Kawayu hot springs.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00003.html",
+      "about": "Q6921465",
+      "covers": ["Q6921465"],
+      "verified": true
+    },
+    {
+      "id": "01665-kussharo-sunayu",
+      "title": { "ja": "屈斜路湖", "en": "Lake Kussharo" },
+      "ja": "屈斜路湖は世界最大級のカルデラ湖のひとつです。湖岸の砂を掘ると温泉が湧く「砂湯」があり、冬はシベリアから渡ってくるオオハクチョウを露天風呂から眺められます。",
+      "en": "Lake Kussharo is one of the world's largest caldera lakes. At Sunayu, hot water wells up wherever you dig into the beach, and in winter you can watch whooper swans from Siberia while soaking in an open-air bath.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00004.html",
+      "about": "Q1329458",
+      "covers": ["Q1329458"],
+      "verified": true
+    }
+  ],
+  "01206": [
+    {
+      "id": "01206-akan-marimo",
+      "title": { "ja": "阿寒湖のマリモ", "en": "Marimo of Lake Akan" },
+      "ja": "直径15cm以上の球状のマリモが群生するのは阿寒湖だけです。「阿寒湖のマリモ」は1921年に天然記念物、1952年には特別天然記念物に指定されました。",
+      "en": "Lake Akan is the only place where colonies of spherical marimo algae 15 cm or more across grow. The lake's marimo were made a Natural Monument in 1921 and a Special Natural Monument in 1952.",
+      "category": "nature",
+      "period": { "ja": "1921年・1952年指定", "en": "designated 1921, 1952" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00018.html",
+      "about": "Q429402",
+      "verified": true
+    },
+    {
+      "id": "01206-marimo-naming",
+      "title": { "ja": "マリモの名付け親", "en": "How marimo got their name" },
+      "ja": "マリモは1897年、札幌農学校の学生・川上瀧彌が阿寒湖で日本で初めて見つけ、丸い形の藻という意味で名付けました。アイヌ語では「トラサンベ」（湖の御霊）と呼ばれます。",
+      "en": "Marimo were first found in Japan in 1897 at Lake Akan by Takiya Kawakami, a student of Sapporo Agricultural College, who named them after their round shape. In Ainu they are called torasampe, “spirit of the lake”.",
+      "category": "history",
+      "period": { "ja": "1897年", "en": "1897" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00018.html",
+      "about": "Q429402",
+      "verified": true
+    },
+    {
+      "id": "01206-akan-ramsar",
+      "title": { "ja": "阿寒湖", "en": "Lake Akan" },
+      "ja": "阿寒湖は2005年にラムサール条約の登録湿地となりました。日本最大の淡水魚とされるイトウや、ヒメマスも暮らしています。",
+      "en": "Lake Akan was listed as a Ramsar wetland in 2005. It is also home to the Sakhalin taimen — said to be Japan's largest freshwater fish — and kokanee salmon.",
+      "category": "nature",
+      "period": { "ja": "2005年登録", "en": "listed 2005" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00012.html",
+      "more": [{ "name": "観光庁 地域観光資源の多言語解説文データベース", "url": "https://www.mlit.go.jp/tagengo-db/H30-00016.html" }],
+      "about": "Q429402",
+      "covers": ["Q429402"],
+      "verified": true
+    },
+    {
+      "id": "01206-meakan-machinesir",
+      "title": { "ja": "雌阿寒岳", "en": "Mt. Meakan" },
+      "ja": "標高1,499メートルの雌阿寒岳は、アイヌ語で「雌山」を意味するマチネシリと呼ばれ、阿寒湖の東にそびえる雄阿寒岳の妻だと言い伝えられています。",
+      "en": "Mt. Meakan (1,499 m) is called Machinesir, “female mountain”, in Ainu, and is said to be the wife of Mt. Oakan on the other side of Lake Akan.",
+      "category": "culture",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/H30-00021.html",
+      "more": [{ "name": "観光庁 地域観光資源の多言語解説文データベース", "url": "https://www.mlit.go.jp/tagengo-db/H30-00022.html" }],
+      "about": "Q472705",
+      "verified": true
+    }
+  ]
+}

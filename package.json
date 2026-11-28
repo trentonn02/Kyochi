@@ -1,7 +1,7 @@
 {
   "name": "kyouchi",
   "private": true,
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "郷知 Kyouchi — Japan municipality geography learning atlas",
   "type": "module",
   "scripts": {
@@ -12,7 +12,8 @@
     "tauri": "tauri",
     "data:geo": "node --max-old-space-size=20000 scripts/build-geo.mjs",
     "data:dem": "node scripts/fetch-dem.mjs && node --max-old-space-size=8000 scripts/build-terrain.mjs",
-    "data:facts": "node scripts/fetch-wikidata.mjs && node scripts/build-facts.mjs",
+    "data:facts": "node scripts/fetch-wikidata.mjs && node scripts/fetch-wikidata-sites.mjs && node scripts/fetch-tagengo.mjs && node scripts/verify-facts.mjs && node scripts/build-facts.mjs && node scripts/facts-report.mjs",
+    "data:facts:build": "node scripts/verify-facts.mjs --no-fetch && node scripts/build-facts.mjs && node scripts/facts-report.mjs",
     "data:validate": "node scripts/validate.mjs"
   },
   "dependencies": {
