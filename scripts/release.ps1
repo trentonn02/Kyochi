@@ -86,6 +86,8 @@ gh release create $tag $setup $sig $latest --repo $repo --title "Kyouchi $Versio
 if ($LASTEXITCODE -ne 0) { throw "Creating the GitHub release failed" }
 Remove-Item $notesFile -ErrorAction SilentlyContinue
 
+# keep only the newest installer in the project folder (all versions stay on GitHub Releases)
+Get-ChildItem $root -Filter 'Kyouchi_*_x64-setup.exe' | Where-Object { $_.Name -ne $setupName } | Remove-Item -Force -ErrorAction SilentlyContinue
 Copy-Item $setup $root -Force
 Write-Host ""
 Write-Host "Released Kyouchi $Version" -ForegroundColor Green
