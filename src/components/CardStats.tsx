@@ -33,7 +33,7 @@ export function CardStats({ unit }: { unit: string }) {
               <td title={t('reviews')}>
                 <span className="ok">{c.correct}</span>/<span className="ng">{c.incorrect}</span>
               </td>
-              <td title={t('stability')}>{t('days', { n: c.stability < 1 ? c.stability.toFixed(1) : Math.round(c.stability) })}</td>
+              <td title={t('stability')}>{t('days', { n: c.stability < 0.5 ? '<1' : Math.round(c.stability) })}</td>
               <td title={t('retention')}>{Math.round(r * 100)}%</td>
               <td title={t('nextReview')}>{c.due <= now ? t('dueNow') : fmtDate(c.due)}</td>
             </tr>

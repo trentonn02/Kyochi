@@ -118,11 +118,6 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
           </div>
           <Heatmap counts={heat} due={due} />
         </section>
-        <p className="lobby-note">
-          {settings.lang === 'ja'
-            ? '初めての区域は、まず場所と名前を確認してから四択で覚えます。新しい区域は少しずつ復習の間に混ざって出てきます。慣れてきたら地図上で場所を答える問題が加わり、二つの方向は別々に記録されます。'
-            : 'New places are introduced first and practiced with four-option questions; they are mixed in a few at a time between your other questions. Once familiar, map questions are added; the two directions are scheduled independently.'}
-        </p>
       </div>
     </div>
   );
@@ -550,7 +545,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
   }, [target, island]);
   // "what is this place called?" about an island: a ring marks which island is meant (they are tiny at the
   // zoom that shows the whole chain)
-  const ring = useMemo(() => (island && item.kind === 'recognize' ? { lon: unit.label[0], lat: unit.label[1], rKm: Math.max(2, Math.sqrt(unit.areaKm2 / Math.PI) * 1.6) } : null), [island, item.kind, unit]);
+  const ring = useMemo(() => (island && item.kind === 'recognize' ? { lon: unit.label[0], lat: unit.label[1], rKm: Math.max(4, Math.sqrt(unit.areaKm2 / Math.PI) * 2.6) } : null), [island, item.kind, unit]);
   const focus = useMemo(() => {
     if (island) {
       // a locate question (and auto-zoom off) shows the mainland together with the whole island chain, so the

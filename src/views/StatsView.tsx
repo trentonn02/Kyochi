@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
@@ -248,7 +248,6 @@ export function StatsView() {
                 <Kpi n={summary.due} label={t('workload')} />
               </div>
               <LevelBar levels={summary.levels} total={summary.total} />
-              <p className="muted small">{ja ? '「長期記憶」は、二つの方向の両方で記憶の安定度が30日以上かつ現在の想起確率が85%以上の区域です。一度の正解では到達しません。' : '“Mastered” requires memory stability ≥ 30 days in BOTH directions and current recall ≥ 85% — never a single correct answer.'}</p>
               <div className="kpi-period-head label-small">
                 {t(`p${period}` as any)}
                 {scope.type === 'pref' ? ` · ${prefName(scope.code)}` : scope.type === 'region' ? ` · ${ja ? db.region(scope.id)!.name : db.region(scope.id)!.en}` : ja ? ' · 全国' : ' · All of Japan'}
@@ -344,7 +343,7 @@ export function StatsView() {
           <RankList items={difficult} name={prefName} detailLabel={ja ? '誤答率' : 'errors'} />
         </Panel>
         <Panel title={t('rankReviewed')}>
-          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率 · 回答数' : 'accuracy · answers'} onClick={setSelected} />
+          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率' : 'accuracy'} onClick={setSelected} />
         </Panel>
         </div>
       </div>
@@ -398,14 +397,48 @@ function LevelBar({ levels, total }: { levels: number[]; total: number }) {
 
 function Legend() {
   const t = useT();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: Event) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !ref.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, [open]);
   return (
-    <div className="map-legend">
+    <div className="map-legend" ref={ref}>
+      <button className="legend-info-btn" aria-expanded={open} title={t('levelInfo')} aria-label={t('levelInfo')} onClick={() => setOpen((o) => !o)}>
+        i
+      </button>
       {LEVEL_COLORS.map((c, i) => (
         <span key={i}>
           <i style={{ background: c }} />
           {t(`level${i}` as any)}
         </span>
       ))}
+      {open && (
+        <div className="legend-info" role="dialog" aria-label={t('levelInfo')}>
+          <div className="label-small">{t('levelInfo')}</div>
+          <dl>
+            {LEVEL_COLORS.map((c, i) => (
+              <div key={i}>
+                <dt>
+                  <i style={{ background: c }} />
+                  {t(`level${i}` as any)}
+                </dt>
+                <dd>{t(`levelInfo${i}` as any)}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="muted small">{t('levelInfoNote')}</p>
+        </div>
+      )}
     </div>
   );
 }
@@ -447,7 +480,9 @@ function RankList({ items, name, pct, detailLabel, onClick }: { items: Ranked[];
         <li key={it.id} onClick={onClick ? () => onClick(it.id) : undefined} className={onClick ? 'click' : ''}>
           <span className="rank-name">{name(it.id)}</span>
           <span className="rank-bar"><span style={{ width: `${(it.score / max) * 100}%` }} /></span>
-          <span className="rank-val" title={detailLabel}>{pct ? `${Math.round(it.score * 100)}%` : it.detail ?? it.score}</span>
+          <span className="rank-val" title={[detailLabel, it.answers != null ? t('answersN', { n: it.answers }) : null].filter(Boolean).join(' · ') || undefined}>
+            {pct ? `${Math.round(it.score * 100)}%` : it.detail ?? Math.round(it.score)}
+          </span>
         </li>
       ))}
     </ol>

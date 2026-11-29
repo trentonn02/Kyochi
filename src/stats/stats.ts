@@ -55,6 +55,8 @@ export interface Ranked {
   id: string;
   score: number;
   detail?: string;
+  /** number of answers behind the figure (shown on hover) */
+  answers?: number;
 }
 
 /** Mean mastery score (recall probability × memory maturity) of a group of units. */
@@ -226,7 +228,7 @@ export function mostReviewedFromLogs(logs: ReviewLog[], n = 8): Ranked[] {
     m.set(l.unit, e);
   }
   return [...m.entries()]
-    .map(([id, e]) => ({ id, score: e.n, detail: `${Math.round((e.ok / e.n) * 100)}% · ${e.n}` }))
+    .map(([id, e]) => ({ id, score: e.n, detail: `${Math.round((e.ok / e.n) * 100)}%`, answers: e.n }))
     .sort((a, b) => b.score - a.score)
     .slice(0, n);
 }
@@ -244,7 +246,7 @@ export function difficultyFromLogs(db: AtlasDB, logs: ReviewLog[]): Ranked[] {
   }
   return [...m.entries()]
     .filter(([, e]) => e.n >= 8)
-    .map(([id, e]) => ({ id, score: e.bad / e.n, detail: `${Math.round((e.bad / e.n) * 100)}%` }))
+    .map(([id, e]) => ({ id, score: e.bad / e.n, detail: `${Math.round((e.bad / e.n) * 100)}%`, answers: e.n }))
     .sort((a, b) => b.score - a.score);
 }
 

@@ -50,7 +50,7 @@ export interface AtlasMapProps {
    */
   focus?: { codes: string[]; key: string; maxZoom?: number; mode?: 'fit' | 'pan'; boxes?: Box[]; withHome?: boolean };
   hint?: { lon: number; lat: number; rKm: number } | null;
-  /** a ring marking a small place (e.g. a remote island) — never smaller than ~18 screen px */
+  /** a ring marking a small place (e.g. a remote island) — never smaller than ~30 screen px */
   ring?: { lon: number; lat: number; rKm: number } | null;
   showWardBoundaries?: boolean;
   className?: string;
@@ -669,7 +669,7 @@ function RingMarker({ proj, k, lon, lat, rKm }: { proj: GeoProjection; k: number
   const c = proj([lon, lat]);
   const e = proj([lon, lat + rKm / 111]);
   if (!c || !e) return null;
-  const r = Math.max(Math.abs(c[1] - e[1]), 18 / k);
+  const r = Math.max(Math.abs(c[1] - e[1]), 30 / k);
   return (
     <g className="target-ring" aria-hidden>
       <circle cx={c[0]} cy={c[1]} r={r} className="ring-halo" />
