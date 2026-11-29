@@ -282,6 +282,11 @@ const ja = {
   secReview: '復習の設定',
   secData: 'データ',
   outlines: '学習画面の地図',
+  satelliteGroup: '航空写真',
+  satellite: '地図に航空写真を表示',
+  satelliteFill: '色の濃さ',
+  satelliteNote: '学習・都道府県・統計の地図の下に国土地理院の航空写真（シームレス空中写真）を表示します。写真はインターネットから読み込まれ、オフラインのときは通常の地図になります。',
+  satelliteCredit: '出典：国土地理院',
   studyContext: '周辺の都道府県を暗く表示',
   contextOpacity: '周辺の暗さ',
   borders: '境界線（市区町村・都道府県）',
@@ -335,7 +340,7 @@ const ja = {
   closeBody: 'もう一度どうぞ',
   dirRecognizeTyped: '場所 → 名前（入力）',
   about: 'このアプリについて',
-  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。豆知識：観光庁「地域観光資源の多言語解説文データベース」（解説文をもとに当アプリが独自に要約・再構成。原文は観光庁の地域観光資源の多言語解説整備支援事業で作成されたもの）、文化庁「国指定文化財等データベース」、文化遺産オンライン、Wikidata（CC0）ほか。各豆知識に出典を記載しています。',
+  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。航空写真：国土地理院 シームレス空中写真（地理院タイル）。豆知識：観光庁「地域観光資源の多言語解説文データベース」（解説文をもとに当アプリが独自に要約・再構成。原文は観光庁の地域観光資源の多言語解説整備支援事業で作成されたもの）、文化庁「国指定文化財等データベース」、文化遺産オンライン、Wikidata（CC0）ほか。各豆知識に出典を記載しています。',
 };
 
 const en: typeof ja = {
@@ -616,6 +621,11 @@ const en: typeof ja = {
   secReview: 'Review settings',
   secData: 'Data',
   outlines: 'Study map',
+  satelliteGroup: 'Aerial photos',
+  satellite: 'Show aerial photos on the map',
+  satelliteFill: 'Colour strength',
+  satelliteNote: 'Shows GSI aerial photography (seamless orthophotos) under the study, prefecture and stats maps. Photos are loaded from the internet; offline, the normal map is shown.',
+  satelliteCredit: 'Source: GSI Japan',
   studyContext: 'Show surrounding prefectures (darkened)',
   contextOpacity: 'Darkness of the surroundings',
   borders: 'Borders (municipalities and prefectures)',
@@ -669,7 +679,7 @@ const en: typeof ja = {
   closeBody: 'Try once more',
   dirRecognizeTyped: 'Place → name (typed)',
   about: 'About',
-  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
+  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Aerial photos: GSI seamless orthophotos (GSI tiles).Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
 };
 
 export const STRINGS = { ja, en };

@@ -137,6 +137,21 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <ThemeEditor />
         </Group>
 
+        <Group title={t('satelliteGroup')}>
+          <div className="outline-block">
+            <Row label={t('satellite')}>
+              <Toggle on={settings.satellite} onChange={(v) => set('satellite', v)} />
+            </Row>
+            <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
+              <span>
+                {t('satelliteFill')}: {Math.round(settings.satelliteFill * 100)}%
+              </span>
+              <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteFill} disabled={!settings.satellite} onChange={(e) => set('satelliteFill', Number(e.target.value))} />
+            </div>
+          </div>
+          <p className="muted small">{t('satelliteNote')}</p>
+        </Group>
+
         <Group title={t('outlines')}>
           <div className="outline-block">
             <Row label={t('studyContext')}>

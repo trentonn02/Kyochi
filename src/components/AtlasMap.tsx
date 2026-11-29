@@ -356,8 +356,13 @@ export function AtlasMap(props: AtlasMapProps) {
   const showLabels = props.labels !== 'none' && !!props.labelFor;
   const detail = detailFor(transform.k);
 
+  const satellite = settings.satellite;
   return (
-    <div ref={wrapRef} className={'atlas-map ' + (props.className ?? '')}>
+    <div
+      ref={wrapRef}
+      className={'atlas-map ' + (satellite ? 'satellite ' : '') + (props.className ?? '')}
+      style={satellite ? ({ '--sat-fill': settings.satelliteFill } as React.CSSProperties) : undefined}
+    >
       <svg
         ref={svgRef}
         width={size!.w}
@@ -376,6 +381,7 @@ export function AtlasMap(props: AtlasMapProps) {
         </defs>
         <g className="panel main">
           <g ref={mainRef} transform={tRef.current.toString()}>
+            {satellite && <SatelliteLayer panel={panel} t={transform} />}
             {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
             <HighlightLayer panel={panel} detail={detail} geometry={props.geometry} highlights={highlights} />
@@ -384,6 +390,11 @@ export function AtlasMap(props: AtlasMapProps) {
           {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} />}
         </g>
       </svg>
+      {satellite && (
+        <a className="sat-credit" href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noreferrer">
+          {settings.lang === 'ja' ? '出典：国土地理院' : 'Source: GSI Japan'}
+        </a>
+      )}
       <div className="map-zoom">
         <button onClick={() => zoomBy(1.6)} aria-label="zoom in">＋</button>
         <button onClick={() => zoomBy(1 / 1.6)} aria-label="zoom out">－</button>
@@ -401,6 +412,48 @@ export function AtlasMap(props: AtlasMapProps) {
 }
 
 // ---------- layers ----------
+/**
+ * GSI aerial photos (地理院タイル「全国最新写真（シームレス）」, Web Mercator XYZ tiles) under the map. The map's own
+ * projection is d3's geoMercator, so a tile is an axis-aligned rectangle in map coordinates and needs no warping:
+ * x = 2πs·X + (tx − πs), where X ∈ [0,1] is the Web Mercator coordinate and s / tx the projection's scale / translate.
+ * Tiles are picked for the settled zoom (≈256 screen px each), with a coarser level underneath so the view is never
+ * blank while sharper tiles load. Missing tiles (open sea) simply don't render.
+ */
+const SAT_URL = (z: number, x: number, y: number) => `https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${z}/${x}/${y}.jpg`;
+const SatelliteLayer = memo(function SatelliteLayer({ panel, t }: { panel: Panel; t: ZoomTransform }) {
+  const s = panel.proj.scale();
+  const [tx, ty] = panel.proj.translate();
+  const world = 2 * Math.PI * s;
+  const ox = tx - Math.PI * s, oy = ty - Math.PI * s;
+  const [, , w, h] = panel.rect;
+  // visible area in map coordinates, limited to the map's own extent (plus a margin for the surroundings)
+  const ex = panel.extent;
+  const m = Math.max(ex[2] - ex[0], ex[3] - ex[1]) * 0.35;
+  const vx0 = Math.max(t.invertX(0), ex[0] - m), vx1 = Math.min(t.invertX(w), ex[2] + m);
+  const vy0 = Math.max(t.invertY(0), ex[1] - m), vy1 = Math.min(t.invertY(h), ex[3] + m);
+  if (vx1 <= vx0 || vy1 <= vy0) return null;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const zf = Math.round(Math.log2((world * t.k * dpr) / 256));
+  const clampZ = (z: number) => Math.max(2, Math.min(18, z));
+  const levels = [...new Set([clampZ(zf - 3), clampZ(zf)])];
+  const tiles: { key: string; href: string; x: number; y: number; size: number }[] = [];
+  for (const z of levels) {
+    const n = 2 ** z, size = world / n;
+    const i0 = Math.max(0, Math.floor((vx0 - ox) / size)), i1 = Math.min(n - 1, Math.floor((vx1 - ox) / size));
+    const j0 = Math.max(0, Math.floor((vy0 - oy) / size)), j1 = Math.min(n - 1, Math.floor((vy1 - oy) / size));
+    if ((i1 - i0 + 1) * (j1 - j0 + 1) > 160) continue; // never flood the tile server
+    for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) tiles.push({ key: `${z}/${i}/${j}`, href: SAT_URL(z, i, j), x: ox + i * size, y: oy + j * size, size });
+  }
+  const seam = 0.6 / t.k; // overlap by ~half a screen pixel so tile edges never show hairline gaps
+  return (
+    <g className="satellite-tiles" aria-hidden>
+      {tiles.map((p) => (
+        <image key={p.key} href={p.href} x={p.x} y={p.y} width={p.size + seam} height={p.size + seam} preserveAspectRatio="none" />
+      ))}
+    </g>
+  );
+});
+
 /** Darkened neighbouring prefectures around the studied area (context only: no hover, no clicks). */
 const ContextLayer = memo(function ContextLayer({ panel, context, exclude, detail }: { panel: Panel; context: Map<string, AreaFeature>; exclude: string; detail: number }) {
   const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);

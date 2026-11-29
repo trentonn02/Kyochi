@@ -56,6 +56,10 @@ export interface Settings {
   studyContext: boolean;
   /** how dark the surrounding prefectures are: 0 = invisible … 1 = black */
   contextOpacity: number;
+  /** 2D maps: show GSI aerial photos (loaded online) under the municipalities */
+  satellite: boolean;
+  /** how strongly the municipality colours cover the photos: 0 = clear photo … 1 = opaque */
+  satelliteFill: number;
   /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
@@ -160,6 +164,8 @@ export const DEFAULT_SETTINGS: Settings = {
   borderLines: true,
   studyContext: false,
   contextOpacity: 0.3,
+  satellite: false,
+  satelliteFill: 0.15,
   activePrefs: [],
   prefReview: {},
   heatPalette: 'green',
