@@ -1,0 +1,3989 @@
+{
+ "07201": [
+  {
+   "id": "07201-site-Q11361516",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下鳥渡供養石塔",
+    "en": "Shimotoriwata Memorial Stele"
+   },
+   "text": {
+    "ja": "下鳥渡供養石塔（板碑）は国の史跡に指定されています。",
+    "en": "Shimotoriwata Memorial Stele, an itabi, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/356"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11361516"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11361516"
+  },
+  {
+   "id": "07201-site-Q15221182",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福島県営あづま球場",
+    "en": "Fukushima Azuma Baseball Stadium"
+   },
+   "text": {
+    "ja": "福島県営あづま球場（スタジアム）があります。",
+    "en": "Home to Fukushima Azuma Baseball Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15221182"
+   },
+   "verification": "wikidata",
+   "qid": "Q15221182"
+  },
+  {
+   "id": "07201-site-Q718441",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "吾妻小富士",
+    "en": "Mount Azuma-kofuji"
+   },
+   "text": {
+    "ja": "吾妻小富士（火山）があります。",
+    "en": "Home to Mount Azuma-kofuji (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q718441"
+   },
+   "verification": "wikidata",
+   "qid": "Q718441"
+  },
+  {
+   "id": "07201-site-Q5507735",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福島県立美術館",
+    "en": "Fukushima Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "福島県立美術館（美術館）があります。",
+    "en": "Home to Fukushima Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5507735"
+   },
+   "verification": "wikidata",
+   "qid": "Q5507735"
+  },
+  {
+   "id": "07201-born-Q2321731",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木重義",
+    "en": "Shigeyoshi Suzuki"
+   },
+   "text": {
+    "ja": "鈴木重義（サッカー指導者・サッカー選手、1902年生まれ）の出生地です。",
+    "en": "Birthplace of Shigeyoshi Suzuki (association football coach, association football player, b. 1902)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2321731"
+   },
+   "verification": "wikidata",
+   "qid": "Q2321731"
+  },
+  {
+   "id": "07201-born-Q11668810",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高倉麻子",
+    "en": "Asako Takakura"
+   },
+   "text": {
+    "ja": "高倉麻子（サッカー指導者・サッカー選手、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Asako Takakura (association football coach, association football player, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11668810"
+   },
+   "verification": "wikidata",
+   "qid": "Q11668810"
+  },
+  {
+   "id": "07201-born-Q2483620",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋英辰",
+    "en": "Hidetoki Takahashi"
+   },
+   "text": {
+    "ja": "高橋英辰（サッカー指導者・サッカー選手、1916年生まれ）の出生地です。",
+    "en": "Birthplace of Hidetoki Takahashi (association football coach, association football player, b. 1916)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2483620"
+   },
+   "verification": "wikidata",
+   "qid": "Q2483620"
+  },
+  {
+   "id": "07201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約769.01 km²で、福島県の59市町村中3番目の広さです。",
+    "en": "Fukushima covers about 769.01 km², ranking 3 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "東吾妻山",
+    "en": "Mount Higashiazuma"
+   },
+   "text": {
+    "ja": "域内の最高地点は東吾妻山（標高1,975 m）です。",
+    "en": "Its highest point is Mount Higashiazuma, at 1,975 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11526333"
+   },
+   "verification": "wikidata",
+   "qid": "Q11526333"
+  },
+  {
+   "id": "07201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白石市、七ヶ宿町、米沢市、高畠町、二本松市、伊達市 ほか3 です。",
+    "en": "It shares land borders with Shiroishi, Shichikashuku, Yonezawa, Takahata, Nihonmatsu, Date and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07202": [
+  {
+   "id": "07202-site-Q1365061",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "若松城",
+    "en": "Aizuwakamatsu Castle"
+   },
+   "text": {
+    "ja": "若松城（日本の城）は国の史跡に指定されています。",
+    "en": "Aizuwakamatsu Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1365061"
+   },
+   "period": {
+    "ja": "1384年",
+    "en": "1384"
+   },
+   "verification": "wikidata",
+   "qid": "Q1365061"
+  },
+  {
+   "id": "07202-site-Q4118933",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "御薬園",
+    "en": "Oyaku-en"
+   },
+   "text": {
+    "ja": "御薬園は国の名勝に指定されています。",
+    "en": "Oyaku-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/350"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4118933"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209620"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q4118933"
+  },
+  {
+   "id": "07202-site-Q11535740",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "会津さざえ堂",
+    "en": "Aizu Sazae-dō"
+   },
+   "text": {
+    "ja": "会津さざえ堂（栄螺堂）は国の重要文化財です。",
+    "en": "Aizu Sazae-dō, a sazae-dō, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/202"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11535740"
+    }
+   ],
+   "period": {
+    "ja": "1995年指定",
+    "en": "designated 1995"
+   },
+   "verification": "official",
+   "qid": "Q11535740"
+  },
+  {
+   "id": "07202-site-Q1140672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "猪苗代湖",
+    "en": "Lake Inawashiro"
+   },
+   "text": {
+    "ja": "猪苗代湖（構造湖）があります。",
+    "en": "Home to Lake Inawashiro (tectonic lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1140672"
+   },
+   "verification": "wikidata",
+   "qid": "Q1140672"
+  },
+  {
+   "id": "07202-site-Q4352239",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福島県立博物館",
+    "en": "Fukushima Museum"
+   },
+   "text": {
+    "ja": "福島県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Fukushima Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4352239"
+   },
+   "verification": "wikidata",
+   "qid": "Q4352239"
+  },
+  {
+   "id": "07202-site-Q11666635",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飯盛山",
+    "en": "Mount Iimori"
+   },
+   "text": {
+    "ja": "飯盛山（山）があります。",
+    "en": "Home to Mount Iimori (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666635"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666635"
+  },
+  {
+   "id": "07202-born-Q744989",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊東正義",
+    "en": "Masayoshi Ito"
+   },
+   "text": {
+    "ja": "伊東正義（政治家・外交官、1913年生まれ）の出生地です。",
+    "en": "Birthplace of Masayoshi Ito (politician, diplomat, b. 1913)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q744989"
+   },
+   "verification": "wikidata",
+   "qid": "Q744989"
+  },
+  {
+   "id": "07202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約381.48 km²で、福島県の59市町村中11番目の広さです。",
+    "en": "Aizuwakamatsu covers about 381.48 km², ranking 11 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07202-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "大戸岳",
+    "en": "Mount Ōto"
+   },
+   "text": {
+    "ja": "域内の最高地点は大戸岳（標高1,416 m）です。",
+    "en": "Its highest point is Mount Ōto, at 1,416 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11435524"
+   },
+   "verification": "wikidata",
+   "qid": "Q11435524"
+  },
+  {
+   "id": "07202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、喜多方市、天栄村、下郷町、磐梯町、猪苗代町 ほか3 です。",
+    "en": "It shares land borders with Koriyama, Kitakata, Ten-ei, Shimogo, Bandai, Inawashiro and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07203": [
+  {
+   "id": "07203-site-Q11451162",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "安積疏水",
+    "en": "Asaka Canal"
+   },
+   "text": {
+    "ja": "安積疏水は文化庁の日本遺産に認定されています。",
+    "en": "Asaka Canal is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11451162"
+   },
+   "verification": "wikidata",
+   "qid": "Q11451162"
+  },
+  {
+   "id": "07203-site-Q11434323",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大安場古墳群",
+    "en": "Ōyasuba Kofun"
+   },
+   "text": {
+    "ja": "大安場古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ōyasuba Kofun, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3260"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11434323"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11434323"
+  },
+  {
+   "id": "07203-site-Q21652646",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大安場史跡公園",
+    "en": "Ōyasuba Historic Park"
+   },
+   "text": {
+    "ja": "大安場史跡公園（考古学公園）は国の史跡に指定されています。",
+    "en": "Ōyasuba Historic Park, an archaeological park, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21652646"
+   },
+   "verification": "wikidata",
+   "qid": "Q21652646"
+  },
+  {
+   "id": "07203-site-Q123436706",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鹿島神社のペグマタイト岩脈",
+    "en": null
+   },
+   "text": {
+    "ja": "鹿島神社のペグマタイト岩脈は国の天然記念物に指定されています。",
+    "en": "鹿島神社のペグマタイト岩脈 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123436706"
+   },
+   "verification": "wikidata",
+   "qid": "Q123436706"
+  },
+  {
+   "id": "07203-site-Q1140672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "猪苗代湖",
+    "en": "Lake Inawashiro"
+   },
+   "text": {
+    "ja": "猪苗代湖（構造湖）があります。",
+    "en": "Home to Lake Inawashiro (tectonic lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1140672"
+   },
+   "verification": "wikidata",
+   "qid": "Q1140672"
+  },
+  {
+   "id": "07203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約758.54 km²で、福島県の59市町村中4番目の広さです。",
+    "en": "Koriyama covers about 758.54 km², ranking 4 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、須賀川市、二本松市、田村市、本宮市、大玉村 ほか5 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Sukagawa, Nihonmatsu, Tamura, Motomiya, Otama and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07204": [
+  {
+   "id": "07204-site-Q3095180",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白水阿弥陀堂",
+    "en": "Shiramizu Amida-dō"
+   },
+   "text": {
+    "ja": "白水阿弥陀堂（阿弥陀堂）は国宝に指定されています。",
+    "en": "Shiramizu Amida-dō, an Amida-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/204"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3095180"
+    }
+   ],
+   "period": {
+    "ja": "1902年指定",
+    "en": "designated 1902"
+   },
+   "verification": "official",
+   "qid": "Q3095180"
+  },
+  {
+   "id": "07204-site-Q123510391",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "照島ウ生息地",
+    "en": "Terushima Cormorant Habitat"
+   },
+   "text": {
+    "ja": "照島ウ生息地は国の天然記念物に指定されています。",
+    "en": "Terushima Cormorant Habitat is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/376"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123510391"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201136"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123510391"
+  },
+  {
+   "id": "07204-site-Q17990175",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "甲塚古墳",
+    "en": "Kabutozuka Kofun"
+   },
+   "text": {
+    "ja": "甲塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kabutozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/342"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17990175"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17990175"
+  },
+  {
+   "id": "07204-site-Q11666702",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "飯野八幡宮",
+    "en": "Iino Hachimangū"
+   },
+   "text": {
+    "ja": "飯野八幡宮（八幡宮）は国の重要文化財です。",
+    "en": "Iino Hachimangū, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666702"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666702"
+  },
+  {
+   "id": "07204-site-Q4981824",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "いわき市考古資料館",
+    "en": "Iwaki City Archaeological Museum"
+   },
+   "text": {
+    "ja": "いわき市考古資料館（考古学博物館）があります。",
+    "en": "Home to Iwaki City Archaeological Museum (archaeological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4981824"
+   },
+   "verification": "wikidata",
+   "qid": "Q4981824"
+  },
+  {
+   "id": "07204-born-Q763876",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "髙萩洋次郎",
+    "en": "Takahagi Yojiro"
+   },
+   "text": {
+    "ja": "髙萩洋次郎（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Takahagi Yojiro (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q763876"
+   },
+   "verification": "wikidata",
+   "qid": "Q763876"
+  },
+  {
+   "id": "07204-born-Q195466",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "影山雅永",
+    "en": "Masanaga Kageyama"
+   },
+   "text": {
+    "ja": "影山雅永（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Masanaga Kageyama (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q195466"
+   },
+   "verification": "wikidata",
+   "qid": "Q195466"
+  },
+  {
+   "id": "07204-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福島県の59市町村の中で最も広い自治体です（約1,234.12 km²）。",
+    "en": "Iwaki is the largest of the 59 municipalities of Fukushima Prefecture by area (about 1,234.12 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は127もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 127 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田村市、鮫川村、平田村、古殿町、小野町、広野町 ほか3 です。",
+    "en": "It shares land borders with Tamura, Samegawa, Hirata, Furudono, Ono, Hirono and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07205": [
+  {
+   "id": "07205-site-Q522630",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "白河小峰城",
+    "en": "Komine Castle"
+   },
+   "text": {
+    "ja": "白河小峰城（日本の城）は国の史跡に指定されています。",
+    "en": "Komine Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q522630"
+   },
+   "period": {
+    "ja": "1340年",
+    "en": "1340"
+   },
+   "verification": "wikidata",
+   "qid": "Q522630"
+  },
+  {
+   "id": "07205-site-Q1191339",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "白河の関",
+    "en": "Shirakawa Barrier"
+   },
+   "text": {
+    "ja": "白河の関（関所）は国の史跡に指定されています。",
+    "en": "Shirakawa Barrier, a sekisho, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/381"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1191339"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162191"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1191339"
+  },
+  {
+   "id": "07205-site-Q11408225",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "南湖公園",
+    "en": "Nanko Park"
+   },
+   "text": {
+    "ja": "南湖公園（公園）は国の史跡に指定されています。",
+    "en": "Nanko Park, a park, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/344"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11408225"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137764"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11408225"
+  },
+  {
+   "id": "07205-born-Q56239504",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "遠藤純",
+    "en": "Jun Endo"
+   },
+   "text": {
+    "ja": "遠藤純（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Jun Endo (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56239504"
+   },
+   "verification": "wikidata",
+   "qid": "Q56239504"
+  },
+  {
+   "id": "07205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約305.72 km²で、福島県の59市町村中14番目の広さです。",
+    "en": "Shirakawa covers about 305.72 km², ranking 14 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天栄村、西郷村、泉崎村、中島村、矢吹町、棚倉町 ほか3 です。",
+    "en": "It shares land borders with Ten-ei, Nishigo, Izumizaki, Nakajima, Yabuki, Tanagura and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07207": [
+  {
+   "id": "07207-site-Q24871474",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "須賀川牡丹園",
+    "en": "Sukagawa Peony Garden"
+   },
+   "text": {
+    "ja": "須賀川牡丹園は国の名勝に指定されています。",
+    "en": "Sukagawa Peony Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24871474"
+   },
+   "verification": "wikidata",
+   "qid": "Q24871474"
+  },
+  {
+   "id": "07207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約279.93 km²で、福島県の59市町村中17番目の広さです。",
+    "en": "Sukagawa covers about 279.93 km², ranking 17 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、鏡石町、天栄村、玉川村、平田村 です。",
+    "en": "It shares land borders with Koriyama, Kagamiishi, Ten-ei, Tamakawa, Hirata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07208": [
+  {
+   "id": "07208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約555.58 km²で、福島県の59市町村中6番目の広さです。",
+    "en": "Kitakata covers about 555.58 km², ranking 6 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米沢市、小国町、飯豊町、会津若松市、北塩原村、西会津町 ほか5 です。",
+    "en": "It shares land borders with Yonezawa, Oguni, Iide, Aizuwakamatsu, Kitashiobara, Nishiaizu and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07209": [
+  {
+   "id": "07209-site-Q11660708",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "霊山",
+    "en": "Mount Ryōzen"
+   },
+   "text": {
+    "ja": "霊山（山）は国の史跡に指定されています。",
+    "en": "Mount Ryōzen, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11660708"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/353"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11660708"
+  },
+  {
+   "id": "07209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.82 km²で、福島県の59市町村中26番目の広さです。",
+    "en": "Soma covers about 197.82 km², ranking 26 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 丸森町、南相馬市、伊達市、新地町、飯舘村 です。",
+    "en": "It shares land borders with Marumori, Minamisoma, Date, Shinchi, Iitate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07210": [
+  {
+   "id": "07210-site-Q593054",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "二本松城",
+    "en": "Nihonmatsu Castle"
+   },
+   "text": {
+    "ja": "二本松城（日本の城）は国の史跡に指定されています。",
+    "en": "Nihonmatsu Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q593054"
+   },
+   "period": {
+    "ja": "1341年",
+    "en": "1341"
+   },
+   "verification": "wikidata",
+   "qid": "Q593054"
+  },
+  {
+   "id": "07210-site-Q11510912",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧二本松藩戒石銘碑",
+    "en": "Nihomatsu Domain Monumental Stele"
+   },
+   "text": {
+    "ja": "旧二本松藩戒石銘碑（碑）は国の史跡に指定されています。",
+    "en": "Nihomatsu Domain Monumental Stele, a stele, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11510912"
+   },
+   "verification": "wikidata",
+   "qid": "Q11510912"
+  },
+  {
+   "id": "07210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約345.02 km²で、福島県の59市町村中12番目の広さです。",
+    "en": "Nihonmatsu covers about 345.02 km², ranking 12 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福島市、郡山市、田村市、本宮市、川俣町、大玉村 ほか4 です。",
+    "en": "It shares land borders with Fukushima, Koriyama, Tamura, Motomiya, Kawamata, Otama and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07211": [
+  {
+   "id": "07211-site-Q4670566",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "あぶくま洞",
+    "en": "Abukuma-do"
+   },
+   "text": {
+    "ja": "あぶくま洞（展示洞窟）があります。",
+    "en": "Home to Abukuma-do (show cave)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4670566"
+   },
+   "verification": "wikidata",
+   "qid": "Q4670566"
+  },
+  {
+   "id": "07211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約459.14 km²で、福島県の59市町村中7番目の広さです。",
+    "en": "Tamura covers about 459.14 km², ranking 7 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、いわき市、二本松市、三春町、小野町、川内村 ほか3 です。",
+    "en": "It shares land borders with Koriyama, Iwaki, Nihonmatsu, Miharu, Ono, Kawauchi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07212": [
+  {
+   "id": "07212-site-Q11537784",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "桜井古墳",
+    "en": "Sakurai Kofun"
+   },
+   "text": {
+    "ja": "桜井古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sakurai Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/377"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11537784"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137997"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11537784"
+  },
+  {
+   "id": "07212-site-Q11583561",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "真野古墳群",
+    "en": "Mano Kofun Cluster"
+   },
+   "text": {
+    "ja": "真野古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Mano Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/394"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11583561"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11583561"
+  },
+  {
+   "id": "07212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約398.95 km²で、福島県の59市町村中8番目の広さです。",
+    "en": "Minamisoma covers about 398.95 km², ranking 8 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 相馬市、浪江町、飯舘村 です。",
+    "en": "It shares land borders with Soma, Namie, Iitate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07213": [
+  {
+   "id": "07213-site-Q11660708",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "霊山",
+    "en": "Mount Ryōzen"
+   },
+   "text": {
+    "ja": "霊山（山）は国の史跡に指定されています。",
+    "en": "Mount Ryōzen, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/353"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11660708"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11660708"
+  },
+  {
+   "id": "07213-site-Q11660718",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "霊山神社",
+    "en": "Ryōzen Shrine"
+   },
+   "text": {
+    "ja": "霊山神社（神社）があります。",
+    "en": "Home to Ryōzen Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11660718"
+   },
+   "period": {
+    "ja": "1881年",
+    "en": "1881"
+   },
+   "verification": "wikidata",
+   "qid": "Q11660718"
+  },
+  {
+   "id": "07213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約265.57 km²で、福島県の59市町村中19番目の広さです。",
+    "en": "Date covers about 265.57 km², ranking 19 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白石市、丸森町、福島市、相馬市、桑折町、国見町 ほか2 です。",
+    "en": "It shares land borders with Shiroishi, Marumori, Fukushima, Soma, Koori, Kunimi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07214": [
+  {
+   "id": "07214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約88.17 km²で、福島県の59市町村中41番目の広さです。",
+    "en": "Motomiya covers about 88.17 km², ranking 41 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、二本松市、大玉村、三春町 です。",
+    "en": "It shares land borders with Koriyama, Nihonmatsu, Otama, Miharu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07301": [
+  {
+   "id": "07301-born-Q16476",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "メイジー・ヒロノ",
+    "en": "Mazie Hirono"
+   },
+   "text": {
+    "ja": "メイジー・ヒロノ（著作家・弁護士、1947年生まれ）の出生地です。",
+    "en": "Birthplace of Mazie Hirono (writer, lawyer, b. 1947)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16476"
+   },
+   "verification": "wikidata",
+   "qid": "Q16476"
+  },
+  {
+   "id": "07301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.04 km²で、福島県の59市町村中53番目の広さです。",
+    "en": "Koori covers about 43.04 km², ranking 53 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊達郡に属しています（同じ郡：国見町、川俣町）。",
+    "en": "It belongs to 伊達郡 district, together with Kunimi, Kawamata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白石市、福島市、伊達市、国見町 です。",
+    "en": "It shares land borders with Shiroishi, Fukushima, Date, Kunimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07303": [
+  {
+   "id": "07303-site-Q11657581",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "阿津賀志山防塁",
+    "en": "Atsukashiyama Barrier"
+   },
+   "text": {
+    "ja": "阿津賀志山防塁（日本の城）は国の史跡に指定されています。",
+    "en": "Atsukashiyama Barrier, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/395"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11657581"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171545"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11657581"
+  },
+  {
+   "id": "07303-born-Q982153",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "渡邉千真",
+    "en": "Kazuma Watanabe"
+   },
+   "text": {
+    "ja": "渡邉千真（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuma Watanabe (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982153"
+   },
+   "verification": "wikidata",
+   "qid": "Q982153"
+  },
+  {
+   "id": "07303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.02 km²で、福島県の59市町村中54番目の広さです。",
+    "en": "Kunimi covers about 38.02 km², ranking 54 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊達郡に属しています（同じ郡：桑折町、川俣町）。",
+    "en": "It belongs to 伊達郡 district, together with Koori, Kawamata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白石市、伊達市、桑折町 です。",
+    "en": "It shares land borders with Shiroishi, Date, Koori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07308": [
+  {
+   "id": "07308-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約127.92 km²で、福島県の59市町村中33番目の広さです。",
+    "en": "Kawamata covers about 127.92 km², ranking 33 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07308-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊達郡に属しています（同じ郡：桑折町、国見町）。",
+    "en": "It belongs to 伊達郡 district, together with Koori, Kunimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07308-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福島市、二本松市、伊達市、浪江町、飯舘村 です。",
+    "en": "It shares land borders with Fukushima, Nihonmatsu, Date, Namie, Iitate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07322": [
+  {
+   "id": "07322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.57 km²で、福島県の59市町村中43番目の広さです。",
+    "en": "Otama covers about 79.57 km², ranking 43 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安達郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 安達郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、二本松市、本宮市 です。",
+    "en": "It shares land borders with Koriyama, Nihonmatsu, Motomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07342": [
+  {
+   "id": "07342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.36 km²で、福島県の59市町村中57番目の広さです。",
+    "en": "Kagamiishi covers about 31.36 km², ranking 57 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩瀬郡に属しています（同じ郡：天栄村）。",
+    "en": "It belongs to 岩瀬郡 district, together with Ten-ei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 須賀川市、天栄村、矢吹町、玉川村 です。",
+    "en": "It shares land borders with Sukagawa, Ten-ei, Yabuki, Tamakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07344": [
+  {
+   "id": "07344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約225.93 km²で、福島県の59市町村中22番目の広さです。",
+    "en": "Ten-ei covers about 225.93 km², ranking 22 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩瀬郡に属しています（同じ郡：鏡石町）。",
+    "en": "It belongs to 岩瀬郡 district, together with Kagamiishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、郡山市、白河市、須賀川市、鏡石町、下郷町 ほか2 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Koriyama, Shirakawa, Sukagawa, Kagamiishi, Shimogo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07362": [
+  {
+   "id": "07362-site-Q3594058",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大内宿",
+    "en": "Ōuchi-juku"
+   },
+   "text": {
+    "ja": "大内宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Ōuchi-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/4"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3594058"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149511"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3594058"
+  },
+  {
+   "id": "07362-site-Q11428345",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "塔のへつり",
+    "en": "Tō-no-Hetsuri"
+   },
+   "text": {
+    "ja": "塔のへつりは国の天然記念物に指定されています。",
+    "en": "Tō-no-Hetsuri is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/375"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11428345"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11428345"
+  },
+  {
+   "id": "07362-site-Q7110247",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大内ダム",
+    "en": "Ouchi Dam"
+   },
+   "text": {
+    "ja": "大内ダム（ロックフィルダム）があります。",
+    "en": "Home to Ouchi Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7110247"
+   },
+   "period": {
+    "ja": "1991年",
+    "en": "1991"
+   },
+   "verification": "wikidata",
+   "qid": "Q7110247"
+  },
+  {
+   "id": "07362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約318.4 km²で、福島県の59市町村中13番目の広さです。",
+    "en": "Shimogo covers about 318.4 km², ranking 13 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南会津郡に属しています（同じ郡：檜枝岐村、只見町、南会津町）。",
+    "en": "It belongs to 南会津郡 district, together with Hinoemata, Tadami, Minamiaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、天栄村、南会津町、昭和村、会津美里町、西郷村 ほか1 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Ten-ei, Minamiaizu, Showa, Aizumisato, Nishigo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07364": [
+  {
+   "id": "07364-site-Q2043091",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "尾瀬",
+    "en": "Oze"
+   },
+   "text": {
+    "ja": "尾瀬は国の特別天然記念物です。",
+    "en": "Oze is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2043091"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3089"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173645"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2043091"
+  },
+  {
+   "id": "07364-site-Q3695505",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "燧ヶ岳",
+    "en": "Mount Hiuchigatake"
+   },
+   "text": {
+    "ja": "燧ヶ岳（火山）があります。",
+    "en": "Home to Mount Hiuchigatake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695505"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695505"
+  },
+  {
+   "id": "07364-site-Q3321652",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "会津駒ヶ岳",
+    "en": "Mount Aizu-Komagatake"
+   },
+   "text": {
+    "ja": "会津駒ヶ岳（山）があります。",
+    "en": "Home to Mount Aizu-Komagatake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321652"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321652"
+  },
+  {
+   "id": "07364-site-Q11355802",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三条の滝",
+    "en": "Sanjō Falls"
+   },
+   "text": {
+    "ja": "三条の滝（滝）があります。",
+    "en": "Home to Sanjō Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11355802"
+   },
+   "verification": "wikidata",
+   "qid": "Q11355802"
+  },
+  {
+   "id": "07364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約391.18 km²で、福島県の59市町村中10番目の広さです。",
+    "en": "Hinoemata covers about 391.18 km², ranking 10 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南会津郡に属しています（同じ郡：下郷町、只見町、南会津町）。",
+    "en": "It belongs to 南会津郡 district, together with Shimogo, Tadami, Minamiaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 只見町、南会津町、日光市、片品村、魚沼市 です。",
+    "en": "It shares land borders with Tadami, Minamiaizu, Nikko, Katashina, Uonuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07367": [
+  {
+   "id": "07367-site-Q7674309",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "只見ダム",
+    "en": "Tadami Dam"
+   },
+   "text": {
+    "ja": "只見ダム（ダム）があります。",
+    "en": "Home to Tadami Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7674309"
+   },
+   "period": {
+    "ja": "1989年",
+    "en": "1989"
+   },
+   "verification": "wikidata",
+   "qid": "Q7674309"
+  },
+  {
+   "id": "07367-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約748.9 km²で、福島県の59市町村中5番目の広さです。",
+    "en": "Tadami covers about 748.9 km², ranking 5 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07367-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南会津郡に属しています（同じ郡：下郷町、檜枝岐村、南会津町）。",
+    "en": "It belongs to 南会津郡 district, together with Shimogo, Hinoemata, Minamiaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07367-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 檜枝岐村、南会津町、金山町、昭和村、三条市、魚沼市 ほか1 です。",
+    "en": "It shares land borders with Hinoemata, Minamiaizu, Kaneyama, Showa, Sanjo, Uonuma and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07368": [
+  {
+   "id": "07368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約888.09 km²で、福島県の59市町村中2番目の広さです。",
+    "en": "Minamiaizu covers about 888.09 km², ranking 2 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南会津郡に属しています（同じ郡：下郷町、檜枝岐村、只見町）。",
+    "en": "It belongs to 南会津郡 district, together with Shimogo, Hinoemata, Tadami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下郷町、檜枝岐村、只見町、昭和村、日光市、那須塩原市 です。",
+    "en": "It shares land borders with Shimogo, Hinoemata, Tadami, Showa, Nikko, Nasushiobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07402": [
+  {
+   "id": "07402-site-Q7080287",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雄国沼",
+    "en": "Oguni-numa Pond"
+   },
+   "text": {
+    "ja": "雄国沼は国の天然記念物に指定されています。",
+    "en": "Oguni-numa Pond is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7080287"
+   },
+   "verification": "wikidata",
+   "qid": "Q7080287"
+  },
+  {
+   "id": "07402-site-Q136214626",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "柏木城",
+    "en": "Kashiwagi Castle"
+   },
+   "text": {
+    "ja": "柏木城（日本の城）は国の史跡に指定されています。",
+    "en": "Kashiwagi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004155"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q136214626"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/520604"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q136214626"
+  },
+  {
+   "id": "07402-site-Q714605",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "磐梯山",
+    "en": "Mount Bandai"
+   },
+   "text": {
+    "ja": "磐梯山（成層火山）があります。",
+    "en": "Home to Mount Bandai (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714605"
+   },
+   "verification": "wikidata",
+   "qid": "Q714605"
+  },
+  {
+   "id": "07402-site-Q3070902",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "桧原湖",
+    "en": "Lake Hibara"
+   },
+   "text": {
+    "ja": "桧原湖（堰止湖）があります。",
+    "en": "Home to Lake Hibara (landslide-dammed lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3070902"
+   },
+   "period": {
+    "ja": "1888年",
+    "en": "1888"
+   },
+   "verification": "wikidata",
+   "qid": "Q3070902"
+  },
+  {
+   "id": "07402-site-Q3248015",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "諸橋近代美術館",
+    "en": "Morohashi Museum of Modern Art"
+   },
+   "text": {
+    "ja": "諸橋近代美術館（近代美術館）があります。",
+    "en": "Home to Morohashi Museum of Modern Art (museum of modern art)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3248015"
+   },
+   "verification": "wikidata",
+   "qid": "Q3248015"
+  },
+  {
+   "id": "07402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約234.48 km²で、福島県の59市町村中20番目の広さです。",
+    "en": "Kitashiobara covers about 234.48 km², ranking 20 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "耶麻郡に属しています（同じ郡：西会津町、磐梯町、猪苗代町）。",
+    "en": "It belongs to 耶麻郡 district, together with Nishiaizu, Bandai, Inawashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米沢市、喜多方市、磐梯町、猪苗代町 です。",
+    "en": "It shares land borders with Yonezawa, Kitakata, Bandai, Inawashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07405": [
+  {
+   "id": "07405-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約298.69 km²で、福島県の59市町村中15番目の広さです。",
+    "en": "Nishiaizu covers about 298.69 km², ranking 15 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07405-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "耶麻郡に属しています（同じ郡：北塩原村、磐梯町、猪苗代町）。",
+    "en": "It belongs to 耶麻郡 district, together with Kitashiobara, Bandai, Inawashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07405-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 喜多方市、会津坂下町、柳津町、金山町、阿賀町 です。",
+    "en": "It shares land borders with Kitakata, Aizubange, Yanaizu, Kaneyama, Aga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07407": [
+  {
+   "id": "07407-site-Q11492388",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "恵日寺",
+    "en": "Enichi-ji Temple"
+   },
+   "text": {
+    "ja": "恵日寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Enichi-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11492388"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q11492388"
+  },
+  {
+   "id": "07407-site-Q714605",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "磐梯山",
+    "en": "Mount Bandai"
+   },
+   "text": {
+    "ja": "磐梯山（成層火山）があります。",
+    "en": "Home to Mount Bandai (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714605"
+   },
+   "verification": "wikidata",
+   "qid": "Q714605"
+  },
+  {
+   "id": "07407-site-Q6922381",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "猫魔ヶ岳",
+    "en": "Mount Nekomagadake"
+   },
+   "text": {
+    "ja": "猫魔ヶ岳（山）があります。",
+    "en": "Home to Mount Nekomagadake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922381"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922381"
+  },
+  {
+   "id": "07407-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.21 km²で、福島県の59市町村中48番目の広さです。",
+    "en": "Bandai covers about 60.21 km², ranking 48 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07407-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "耶麻郡に属しています（同じ郡：北塩原村、西会津町、猪苗代町）。",
+    "en": "It belongs to 耶麻郡 district, together with Kitashiobara, Nishiaizu, Inawashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07407-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、喜多方市、北塩原村、猪苗代町 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Kitakata, Kitashiobara, Inawashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07408": [
+  {
+   "id": "07408-site-Q11630228",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "見祢の大石",
+    "en": "Mine Boulder"
+   },
+   "text": {
+    "ja": "見祢の大石は国の天然記念物に指定されています。",
+    "en": "Mine Boulder is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/373"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11630228"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11630228"
+  },
+  {
+   "id": "07408-site-Q11443742",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "天鏡閣",
+    "en": "Tenkyōkaku"
+   },
+   "text": {
+    "ja": "天鏡閣（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Tenkyōkaku, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443742"
+   },
+   "period": {
+    "ja": "1908年",
+    "en": "1908"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443742"
+  },
+  {
+   "id": "07408-site-Q30931837",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "福島県迎賓館",
+    "en": "Fukushima Geihinkan"
+   },
+   "text": {
+    "ja": "福島県迎賓館（ヴィラ）は国の重要文化財です。",
+    "en": "Fukushima Geihinkan, a villa, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30931837"
+   },
+   "verification": "wikidata",
+   "qid": "Q30931837"
+  },
+  {
+   "id": "07408-site-Q1140672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "猪苗代湖",
+    "en": "Lake Inawashiro"
+   },
+   "text": {
+    "ja": "猪苗代湖（構造湖）があります。",
+    "en": "Home to Lake Inawashiro (tectonic lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1140672"
+   },
+   "verification": "wikidata",
+   "qid": "Q1140672"
+  },
+  {
+   "id": "07408-site-Q4701039",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋元湖",
+    "en": "Akimoto Lake"
+   },
+   "text": {
+    "ja": "秋元湖（堰止湖）があります。",
+    "en": "Home to Akimoto Lake (landslide-dammed lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4701039"
+   },
+   "period": {
+    "ja": "1888年",
+    "en": "1888"
+   },
+   "verification": "wikidata",
+   "qid": "Q4701039"
+  },
+  {
+   "id": "07408-site-Q11268047",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "一切経山",
+    "en": "Mount Issaikyō"
+   },
+   "text": {
+    "ja": "一切経山（山）があります。",
+    "en": "Home to Mount Issaikyō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11268047"
+   },
+   "verification": "wikidata",
+   "qid": "Q11268047"
+  },
+  {
+   "id": "07408-born-Q356114",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野口英世",
+    "en": "Hideyo Noguchi"
+   },
+   "text": {
+    "ja": "野口英世（医師・病理学者、1876年生まれ）の出生地です。",
+    "en": "Birthplace of Hideyo Noguchi (physician, pathologist, b. 1876)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q356114"
+   },
+   "verification": "wikidata",
+   "qid": "Q356114"
+  },
+  {
+   "id": "07408-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約395.2 km²で、福島県の59市町村中9番目の広さです。",
+    "en": "Inawashiro covers about 395.2 km², ranking 9 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07408-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "耶麻郡に属しています（同じ郡：北塩原村、西会津町、磐梯町）。",
+    "en": "It belongs to 耶麻郡 district, together with Kitashiobara, Nishiaizu, Bandai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07408-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米沢市、福島市、会津若松市、郡山市、二本松市、北塩原村 ほか1 です。",
+    "en": "It shares land borders with Yonezawa, Fukushima, Aizuwakamatsu, Koriyama, Nihonmatsu, Kitashiobara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07421": [
+  {
+   "id": "07421-site-Q11370710",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "亀ヶ森・鎮守森古墳",
+    "en": "Kamegamori-Chinjumori Kofun"
+   },
+   "text": {
+    "ja": "亀ヶ森・鎮守森古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kamegamori-Chinjumori Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/393"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11370710"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11370710"
+  },
+  {
+   "id": "07421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約91.75 km²で、福島県の59市町村中39番目の広さです。",
+    "en": "Aizubange covers about 91.75 km², ranking 39 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河沼郡に属しています（同じ郡：湯川村、柳津町）。",
+    "en": "It belongs to 河沼郡 district, together with Yugawa, Yanaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、喜多方市、西会津町、湯川村、柳津町、会津美里町 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Kitakata, Nishiaizu, Yugawa, Yanaizu, Aizumisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07422": [
+  {
+   "id": "07422-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福島県の59市町村の中で最も狭い自治体です（約16.4 km²）。",
+    "en": "Yugawa is the smallest of the 59 municipalities of Fukushima Prefecture by area (about 16.4 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河沼郡に属しています（同じ郡：会津坂下町、柳津町）。",
+    "en": "It belongs to 河沼郡 district, together with Aizubange, Yanaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、喜多方市、会津坂下町 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Kitakata, Aizubange."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07423": [
+  {
+   "id": "07423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約176.13 km²で、福島県の59市町村中29番目の広さです。",
+    "en": "Yanaizu covers about 176.13 km², ranking 29 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河沼郡に属しています（同じ郡：会津坂下町、湯川村）。",
+    "en": "It belongs to 河沼郡 district, together with Aizubange, Yugawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西会津町、会津坂下町、三島町、金山町、昭和村、会津美里町 です。",
+    "en": "It shares land borders with Nishiaizu, Aizubange, Mishima, Kaneyama, Showa, Aizumisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07444": [
+  {
+   "id": "07444-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.97 km²で、福島県の59市町村中40番目の広さです。",
+    "en": "Mishima covers about 90.97 km², ranking 40 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07444-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大沼郡に属しています（同じ郡：金山町、昭和村、会津美里町）。",
+    "en": "It belongs to 大沼郡 district, together with Kaneyama, Showa, Aizumisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07444-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 柳津町、金山町、昭和村 です。",
+    "en": "It shares land borders with Yanaizu, Kaneyama, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07445": [
+  {
+   "id": "07445-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約294.44 km²で、福島県の59市町村中16番目の広さです。",
+    "en": "Kaneyama covers about 294.44 km², ranking 16 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07445-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大沼郡に属しています（同じ郡：三島町、昭和村、会津美里町）。",
+    "en": "It belongs to 大沼郡 district, together with Mishima, Showa, Aizumisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07445-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 只見町、西会津町、柳津町、三島町、昭和村、阿賀町 です。",
+    "en": "It shares land borders with Tadami, Nishiaizu, Yanaizu, Mishima, Showa, Aga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07446": [
+  {
+   "id": "07446-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約209.83 km²で、福島県の59市町村中25番目の広さです。",
+    "en": "Showa covers about 209.83 km², ranking 25 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07446-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大沼郡に属しています（同じ郡：三島町、金山町、会津美里町）。",
+    "en": "It belongs to 大沼郡 district, together with Mishima, Kaneyama, Aizumisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07446-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下郷町、只見町、南会津町、柳津町、三島町、金山町 ほか1 です。",
+    "en": "It shares land borders with Shimogo, Tadami, Minamiaizu, Yanaizu, Mishima, Kaneyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07447": [
+  {
+   "id": "07447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約278.2 km²で、福島県の59市町村中18番目の広さです。",
+    "en": "Aizumisato covers about 278.2 km², ranking 18 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大沼郡に属しています（同じ郡：三島町、金山町、昭和村）。",
+    "en": "It belongs to 大沼郡 district, together with Mishima, Kaneyama, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 会津若松市、下郷町、会津坂下町、柳津町、昭和村 です。",
+    "en": "It shares land borders with Aizuwakamatsu, Shimogo, Aizubange, Yanaizu, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07461": [
+  {
+   "id": "07461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約192.41 km²で、福島県の59市町村中28番目の広さです。",
+    "en": "Nishigo covers about 192.41 km², ranking 28 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西白河郡に属しています（同じ郡：泉崎村、中島村、矢吹町）。",
+    "en": "It belongs to 西白河郡 district, together with Izumizaki, Nakajima, Yabuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、天栄村、下郷町、那須塩原市、那須町 です。",
+    "en": "It shares land borders with Shirakawa, Ten-ei, Shimogo, Nasushiobara, Nasu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07464": [
+  {
+   "id": "07464-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.49 km²で、福島県の59市町村中56番目の広さです。",
+    "en": "Izumizaki covers about 35.49 km², ranking 56 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07464-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西白河郡に属しています（同じ郡：西郷村、中島村、矢吹町）。",
+    "en": "It belongs to 西白河郡 district, together with Nishigo, Nakajima, Yabuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07464-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、中島村、矢吹町 です。",
+    "en": "It shares land borders with Shirakawa, Nakajima, Yabuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07465": [
+  {
+   "id": "07465-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.95 km²で、福島県の59市町村中58番目の広さです。",
+    "en": "Nakajima covers about 18.95 km², ranking 58 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07465-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西白河郡に属しています（同じ郡：西郷村、泉崎村、矢吹町）。",
+    "en": "It belongs to 西白河郡 district, together with Nishigo, Izumizaki, Yabuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07465-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、泉崎村、矢吹町、石川町 です。",
+    "en": "It shares land borders with Shirakawa, Izumizaki, Yabuki, Ishikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07466": [
+  {
+   "id": "07466-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.51 km²で、福島県の59市町村中47番目の広さです。",
+    "en": "Yabuki covers about 60.51 km², ranking 47 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07466-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西白河郡に属しています（同じ郡：西郷村、泉崎村、中島村）。",
+    "en": "It belongs to 西白河郡 district, together with Nishigo, Izumizaki, Nakajima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07466-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、鏡石町、天栄村、泉崎村、中島村、石川町 ほか1 です。",
+    "en": "It shares land borders with Shirakawa, Kagamiishi, Ten-ei, Izumizaki, Nakajima, Ishikawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07481": [
+  {
+   "id": "07481-site-Q11391524",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八溝山",
+    "en": "Mount Yamizo"
+   },
+   "text": {
+    "ja": "八溝山（山）があります。",
+    "en": "Home to Mount Yamizo (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11391524"
+   },
+   "verification": "wikidata",
+   "qid": "Q11391524"
+  },
+  {
+   "id": "07481-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約160.37 km²で、福島県の59市町村中31番目の広さです。",
+    "en": "Tanagura covers about 160.37 km², ranking 31 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07481-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東白川郡に属しています（同じ郡：矢祭町、塙町、鮫川村）。",
+    "en": "It belongs to 東白川郡 district, together with Yamatsuri, Hanawa, Samegawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07481-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、矢祭町、塙町、鮫川村、浅川町、大子町 ほか2 です。",
+    "en": "It shares land borders with Shirakawa, Yamatsuri, Hanawa, Samegawa, Asakawa, Daigo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07482": [
+  {
+   "id": "07482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約118.49 km²で、福島県の59市町村中35番目の広さです。",
+    "en": "Yamatsuri covers about 118.49 km², ranking 35 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東白川郡に属しています（同じ郡：棚倉町、塙町、鮫川村）。",
+    "en": "It belongs to 東白川郡 district, together with Tanagura, Hanawa, Samegawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 棚倉町、塙町、常陸太田市、大子町 です。",
+    "en": "It shares land borders with Tanagura, Hanawa, Hitachiota, Daigo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07483": [
+  {
+   "id": "07483-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.81 km²で、福島県の59市町村中24番目の広さです。",
+    "en": "Hanawa covers about 211.81 km², ranking 24 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07483-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東白川郡に属しています（同じ郡：棚倉町、矢祭町、鮫川村）。",
+    "en": "It belongs to 東白川郡 district, together with Tanagura, Yamatsuri, Samegawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07483-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 棚倉町、矢祭町、鮫川村、常陸太田市、高萩市、北茨城市 です。",
+    "en": "It shares land borders with Tanagura, Yamatsuri, Samegawa, Hitachiota, Takahagi, Kitaibaraki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07484": [
+  {
+   "id": "07484-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約131.58 km²で、福島県の59市町村中32番目の広さです。",
+    "en": "Samegawa covers about 131.58 km², ranking 32 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07484-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東白川郡に属しています（同じ郡：棚倉町、矢祭町、塙町）。",
+    "en": "It belongs to 東白川郡 district, together with Tanagura, Yamatsuri, Hanawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07484-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、棚倉町、塙町、石川町、浅川町、古殿町 ほか1 です。",
+    "en": "It shares land borders with Iwaki, Tanagura, Hanawa, Ishikawa, Asakawa, Furudono and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07501": [
+  {
+   "id": "07501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約115.92 km²で、福島県の59市町村中36番目の広さです。",
+    "en": "Ishikawa covers about 115.92 km², ranking 36 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "石川郡に属しています（同じ郡：玉川村、平田村、浅川町、古殿町）。",
+    "en": "It belongs to 石川郡 district, together with Tamakawa, Hirata, Asakawa, Furudono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、中島村、矢吹町、鮫川村、玉川村、平田村 ほか2 です。",
+    "en": "It shares land borders with Shirakawa, Nakajima, Yabuki, Samegawa, Tamakawa, Hirata and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07502": [
+  {
+   "id": "07502-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.75 km²で、福島県の59市町村中52番目の広さです。",
+    "en": "Tamakawa covers about 46.75 km², ranking 52 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07502-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "石川郡に属しています（同じ郡：石川町、平田村、浅川町、古殿町）。",
+    "en": "It belongs to 石川郡 district, together with Ishikawa, Hirata, Asakawa, Furudono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07502-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 須賀川市、鏡石町、矢吹町、石川町、平田村 です。",
+    "en": "It shares land borders with Sukagawa, Kagamiishi, Yabuki, Ishikawa, Hirata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07503": [
+  {
+   "id": "07503-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約93.59 km²で、福島県の59市町村中38番目の広さです。",
+    "en": "Hirata covers about 93.59 km², ranking 38 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07503-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "石川郡に属しています（同じ郡：石川町、玉川村、浅川町、古殿町）。",
+    "en": "It belongs to 石川郡 district, together with Ishikawa, Tamakawa, Asakawa, Furudono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07503-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、いわき市、須賀川市、石川町、玉川村、古殿町 ほか1 です。",
+    "en": "It shares land borders with Koriyama, Iwaki, Sukagawa, Ishikawa, Tamakawa, Furudono and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07504": [
+  {
+   "id": "07504-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.52 km²で、福島県の59市町村中55番目の広さです。",
+    "en": "Asakawa covers about 37.52 km², ranking 55 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07504-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "石川郡に属しています（同じ郡：石川町、玉川村、平田村、古殿町）。",
+    "en": "It belongs to 石川郡 district, together with Ishikawa, Tamakawa, Hirata, Furudono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07504-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、棚倉町、鮫川村、石川町 です。",
+    "en": "It shares land borders with Shirakawa, Tanagura, Samegawa, Ishikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07505": [
+  {
+   "id": "07505-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約163.59 km²で、福島県の59市町村中30番目の広さです。",
+    "en": "Furudono covers about 163.59 km², ranking 30 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07505-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "石川郡に属しています（同じ郡：石川町、玉川村、平田村、浅川町）。",
+    "en": "It belongs to 石川郡 district, together with Ishikawa, Tamakawa, Hirata, Asakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07505-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、鮫川村、石川町、平田村 です。",
+    "en": "It shares land borders with Iwaki, Samegawa, Ishikawa, Hirata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07521": [
+  {
+   "id": "07521-site-Q3132219",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三春滝桜",
+    "en": "Miharu Takizakura"
+   },
+   "text": {
+    "ja": "三春滝桜は国の天然記念物に指定されています。",
+    "en": "Miharu Takizakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/341"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3132219"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3132219"
+  },
+  {
+   "id": "07521-born-Q234491",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田部井淳子",
+    "en": "Junko Tabei"
+   },
+   "text": {
+    "ja": "田部井淳子（探検家・登山家、1939年生まれ）の出生地です。",
+    "en": "Birthplace of Junko Tabei (explorer, mountaineer, b. 1939)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q234491"
+   },
+   "verification": "wikidata",
+   "qid": "Q234491"
+  },
+  {
+   "id": "07521-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.89 km²で、福島県の59市町村中45番目の広さです。",
+    "en": "Miharu covers about 72.89 km², ranking 45 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07521-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田村郡に属しています（同じ郡：小野町）。",
+    "en": "It belongs to 田村郡 district, together with Ono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07521-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、二本松市、田村市、本宮市 です。",
+    "en": "It shares land borders with Koriyama, Nihonmatsu, Tamura, Motomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07522": [
+  {
+   "id": "07522-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約125.41 km²で、福島県の59市町村中34番目の広さです。",
+    "en": "Ono covers about 125.41 km², ranking 34 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07522-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田村郡に属しています（同じ郡：三春町）。",
+    "en": "It belongs to 田村郡 district, together with Miharu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07522-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 郡山市、いわき市、田村市、平田村 です。",
+    "en": "It shares land borders with Koriyama, Iwaki, Tamura, Hirata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07541": [
+  {
+   "id": "07541-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.73 km²で、福島県の59市町村中49番目の広さです。",
+    "en": "Hirono covers about 58.73 km², ranking 49 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07541-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：楢葉町、富岡町、川内村、大熊町、双葉町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Naraha, Tomioka, Kawauchi, Okuma, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07541-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、楢葉町 です。",
+    "en": "It shares land borders with Iwaki, Naraha."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07542": [
+  {
+   "id": "07542-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.84 km²で、福島県の59市町村中37番目の広さです。",
+    "en": "Naraha covers about 103.84 km², ranking 37 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07542-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、富岡町、川内村、大熊町、双葉町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Tomioka, Kawauchi, Okuma, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07542-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、広野町、富岡町、川内村 です。",
+    "en": "It shares land borders with Iwaki, Hirono, Tomioka, Kawauchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07543": [
+  {
+   "id": "07543-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約68.48 km²で、福島県の59市町村中46番目の広さです。",
+    "en": "Tomioka covers about 68.48 km², ranking 46 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07543-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、川内村、大熊町、双葉町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Kawauchi, Okuma, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07543-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 楢葉町、川内村、大熊町 です。",
+    "en": "It shares land borders with Naraha, Kawauchi, Okuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07544": [
+  {
+   "id": "07544-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.7 km²で、福島県の59市町村中27番目の広さです。",
+    "en": "Kawauchi covers about 197.7 km², ranking 27 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07544-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、富岡町、大熊町、双葉町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Tomioka, Okuma, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07544-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、田村市、楢葉町、富岡町、大熊町 です。",
+    "en": "It shares land borders with Iwaki, Tamura, Naraha, Tomioka, Okuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07545": [
+  {
+   "id": "07545-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.8 km²で、福島県の59市町村中44番目の広さです。",
+    "en": "Okuma covers about 78.8 km², ranking 44 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07545-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、富岡町、川内村、双葉町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Tomioka, Kawauchi, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07545-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田村市、富岡町、川内村、双葉町、浪江町 です。",
+    "en": "It shares land borders with Tamura, Tomioka, Kawauchi, Futaba, Namie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07546": [
+  {
+   "id": "07546-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約51.37 km²で、福島県の59市町村中50番目の広さです。",
+    "en": "Futaba covers about 51.37 km², ranking 50 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07546-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、富岡町、川内村、大熊町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Tomioka, Kawauchi, Okuma and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07546-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大熊町、浪江町 です。",
+    "en": "It shares land borders with Okuma, Namie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07547": [
+  {
+   "id": "07547-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約223.45 km²で、福島県の59市町村中23番目の広さです。",
+    "en": "Namie covers about 223.45 km², ranking 23 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07547-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、富岡町、川内村、大熊町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Tomioka, Kawauchi, Okuma and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07547-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 二本松市、田村市、南相馬市、川俣町、大熊町、双葉町 ほか2 です。",
+    "en": "It shares land borders with Nihonmatsu, Tamura, Minamisoma, Kawamata, Okuma, Futaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07548": [
+  {
+   "id": "07548-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約84.51 km²で、福島県の59市町村中42番目の広さです。",
+    "en": "Katsurao covers about 84.51 km², ranking 42 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07548-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "双葉郡に属しています（同じ郡：広野町、楢葉町、富岡町、川内村、大熊町 ほか2）。",
+    "en": "It belongs to 双葉郡 district, together with Hirono, Naraha, Tomioka, Kawauchi, Okuma and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07548-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 二本松市、田村市、浪江町 です。",
+    "en": "It shares land borders with Nihonmatsu, Tamura, Namie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07561": [
+  {
+   "id": "07561-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.83 km²で、福島県の59市町村中51番目の広さです。",
+    "en": "Shinchi covers about 46.83 km², ranking 51 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07561-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "相馬郡に属しています（同じ郡：飯舘村）。",
+    "en": "It belongs to 相馬郡 district, together with Iitate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07561-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 丸森町、山元町、相馬市 です。",
+    "en": "It shares land borders with Marumori, Yamamoto, Soma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "07564": [
+  {
+   "id": "07564-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約230.53 km²で、福島県の59市町村中21番目の広さです。",
+    "en": "Iitate covers about 230.53 km², ranking 21 of 59 in Fukushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07564-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "相馬郡に属しています（同じ郡：新地町）。",
+    "en": "It belongs to 相馬郡 district, together with Shinchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "07564-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 相馬市、南相馬市、伊達市、川俣町、浪江町 です。",
+    "en": "It shares land borders with Soma, Minamisoma, Date, Kawamata, Namie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

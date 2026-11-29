@@ -1,0 +1,3096 @@
+{
+ "21201": [
+  {
+   "id": "21201-site-Q5353648",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根尾谷断層",
+    "en": "Neodani Fault"
+   },
+   "text": {
+    "ja": "根尾谷断層は国の特別天然記念物です。",
+    "en": "Neodani Fault is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5353648"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1249"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138374"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q5353648"
+  },
+  {
+   "id": "21201-site-Q1367052",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岐阜城",
+    "en": "Gifu Castle"
+   },
+   "text": {
+    "ja": "岐阜城（日本の城）は国の史跡に指定されています。",
+    "en": "Gifu Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1367052"
+   },
+   "period": {
+    "ja": "1201年",
+    "en": "1201"
+   },
+   "verification": "wikidata",
+   "qid": "Q1367052"
+  },
+  {
+   "id": "21201-site-Q11573757",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "琴塚古墳",
+    "en": "Kotozuka Kofun"
+   },
+   "text": {
+    "ja": "琴塚古墳（遺跡）は国の史跡に指定されています。",
+    "en": "Kotozuka Kofun, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1267"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11573757"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11573757"
+  },
+  {
+   "id": "21201-site-Q11363887",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中将姫誓願桜",
+    "en": "Chūjō-hime Seigan-zakura"
+   },
+   "text": {
+    "ja": "中将姫誓願桜は国の天然記念物に指定されています。",
+    "en": "Chūjō-hime Seigan-zakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1254"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11363887"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11363887"
+  },
+  {
+   "id": "21201-site-Q387477",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岐阜メモリアルセンター長良川競技場",
+    "en": "Gifu Nagaragawa Stadium"
+   },
+   "text": {
+    "ja": "岐阜メモリアルセンター長良川競技場（スタジアム）があります。",
+    "en": "Home to Gifu Nagaragawa Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q387477"
+   },
+   "verification": "wikidata",
+   "qid": "Q387477"
+  },
+  {
+   "id": "21201-site-Q6921671",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金華山",
+    "en": "Mount Kinka"
+   },
+   "text": {
+    "ja": "金華山（山）があります。",
+    "en": "Home to Mount Kinka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921671"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921671"
+  },
+  {
+   "id": "21201-site-Q701414",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "伊奈波神社",
+    "en": "Inaba Shrine"
+   },
+   "text": {
+    "ja": "伊奈波神社（神社）があります。",
+    "en": "Home to Inaba Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q701414"
+   },
+   "verification": "wikidata",
+   "qid": "Q701414"
+  },
+  {
+   "id": "21201-born-Q2308310",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "下川健一",
+    "en": "Kenichi Shimokawa"
+   },
+   "text": {
+    "ja": "下川健一（サッカー選手、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Kenichi Shimokawa (association football player, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2308310"
+   },
+   "verification": "wikidata",
+   "qid": "Q2308310"
+  },
+  {
+   "id": "21201-born-Q2522051",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森山泰行",
+    "en": "Yasuyuki Moriyama"
+   },
+   "text": {
+    "ja": "森山泰行（サッカー選手、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuyuki Moriyama (association football player, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2522051"
+   },
+   "verification": "wikidata",
+   "qid": "Q2522051"
+  },
+  {
+   "id": "21201-born-Q23416609",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "東明有美",
+    "en": "Yumi Tomei"
+   },
+   "text": {
+    "ja": "東明有美（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Yumi Tomei (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q23416609"
+   },
+   "verification": "wikidata",
+   "qid": "Q23416609"
+  },
+  {
+   "id": "21201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約204.05 km²で、岐阜県の42市町村中14番目の広さです。",
+    "en": "Gifu covers about 204.05 km², ranking 14 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、関市、羽島市、各務原市、山県市、瑞穂市 ほか4 です。",
+    "en": "It shares land borders with Ogaki, Seki, Hashima, Kakamigahara, Yamagata, Mizuho and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21202": [
+  {
+   "id": "21202-site-Q11609224",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "美濃国分寺",
+    "en": "Mino Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "美濃国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Mino Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11609224"
+   },
+   "verification": "wikidata",
+   "qid": "Q11609224"
+  },
+  {
+   "id": "21202-site-Q1067359",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "大垣城",
+    "en": "Ōgaki Castle"
+   },
+   "text": {
+    "ja": "大垣城（日本の城）があります。",
+    "en": "Home to Ōgaki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067359"
+   },
+   "period": {
+    "ja": "1535年",
+    "en": "1535"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067359"
+  },
+  {
+   "id": "21202-site-Q1036473",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "墨俣城",
+    "en": "Sunomata Castle"
+   },
+   "text": {
+    "ja": "墨俣城（日本の城）があります。",
+    "en": "Home to Sunomata Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1036473"
+   },
+   "period": {
+    "ja": "1567年",
+    "en": "1567"
+   },
+   "verification": "wikidata",
+   "qid": "Q1036473"
+  },
+  {
+   "id": "21202-site-Q6924720",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "養老山",
+    "en": "Mount Yōrō"
+   },
+   "text": {
+    "ja": "養老山（山）があります。",
+    "en": "Home to Mount Yōrō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924720"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924720"
+  },
+  {
+   "id": "21202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約207.04 km²で、岐阜県の42市町村中13番目の広さです。",
+    "en": "Ogaki covers about 207.04 km², ranking 13 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、羽島市、瑞穂市、養老町、垂井町、関ケ原町 ほか7 です。",
+    "en": "It shares land borders with Gifu, Hashima, Mizuho, Yoro, Tarui, Sekigahara and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21203": [
+  {
+   "id": "21203-site-Q877626",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白川郷・五箇山の合掌造り集落",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama"
+   },
+   "text": {
+    "ja": "白川郷・五箇山の合掌造り集落はユネスコの世界遺産に登録されています。",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q877626"
+   },
+   "verification": "wikidata",
+   "qid": "Q877626"
+  },
+  {
+   "id": "21203-site-Q1002193",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白川郷",
+    "en": "Shirakawa-gō"
+   },
+   "text": {
+    "ja": "白川郷は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Shirakawa-gō is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1002193"
+   },
+   "verification": "wikidata",
+   "qid": "Q1002193"
+  },
+  {
+   "id": "21203-site-Q66087931",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "荻町集落",
+    "en": "Ogimachi Village"
+   },
+   "text": {
+    "ja": "荻町集落は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Ogimachi Village is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66087931"
+   },
+   "verification": "wikidata",
+   "qid": "Q66087931"
+  },
+  {
+   "id": "21203-site-Q11450452",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "安国寺",
+    "en": "Ankoku-ji Temple"
+   },
+   "text": {
+    "ja": "安国寺（仏教寺院）は国宝に指定されています。",
+    "en": "Ankoku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11450452"
+   },
+   "period": {
+    "ja": "1347年",
+    "en": "1347"
+   },
+   "verification": "wikidata",
+   "qid": "Q11450452"
+  },
+  {
+   "id": "21203-site-Q107020350",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "安国寺経蔵",
+    "en": "Ankoku-ji Kyōzō"
+   },
+   "text": {
+    "ja": "安国寺経蔵（経蔵）は国宝に指定されています。",
+    "en": "Ankoku-ji Kyōzō, a kyōzō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1107"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020350"
+    }
+   ],
+   "period": {
+    "ja": "1909年指定",
+    "en": "designated 1909"
+   },
+   "verification": "official",
+   "qid": "Q107020350"
+  },
+  {
+   "id": "21203-site-Q11356789",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "三町",
+    "en": "Sanmachi"
+   },
+   "text": {
+    "ja": "三町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Sanmachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/12"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11356789"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203249"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11356789"
+  },
+  {
+   "id": "21203-site-Q11669454",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高山陣屋",
+    "en": "Takayama Jin'ya"
+   },
+   "text": {
+    "ja": "高山陣屋（陣屋）は国の史跡に指定されています。",
+    "en": "Takayama Jin'ya, a jin'ya, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1256"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11669454"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162771"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11669454"
+  },
+  {
+   "id": "21203-site-Q11665889",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "飛騨国分寺",
+    "en": "Hida Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "飛騨国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Hida Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11665889"
+   },
+   "period": {
+    "ja": "746年",
+    "en": "746"
+   },
+   "verification": "wikidata",
+   "qid": "Q11665889"
+  },
+  {
+   "id": "21203-site-Q56279218",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "赤保木瓦窯跡",
+    "en": "Akahogi Tile Kiln Site"
+   },
+   "text": {
+    "ja": "赤保木瓦窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Akahogi Tile Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56279218"
+   },
+   "verification": "wikidata",
+   "qid": "Q56279218"
+  },
+  {
+   "id": "21203-site-Q11612441",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "臥龍桜",
+    "en": "Garyū-zakura"
+   },
+   "text": {
+    "ja": "臥龍桜は国の天然記念物に指定されています。",
+    "en": "Garyū-zakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1284"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11612441"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11612441"
+  },
+  {
+   "id": "21203-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岐阜県の42市町村の中で最も広い自治体です（約2,182.09 km²）。",
+    "en": "Takayama is the largest of the 42 municipalities of Gifu Prefecture by area (about 2,182.09 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21203-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "穂高岳",
+    "en": "Hotaka Mountains"
+   },
+   "text": {
+    "ja": "域内の最高地点は穂高岳（標高3,190 m）です。",
+    "en": "Its highest point is Hotaka Mountains, at 3,190 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q656026"
+   },
+   "verification": "wikidata",
+   "qid": "Q656026"
+  },
+  {
+   "id": "21203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、白山市、大野市、松本市、大町市、木曽町 ほか4 です。",
+    "en": "It shares land borders with Toyama, Hakusan, Ono, Matsumoto, Omachi, Kiso and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21204": [
+  {
+   "id": "21204-site-Q3049365g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "永保寺",
+    "en": "Eihō-ji Temple"
+   },
+   "text": {
+    "ja": "永保寺には国宝に指定されたものが2件あります（永保寺開山堂、永保寺観音堂）。",
+    "en": "Eihō-ji Temple holds 2 designated National Treasures of Japan, including Founder's Hall, Eihō-ji, Kannon Hall, Eihō-ji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3049365"
+   },
+   "period": {
+    "ja": "1313年",
+    "en": "1313"
+   },
+   "verification": "wikidata",
+   "qid": "Q3049365"
+  },
+  {
+   "id": "21204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.89 km²で、岐阜県の42市町村中20番目の広さです。",
+    "en": "Tajimi covers about 90.89 km², ranking 20 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土岐市、可児市、瀬戸市、春日井市、犬山市 です。",
+    "en": "It shares land borders with Toki, Kani, Seto, Kasugai, Inuyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21205": [
+  {
+   "id": "21205-site-Q11487421",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "弥勒寺跡",
+    "en": "Ruins of Miroku-ji"
+   },
+   "text": {
+    "ja": "弥勒寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Ruins of Miroku-ji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11487421"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q11487421"
+  },
+  {
+   "id": "21205-born-Q333333",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "LiSA",
+    "en": "LiSA"
+   },
+   "text": {
+    "ja": "LiSA（歌手・作曲家、1987年生まれ）の出生地です。",
+    "en": "Birthplace of LiSA (singer, composer, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q333333"
+   },
+   "verification": "wikidata",
+   "qid": "Q333333"
+  },
+  {
+   "id": "21205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約473.35 km²で、岐阜県の42市町村中8番目の広さです。",
+    "en": "Seki covers about 473.35 km², ranking 8 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大野市、岐阜市、美濃市、美濃加茂市、各務原市、山県市 ほか6 です。",
+    "en": "It shares land borders with Ono, Gifu, Mino, Minokamo, Kakamigahara, Yamagata and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21206": [
+  {
+   "id": "21206-site-Q11616119",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "苗木城",
+    "en": "Naegi Castle"
+   },
+   "text": {
+    "ja": "苗木城（日本の城）は国の史跡に指定されています。",
+    "en": "Naegi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11616119"
+   },
+   "period": {
+    "ja": "1532年",
+    "en": "1532"
+   },
+   "verification": "wikidata",
+   "qid": "Q11616119"
+  },
+  {
+   "id": "21206-site-Q6416831",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木曽谷",
+    "en": "Kiso Valley"
+   },
+   "text": {
+    "ja": "木曽谷（V字谷）があります。",
+    "en": "Home to Kiso Valley (V-shaped valley)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6416831"
+   },
+   "verification": "wikidata",
+   "qid": "Q6416831"
+  },
+  {
+   "id": "21206-born-Q744237",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊藤潤二",
+    "en": "Junji Itō"
+   },
+   "text": {
+    "ja": "伊藤潤二（脚本家・歯科医師、1963年生まれ）の出生地です。",
+    "en": "Birthplace of Junji Itō (screenwriter, dentist, b. 1963)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q744237"
+   },
+   "verification": "wikidata",
+   "qid": "Q744237"
+  },
+  {
+   "id": "21206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約676.39 km²で、岐阜県の42市町村中6番目の広さです。",
+    "en": "Nakatsugawa covers about 676.39 km², ranking 6 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿智村、平谷村、南木曽町、王滝村、大桑村、恵那市 ほか3 です。",
+    "en": "It shares land borders with Achi, Hiraya, Nagiso, Otaki, Okuwa, Ena and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21207": [
+  {
+   "id": "21207-site-Q11609251",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "美濃町",
+    "en": "Mino Old Street"
+   },
+   "text": {
+    "ja": "美濃町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Mino Old Street is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/46"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11609251"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177592"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11609251"
+  },
+  {
+   "id": "21207-born-Q3300444",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "荻晃太",
+    "en": "Kota Ogi"
+   },
+   "text": {
+    "ja": "荻晃太（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Kota Ogi (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3300444"
+   },
+   "verification": "wikidata",
+   "qid": "Q3300444"
+  },
+  {
+   "id": "21207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約117.27 km²で、岐阜県の42市町村中17番目の広さです。",
+    "en": "Mino covers about 117.27 km², ranking 17 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 関市、郡上市 です。",
+    "en": "It shares land borders with Seki, Gujo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21208": [
+  {
+   "id": "21208-site-Q11573910",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "瑞浪市化石博物館",
+    "en": "Mizunami Fossil Museum"
+   },
+   "text": {
+    "ja": "瑞浪市化石博物館（化石博物館）があります。",
+    "en": "Home to Mizunami Fossil Museum (paleontological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11573910"
+   },
+   "verification": "wikidata",
+   "qid": "Q11573910"
+  },
+  {
+   "id": "21208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約175.25 km²で、岐阜県の42市町村中15番目の広さです。",
+    "en": "Mizunami covers about 175.25 km², ranking 15 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 恵那市、土岐市、八百津町、御嵩町、豊田市 です。",
+    "en": "It shares land borders with Ena, Toki, Yaotsu, Mitake, Toyota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21209": [
+  {
+   "id": "21209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.78 km²で、岐阜県の42市町村中29番目の広さです。",
+    "en": "Hashima covers about 53.78 km², ranking 29 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、大垣市、海津市、笠松町、輪之内町、安八町 ほか2 です。",
+    "en": "It shares land borders with Gifu, Ogaki, Kaizu, Kasamatsu, Wanouchi, Anpachi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21210": [
+  {
+   "id": "21210-site-Q11475171",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "岩村町本通り",
+    "en": "Iwamura-chō Hondōri"
+   },
+   "text": {
+    "ja": "岩村町本通りは国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Iwamura-chō Hondōri is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/47"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11475171"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192193"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11475171"
+  },
+  {
+   "id": "21210-site-Q1196356",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "岩村城",
+    "en": "Iwamura Castle"
+   },
+   "text": {
+    "ja": "岩村城（日本の城）があります。",
+    "en": "Home to Iwamura Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1196356"
+   },
+   "period": {
+    "ja": "1185年",
+    "en": "1185"
+   },
+   "verification": "wikidata",
+   "qid": "Q1196356"
+  },
+  {
+   "id": "21210-site-Q3435644",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "矢作ダム",
+    "en": "Yahagi Dam"
+   },
+   "text": {
+    "ja": "矢作ダム（アーチ式コンクリートダム）があります。",
+    "en": "Home to Yahagi Dam (arch dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3435644"
+   },
+   "period": {
+    "ja": "1962年",
+    "en": "1962"
+   },
+   "verification": "wikidata",
+   "qid": "Q3435644"
+  },
+  {
+   "id": "21210-site-Q4692523",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "阿木川ダム",
+    "en": "Agigawa Dam"
+   },
+   "text": {
+    "ja": "阿木川ダム（ロックフィルダム）があります。",
+    "en": "Home to Agigawa Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4692523"
+   },
+   "period": {
+    "ja": "1990年",
+    "en": "1990"
+   },
+   "verification": "wikidata",
+   "qid": "Q4692523"
+  },
+  {
+   "id": "21210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約506.9 km²で、岐阜県の42市町村中7番目の広さです。",
+    "en": "Ena covers about 506.9 km², ranking 7 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 平谷村、根羽村、中津川市、瑞浪市、八百津町、白川町 ほか1 です。",
+    "en": "It shares land borders with Hiraya, Neba, Nakatsugawa, Mizunami, Yaotsu, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21211": [
+  {
+   "id": "21211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.97 km²で、岐阜県の42市町村中25番目の広さです。",
+    "en": "Minokamo covers about 74.97 km², ranking 25 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 関市、可児市、坂祝町、富加町、川辺町、七宗町 ほか2 です。",
+    "en": "It shares land borders with Seki, Kani, Sakahogi, Tomika, Kawabe, Hichiso and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21212": [
+  {
+   "id": "21212-site-Q85876661",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "元屋敷陶器窯跡",
+    "en": "Motoyashiki Pottery Kiln Site"
+   },
+   "text": {
+    "ja": "元屋敷陶器窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Motoyashiki Pottery Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85876661"
+   },
+   "verification": "wikidata",
+   "qid": "Q85876661"
+  },
+  {
+   "id": "21212-site-Q60769827",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "乙塚古墳附段尻巻古墳",
+    "en": "Otozuka Kofun - Danjirimaki Kofun"
+   },
+   "text": {
+    "ja": "乙塚古墳附段尻巻古墳（遺跡）は国の史跡に指定されています。",
+    "en": "Otozuka Kofun - Danjirimaki Kofun, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1270"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60769827"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60769827"
+  },
+  {
+   "id": "21212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約116.84 km²で、岐阜県の42市町村中18番目の広さです。",
+    "en": "Toki covers about 116.84 km², ranking 18 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多治見市、瑞浪市、可児市、御嵩町、瀬戸市、豊田市 です。",
+    "en": "It shares land borders with Tajimi, Mizunami, Kani, Mitake, Seto, Toyota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21213": [
+  {
+   "id": "21213-site-Q11263583",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岐阜かかみがはら航空宇宙博物館",
+    "en": "Gifu-Kakamigahara Air and Space Museum"
+   },
+   "text": {
+    "ja": "岐阜かかみがはら航空宇宙博物館（航空博物館）があります。",
+    "en": "Home to Gifu-Kakamigahara Air and Space Museum (aviation museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11263583"
+   },
+   "verification": "wikidata",
+   "qid": "Q11263583"
+  },
+  {
+   "id": "21213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約88 km²で、岐阜県の42市町村中22番目の広さです。",
+    "en": "Kakamigahara covers about 88 km², ranking 22 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、関市、岐南町、笠松町、坂祝町、一宮市 ほか3 です。",
+    "en": "It shares land borders with Gifu, Seki, Ginan, Kasamatsu, Sakahogi, Ichinomiya and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21214": [
+  {
+   "id": "21214-site-Q11651651",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "長塚古墳",
+    "en": "Nagatsuka Kofun"
+   },
+   "text": {
+    "ja": "長塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Nagatsuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1277"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11651651"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11651651"
+  },
+  {
+   "id": "21214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約87.76 km²で、岐阜県の42市町村中23番目の広さです。",
+    "en": "Kani covers about 87.76 km², ranking 23 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多治見市、美濃加茂市、土岐市、坂祝町、八百津町、御嵩町 ほか1 です。",
+    "en": "It shares land borders with Tajimi, Minokamo, Toki, Sakahogi, Yaotsu, Mitake and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21215": [
+  {
+   "id": "21215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約222.46 km²で、岐阜県の42市町村中12番目の広さです。",
+    "en": "Yamagata covers about 222.46 km², ranking 12 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、関市、本巣市 です。",
+    "en": "It shares land borders with Gifu, Seki, Motosu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21216": [
+  {
+   "id": "21216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.25 km²で、岐阜県の42市町村中34番目の広さです。",
+    "en": "Mizuho covers about 28.25 km², ranking 34 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、大垣市、本巣市、神戸町、安八町、大野町 ほか1 です。",
+    "en": "It shares land borders with Gifu, Ogaki, Motosu, Godo, Anpachi, Ono and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21217": [
+  {
+   "id": "21217-site-Q363047",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "神岡宇宙素粒子研究施設",
+    "en": "Kamioka Observatory"
+   },
+   "text": {
+    "ja": "神岡宇宙素粒子研究施設（観測所）があります。",
+    "en": "Home to Kamioka Observatory (observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q363047"
+   },
+   "verification": "wikidata",
+   "qid": "Q363047"
+  },
+  {
+   "id": "21217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約794.12 km²で、岐阜県の42市町村中5番目の広さです。",
+    "en": "Hida covers about 794.12 km², ranking 5 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、南砺市、高山市、白川村 です。",
+    "en": "It shares land borders with Toyama, Nanto, Takayama, Shirakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21218": [
+  {
+   "id": "21218-site-Q5353648",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根尾谷断層",
+    "en": "Neodani Fault"
+   },
+   "text": {
+    "ja": "根尾谷断層は国の特別天然記念物です。",
+    "en": "Neodani Fault is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1249"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5353648"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138374"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q5353648"
+  },
+  {
+   "id": "21218-site-Q10859722",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "淡墨桜",
+    "en": "Usuzumi-zakura"
+   },
+   "text": {
+    "ja": "淡墨桜は国の天然記念物に指定されています。",
+    "en": "Usuzumi-zakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1240"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10859722"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10859722"
+  },
+  {
+   "id": "21218-site-Q6922468",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "能郷白山",
+    "en": "Mount Nōgōhaku"
+   },
+   "text": {
+    "ja": "能郷白山（山）があります。",
+    "en": "Home to Mount Nōgōhaku (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922468"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922468"
+  },
+  {
+   "id": "21218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約375.46 km²で、岐阜県の42市町村中9番目の広さです。",
+    "en": "Motosu covers about 375.46 km², ranking 9 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大野市、岐阜市、関市、山県市、瑞穂市、揖斐川町 ほか2 です。",
+    "en": "It shares land borders with Ono, Gifu, Seki, Yamagata, Mizuho, Ibigawa and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21219": [
+  {
+   "id": "21219-site-Q11586523",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "石徹白の大杉",
+    "en": "Itoshiro Cedar"
+   },
+   "text": {
+    "ja": "石徹白の大杉は国の特別天然記念物です。",
+    "en": "Itoshiro Cedar is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1245"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11586523"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210220"
+    }
+   ],
+   "period": {
+    "ja": "1957年指定",
+    "en": "designated 1957"
+   },
+   "verification": "official",
+   "qid": "Q11586523"
+  },
+  {
+   "id": "21219-site-Q2969384",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "郡上八幡城",
+    "en": "Gujō Hachiman Castle"
+   },
+   "text": {
+    "ja": "郡上八幡城（日本の城）があります。",
+    "en": "Home to Gujō Hachiman Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969384"
+   },
+   "period": {
+    "ja": "1559年",
+    "en": "1559"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969384"
+  },
+  {
+   "id": "21219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,032.94 km²で、岐阜県の42市町村中2番目の広さです。",
+    "en": "Gujo covers about 1,032.94 km², ranking 2 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大野市、高山市、関市、美濃市、下呂市 です。",
+    "en": "It shares land borders with Ono, Takayama, Seki, Mino, Gero."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21220": [
+  {
+   "id": "21220-site-Q1754806",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御嶽山",
+    "en": "Mount Ontake"
+   },
+   "text": {
+    "ja": "御嶽山（火山）があります。",
+    "en": "Home to Mount Ontake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1754806"
+   },
+   "verification": "wikidata",
+   "qid": "Q1754806"
+  },
+  {
+   "id": "21220-site-Q6921728",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "位山",
+    "en": "Mount Kurai"
+   },
+   "text": {
+    "ja": "位山（山）があります。",
+    "en": "Home to Mount Kurai (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921728"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921728"
+  },
+  {
+   "id": "21220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約853.02 km²で、岐阜県の42市町村中3番目の広さです。",
+    "en": "Gero covers about 853.02 km², ranking 3 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 王滝村、木曽町、高山市、関市、中津川市、郡上市 ほか2 です。",
+    "en": "It shares land borders with Otaki, Kiso, Takayama, Seki, Nakatsugawa, Gujo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21221": [
+  {
+   "id": "21221-site-Q11405589",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "千本松原",
+    "en": "Senbonmatsubara"
+   },
+   "text": {
+    "ja": "千本松原（堤防）は国の史跡に指定されています。",
+    "en": "Senbonmatsubara, a levee, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11405589"
+   },
+   "verification": "wikidata",
+   "qid": "Q11405589"
+  },
+  {
+   "id": "21221-site-Q114587319",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "早川家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "早川家住宅（建築物）は国の重要文化財です。",
+    "en": "早川家住宅, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q114587319"
+   },
+   "period": {
+    "ja": "1892年",
+    "en": "1892"
+   },
+   "verification": "wikidata",
+   "qid": "Q114587319"
+  },
+  {
+   "id": "21221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.29 km²で、岐阜県の42市町村中19番目の広さです。",
+    "en": "Kaizu covers about 112.29 km², ranking 19 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 羽島市、養老町、輪之内町、稲沢市、愛西市、桑名市 ほか1 です。",
+    "en": "It shares land borders with Hashima, Yoro, Wanouchi, Inazawa, Aisai, Kuwana and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21302": [
+  {
+   "id": "21302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約7.93 km²で、岐阜県の42市町村中41番目の広さです。",
+    "en": "Ginan covers about 7.93 km², ranking 41 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "羽島郡に属しています（同じ郡：笠松町）。",
+    "en": "It belongs to 羽島郡 district, together with Kasamatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、各務原市、笠松町、一宮市 です。",
+    "en": "It shares land borders with Gifu, Kakamigahara, Kasamatsu, Ichinomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21303": [
+  {
+   "id": "21303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.32 km²で、岐阜県の42市町村中40番目の広さです。",
+    "en": "Kasamatsu covers about 10.32 km², ranking 40 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "羽島郡に属しています（同じ郡：岐南町）。",
+    "en": "It belongs to 羽島郡 district, together with Ginan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、羽島市、各務原市、岐南町、一宮市 です。",
+    "en": "It shares land borders with Gifu, Hashima, Kakamigahara, Ginan, Ichinomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21341": [
+  {
+   "id": "21341-site-Q3695472",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "養老の滝",
+    "en": "Yōrō Falls"
+   },
+   "text": {
+    "ja": "養老の滝（滝）があります。",
+    "en": "Home to Yōrō Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695472"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695472"
+  },
+  {
+   "id": "21341-site-Q6924720",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "養老山",
+    "en": "Mount Yōrō"
+   },
+   "text": {
+    "ja": "養老山（山）があります。",
+    "en": "Home to Mount Yōrō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924720"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924720"
+  },
+  {
+   "id": "21341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.45 km²で、岐阜県の42市町村中26番目の広さです。",
+    "en": "Yoro covers about 72.45 km², ranking 26 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "養老郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 養老郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、海津市、垂井町、輪之内町、いなべ市 です。",
+    "en": "It shares land borders with Ogaki, Kaizu, Tarui, Wanouchi, Inabe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21361": [
+  {
+   "id": "21361-site-Q30925221",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "美濃国府",
+    "en": "Mino Kokufu"
+   },
+   "text": {
+    "ja": "美濃国府（国府）は国の史跡に指定されています。",
+    "en": "Mino Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003469"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30925221"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218379"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30925221"
+  },
+  {
+   "id": "21361-site-Q704967",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "南宮大社",
+    "en": "Nangū Taisha"
+   },
+   "text": {
+    "ja": "南宮大社（神社）は国の重要文化財です。",
+    "en": "Nangū Taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704967"
+   },
+   "verification": "wikidata",
+   "qid": "Q704967"
+  },
+  {
+   "id": "21361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.21 km²で、岐阜県の42市町村中27番目の広さです。",
+    "en": "Tarui covers about 57.21 km², ranking 27 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "不破郡に属しています（同じ郡：関ケ原町）。",
+    "en": "It belongs to 不破郡 district, together with Sekigahara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、養老町、関ケ原町、揖斐川町、池田町 です。",
+    "en": "It shares land borders with Ogaki, Yoro, Sekigahara, Ibigawa, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21362": [
+  {
+   "id": "21362-site-Q2624360",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊吹山",
+    "en": "Mount Ibuki"
+   },
+   "text": {
+    "ja": "伊吹山（山）があります。",
+    "en": "Home to Mount Ibuki (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2624360"
+   },
+   "verification": "wikidata",
+   "qid": "Q2624360"
+  },
+  {
+   "id": "21362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.15 km²で、岐阜県の42市町村中30番目の広さです。",
+    "en": "Sekigahara covers about 49.15 km², ranking 30 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "不破郡に属しています（同じ郡：垂井町）。",
+    "en": "It belongs to 不破郡 district, together with Tarui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、垂井町、揖斐川町、米原市 です。",
+    "en": "It shares land borders with Ogaki, Tarui, Ibigawa, Maibara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21381": [
+  {
+   "id": "21381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.82 km²で、岐阜県の42市町村中36番目の広さです。",
+    "en": "Godo covers about 18.82 km², ranking 36 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安八郡に属しています（同じ郡：輪之内町、安八町）。",
+    "en": "It belongs to 安八郡 district, together with Wanouchi, Anpachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、瑞穂市、大野町、池田町 です。",
+    "en": "It shares land borders with Ogaki, Mizuho, Ono, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21382": [
+  {
+   "id": "21382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.38 km²で、岐阜県の42市町村中35番目の広さです。",
+    "en": "Wanouchi covers about 22.38 km², ranking 35 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安八郡に属しています（同じ郡：神戸町、安八町）。",
+    "en": "It belongs to 安八郡 district, together with Godo, Anpachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、羽島市、海津市、養老町、安八町 です。",
+    "en": "It shares land borders with Ogaki, Hashima, Kaizu, Yoro, Anpachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21383": [
+  {
+   "id": "21383-site-Q570166",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ソーラーアーク",
+    "en": "Solar Ark"
+   },
+   "text": {
+    "ja": "ソーラーアーク（科学館）があります。",
+    "en": "Home to Solar Ark (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q570166"
+   },
+   "verification": "wikidata",
+   "qid": "Q570166"
+  },
+  {
+   "id": "21383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.2 km²で、岐阜県の42市町村中37番目の広さです。",
+    "en": "Anpachi covers about 18.2 km², ranking 37 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安八郡に属しています（同じ郡：神戸町、輪之内町）。",
+    "en": "It belongs to 安八郡 district, together with Godo, Wanouchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、羽島市、瑞穂市、輪之内町 です。",
+    "en": "It shares land borders with Ogaki, Hashima, Mizuho, Wanouchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21401": [
+  {
+   "id": "21401-site-Q5353648",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根尾谷断層",
+    "en": "Neodani Fault"
+   },
+   "text": {
+    "ja": "根尾谷断層は国の特別天然記念物です。",
+    "en": "Neodani Fault is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5353648"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1249"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138374"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q5353648"
+  },
+  {
+   "id": "21401-site-Q2624360",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊吹山",
+    "en": "Mount Ibuki"
+   },
+   "text": {
+    "ja": "伊吹山（山）があります。",
+    "en": "Home to Mount Ibuki (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2624360"
+   },
+   "verification": "wikidata",
+   "qid": "Q2624360"
+  },
+  {
+   "id": "21401-site-Q573983",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "徳山ダム",
+    "en": "Tokuyama Dam"
+   },
+   "text": {
+    "ja": "徳山ダム（フィルダム）があります。",
+    "en": "Home to Tokuyama Dam (embankment dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q573983"
+   },
+   "period": {
+    "ja": "2008年",
+    "en": "2008"
+   },
+   "verification": "wikidata",
+   "qid": "Q573983"
+  },
+  {
+   "id": "21401-site-Q6922468",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "能郷白山",
+    "en": "Mount Nōgōhaku"
+   },
+   "text": {
+    "ja": "能郷白山（山）があります。",
+    "en": "Home to Mount Nōgōhaku (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922468"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922468"
+  },
+  {
+   "id": "21401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約805.89 km²で、岐阜県の42市町村中4番目の広さです。",
+    "en": "Ibigawa covers about 805.89 km², ranking 4 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "揖斐郡に属しています（同じ郡：大野町、池田町）。",
+    "en": "It belongs to 揖斐郡 district, together with Ono, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大野市、池田町、南越前町、本巣市、垂井町、関ケ原町 ほか4 です。",
+    "en": "It shares land borders with Ono, Ikeda, Minami-Echizen, Motosu, Tarui, Sekigahara and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21403": [
+  {
+   "id": "21403-site-Q11645238",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野古墳群",
+    "en": "No Kofun Cluster"
+   },
+   "text": {
+    "ja": "野古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "No Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1278"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11645238"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11645238"
+  },
+  {
+   "id": "21403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.27 km²で、岐阜県の42市町村中33番目の広さです。",
+    "en": "Ono covers about 34.27 km², ranking 33 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "揖斐郡に属しています（同じ郡：揖斐川町、池田町）。",
+    "en": "It belongs to 揖斐郡 district, together with Ibigawa, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 瑞穂市、本巣市、神戸町、揖斐川町、池田町 です。",
+    "en": "It shares land borders with Mizuho, Motosu, Godo, Ibigawa, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21404": [
+  {
+   "id": "21404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.88 km²で、岐阜県の42市町村中32番目の広さです。",
+    "en": "Ikeda covers about 38.88 km², ranking 32 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "揖斐郡に属しています（同じ郡：揖斐川町、大野町）。",
+    "en": "It belongs to 揖斐郡 district, together with Ibigawa, Ono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、垂井町、神戸町、揖斐川町、大野町 です。",
+    "en": "It shares land borders with Ogaki, Tarui, Godo, Ibigawa, Ono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21421": [
+  {
+   "id": "21421-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岐阜県の42市町村の中で最も狭い自治体です（約5.19 km²）。",
+    "en": "Kitagata is the smallest of the 42 municipalities of Gifu Prefecture by area (about 5.19 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "本巣郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 本巣郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岐阜市、瑞穂市、本巣市 です。",
+    "en": "It shares land borders with Gifu, Mizuho, Motosu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21501": [
+  {
+   "id": "21501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.9 km²で、岐阜県の42市町村中39番目の広さです。",
+    "en": "Sakahogi covers about 12.9 km², ranking 39 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：富加町、川辺町、七宗町、八百津町、白川町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Tomika, Kawabe, Hichiso, Yaotsu, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 関市、美濃加茂市、各務原市、可児市、犬山市 です。",
+    "en": "It shares land borders with Seki, Minokamo, Kakamigahara, Kani, Inuyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21502": [
+  {
+   "id": "21502-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.85 km²で、岐阜県の42市町村中38番目の広さです。",
+    "en": "Tomika covers about 16.85 km², ranking 38 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21502-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、川辺町、七宗町、八百津町、白川町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Kawabe, Hichiso, Yaotsu, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21502-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 関市、美濃加茂市 です。",
+    "en": "It shares land borders with Seki, Minokamo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21503": [
+  {
+   "id": "21503-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.25 km²で、岐阜県の42市町村中31番目の広さです。",
+    "en": "Kawabe covers about 41.25 km², ranking 31 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21503-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、富加町、七宗町、八百津町、白川町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Tomika, Hichiso, Yaotsu, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21503-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美濃加茂市、七宗町、八百津町 です。",
+    "en": "It shares land borders with Minokamo, Hichiso, Yaotsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21504": [
+  {
+   "id": "21504-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.67 km²で、岐阜県の42市町村中21番目の広さです。",
+    "en": "Hichiso covers about 90.67 km², ranking 21 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21504-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、富加町、川辺町、八百津町、白川町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Tomika, Kawabe, Yaotsu, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21504-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 関市、美濃加茂市、下呂市、川辺町、八百津町、白川町 です。",
+    "en": "It shares land borders with Seki, Minokamo, Gero, Kawabe, Yaotsu, Shirakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21505": [
+  {
+   "id": "21505-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約129.07 km²で、岐阜県の42市町村中16番目の広さです。",
+    "en": "Yaotsu covers about 129.07 km², ranking 16 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21505-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、富加町、川辺町、七宗町、白川町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Tomika, Kawabe, Hichiso, Shirakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21505-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 瑞浪市、恵那市、美濃加茂市、可児市、川辺町、七宗町 ほか2 です。",
+    "en": "It shares land borders with Mizunami, Ena, Minokamo, Kani, Kawabe, Hichiso and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21506": [
+  {
+   "id": "21506-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約238.42 km²で、岐阜県の42市町村中11番目の広さです。",
+    "en": "Shirakawa covers about 238.42 km², ranking 11 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21506-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、富加町、川辺町、七宗町、八百津町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Tomika, Kawabe, Hichiso, Yaotsu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21506-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中津川市、恵那市、下呂市、七宗町、八百津町、東白川村 です。",
+    "en": "It shares land borders with Nakatsugawa, Ena, Gero, Hichiso, Yaotsu, Higashishirakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21507": [
+  {
+   "id": "21507-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約87.28 km²で、岐阜県の42市町村中24番目の広さです。",
+    "en": "Higashishirakawa covers about 87.28 km², ranking 24 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21507-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加茂郡に属しています（同じ郡：坂祝町、富加町、川辺町、七宗町、八百津町 ほか1）。",
+    "en": "It belongs to 加茂郡 district, together with Sakahogi, Tomika, Kawabe, Hichiso, Yaotsu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21507-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中津川市、白川町 です。",
+    "en": "It shares land borders with Nakatsugawa, Shirakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21521": [
+  {
+   "id": "21521-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.82 km²で、岐阜県の42市町村中28番目の広さです。",
+    "en": "Mitake covers about 56.82 km², ranking 28 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21521-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "可児郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 可児郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21521-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 瑞浪市、美濃加茂市、土岐市、可児市、八百津町 です。",
+    "en": "It shares land borders with Mizunami, Minokamo, Toki, Kani, Yaotsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "21604": [
+  {
+   "id": "21604-site-Q877626",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白川郷・五箇山の合掌造り集落",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama"
+   },
+   "text": {
+    "ja": "白川郷・五箇山の合掌造り集落はユネスコの世界遺産に登録されています。",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q877626"
+   },
+   "verification": "wikidata",
+   "qid": "Q877626"
+  },
+  {
+   "id": "21604-site-Q1002193",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白川郷",
+    "en": "Shirakawa-gō"
+   },
+   "text": {
+    "ja": "白川郷は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Shirakawa-gō is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1002193"
+   },
+   "verification": "wikidata",
+   "qid": "Q1002193"
+  },
+  {
+   "id": "21604-site-Q66087931",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "荻町集落",
+    "en": "Ogimachi Village"
+   },
+   "text": {
+    "ja": "荻町集落は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Ogimachi Village is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66087931"
+   },
+   "verification": "wikidata",
+   "qid": "Q66087931"
+  },
+  {
+   "id": "21604-site-Q11417969",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "和田家住宅",
+    "en": "Wada House"
+   },
+   "text": {
+    "ja": "和田家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Wada House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417969"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417969"
+  },
+  {
+   "id": "21604-site-Q2639098",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白山",
+    "en": "Mount Haku"
+   },
+   "text": {
+    "ja": "白山（火山）があります。",
+    "en": "Home to Mount Haku (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2639098"
+   },
+   "verification": "wikidata",
+   "qid": "Q2639098"
+  },
+  {
+   "id": "21604-site-Q6827787",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "御母衣ダム",
+    "en": "Miboro Dam"
+   },
+   "text": {
+    "ja": "御母衣ダム（ロックフィルダム）があります。",
+    "en": "Home to Miboro Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6827787"
+   },
+   "period": {
+    "ja": "1961年",
+    "en": "1961"
+   },
+   "verification": "wikidata",
+   "qid": "Q6827787"
+  },
+  {
+   "id": "21604-site-Q6922490",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笈ヶ岳",
+    "en": "Mount Oizuru"
+   },
+   "text": {
+    "ja": "笈ヶ岳（山）があります。",
+    "en": "Home to Mount Oizuru (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922490"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922490"
+  },
+  {
+   "id": "21604-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約357.37 km²で、岐阜県の42市町村中10番目の広さです。",
+    "en": "Shirakawa covers about 357.37 km², ranking 10 of 42 in Gifu Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21604-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大野郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 大野郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "21604-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南砺市、白山市、高山市、飛騨市 です。",
+    "en": "It shares land borders with Nanto, Hakusan, Takayama, Hida."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

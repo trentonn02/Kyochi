@@ -1,0 +1,1927 @@
+{
+ "36201": [
+  {
+   "id": "36201-site-Q8011246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "徳島城",
+    "en": "Tokushima Castle"
+   },
+   "text": {
+    "ja": "徳島城（日本の城）は国の史跡に指定されています。",
+    "en": "Tokushima Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8011246"
+   },
+   "period": {
+    "ja": "1585年",
+    "en": "1585"
+   },
+   "verification": "wikidata",
+   "qid": "Q8011246"
+  },
+  {
+   "id": "36201-site-Q132764156",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "徳島県矢野遺跡出土品",
+    "en": null
+   },
+   "text": {
+    "ja": "徳島県矢野遺跡出土品（遺物）は国の重要文化財です。",
+    "en": "徳島県矢野遺跡出土品, an archaeological find, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q132764156"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011890"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/411315"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q132764156"
+  },
+  {
+   "id": "36201-site-Q132764354",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "突線袈裟襷文銅鐸",
+    "en": null
+   },
+   "text": {
+    "ja": "突線袈裟襷文銅鐸（銅鐸）は国の重要文化財です。",
+    "en": "突線袈裟襷文銅鐸, a dōtaku, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q132764354"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10123"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/135244"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q132764354"
+  },
+  {
+   "id": "36201-site-Q4707942",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "徳島県立博物館",
+    "en": "Tokushima Prefectural Museum"
+   },
+   "text": {
+    "ja": "徳島県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Tokushima Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4707942"
+   },
+   "verification": "wikidata",
+   "qid": "Q4707942"
+  },
+  {
+   "id": "36201-site-Q8189109",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "眉山",
+    "en": "Mount Bizan"
+   },
+   "text": {
+    "ja": "眉山（山）があります。",
+    "en": "Home to Mount Bizan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8189109"
+   },
+   "verification": "wikidata",
+   "qid": "Q8189109"
+  },
+  {
+   "id": "36201-site-Q11266820",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "一宮城",
+    "en": "Ichinomiya Castle"
+   },
+   "text": {
+    "ja": "一宮城（日本の城）があります。",
+    "en": "Home to Ichinomiya Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11266820"
+   },
+   "period": {
+    "ja": "1338年",
+    "en": "1338"
+   },
+   "verification": "wikidata",
+   "qid": "Q11266820"
+  },
+  {
+   "id": "36201-born-Q30922629",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "市瀬菜々",
+    "en": "Nana Ichise"
+   },
+   "text": {
+    "ja": "市瀬菜々（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Nana Ichise (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30922629"
+   },
+   "verification": "wikidata",
+   "qid": "Q30922629"
+  },
+  {
+   "id": "36201-born-Q15524059",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "丸岡満",
+    "en": "Mitsuru Maruoka"
+   },
+   "text": {
+    "ja": "丸岡満（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuru Maruoka (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15524059"
+   },
+   "verification": "wikidata",
+   "qid": "Q15524059"
+  },
+  {
+   "id": "36201-born-Q3245381",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "城福浩",
+    "en": "Hiroshi Jofuku"
+   },
+   "text": {
+    "ja": "城福浩（サッカー指導者・サッカー選手、1961年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Jofuku (association football coach, association football player, b. 1961)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3245381"
+   },
+   "verification": "wikidata",
+   "qid": "Q3245381"
+  },
+  {
+   "id": "36201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約192.01 km²で、徳島県の24市町村中7番目の広さです。",
+    "en": "Tokushima covers about 192.01 km², ranking 7 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は99もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 99 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小松島市、勝浦町、佐那河内村、石井町、神山町、松茂町 ほか2 です。",
+    "en": "It shares land borders with Komatsushima, Katsuura, Sanagochi, Ishii, Kamiyama, Matsushige and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36202": [
+  {
+   "id": "36202-site-Q545446",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳴門海峡",
+    "en": "Naruto Strait"
+   },
+   "text": {
+    "ja": "鳴門海峡は国の名勝に指定されています。",
+    "en": "Naruto Strait is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q545446"
+   },
+   "verification": "wikidata",
+   "qid": "Q545446"
+  },
+  {
+   "id": "36202-site-Q109364123",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鳴門板野古墳群",
+    "en": "Naruto Itano Kofun Cluster"
+   },
+   "text": {
+    "ja": "鳴門板野古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Naruto Itano Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003951"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109364123"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109364123"
+  },
+  {
+   "id": "36202-site-Q1085463",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "霊山寺",
+    "en": "Ryōzen-ji Temple"
+   },
+   "text": {
+    "ja": "霊山寺（仏教寺院）があります。",
+    "en": "Home to Ryōzen-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1085463"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q1085463"
+  },
+  {
+   "id": "36202-site-Q3329659",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大塚国際美術館",
+    "en": "Ōtsuka Museum of Art"
+   },
+   "text": {
+    "ja": "大塚国際美術館（美術館）があります。",
+    "en": "Home to Ōtsuka Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3329659"
+   },
+   "verification": "wikidata",
+   "qid": "Q3329659"
+  },
+  {
+   "id": "36202-site-Q1088485",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "極楽寺",
+    "en": "Gokuraku-ji Temple"
+   },
+   "text": {
+    "ja": "極楽寺（仏教寺院）があります。",
+    "en": "Home to Gokuraku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1088485"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q1088485"
+  },
+  {
+   "id": "36202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約136 km²で、徳島県の24市町村中12番目の広さです。",
+    "en": "Naruto covers about 136 km², ranking 12 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は100もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 100 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松茂町、北島町、藍住町、板野町、東かがわ市 です。",
+    "en": "It shares land borders with Matsushige, Kitajima, Aizumi, Itano, Higashikagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36203": [
+  {
+   "id": "36203-site-Q11598034",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "立江寺",
+    "en": "Tatsue-ji Temple"
+   },
+   "text": {
+    "ja": "立江寺（仏教寺院）があります。",
+    "en": "Home to Tatsue-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11598034"
+   },
+   "verification": "wikidata",
+   "qid": "Q11598034"
+  },
+  {
+   "id": "36203-born-Q3247961",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "塩谷司",
+    "en": "Tsukasa Shiotani"
+   },
+   "text": {
+    "ja": "塩谷司（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Tsukasa Shiotani (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3247961"
+   },
+   "verification": "wikidata",
+   "qid": "Q3247961"
+  },
+  {
+   "id": "36203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.49 km²で、徳島県の24市町村中17番目の広さです。",
+    "en": "Komatsushima covers about 45.49 km², ranking 17 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は40もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 40 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、阿南市、勝浦町 です。",
+    "en": "It shares land borders with Tokushima, Anan, Katsuura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36204": [
+  {
+   "id": "36204-site-Q11483473",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "平等寺",
+    "en": "Byōdō-ji Temple"
+   },
+   "text": {
+    "ja": "平等寺（仏教寺院）があります。",
+    "en": "Home to Byōdō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11483473"
+   },
+   "verification": "wikidata",
+   "qid": "Q11483473"
+  },
+  {
+   "id": "36204-born-Q303182",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒部光昭",
+    "en": "Teruaki Kurobe"
+   },
+   "text": {
+    "ja": "黒部光昭（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Teruaki Kurobe (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q303182"
+   },
+   "verification": "wikidata",
+   "qid": "Q303182"
+  },
+  {
+   "id": "36204-born-Q11423703",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "土橋優貴",
+    "en": "Yuki Tsuchihashi"
+   },
+   "text": {
+    "ja": "土橋優貴（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Yuki Tsuchihashi (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11423703"
+   },
+   "verification": "wikidata",
+   "qid": "Q11423703"
+  },
+  {
+   "id": "36204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約279.93 km²で、徳島県の24市町村中5番目の広さです。",
+    "en": "Anan covers about 279.93 km², ranking 5 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,013もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,013 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小松島市、勝浦町、那賀町、美波町 です。",
+    "en": "It shares land borders with Komatsushima, Katsuura, Naka, Minami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36205": [
+  {
+   "id": "36205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144.5 km²で、徳島県の24市町村中10番目の広さです。",
+    "en": "Yoshinogawa covers about 144.5 km², ranking 10 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿波市、美馬市、石井町、神山町、上板町 です。",
+    "en": "It shares land borders with Awa, Mima, Ishii, Kamiyama, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36206": [
+  {
+   "id": "36206-site-Q3191246",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "十楽寺",
+    "en": "Jūraku-ji Temple"
+   },
+   "text": {
+    "ja": "十楽寺（仏教寺院）があります。",
+    "en": "Home to Jūraku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3191246"
+   },
+   "verification": "wikidata",
+   "qid": "Q3191246"
+  },
+  {
+   "id": "36206-site-Q3146369",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "法輪寺",
+    "en": "Hōrin-ji Temple"
+   },
+   "text": {
+    "ja": "法輪寺（仏教寺院）があります。",
+    "en": "Home to Hōrin-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3146369"
+   },
+   "period": {
+    "ja": "815年",
+    "en": "815"
+   },
+   "verification": "wikidata",
+   "qid": "Q3146369"
+  },
+  {
+   "id": "36206-site-Q511070",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "切幡寺",
+    "en": "Kirihata-ji Temple"
+   },
+   "text": {
+    "ja": "切幡寺（仏教寺院）があります。",
+    "en": "Home to Kirihata-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q511070"
+   },
+   "verification": "wikidata",
+   "qid": "Q511070"
+  },
+  {
+   "id": "36206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約191.59 km²で、徳島県の24市町村中8番目の広さです。",
+    "en": "Awa covers about 191.59 km², ranking 8 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 吉野川市、美馬市、上板町、東かがわ市 です。",
+    "en": "It shares land borders with Yoshinogawa, Mima, Kamiita, Higashikagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36207": [
+  {
+   "id": "36207-site-Q28693135",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "三木家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "三木家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "三木家住宅, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3270"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28693135"
+    }
+   ],
+   "period": {
+    "ja": "1976年指定",
+    "en": "designated 1976"
+   },
+   "verification": "official",
+   "qid": "Q28693135"
+  },
+  {
+   "id": "36207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約368.06 km²で、徳島県の24市町村中3番目の広さです。",
+    "en": "Mima covers about 368.06 km², ranking 3 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 吉野川市、阿波市、三好市、神山町、那賀町、つるぎ町 ほか4 です。",
+    "en": "It shares land borders with Yoshinogawa, Awa, Miyoshi, Kamiyama, Naka, Tsurugi and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36208": [
+  {
+   "id": "36208-site-Q107264831",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "東祖谷落合",
+    "en": "Higashiiya Ochiai"
+   },
+   "text": {
+    "ja": "東祖谷落合は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Higashiiya Ochiai is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000074"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107264831"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203309"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107264831"
+  },
+  {
+   "id": "36208-site-Q14227805",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大歩危・小歩危",
+    "en": "Ōboke and Koboke"
+   },
+   "text": {
+    "ja": "大歩危・小歩危は国の天然記念物に指定されています。",
+    "en": "Ōboke and Koboke is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003844"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q14227805"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q14227805"
+  },
+  {
+   "id": "36208-site-Q11603428",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "箸蔵寺",
+    "en": "Hashikura-ji Temple"
+   },
+   "text": {
+    "ja": "箸蔵寺（仏教寺院）は国の重要文化財です。",
+    "en": "Hashikura-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11603428"
+   },
+   "period": {
+    "ja": "828年",
+    "en": "828"
+   },
+   "verification": "wikidata",
+   "qid": "Q11603428"
+  },
+  {
+   "id": "36208-site-Q3408660",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "祖谷渓",
+    "en": "Iya Valley"
+   },
+   "text": {
+    "ja": "祖谷渓（V字谷）があります。",
+    "en": "Home to Iya Valley (V-shaped valley)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3408660"
+   },
+   "verification": "wikidata",
+   "qid": "Q3408660"
+  },
+  {
+   "id": "36208-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "徳島県の24市町村の中で最も広い自治体です（約723.26 km²）。",
+    "en": "Miyoshi is the largest of the 24 municipalities of Tokushima Prefecture by area (about 723.26 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美馬市、那賀町、つるぎ町、東みよし町、観音寺市、三豊市 ほか4 です。",
+    "en": "It shares land borders with Mima, Naka, Tsurugi, Higashimiyoshi, Kan'onji, Mitoyo and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36301": [
+  {
+   "id": "36301-site-Q11676039",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "鶴林寺",
+    "en": "Kakurin-ji Temple"
+   },
+   "text": {
+    "ja": "鶴林寺（仏教寺院）があります。",
+    "en": "Home to Kakurin-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11676039"
+   },
+   "verification": "wikidata",
+   "qid": "Q11676039"
+  },
+  {
+   "id": "36301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70 km²で、徳島県の24市町村中15番目の広さです。",
+    "en": "Katsuura covers about 70 km², ranking 15 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "勝浦郡に属しています（同じ郡：上勝町）。",
+    "en": "It belongs to 勝浦郡 district, together with Kamikatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、小松島市、阿南市、上勝町、佐那河内村、那賀町 です。",
+    "en": "It shares land borders with Tokushima, Komatsushima, Anan, Kamikatsu, Sanagochi, Naka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36302": [
+  {
+   "id": "36302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.91 km²で、徳島県の24市町村中14番目の広さです。",
+    "en": "Kamikatsu covers about 109.91 km², ranking 14 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "勝浦郡に属しています（同じ郡：勝浦町）。",
+    "en": "It belongs to 勝浦郡 district, together with Katsuura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 勝浦町、佐那河内村、神山町、那賀町 です。",
+    "en": "It shares land borders with Katsuura, Sanagochi, Kamiyama, Naka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36321": [
+  {
+   "id": "36321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約42.39 km²で、徳島県の24市町村中18番目の広さです。",
+    "en": "Sanagochi covers about 42.39 km², ranking 18 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "名東郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 名東郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、勝浦町、上勝町、神山町 です。",
+    "en": "It shares land borders with Tokushima, Katsuura, Kamikatsu, Kamiyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36341": [
+  {
+   "id": "36341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.93 km²で、徳島県の24市町村中21番目の広さです。",
+    "en": "Ishii covers about 28.93 km², ranking 21 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "名西郡に属しています（同じ郡：神山町）。",
+    "en": "It belongs to 名西郡 district, together with Kamiyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、吉野川市、神山町、藍住町、上板町 です。",
+    "en": "It shares land borders with Tokushima, Yoshinogawa, Kamiyama, Aizumi, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36342": [
+  {
+   "id": "36342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約173.74 km²で、徳島県の24市町村中9番目の広さです。",
+    "en": "Kamiyama covers about 173.74 km², ranking 9 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "名西郡に属しています（同じ郡：石井町）。",
+    "en": "It belongs to 名西郡 district, together with Ishii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、吉野川市、美馬市、上勝町、佐那河内村、石井町 ほか1 です。",
+    "en": "It shares land borders with Tokushima, Yoshinogawa, Mima, Kamikatsu, Sanagochi, Ishii and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36368": [
+  {
+   "id": "36368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約696.77 km²で、徳島県の24市町村中2番目の広さです。",
+    "en": "Naka covers about 696.77 km², ranking 2 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "那賀郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 那賀郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿南市、美馬市、三好市、勝浦町、上勝町、神山町 ほか5 です。",
+    "en": "It shares land borders with Anan, Mima, Miyoshi, Katsuura, Kamikatsu, Kamiyama and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36383": [
+  {
+   "id": "36383-site-Q11395786",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "出羽島",
+    "en": "Tebajima"
+   },
+   "text": {
+    "ja": "出羽島は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tebajima is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000118"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11395786"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/299789"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11395786"
+  },
+  {
+   "id": "36383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.76 km²で、徳島県の24市町村中16番目の広さです。",
+    "en": "Mugi covers about 56.76 km², ranking 16 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36383-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,202もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,202 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：美波町、海陽町）。",
+    "en": "It belongs to 海部郡 district, together with Minami, Kaiyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海陽町 です。",
+    "en": "It shares land borders with Kaiyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36387": [
+  {
+   "id": "36387-site-Q11622491",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "薬王寺",
+    "en": "Yakuō-ji Temple"
+   },
+   "text": {
+    "ja": "薬王寺（仏教寺院）があります。",
+    "en": "Home to Yakuō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11622491"
+   },
+   "verification": "wikidata",
+   "qid": "Q11622491"
+  },
+  {
+   "id": "36387-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約141.1 km²で、徳島県の24市町村中11番目の広さです。",
+    "en": "Minami covers about 141.1 km², ranking 11 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36387-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は819もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 819 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36387-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：牟岐町、海陽町）。",
+    "en": "It belongs to 海部郡 district, together with Mugi, Kaiyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36387-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿南市、那賀町 です。",
+    "en": "It shares land borders with Anan, Naka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36388": [
+  {
+   "id": "36388-site-Q134776309",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "母川オオウナギ生息地",
+    "en": null
+   },
+   "text": {
+    "ja": "母川オオウナギ生息地は国の天然記念物に指定されています。",
+    "en": "母川オオウナギ生息地 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2478"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134776309"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191802"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134776309"
+  },
+  {
+   "id": "36388-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約328.53 km²で、徳島県の24市町村中4番目の広さです。",
+    "en": "Kaiyo covers about 328.53 km², ranking 4 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36388-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は212もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 212 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36388-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：牟岐町、美波町）。",
+    "en": "It belongs to 海部郡 district, together with Mugi, Minami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36388-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那賀町、牟岐町、東洋町、北川村、馬路村 です。",
+    "en": "It shares land borders with Naka, Mugi, Toyo, Kitagawa, Umaji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36401": [
+  {
+   "id": "36401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.37 km²で、徳島県の24市町村中23番目の広さです。",
+    "en": "Matsushige covers about 14.37 km², ranking 23 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "板野郡に属しています（同じ郡：北島町、藍住町、板野町、上板町）。",
+    "en": "It belongs to 板野郡 district, together with Kitajima, Aizumi, Itano, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、鳴門市、北島町 です。",
+    "en": "It shares land borders with Tokushima, Naruto, Kitajima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36402": [
+  {
+   "id": "36402-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "徳島県の24市町村の中で最も狭い自治体です（約8.76 km²）。",
+    "en": "Kitajima is the smallest of the 24 municipalities of Tokushima Prefecture by area (about 8.76 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "板野郡に属しています（同じ郡：松茂町、藍住町、板野町、上板町）。",
+    "en": "It belongs to 板野郡 district, together with Matsushige, Aizumi, Itano, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、鳴門市、松茂町、藍住町 です。",
+    "en": "It shares land borders with Tokushima, Naruto, Matsushige, Aizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36403": [
+  {
+   "id": "36403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.32 km²で、徳島県の24市町村中22番目の広さです。",
+    "en": "Aizumi covers about 16.32 km², ranking 22 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "板野郡に属しています（同じ郡：松茂町、北島町、板野町、上板町）。",
+    "en": "It belongs to 板野郡 district, together with Matsushige, Kitajima, Itano, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳島市、鳴門市、石井町、北島町、板野町、上板町 です。",
+    "en": "It shares land borders with Tokushima, Naruto, Ishii, Kitajima, Itano, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36404": [
+  {
+   "id": "36404-site-Q132764156",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "徳島県矢野遺跡出土品",
+    "en": null
+   },
+   "text": {
+    "ja": "徳島県矢野遺跡出土品（遺物）は国の重要文化財です。",
+    "en": "徳島県矢野遺跡出土品, an archaeological find, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011890"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132764156"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/411315"
+    }
+   ],
+   "period": {
+    "ja": "2019年指定",
+    "en": "designated 2019"
+   },
+   "verification": "official",
+   "qid": "Q132764156"
+  },
+  {
+   "id": "36404-site-Q132764354",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "突線袈裟襷文銅鐸",
+    "en": null
+   },
+   "text": {
+    "ja": "突線袈裟襷文銅鐸（銅鐸）は国の重要文化財です。",
+    "en": "突線袈裟襷文銅鐸, a dōtaku, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10123"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132764354"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/135244"
+    }
+   ],
+   "period": {
+    "ja": "1995年指定",
+    "en": "designated 1995"
+   },
+   "verification": "official",
+   "qid": "Q132764354"
+  },
+  {
+   "id": "36404-site-Q3012126",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大日寺",
+    "en": "Dainichi-ji Temple"
+   },
+   "text": {
+    "ja": "大日寺（仏教寺院）があります。",
+    "en": "Home to Dainichi-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3012126"
+   },
+   "verification": "wikidata",
+   "qid": "Q3012126"
+  },
+  {
+   "id": "36404-site-Q3179308",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "地蔵寺",
+    "en": "Jizō-ji Temple"
+   },
+   "text": {
+    "ja": "地蔵寺（仏教寺院）があります。",
+    "en": "Home to Jizō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3179308"
+   },
+   "period": {
+    "ja": "821年",
+    "en": "821"
+   },
+   "verification": "wikidata",
+   "qid": "Q3179308"
+  },
+  {
+   "id": "36404-site-Q3198759",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "金泉寺",
+    "en": "Konsen-ji Temple"
+   },
+   "text": {
+    "ja": "金泉寺（仏教寺院）があります。",
+    "en": "Home to Konsen-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3198759"
+   },
+   "verification": "wikidata",
+   "qid": "Q3198759"
+  },
+  {
+   "id": "36404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.31 km²で、徳島県の24市町村中19番目の広さです。",
+    "en": "Itano covers about 36.31 km², ranking 19 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "板野郡に属しています（同じ郡：松茂町、北島町、藍住町、上板町）。",
+    "en": "It belongs to 板野郡 district, together with Matsushige, Kitajima, Aizumi, Kamiita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳴門市、藍住町、上板町、東かがわ市 です。",
+    "en": "It shares land borders with Naruto, Aizumi, Kamiita, Higashikagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36405": [
+  {
+   "id": "36405-site-Q2852417",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "安楽寺",
+    "en": "Anraku-ji Temple"
+   },
+   "text": {
+    "ja": "安楽寺（仏教寺院）があります。",
+    "en": "Home to Anraku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2852417"
+   },
+   "verification": "wikidata",
+   "qid": "Q2852417"
+  },
+  {
+   "id": "36405-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.67 km²で、徳島県の24市町村中20番目の広さです。",
+    "en": "Kamiita covers about 34.67 km², ranking 20 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36405-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "板野郡に属しています（同じ郡：松茂町、北島町、藍住町、板野町）。",
+    "en": "It belongs to 板野郡 district, together with Matsushige, Kitajima, Aizumi, Itano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36405-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 吉野川市、阿波市、石井町、藍住町、板野町、東かがわ市 です。",
+    "en": "It shares land borders with Yoshinogawa, Awa, Ishii, Aizumi, Itano, Higashikagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36468": [
+  {
+   "id": "36468-site-Q108692691",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "赤羽根大師のエノキ",
+    "en": null
+   },
+   "text": {
+    "ja": "赤羽根大師のエノキは国の天然記念物に指定されています。",
+    "en": "赤羽根大師のエノキ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q108692691"
+   },
+   "verification": "wikidata",
+   "qid": "Q108692691"
+  },
+  {
+   "id": "36468-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約195.34 km²で、徳島県の24市町村中6番目の広さです。",
+    "en": "Tsurugi covers about 195.34 km², ranking 6 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36468-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "美馬郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 美馬郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36468-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美馬市、三好市、東みよし町 です。",
+    "en": "It shares land borders with Mima, Miyoshi, Higashimiyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "36489": [
+  {
+   "id": "36489-site-Q11398822",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "加茂の大クス",
+    "en": "Kamo-no-Ōkusu"
+   },
+   "text": {
+    "ja": "加茂の大クスは国の特別天然記念物です。",
+    "en": "Kamo-no-Ōkusu is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2480"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11398822"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206403"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "official",
+   "qid": "Q11398822"
+  },
+  {
+   "id": "36489-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約122.79 km²で、徳島県の24市町村中13番目の広さです。",
+    "en": "Higashimiyoshi covers about 122.79 km², ranking 13 of 24 in Tokushima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36489-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三好郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三好郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "36489-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、つるぎ町、三豊市、まんのう町 です。",
+    "en": "It shares land borders with Miyoshi, Tsurugi, Mitoyo, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

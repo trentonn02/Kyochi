@@ -1,0 +1,6142 @@
+{
+ "10206": [
+  {
+   "id": "10206-jta-R6-00354",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "街なか天狗プラザ",
+    "en": "Tengu Plaza and Giant Mask"
+   },
+   "text": {
+    "ja": "沼田まつりでは、巨大な天狗面を約300人の女性が担いで市街地を練り歩く。",
+    "en": "During the Numata Festival, about 300 women carry the giant tengu mask through the town center."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00354.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "10209": [
+  {
+   "id": "10209-jta-R1-00076",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "高山社",
+    "en": "Takayama-sha"
+   },
+   "text": {
+    "ja": "創設者の高山長五郎は自宅で教え始め、生徒が増えたため藤岡に新しい学校を開くことになった。",
+    "en": "Founder Takayama Chogoro began teaching at his home, and as the students multiplied, a new school was opened in Fujioka."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00076.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "10210": [
+  {
+   "id": "10210-jta-R2-00046",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "富岡製糸場",
+    "en": "Tomioka Silk Mill"
+   },
+   "text": {
+    "ja": "生糸はヨーロッパで需要が旺盛だったため、工業化の最初の対象として選ばれた。",
+    "en": "Raw silk was in strong demand in Europe, which made it the first candidate for industrial development in Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00046.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "10382": [
+  {
+   "id": "10382-jta-R2-00051",
+   "category": "other",
+   "priority": 3,
+   "title": {
+    "ja": "荒船風穴",
+    "en": "Arafune Cold Storage"
+   },
+   "text": {
+    "ja": "卵を冷やして孵化を抑えたことで、蚕は春以外にも育てられ、年に複数回の収穫が可能になった。",
+    "en": "By chilling silkworm eggs to hold back hatching, farmers could raise several crops a year instead of only in spring."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00051.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "10426": [
+  {
+   "id": "10426-jta-H30-00371",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "草津温泉",
+    "en": "Recharge at Kusatsu Onsen"
+   },
+   "text": {
+    "ja": "湯に沈めた鉄くぎは、たった9日間でさびだらけになり、最後は消えてしまう。",
+    "en": "An iron nail left in the hot spring water turns rusty in just 9 days and eventually disappears."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00371.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "10443": [
+  {
+   "id": "10443-jta-R1-02175",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "尾瀬国立公園",
+    "en": "Oze National Park"
+   },
+   "text": {
+    "ja": "尾瀬は長く日光国立公園に含まれていたが、環境の違いから2007年に独立した国立公園となった。",
+    "en": "Oze was once part of Nikko National Park, but because its environment differs so much, it became its own park in 2007."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02175.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "11102": [
+  {
+   "id": "11102-jta-R1-01346",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "大宮盆栽村",
+    "en": "Omiya Bonsai Village"
+   },
+   "text": {
+    "ja": "東京は公害が広がって盆栽に向かなくなり、職人たちは澄んだ空気と良質な地下水を求めて大宮に移った。",
+    "en": "As pollution made Tokyo unsuitable for delicate bonsai, artisans moved to Omiya for its clean air and good groundwater."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01346.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "11202": [
+  {
+   "id": "11202-jta-R3-00030",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "歓喜院平和の塔",
+    "en": "Heiwa no To Peace Pagoda"
+   },
+   "text": {
+    "ja": "この塔は戦没者を供養し、連合軍による支配を法的に終わらせた講和条約の批准を祝って建てられた。",
+    "en": "The tower was built to honor the war dead and celebrate the ratification of the treaty that legally ended Allied occupation."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00030.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "11207": [
+  {
+   "id": "11207-jta-R1-01213",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "秩父夜祭",
+    "en": "Chichibu Night Festival"
+   },
+   "text": {
+    "ja": "山車が停まった状態で、中では屋台ばやしや歌舞伎が演じられる。",
+    "en": "While the floats stand still, performances of festival music and kabuki take place on board."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01213.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "11361": [
+  {
+   "id": "11361-jta-R1-01220",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "寺坂棚田",
+    "en": "Terasaka Rice Terraces"
+   },
+   "text": {
+    "ja": "約250枚の田んぼが扇状地を覆い、下から上まで40メートルにわたって続いている。",
+    "en": "About 250 paddies cover a fan-shaped slope, stretching 40 meters from bottom to top."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01220.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "12211": [
+  {
+   "id": "12211-jta-H30-00442",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "成田山表参道",
+    "en": "Naritasan Shinshoji Temple's Omotesando"
+   },
+   "text": {
+    "ja": "成田駅から新勝寺までの800メートルの道沿いには、江戸の景観を思わせる建物が並ぶ。",
+    "en": "The 800-meter approach from the station to the temple is lined with buildings that evoke Edo-era townscapes."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00442.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "13106": [
+  {
+   "id": "13106-jta-R1-00083",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "国立西洋美術館",
+    "en": "National Museum of Western Art"
+   },
+   "text": {
+    "ja": "この美術館は、7カ国17資産で構成されるル・コルビュジエの作品群の一部として2016年に世界遺産となった。",
+    "en": "This museum became a World Heritage site in 2016 as part of a 17-asset, 7-country group of works by Le Corbusier."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00083.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "13421": [
+  {
+   "id": "13421-jta-R1-02266",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "小笠原の民俗舞踊",
+    "en": "The Folk Dances of Ogasawara"
+   },
+   "text": {
+    "ja": "以前は男性だけが踊っていたこの踊りは、ミクロネシアへ出かけた人々が小笠原に持ち帰ったものだ。",
+    "en": "Once danced only by men, this dance was brought back to Ogasawara by people who had traveled to Micronesia."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02266.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "14204": [
+  {
+   "id": "14204-jta-R1-01392",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "高徳院",
+    "en": "Kotokuin Temple"
+   },
+   "text": {
+    "ja": "念仏を唱えれば、性別や年齢、身分に関係なく、阿弥陀によって極楽浄土へ導かれるとされる。",
+    "en": "In the temple's Pure Land teaching, anyone who chants the Amida name is carried to paradise at death, whatever their gender, age or status."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01392.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "14382": [
+  {
+   "id": "14382-jta-R1-01133",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "ヒメシャラの純林",
+    "en": "Himeshara Grove"
+   },
+   "text": {
+    "ja": "箱根神社の裏の急斜面に100本以上のヒメシャラが群生し、秋には黄金色に染まる。",
+    "en": "More than 100 himeshara trees grow on a steep slope behind Hakone Shrine and turn golden in autumn."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01133.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15202": [
+  {
+   "id": "15202-jta-R2-01245",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "長岡市郷土史料館",
+    "en": "Nagaoka City Museum of Local History"
+   },
+   "text": {
+    "ja": "博物館の入口の壁には、かつての長岡城の城壁の一部だった大きな岩がはめ込まれている。",
+    "en": "Large rocks that were once part of the old castle walls are set into the entrance facade of the museum."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01245.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15208": [
+  {
+   "id": "15208-jta-R3-00570",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "小千谷の秋",
+    "en": "Ojiya in Autumn"
+   },
+   "text": {
+    "ja": "片貝まつりでは、約15,000発の花火が打ち上げられ、目玉は四尺玉花火である。",
+    "en": "The Katakai Festival launches about 15,000 fireworks, with the giant four-shaku-dama shells as its highlight."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00570.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15210": [
+  {
+   "id": "15210-jta-R5-00082",
+   "category": "food",
+   "priority": 3,
+   "title": {
+    "ja": "ツケナとニーナ",
+    "en": "Tsukena Pickles and Niina Stews"
+   },
+   "text": {
+    "ja": "春になると発酵が進んだツケナはニーナと呼ばれる姿に変わり、煮物やなべに加えて食べられる。",
+    "en": "In spring, fermenting tsukena turns into niina, which cooks add to stews and hot pots to extend its shelf life."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00082.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15212": [
+  {
+   "id": "15212-jta-R6-00341",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "瀬波温泉",
+    "en": "Senami Onsen"
+   },
+   "text": {
+    "ja": "瀬波温泉は、1904年に石油を掘っていた探鉱者たちが温泉を掘り当てたことから開かれた。",
+    "en": "Senami Onsen began in 1904, when prospectors drilling for oil struck hot water instead."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00341.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15217": [
+  {
+   "id": "15217-jta-R1-02305",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "乙見湖",
+    "en": "Lake Otomi"
+   },
+   "text": {
+    "ja": "乙見湖は、黒姫山の山頂で起きた大規模な地滑りが関川をせき止めてできた湖だ。",
+    "en": "Lake Otomi formed when a huge landslide from the summit of Mt. Kurohime blocked the Sekigawa River tens of thousands of years ago."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02305.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15224": [
+  {
+   "id": "15224-jta-R1-01447",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "北沢浮遊選鉱場",
+    "en": "Kitazawa Flotation Plant"
+   },
+   "text": {
+    "ja": "北沢浮遊選鉱場は1938年に完成し、月に50,000トンの鉱石を処理して手作業を大幅に減らした。",
+    "en": "Completed in 1938, the Kitazawa flotation plant could process 50,000 tons of ore a month and greatly cut manual labor."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01447.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "15461": [
+  {
+   "id": "15461-jta-R1-02253",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "梅花藻",
+    "en": "Kiyotsu River"
+   },
+   "text": {
+    "ja": "清津川にイワナと梅花藻が生息していることは、川の水がきれいであることを示している。",
+    "en": "The presence of Japanese char and water buttercups in the Kiyotsu River shows that its water is clean."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02253.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "16202": [
+  {
+   "id": "16202-jta-R6-00022",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "勝興寺",
+    "en": "Shokoji Temple"
+   },
+   "text": {
+    "ja": "勝興寺の12棟の建物はすべて重要文化財に指定され、本殿などは国宝である。",
+    "en": "All 12 buildings at Shokoji Temple are Important Cultural Properties, and several, including the main hall, are National Treasures."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00022.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "16210": [
+  {
+   "id": "16210-jta-R1-00128",
+   "category": "people",
+   "priority": 3,
+   "title": {
+    "ja": "棟方志功記念館 愛染苑",
+    "en": "The Munakata Shiko Memorial Museum"
+   },
+   "text": {
+    "ja": "棟方志功は空襲を逃れるため1945年に南砺市の福光へ疎開し、富山県に約7年住んだ。",
+    "en": "To escape air raids, Munakata Shiko moved to Fukumitsu in Nanto in 1945 and lived in Toyama for about 7 years."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00128.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "16323": [
+  {
+   "id": "16323-jta-R5-00495",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "称名滝",
+    "en": "Shomyo Falls"
+   },
+   "text": {
+    "ja": "称名滝の名は、流れ落ちる水の音が僧侶の読経に似ていることに由来する。",
+    "en": "The name Shomyo, meaning chanting a sutra, comes from the falls' sound, which resembles monks reciting scripture."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00495.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17201": [
+  {
+   "id": "17201-jta-R1-01411",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "兼六園",
+    "en": "Kenrokuen Garden"
+   },
+   "text": {
+    "ja": "兼六園の名は、古い中国の文書にある理想的な庭園の条件をすべて満たすことに由来する。",
+    "en": "The name Kenrokuen comes from meeting all of the ideal garden qualities described in an old Chinese text."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01411.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17202": [
+  {
+   "id": "17202-jta-R4-00546",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "七尾城山展望台",
+    "en": "Nanao Mt. Jo Observation Platform"
+   },
+   "text": {
+    "ja": "展望台の7面はそれぞれ、七尾の名の由来となった山の7つの尾根のひとつに面している。",
+    "en": "Each of the observation deck's 7 faces looks toward one of the mountain's 7 ridges, which gave Nanao its name."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00546.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17203": [
+  {
+   "id": "17203-jta-R1-01428",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "那谷寺",
+    "en": "Natadera Temple"
+   },
+   "text": {
+    "ja": "那谷寺の自然岩は2,000年以上にわたり神聖な場所として崇められてきた。",
+    "en": "The natural rock at Natadera Temple has been revered as a sacred place for more than 2,000 years."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01428.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17204": [
+  {
+   "id": "17204-jta-R1-01439",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "黒島地区",
+    "en": "Kuroshima District"
+   },
+   "text": {
+    "ja": "黒島地区は、日本海の港で交易した北前船の裕福な船主や船長たちの拠点だった。",
+    "en": "Kuroshima was home to wealthy shipowners and captains of the Kitamaebune cargo ships that traded along the Sea of Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01439.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17205": [
+  {
+   "id": "17205-jta-R4-00554",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "失われた芸術の再発見",
+    "en": "A Lost Art Rediscovered"
+   },
+   "text": {
+    "ja": "珠洲焼はほぼ忘れられていたが、1951年に骨壺が一つ掘り出されたことから再発見された。",
+    "en": "Suzu ware was almost forgotten until a single burial urn was dug up in 1951, leading to the rediscovery of its kilns."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00554.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17206": [
+  {
+   "id": "17206-jta-R1-01433",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "九谷焼窯跡展示館",
+    "en": "Kutani-yaki Kiln Exhibition Hall"
+   },
+   "text": {
+    "ja": "九谷焼は1700年代初期に制作が途絶えたが、一世紀以上後にある豪商が窯を築いて復興させた。",
+    "en": "Kutani ware production stopped in the early 1700s, but more than a century later a wealthy merchant built a kiln to revive it."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01433.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "17210": [
+  {
+   "id": "17210-jta-R6-00207",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "白山国立公園",
+    "en": "Hakusan National Park"
+   },
+   "text": {
+    "ja": "白山国立公園は全体の約80％が原生林に覆われ、ユネスコの世界ジオパークにも含まれている。",
+    "en": "About 80% of Hakusan National Park is covered by primeval forest, and the surrounding area is part of a UNESCO Global Geopark."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00207.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "18204": [
+  {
+   "id": "18204-jta-R1-01249",
+   "category": "food",
+   "priority": 3,
+   "title": {
+    "ja": "小浜の海と魚",
+    "en": "Obama's Ocean and Fish"
+   },
+   "text": {
+    "ja": "若狭ガレイは古くから京都で珍重され、今では毎冬、皇室に献上されている。",
+    "en": "Wakasa flounder has long been prized in Kyoto and is presented to the Imperial family every winter."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01249.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "18322": [
+  {
+   "id": "18322-jta-R2-01286",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "永平寺門前の一文字写経",
+    "en": "Single-Character Sutra-Copying Experience"
+   },
+   "text": {
+    "ja": "般若心経の266文字を参加者が一文字ずつ写し、完成した写経は永平寺に納められる。",
+    "en": "Each participant copies one of the 266 characters of the Heart Sutra, and the completed copy is donated to Eiheiji."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01286.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "18501": [
+  {
+   "id": "18501-jta-R4-00108",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "熊川宿上ノ町",
+    "en": "Kumagawa-Juku Post Town: Kamincho Area"
+   },
+   "text": {
+    "ja": "熊川宿の上ノ町は、首都まで18里ほどしかないと言われ、熟練の運搬人は一日で踏破した。",
+    "en": "A local saying holds that the capital is just 18 ri away, a distance experienced carriers could cover in one day."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00108.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19201": [
+  {
+   "id": "19201-jta-R2-00091",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "精進湖",
+    "en": "Lake Shojiko"
+   },
+   "text": {
+    "ja": "精進湖は、864年の大噴火の溶岩流で大部分が埋め立てられた広大な湖の名残である。",
+    "en": "Lake Shojiko is a remnant of a vast lake whose larger part was buried by lava flows from a great eruption in 864."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00091.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19204": [
+  {
+   "id": "19204-jta-H30-00557",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "鹿留渓谷",
+    "en": "Shishidome Valley"
+   },
+   "text": {
+    "ja": "御正体山は神道と仏教の両方に関わる聖地で、日本の名山200のひとつに数えられている。",
+    "en": "Mt. Mitsushotai, reached from the valley floor, is a sacred site linked to both Shinto and Buddhism and counted among Japan's 200 famous mountains."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00557.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19208": [
+  {
+   "id": "19208-jta-R6-00202",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "仙丈ヶ岳",
+    "en": "Mt. Senjogatake"
+   },
+   "text": {
+    "ja": "仙丈ヶ岳は、なだらかで優美な山容から南アルプスの女王と呼ばれ、登りやすい山として知られる。",
+    "en": "Mt. Senjogatake, at 3,033 meters, is called the queen of the Minami Alps for its gentle, graceful shape and is among the easier peaks to climb."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00202.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19209": [
+  {
+   "id": "19209-jta-R2-01313",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "宿場町台ヶ原宿",
+    "en": "Daigahara-Juku Post Town"
+   },
+   "text": {
+    "ja": "台ヶ原宿の七賢酒蔵は1750年創業で、1880年には明治天皇が一泊された。",
+    "en": "The Shichiken sake brewery in Daigahara, founded in 1750, hosted Emperor Meiji for a night in 1880."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01313.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19213": [
+  {
+   "id": "19213-jta-R2-01311",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "宮光園",
+    "en": "Miyakoen"
+   },
+   "text": {
+    "ja": "甲州ぶどうは、コーカサス地方の品種と中国の野生種を交配させた白ワイン用品種である。",
+    "en": "Koshu grapes, used for white wine, are a cross between a Caucasus vine and a wild Chinese grape that reached Japan along the Silk Road."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01311.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19364": [
+  {
+   "id": "19364-jta-R2-01301",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "宿場町赤沢宿",
+    "en": "Akasawa-Shuku Post Town"
+   },
+   "text": {
+    "ja": "マネギ札と呼ばれる木製の銘板は、宿場を訪れた人たちが自分で作って旅館の入口に掲げたものだ。",
+    "en": "Wooden plates called manegi-fuda were made by visitors themselves and hung near the entrances of inns in Akasawa."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01301.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "19365": [
+  {
+   "id": "19365-jta-R2-01300",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "身延山のしだれ桜",
+    "en": "Mt. Minobu Weeping Cherry Trees"
+   },
+   "text": {
+    "ja": "久遠寺の近くにある樹齢400年のしだれ桜は、17世紀初めから残る数少ない桜の一つだ。",
+    "en": "The 400-year-old weeping cherry trees near Kuon-ji are among the few cherry trees in Japan still standing from the early 17th century."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01300.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "20201": [
+  {
+   "id": "20201-jta-R1-01534",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "戸隠の竹細工",
+    "en": "Takezaiku: Togakushi's Traditional Bamboo Craft"
+   },
+   "text": {
+    "ja": "戸隠では稲作が難しかったため、江戸時代には年貢として米の代わりに竹を納めることが認められた。",
+    "en": "Because rice grew poorly in Togakushi, the Edo-era tribute could be paid in bamboo instead of rice."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01534.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "20220": [
+  {
+   "id": "20220-jta-R1-02297",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "安曇野の祭り",
+    "en": "Festivals in Nearby Areas"
+   },
+   "text": {
+    "ja": "安曇野の祭りでは、大きな船型の山車が、地元の子どもたちが奏でる囃子に合わせて田園を引かれていく。",
+    "en": "In Azumino's festivals, huge ship-shaped floats are pulled through the countryside to flute and drum music, usually played by local schoolchildren."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02297.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "20423": [
+  {
+   "id": "20423-jta-R1-01501",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "妻籠宿本陣",
+    "en": "Tsumago Honjin"
+   },
+   "text": {
+    "ja": "夜明け前を書いた島崎藤村は、この本陣の当主の弟だった。",
+    "en": "Shimazaki Toson, the author of the historical novel Yoake Mae, was the younger brother of this honjin's head."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01501.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "20485": [
+  {
+   "id": "20485-jta-H30-00597",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "白馬八方温泉",
+    "en": "Hakuba Happo-one Hot Spring"
+   },
+   "text": {
+    "ja": "白馬八方温泉はpH11を超える強いアルカリ性で、地球生命の研究にとって重要な意味を持つ。",
+    "en": "Hakuba Happo-one's hot spring is strongly alkaline with a pH above 11, which gives it significance for research into life on Earth."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00597.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "20561": [
+  {
+   "id": "20561-jta-R1-02200",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "地獄谷野猿公苑",
+    "en": "Jigokudani Wild Snow Monkey Park"
+   },
+   "text": {
+    "ja": "地獄谷のニホンザルは、ヒトを除く霊長類として世界で最も北に暮らす種で、約160頭の群れを作る。",
+    "en": "The Japanese macaques at Jigokudani, the world's northernmost nonhuman primates, form a troop of about 160."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02200.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21201": [
+  {
+   "id": "21201-jta-R1-00917",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "鵜飼観覧船",
+    "en": "Building the Spectator Boats"
+   },
+   "text": {
+    "ja": "伝統技術を守る岐阜の造船所では、新しい観覧船はごくわずかしか造られない。",
+    "en": "At this Gifu boatyard, which keeps traditional methods alive, only a handful of new sightseeing boats are built each year."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00917.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21203": [
+  {
+   "id": "21203-jta-R3-00661",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "高山市まち博",
+    "en": "Takayama Museum of History and Art"
+   },
+   "text": {
+    "ja": "博物館の大部分は永田家と矢嶋家が所有していた土蔵を復元したもので、敷地内の10棟の土蔵は19世紀から20世紀に建てられた。",
+    "en": "Much of the museum is rebuilt from storehouses once owned by the Nagata and Yajima families, and its 10 storehouses date from the 19th to 20th centuries."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00661.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21204": [
+  {
+   "id": "21204-jta-R3-00650",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "牛田コレクション",
+    "en": "Ushida Collection"
+   },
+   "text": {
+    "ja": "社長の牛田さんは陶磁器店が並ぶ織部ストリートで育ち、その名を冠した作品コレクションが生まれた。",
+    "en": "The Ushida Collection is named after the president of Kyoei Denki Kiln Works, who grew up on Oribe Street, a lane lined with pottery shops in Tajimi."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00650.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21206": [
+  {
+   "id": "21206-jta-R5-00559",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "苗木城跡",
+    "en": "Naegi Castle Site"
+   },
+   "text": {
+    "ja": "晩秋の朝には木曽川から濃い霧が流れ込み、城が雲海に浮かんで見えるため、地元では霞ヶ城とも呼ばれる。",
+    "en": "In late autumn, thick morning fog rolls in from the Kiso River and makes the castle look like it floats on a sea of clouds, so locals also call it Kasumigajo."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00559.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21207": [
+  {
+   "id": "21207-jta-R4-00249",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "本美濃紙の乾燥板",
+    "en": "Mino Washi Drying Boards"
+   },
+   "text": {
+    "ja": "乾燥板は一枚のトチノキの板で作られ、その木は樹齢300年を超えることもあるため交換が難しい。",
+    "en": "Drying boards are cut from a single slab of horse chestnut wood, and the trees used can be over 300 years old, which makes replacing a board very hard."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00249.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21217": [
+  {
+   "id": "21217-jta-R2-00151",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "飛騨",
+    "en": "Hida"
+   },
+   "text": {
+    "ja": "飛騨は1692年に徳川幕府が直接統治するようになり、その拠点は高山の町に置かれた。",
+    "en": "Hida came under direct rule by the Tokugawa shogunate in 1692, with the administration based in Takayama, which is still the region's most populous town."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00151.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21220": [
+  {
+   "id": "21220-jta-R5-00585",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "御嶽山",
+    "en": "Mt. Ontake"
+   },
+   "text": {
+    "ja": "御嶽山は江戸時代まで修験者だけが修行する排他的な山で、一般の人の立ち入りは禁じられていた。",
+    "en": "Mt. Ontake was an exclusive training ground for mountain ascetics, and ordinary people were barred from entering until the Edo period."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00585.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "21604": [
+  {
+   "id": "21604-jta-R2-00155",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "白川郷の養蚕",
+    "en": "Sericulture in Shirakawa-go"
+   },
+   "text": {
+    "ja": "18世紀中頃には、白川郷産の絹が品質の高さで評価され、加賀藩でも需要が高かった。",
+    "en": "By the middle of the 18th century, silk from Shirakawa-go was prized for its quality and was in high demand in the powerful Kaga domain."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00155.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "22130": [
+  {
+   "id": "22130-jta-R2-01319",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "アメイジングガーデン・浜名湖",
+    "en": "Amazing Garden Hamanako"
+   },
+   "text": {
+    "ja": "7カ所の施設を一つにまとめたプロジェクトで、有料5施設のうち3施設に入れる割引券は1,980円。",
+    "en": "Seven facilities around Lake Hamana have been combined into one project, and a pass for any three of the five paid sites costs 1,980 yen and is valid for 2 days."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01319.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "22213": [
+  {
+   "id": "22213-jta-R1-00875",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧遠江国報徳社公会堂",
+    "en": "Hotokusha Old Public Hall of Totoumi Province"
+   },
+   "text": {
+    "ja": "1896年に完成したこの建物は日本で一番古い公会堂で、和洋折衷の様式が特徴だ。",
+    "en": "Completed in 1896, this building is Japan's oldest public hall and blends Japanese and Western styles. It once served as a base for spreading the Hotoku teachings of farming leader Ninomiya Sontoku."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00875.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "23202": [
+  {
+   "id": "23202-jta-R1-00876",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧額田郡公会堂",
+    "en": "Old Public Hall of Nukata District"
+   },
+   "text": {
+    "ja": "木造のこの建物は1913年に建てられ、日本の郡の中でも初期の公会堂として歴史的に貴重だ。",
+    "en": "This wooden building went up in 1913 as a public hall and products exhibition space for Nukata District, and it is historically valuable as an early district hall in Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00876.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "23211": [
+  {
+   "id": "23211-jta-R3-00692",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "王滝湖園地",
+    "en": "Otaki Lake Park"
+   },
+   "text": {
+    "ja": "王滝湖は仁王川をせき止めて生まれた人造湖で、湖畔からは90メートルの赤いアーチ橋が見渡せる。",
+    "en": "Outaki Lake is an artificial reservoir created by damming the Niō River, and a 90-meter red arch bridge crosses the water near the park."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00692.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "23214": [
+  {
+   "id": "23214-jta-R6-00369",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "三河木綿",
+    "en": "Mikawa Cotton"
+   },
+   "text": {
+    "ja": "8世紀に、インド亜大陸からの旅人を乗せた船が西尾に漂着し、その種が日本での綿花栽培のきっかけとされる。",
+    "en": "Records say cotton reached Japan in the 8th century, when a boat carrying travelers from the Indian subcontinent drifted ashore at Nishio, and the seeds they carried are said to have sparked the first cultivation."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00369.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "23215": [
+  {
+   "id": "23215-jta-R1-00937",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "犬山城 上段の間",
+    "en": "Inuyama Castle Lord's Room"
+   },
+   "text": {
+    "ja": "上段の間の裏には、襲撃を受けた成瀬氏の援助に急げるよう、武士が隠れられる仕掛けがあった。",
+    "en": "Behind the upper room's sliding door, a samurai could hide and rush to help the Naruse family if they were attacked."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00937.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "23216": [
+  {
+   "id": "23216-jta-R5-00615",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "とこなめ陶の森 資料館",
+    "en": "Tokoname Tou no Mori Museum"
+   },
+   "text": {
+    "ja": "常滑は日本六古窯の一つで、1,000年以上の伝統を持つ陶磁器の産地として知られる。",
+    "en": "Tokoname is one of Japan's Six Ancient Kilns, a pottery center with more than 1,000 years of tradition, and the site also includes a training workshop for young potters."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00615.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "24210": [
+  {
+   "id": "24210-jta-R5-00632",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "関宿祇園夏まつり",
+    "en": "Seki Juku Gion Summer Festival"
+   },
+   "text": {
+    "ja": "山車の下段では子どもたちが太鼓や笛を演奏し、上段では男たちが巡行の指揮をとる。",
+    "en": "Each float has an upper and lower level: children play drums and flutes below while men above direct the procession through town."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00632.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "24211": [
+  {
+   "id": "24211-jta-R1-02412",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "神島",
+    "en": "Kamishima Island"
+   },
+   "text": {
+    "ja": "神島には白いタイル張りの伝統的な灯台があり、旧海軍の建物跡は今では展望台になっている。",
+    "en": "Kamishima has a traditional lighthouse with white tiled walls, and the ruins of a former naval building now serve as a lookout point."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02412.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "24215": [
+  {
+   "id": "24215-jta-H30-00705",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "みはらし展望台",
+    "en": "Miharashi View Point"
+   },
+   "text": {
+    "ja": "展望台からは英虞湾と山々の両方を眺められ、4月から5月にかけてツツジやサツキが咲く。",
+    "en": "From this viewpoint you can see both Ago Bay and mountains and forest, and azaleas and satsuki bloom between April and May."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00705.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "24216": [
+  {
+   "id": "24216-jta-R1-01586",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "伊賀流忍者の家",
+    "en": "Iga Ninja: Ninja House"
+   },
+   "text": {
+    "ja": "忍者の家は普通の農家に見えるが、押入れの棚を引き下げると階段になり、天井へ姿を消せた。",
+    "en": "A ninja house looked like an ordinary farmhouse, but pulling down a closet shelf turned it into a staircase, letting a ninja vanish into the ceiling."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01586.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "24472": [
+  {
+   "id": "24472-jta-H30-00727",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "中ノ磯展望台",
+    "en": "Nakanoiso View Point"
+   },
+   "text": {
+    "ja": "中ノ磯展望台へは、親子大橋と呼ばれる赤い橋を渡って行くことができる。",
+    "en": "Visitors can reach Nakanoiso viewpoint by crossing a pair of red bridges called Oyako Ohashi, a name that means Parent and Child Bridge."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00727.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25201": [
+  {
+   "id": "25201-jta-R2-01403",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "石山寺の月見",
+    "en": "Autumn Moon at Ishiyamadera Temple"
+   },
+   "text": {
+    "ja": "11世紀、紫式部が水上の月に着想を得て『源氏物語』を書き始めた場所だと考えられている。",
+    "en": "In the 11th century, Murasaki Shikibu is thought to have been inspired by the moon over the water here and begun writing The Tale of Genji."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01403.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25202": [
+  {
+   "id": "25202-jta-R1-01550",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "彦根城 表御殿の居住区",
+    "en": "Living Quarters of the Goten"
+   },
+   "text": {
+    "ja": "この建物は1987年に、19世紀末に解体された居住区の一部を再現して建てられた。",
+    "en": "This building was constructed in 1987 as a partial reconstruction of the lavish living quarters that stood here until they were demolished near the end of the 19th century."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01550.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25203": [
+  {
+   "id": "25203-jta-R6-00077",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "旧木之本駅舎",
+    "en": "Old Kinomoto Station"
+   },
+   "text": {
+    "ja": "旧木之本駅舎は1882年、商業の中心地である長浜と敦賀を結ぶ鉄道の駅として建てられた。",
+    "en": "Built in 1882 to move goods between the trading hub of Nagahama and Tsuruga, the old Kinomoto station building now symbolizes the town's role in railway history."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00077.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25204": [
+  {
+   "id": "25204-jta-R4-00569",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "八幡山ロープウェー",
+    "en": "Hachimanyama Ropeway"
+   },
+   "text": {
+    "ja": "ロープウェーなら麓から約4分で、16世紀末に城が築かれた八幡山の山頂に着く。",
+    "en": "The ropeway climbs Mount Hachiman in about 4 minutes, a hill where a castle was built at the end of the 16th century."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00569.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25206": [
+  {
+   "id": "25206-jta-R6-00378",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "草津市立水生植物公園みずの森",
+    "en": "Flowers for All Seasons"
+   },
+   "text": {
+    "ja": "冷蔵保存した球根から育てた「アイス」チューリップが、12月に花を咲かせる。",
+    "en": "The park grows Ice tulips from bulbs kept in cold storage, so they bloom in December."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00378.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25209": [
+  {
+   "id": "25209-jta-R6-00406",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "忍者アートルーム",
+    "en": "Ninja Art Room"
+   },
+   "text": {
+    "ja": "甲賀市の作品展示は当初一時的な予定だったが、人気が高まり常設展示になった。",
+    "en": "The Ninja Art Room began as a temporary show of works by locals from Yamanami Kobo in Koka, but its popularity turned it into a permanent display."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00406.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "25213": [
+  {
+   "id": "25213-jta-R6-00414",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "中野神社",
+    "en": "Nakano Shrine"
+   },
+   "text": {
+    "ja": "中野神社の境内では約100畳もの大凧が作られ、広場へ運ばれて揚げられていた。",
+    "en": "Giant kites of about 100 tatami mats were built on the shrine grounds, carried to a plain called Okinogahara, and flown there."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00414.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26102": [
+  {
+   "id": "26102-jta-R2-01423",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "北野天満宮",
+    "en": "Kitano Tenmangu Shrine"
+   },
+   "text": {
+    "ja": "全国には約12,000の天満宮があり、学問の神として受験前には参拝者が特に増える。",
+    "en": "Kitano Tenmangu was built quickly after the death of Sugawara no Michizane, and about 12,000 Tenmangu shrines across Japan now honor him as a deity of learning."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01423.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26105": [
+  {
+   "id": "26105-jta-R1-01695",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "京都国立博物館周辺",
+    "en": "The Environs of the Kyoto National Museum"
+   },
+   "text": {
+    "ja": "三十三間堂は蓮華王院の本堂で、かつて多くの建物があった複合施設から残る唯一の建物だ。",
+    "en": "Sanjusangendo was the main hall of the Rengeoin complex and is the only building left from that once large group."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01695.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26107": [
+  {
+   "id": "26107-jta-R1-00294",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "東寺",
+    "en": "Tōji Temple"
+   },
+   "text": {
+    "ja": "東寺は都が造られてわずか2年後の796年に建てられ、都の内側で許可された2つの寺の一つだった。",
+    "en": "Tōji was founded in 796, only two years after the capital was built, and it was one of only 2 temples allowed inside the capital."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00294.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26109": [
+  {
+   "id": "26109-jta-R1-00319",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "醍醐寺",
+    "en": "Daigo-ji"
+   },
+   "text": {
+    "ja": "伝説では、聖宝は聖なる水が湧く場所に導かれ、874年に醍醐寺を建てたとされる。",
+    "en": "According to legend, the monk Shōbō was led to a spring of holy water when he founded Daigo-ji in 874."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00319.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26111": [
+  {
+   "id": "26111-jta-R1-00443",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "西芳寺の訪問",
+    "en": "Visiting Saihoji"
+   },
+   "text": {
+    "ja": "西芳寺は1977年から来訪者を制限し、ハガキで日時を申し込む必要がある。",
+    "en": "Saihoji has limited visitors since 1977, and guests must book ahead by sending a postcard with their preferred date and a stamped return envelope."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00443.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26201": [
+  {
+   "id": "26201-jta-R2-01564",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "丹波の漆かき",
+    "en": "Tamba Urushi Harvesting"
+   },
+   "text": {
+    "ja": "漆の木は一本から約200mlほどしか採れず、最後の一滴まで集めるため木は伐採される。",
+    "en": "Each tree yields only about 200 ml of sap, and once tapping is finished the tree is cut down so every last drop can be collected."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01564.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26202": [
+  {
+   "id": "26202-jta-R2-01575",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "田辺城跡",
+    "en": "Tanabe Castle Ruins"
+   },
+   "text": {
+    "ja": "関ヶ原の戦いの直前、細川幽斎はわずか500人で田辺城に籠城し、15,000人の軍と対峙した。",
+    "en": "Just before the Battle of Sekigahara, Hosokawa Yusai held Tanabe Castle with only 500 men against an army of 15,000 led by Ishida Mitsunari."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01575.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26203": [
+  {
+   "id": "26203-jta-R2-01539",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "私市円山古墳",
+    "en": "Kisaichi Maruyama Tomb"
+   },
+   "text": {
+    "ja": "墓から金ぱくを張った矢入れが見つかり、当時は非常に貴重だったとみられている。",
+    "en": "Excavations found a quiver with gold leaf in the tomb, a very rare treasure for its time that was buried alongside a ruler."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01539.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26204": [
+  {
+   "id": "26204-jta-R1-00392",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "平等院庭園",
+    "en": "Byodoin Garden"
+   },
+   "text": {
+    "ja": "平等院は1052年に別荘が寺院へと改められたとされ、庭は地上に極楽浄土を再現する試みだった。",
+    "en": "According to the oldest gardening manual, a villa was turned into a temple in 1052, and its garden aims to recreate the Pure Land of paradise on earth."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00392.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26205": [
+  {
+   "id": "26205-jta-R2-01550",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "丹後国分寺跡",
+    "en": "Site of Tango Kokubunji Temple"
+   },
+   "text": {
+    "ja": "雪舟が描いた「天橋立図」には、16世紀初頭の丹後国分寺の金堂や五重塔が描かれている。",
+    "en": "Sesshu's famous painting of Amanohashidate shows the Tango Kokubunji's main hall and five-story pagoda as they looked in the early 16th century."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01550.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26206": [
+  {
+   "id": "26206-jta-R2-01456",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "保津川の水運",
+    "en": "Transport on the Hozu River"
+   },
+   "text": {
+    "ja": "保津川は1606年に川が広げられるまで船が通れず、角倉了以が開削事業を率いた。",
+    "en": "The Hozu River could not carry boats until 1606, when merchant Suminokura Ryōi led a project to widen the channel."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01456.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26209": [
+  {
+   "id": "26209-jta-R5-00192",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "勝竜寺城公園",
+    "en": "Shoryuji Castle Park"
+   },
+   "text": {
+    "ja": "勝竜寺城は細川ガラシャと細川忠興が暮らした住まいで、その生涯は書籍やドラマで繰り返し描かれた。",
+    "en": "Hosokawa Garasha and her husband Tadaoki lived at Shōryūji Castle, and her life, including her conversion to Christianity, has been retold often in books and dramas."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00192.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26210": [
+  {
+   "id": "26210-jta-R2-01475",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "石清水八幡宮の末社と摂社",
+    "en": "Subsidiary and Auxiliary Shrines of Iwashimizu Hachimangu Shrine"
+   },
+   "text": {
+    "ja": "参拝者は浄化の祈願衣に願いを書き、若宮社の柵に掛けて祈る習わしがある。",
+    "en": "At Iwashimizu Hachimangu, worshippers write their wishes on purification garments and hang them on the fence of the Wakamiya shrine after a prayer."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01475.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26214": [
+  {
+   "id": "26214-jta-H30-00811",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "浄瑠璃寺 三重塔",
+    "en": "Joruriji Temple: Three-Storied Pagoda"
+   },
+   "text": {
+    "ja": "浄瑠璃寺の三重塔は1178年に京都から移され、平安時代に建てられた寺の唯一現存する建物だ。",
+    "en": "Joruriji's three-story pagoda was moved here from Kyoto in 1178, and it is the only building from the Heian period that survives at the temple."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00811.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26303": [
+  {
+   "id": "26303-jta-R5-00184",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "聴竹居",
+    "en": "Chochikukyo (Former Residence of Fujii Koji)"
+   },
+   "text": {
+    "ja": "聴竹居は藤井厚二が造った5番目の家で、1928年に完成した木造の住宅だ。",
+    "en": "Chochikukyo was the 5th house designed by Fujii Koji as he refined his ideal home for Japan's climate, finished in 1928."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00184.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26344": [
+  {
+   "id": "26344-jta-H30-00800",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "禅定寺の宝物と芸術品",
+    "en": "Zenjoji Temple: Treasures and Artifacts"
+   },
+   "text": {
+    "ja": "禅定寺の観音立像は991年の制作で、高さ286.4cmと京都地域で最大の立像だ。",
+    "en": "Zenjoji's wooden standing Kannon was carved in 991 and stands 286.4 cm tall, making it the largest standing statue in the Kyoto area."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00800.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26364": [
+  {
+   "id": "26364-jta-H30-00805",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "笠置寺の解脱鐘",
+    "en": "Kasagidera Temple's Bronze Bell"
+   },
+   "text": {
+    "ja": "笠置寺の釣鐘は底に切り込みがあり、そうした形の鐘は日本ではこの寺だけに見られる。",
+    "en": "The bronze bell at Kasagidera has notches cut into its base, a feature found on no other bell in Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00805.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26365": [
+  {
+   "id": "26365-jta-R6-00438",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "子安地蔵",
+    "en": "Koyasu Jizo"
+   },
+   "text": {
+    "ja": "子安地蔵の光背には、釈迦の入滅から数えた年代が刻まれ、1267年の作と記されている。",
+    "en": "The halo carries an unusual dating that counts from the death of Shakyamuni, and records the statue as made in 1267."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00438.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26367": [
+  {
+   "id": "26367-jta-H30-00783",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "南山城",
+    "en": "Minami Yamashiro"
+   },
+   "text": {
+    "ja": "南山城は木津川がゆるやかな丘陵地を流れ、豊かな茶畑から上質なお茶が生まれる地域だ。",
+    "en": "Minami Yamashiro is a quiet, green area where the Kizu River winds through gentle hills, and its many tea fields produce high-quality tea."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00783.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26463": [
+  {
+   "id": "26463-jta-R2-01578",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "伊根の舟屋群",
+    "en": "Boathouses of Ine"
+   },
+   "text": {
+    "ja": "伊根湾の5kmの海岸には約230軒の舟屋が並び、それぞれが海に直接面している。",
+    "en": "About 230 boathouses line the 5 km coast of Ine Bay, each built to open directly onto the sea so boats can be moved in and out."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01578.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "26465": [
+  {
+   "id": "26465-jta-R2-01532",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧尾藤家住宅",
+    "en": "Former Bito Residence"
+   },
+   "text": {
+    "ja": "旧尾藤家住宅は床面積が約1,000平方メートルあり、加悦地方で最大の住居とされる。",
+    "en": "The former Bito residence covers about 1,000 square meters, the largest home in the Kayo area, and one of its houses was moved from northern Hyogo."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01532.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "27120": [
+  {
+   "id": "27120-jta-R3-00126",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "住吉大社",
+    "en": "Sumiyoshi Taisha Shrine: Overview"
+   },
+   "text": {
+    "ja": "大阪の人々は住吉大社を「すみよっさん」と親しみを込めて呼び、心の支えにしてきた。",
+    "en": "Osaka locals have long affectionately called Sumiyoshi Taisha Sumiyoshi-san, and the shrine has been tied to poetry, performing arts, and sumo over the centuries."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00126.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "27128": [
+  {
+   "id": "27128-jta-R1-01756",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "ラジオ塔",
+    "en": "Public Radio Receiver"
+   },
+   "text": {
+    "ja": "日本初の公共ラジオ塔は1930年に大阪に設置されたとされ、1943年には全国に約450基あったとみられる。",
+    "en": "Japan's first public radio tower is said to have gone up in Osaka in 1930, and by 1943 roughly 450 towers may have stood across the country."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01756.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "27222": [
+  {
+   "id": "27222-jta-R1-01011",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "清寧天皇陵古墳",
+    "en": "Tomb of Emperor Seinei (Seinei Tennō-ryō Kofun)"
+   },
+   "text": {
+    "ja": "清寧天皇は生まれつき白髪だったと言われ、白髪皇子とも呼ばれていた。",
+    "en": "Emperor Seinei is said to have had white hair from birth, which is why he was also called Prince Shiraga, and his tomb sits in Habikino."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01011.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "27226": [
+  {
+   "id": "27226-jta-R1-01016",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "古室山古墳",
+    "en": "Komuroyama Tomb"
+   },
+   "text": {
+    "ja": "かつて私有の果樹園だった古墳は、藤井寺市が買い取って公園にし、今も柿や梅などの木々が斜面を覆っている。",
+    "en": "This keyhole-shaped tomb was once a private orchard, but Fujiidera city bought the site and turned it into a park, where persimmon, cherry and plum trees still cover the slopes."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01016.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "28110": [
+  {
+   "id": "28110-jta-R6-00445",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "山手八番館",
+    "en": "Yamate Hachiban-kan"
+   },
+   "text": {
+    "ja": "明治時代後期の洋風木造住宅の内部は家庭の美術館のようで、ロダンの彫刻やルノワールの青銅像が並んでいる。",
+    "en": "This late Meiji-era Western-style wooden house is arranged like a home museum, with Rodin sculptures, a rare Renoir bronze and prints by Rembrandt and Dürer."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00445.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "28201": [
+  {
+   "id": "28201-jta-R2-00208",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "姫路城",
+    "en": "Himeji Castle Historic Preservation Area"
+   },
+   "text": {
+    "ja": "17世紀初めに建てられた城なのに、古い時代の築城形式が見つかり、何重もの堀が天守群を囲んでいる。",
+    "en": "Although the castle was built in the early 17th century, it still shows older castle-building methods, with several rings of moats wrapping around the keep complex."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00208.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "28209": [
+  {
+   "id": "28209-jta-R1-01188",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "豊岡杞柳細工",
+    "en": "Kiryu Zaiku Wickerwork"
+   },
+   "text": {
+    "ja": "もとは城下町の重要な交易品だった網み籠から始まり、やがて西洋のハンドバッグを真似た留め金付きのバッグへ発展した。",
+    "en": "Toyooka's willow wickerwork began with mesh baskets, a key trade item of the castle-town era, and later bags copied Western handbags, complete with clasps."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01188.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "28216": [
+  {
+   "id": "28216-jta-R5-00215",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "石の宝殿",
+    "en": "Ishi no Hoden (Stone Treasure Hall)"
+   },
+   "text": {
+    "ja": "支えの柱が水たまりに隠れて見えにくいため、巨石が水に浮かんで見え、地元では浮石とも呼ばれる。",
+    "en": "Its base is hidden above a pool, so this huge stone looks like it is floating on water, which is why locals also call it the floating stone."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00215.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29201": [
+  {
+   "id": "29201-jta-H30-00906",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "円窓亭",
+    "en": "Marumadotei Sutra Repository"
+   },
+   "text": {
+    "ja": "鎌倉時代の経蔵は、もとは春日大社にあり、神仏分離の明治時代に現在の奈良公園の南へ移された。",
+    "en": "This Kamakura-period sutra repository, known for its thatched roof and large round window, once stood at Kasuga Taisha before the Meiji-era separation of Shinto and Buddhism moved it south of Nara Park."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00906.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29204": [
+  {
+   "id": "29204-jta-R6-00131",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "石上神宮",
+    "en": "Isonokami Jingū Shrine"
+   },
+   "text": {
+    "ja": "紀元前91年頃、物部氏が初代天皇の神剣を納めるために創建したと伝わる、日本最古級の神社だ。",
+    "en": "Founded around 91 BCE by the Mononobe clan, this shrine was built to house a sacred sword said to have been wielded by the first emperor, making it one of Japan's oldest shrines."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00131.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29206": [
+  {
+   "id": "29206-jta-R1-00960",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "長谷寺",
+    "en": "Hasedera Temple"
+   },
+   "text": {
+    "ja": "727年、聖武天皇の求めを受けた徳道という僧が十一面観音像を建立し、寺を広げた。",
+    "en": "In 727, a monk named Tokudo, at the request of Emperor Shōmu, set up an eleven-faced Kannon statue and expanded the temple."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00960.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29212": [
+  {
+   "id": "29212-jta-R1-00977",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "室生寺",
+    "en": "Muroji Temple"
+   },
+   "text": {
+    "ja": "高野山の主要な真言宗寺院は女性の立ち入りを禁じていたが、室生寺は女性を受け入れ、信仰の場として知られた。",
+    "en": "While women were barred from the main Shingon temples on Mount Koya, Muroji welcomed them, becoming well known as a place of devotion for women."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00977.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29344": [
+  {
+   "id": "29344-jta-R1-00169",
+   "category": "people",
+   "priority": 3,
+   "title": {
+    "ja": "聖徳太子",
+    "en": "Shotoku Taishi (Prince Shotoku)"
+   },
+   "text": {
+    "ja": "聖徳太子の肖像はかつて紙幣に描かれ、法隆寺の夢殿には等身大の像が収められている。",
+    "en": "Prince Shotoku's portrait was once printed on banknotes, and Yumedono Hall at Horyuji houses a life-size statue of him."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00169.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29441": [
+  {
+   "id": "29441-jta-R1-00592",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "吉野山の桜",
+    "en": "Cherry Blossoms and Yoshinoyama"
+   },
+   "text": {
+    "ja": "伝説では役行者が山桜に蔵王権現の像を刻んだため、かつては桜の枝を折る者が罰を受けたと言われる。",
+    "en": "Legend says En no Gyoja carved an image of Zao Gongen from a mountain cherry tree, so in the past anyone who broke its branches was said to be punished."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00592.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29449": [
+  {
+   "id": "29449-jta-R5-00237",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "十津川",
+    "en": "Totsukawa: An Introduction"
+   },
+   "text": {
+    "ja": "奈良県の秘境・十津川は面積の約96％が山で、その割合はネパールやスイスを上回るとされる。",
+    "en": "About 96 percent of Totsukawa is mountains, a higher share than in Nepal or Switzerland, and the area has no railway line at all."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00237.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "29452": [
+  {
+   "id": "29452-jta-R6-00115",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "金剛寺",
+    "en": "Kongōji Temple"
+   },
+   "text": {
+    "ja": "南朝の王子兄弟の追悼のため村人が建てた寺で、収蔵庫の扉は毎年2月5日の御朝拝式で開かれる。",
+    "en": "Villagers built this temple to mourn Southern Court princes who were killed by assassins, and its storehouse doors open each year on February 5 for a morning rite."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00115.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30201": [
+  {
+   "id": "30201-jta-R6-00225",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "紀淡海峡の眺め",
+    "en": "View over the Kitan Strait"
+   },
+   "text": {
+    "ja": "晴れた日には北西約40キロメートルに明石海峡大橋が見え、この眺めは日本最大の国立公園の一角にある。",
+    "en": "On clear days, the Akashi Kaikyo Bridge is visible roughly 40 kilometers to the northwest from this spot inside Japan's largest national park."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00225.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30203": [
+  {
+   "id": "30203-jta-R1-00651",
+   "category": "other",
+   "priority": 3,
+   "title": {
+    "ja": "やどり温泉",
+    "en": "Yadori Onsen Hot Spring"
+   },
+   "text": {
+    "ja": "川沿いの小さな宿では、イノシシや珍しいハーブを使った料理が出され、夏には近くをホタルが舞う。",
+    "en": "This riverside inn has separate cottages, and its small restaurant serves dishes with wild boar and rare herbs, while fireflies drift past in summer."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00651.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30206": [
+  {
+   "id": "30206-jta-R1-02349",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "長井坂",
+    "en": "Nagai-zaka Section: Ohechi Route, Kumano Kodo"
+   },
+   "text": {
+    "ja": "大辺路の一部には段築と呼ばれる突き固めた土の道が残り、古くからこの状態で残るのは珍しい。",
+    "en": "Parts of this Kumano Kodo route are surfaced with packed earth in a style called dan-chiku, a rare survival of ancient road construction."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02349.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30207": [
+  {
+   "id": "30207-jta-R1-02363",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "御船祭",
+    "en": "Mifune Festival (Kumano Hayatama Taisha Annual Festival)"
+   },
+   "text": {
+    "ja": "9隻の手漕ぎ船が各11人の漕ぎ手を乗せ、御船島を3周して競うのが、この祭りの見どころだ。",
+    "en": "Nine rowboats, each with 11 rowers, race three laps around Mifune Island on the Kumano River, a festival whose roots reach back more than 1800 years."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02363.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30341": [
+  {
+   "id": "30341-jta-R1-00628",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "丹生都比売神社",
+    "en": "Niutsuhime Jinja Shrine"
+   },
+   "text": {
+    "ja": "1274年のモンゴル侵攻は突然の台風で失敗し、二度目の襲来前に神社が神託を授かったと伝えられる。",
+    "en": "A sudden typhoon ended the first Mongol invasion attempt in 1274, and legend says the shrine received an oracle before the second attack in 1281."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00628.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30343": [
+  {
+   "id": "30343-jta-R1-00641",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "石造鳥居",
+    "en": "Stone Torii Gate"
+   },
+   "text": {
+    "ja": "この大鳥居は1541年に洪水から神社を守るため現在地へ移され、元は坂を下った紀の川寄りにあった。",
+    "en": "This huge stone torii was moved here in 1541 to protect the shrine from floods, and it originally stood farther down the slope near the Kino River."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00641.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30344": [
+  {
+   "id": "30344-jta-H30-00937",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "高野山のコウヤマキ保護林",
+    "en": "Koyasan Koyamaki Protected Forest Area"
+   },
+   "text": {
+    "ja": "コウヤマキは遺伝的に近い木がなく属に一種だけのため、生ける化石と呼ばれることもある。",
+    "en": "Koyamaki has no genetic relatives and is the only species in its genus, which is why it is sometimes called a living fossil."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00937.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30366": [
+  {
+   "id": "30366-jta-R6-00455",
+   "category": "food",
+   "priority": 3,
+   "title": {
+    "ja": "わさび寿司",
+    "en": "Wasabizushi"
+   },
+   "text": {
+    "ja": "酢飯に魚や野菜をのせ、塩漬けのわさびの葉で包む有田川独自の寿司で、わさびの根や花を混ぜることもある。",
+    "en": "Arida River's wasabi sushi wraps vinegared rice and toppings in salted wasabi leaves, and sometimes a mix of wasabi root and flower adds extra punch."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00455.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30383": [
+  {
+   "id": "30383-jta-R5-00640",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "白崎海洋公園",
+    "en": "Shirasaki Ocean Park"
+   },
+   "text": {
+    "ja": "公園の石灰岩はペルム紀のもので、岩肌にはウミユリやフズリナの化石が埋め込まれている。",
+    "en": "The limestone here formed in the Permian period, and fossils of sea lilies and fusulinid organisms are embedded in the rock walls along the park."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00640.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30401": [
+  {
+   "id": "30401-jta-R1-02357",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "円月島",
+    "en": "Engetsuto Island"
+   },
+   "text": {
+    "ja": "春分と秋分には、侵食でできた穴の中に夕陽がぴったり重なって沈む、白浜沖の小さな島だ。",
+    "en": "On the spring and autumn equinoxes, the setting sun lines up perfectly with an eroded hole in this small island off Shirahama."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02357.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30406": [
+  {
+   "id": "30406-jta-R1-02358",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "フェニックス褶曲",
+    "en": "Phoenix Fold"
+   },
+   "text": {
+    "ja": "約3000万年前、プレートが別のプレートの下へ沈み込んだ力で生まれた褶曲が、すさみ町の海岸に残っている。",
+    "en": "This fold formed deep underground when one geological plate slid beneath another, and reaching it requires an expert guide from the geopark center."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02358.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30422": [
+  {
+   "id": "30422-jta-R1-02351",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "梶取崎",
+    "en": "Kajitorizaki and Tomyozaki Points"
+   },
+   "text": {
+    "ja": "梶取崎の見張り番は狼煙でクジラを知らせ、1頭のクジラが7つの村を養えたと地元では言われる。",
+    "en": "Lookouts at Kajitorizaki signaled whale sightings with smoke, and locals say a single whale could feed seven villages."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02351.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30424": [
+  {
+   "id": "30424-jta-R1-02352",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "古座川の一枚岩",
+    "en": "Ichimai Iwa Monolith"
+   },
+   "text": {
+    "ja": "約1400万年前にマグマが形成したこの巨岩には、他の岩を食べる魔物を追い払った犬の言い伝えがある。",
+    "en": "Locals tell a legend that a dog once guarded this monolith by chasing away a monster that had been eating the other rocks."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02352.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30427": [
+  {
+   "id": "30427-jta-R1-02354",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "瀞峡",
+    "en": "Dorokyo Gorge"
+   },
+   "text": {
+    "ja": "約31キロメートルの峡谷は何百万年もの浸食で生まれ、下流の瀞八丁ではガラス屋根の遊覧船に乗れる。",
+    "en": "This 31 km gorge was carved by erosion over millions of years, and its calmer lower stretch can be explored on a glass-roofed sightseeing boat."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02354.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "30428": [
+  {
+   "id": "30428-jta-R1-02368",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "串本海域公園",
+    "en": "Kushimoto Marine Park"
+   },
+   "text": {
+    "ja": "暖かい黒潮の影響で、世界最北端のテーブルサンゴの群落地の一つが串本の海に広がっている。",
+    "en": "Warm Kuroshio currents carry tropical water here, letting table coral grow at one of the world's northernmost sites."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02368.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "31201": [
+  {
+   "id": "31201-jta-R1-02443",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "鳥取砂丘",
+    "en": "Preservation of the Tottori Sand Dunes"
+   },
+   "text": {
+    "ja": "2005年から、河口付近で集めた砂で海岸線を補う取り組みが進められ、工事による侵食に対抗している。",
+    "en": "Since 2005, Tottori Prefecture has refilled the shoreline with sand gathered at the river mouth to counter erosion made worse by river and harbor works."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02443.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "31202": [
+  {
+   "id": "31202-jta-R2-01657",
+   "category": "food",
+   "priority": 3,
+   "title": {
+    "ja": "中海フルーツパーク",
+    "en": "Nakaumi Fruit Park"
+   },
+   "text": {
+    "ja": "9つの温室では年間25,000株のイチゴが生産され、年齢や障がい、国籍を問わず誰でも雇用されている。",
+    "en": "Its 9 greenhouses grow 25,000 strawberry plants a year, and the cooperative hires anyone regardless of age, gender, disability or nationality."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01657.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "31364": [
+  {
+   "id": "31364-jta-H30-00957",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "投入堂",
+    "en": "Nageiredo (Throw In Hall)"
+   },
+   "text": {
+    "ja": "地元の伝説では、役行者が麓のお堂を縮めて崖へ放り投げ、それが今の投入堂になったとされる。",
+    "en": "Local legend says En no Gyoja built the hall at the foot of the mountain, shrank it with his power and hurled it onto the cliff."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00957.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "31386": [
+  {
+   "id": "31386-jta-H30-01023",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "烏ヶ池",
+    "en": "Crow Pond (Karasugaike)"
+   },
+   "text": {
+    "ja": "大山寺の七つの池のうち、烏ヶ池は最も小さい池である。",
+    "en": "Among the ponds at Daisenji, Karasugaike is the smallest one."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01023.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "31390": [
+  {
+   "id": "31390-jta-H30-00982",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "桝水高原",
+    "en": "Masumizu Highlands"
+   },
+   "text": {
+    "ja": "桝水とは水晶のように澄んだ水を指すと信じられ、旅人が泉で喉を潤した名水の高原である。",
+    "en": "Masumizu is believed to mean water as clear as crystal, and travelers once stopped at its famous spring to quench their thirst."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00982.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32201": [
+  {
+   "id": "32201-jta-R2-01631",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "松江城",
+    "en": "Matsue Castle"
+   },
+   "text": {
+    "ja": "大きな切妻が鳥の飛ぶ姿に見えることから千鳥城と呼ばれ、木造の主要構造が残る日本の12城の一つだ。",
+    "en": "Its large gables look like flying birds, earning it the nickname Chidori-jo, and only 12 castles in Japan keep their original wooden main structures, including this one."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01631.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32203": [
+  {
+   "id": "32203-jta-H30-00970",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "出雲大社",
+    "en": "Izumo Oyashiro (Izumo Grand Shrine)"
+   },
+   "text": {
+    "ja": "日本最古級の歴史書にも登場し、珍しい鳥や木々が生息する自然の中に建つ、古い神社建築の優れた例だ。",
+    "en": "Mentioned in Japan's oldest histories, this shrine stands amid nature where rare birds, plants and trees live, and it is an excellent example of very early shrine architecture."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00970.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32205": [
+  {
+   "id": "32205-jta-R2-00264",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "石見銀山繁栄の祈願碑",
+    "en": "Monument to Prayers for the Prosperity of Iwami Ginzan"
+   },
+   "text": {
+    "ja": "新年の20日目に代官が3つの寺社を巡り、銀山の繁栄を祈った儀式の記念碑が、今は林の中に残る。",
+    "en": "Each year on the 20th day of the New Year, a magistrate visited three temples and shrines to pray for a productive year at the Iwami Ginzan silver mines."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00264.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32206": [
+  {
+   "id": "32206-jta-R5-00300",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "鋼の流通",
+    "en": "Shipping Iron and Steel"
+   },
+   "text": {
+    "ja": "江戸時代、鉄や鋼はわら縄で巻いた木箱に輪を編み込んで出荷され、海に落ちてもボートフックで回収できた。",
+    "en": "In the Edo period, iron and steel shipped from Yasugi came in wooden boxes wrapped in straw rope with woven loops, so a dropped crate could be hooked back from the water."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00300.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32209": [
+  {
+   "id": "32209-jta-R5-00284",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "鉄の歴史博物館",
+    "en": "Historical Museum of Iron"
+   },
+   "text": {
+    "ja": "たたらと呼ばれる土製の炉で木炭を燃やし、砂鉄を溶かして鋼鉄を作る伝統の製鉄法が紹介されている。",
+    "en": "The museum traces traditional ironmaking, which used a clay furnace called tatara, burning charcoal to melt iron sand into steel."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00284.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32343": [
+  {
+   "id": "32343-jta-R5-00310",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "ヤマタノオロチの彫刻",
+    "en": "Yamata no Orochi Sculpture"
+   },
+   "text": {
+    "ja": "八岐大蛇の尾から剣が見つかる神話を題材に、1985年のつくば博覧会へ出品された全長19メートルの彫刻だ。",
+    "en": "This 19-meter sculpture of the mythical serpent was shown at the 1985 science expo in Tsukuba, and it recalls the legend of a sword hidden in the creature's tail."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00310.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32525": [
+  {
+   "id": "32525-jta-R1-02710",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "中ノ島と海士町",
+    "en": "Nakanoshima Island and the Town of Ama"
+   },
+   "text": {
+    "ja": "明屋海岸の赤いスコリアの断崖は、噴火で吹き上げられたマグマが固まり、酸化で変色したものだ。",
+    "en": "The red scoria cliffs on Myoya Coast formed as magma blasted into the air during eruptions cooled and turned red through oxidation."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02710.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32526": [
+  {
+   "id": "32526-jta-H30-00965",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "国賀海岸",
+    "en": "Kunigami Coast"
+   },
+   "text": {
+    "ja": "西ノ島の国賀海岸では、崖の上で牛や馬が放牧され、高さ257mの摩天崖が海に向かってそびえている。",
+    "en": "On Nishinoshima's Kunigami Coast, cattle and wild horses graze on clifftops above the sea, with the 257 m Matenya cliff rising dramatically beside them."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00965.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32527": [
+  {
+   "id": "32527-jta-H30-00960",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "赤壁",
+    "en": "Red Cliff"
+   },
+   "text": {
+    "ja": "知夫里島の赤壁は、火山活動でできた赤い縞模様の崖が、青い海と並んで際立つ景観だ。",
+    "en": "The red-striped cliffs of Chibu island were shaped by volcanic activity, and their color stands out sharply against the blue sea, seen from land or boat."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00960.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "32528": [
+  {
+   "id": "32528-jta-H30-00958",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "浄土ヶ浦海岸",
+    "en": "Jodogaura Coast"
+   },
+   "text": {
+    "ja": "仏教の浄土にちなんだ名を持つこの海岸では、2600万年前の火山活動による岩層や湖沼堆積物が見られる。",
+    "en": "Named after the Buddhist Pure Land, this coast shows rock layers from ancient volcanic activity and lake sediments, with pine-covered islets dotting the shore."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00958.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "33101": [
+  {
+   "id": "33101-jta-R2-01702",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "岡山後楽園",
+    "en": "Okayama Korakuen Garden"
+   },
+   "text": {
+    "ja": "池田家の庭園だった後楽園は、1884年に岡山県へ所有権が移り、それ以来一般に公開されている。",
+    "en": "Originally a private garden of the Ikeda family, Korakuen passed to Okayama Prefecture in 1884 and has been open to the public ever since."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01702.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "33103": [
+  {
+   "id": "33103-jta-R2-01889",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "犬島精錬所美術館",
+    "en": "Inujima Seirensho Art Museum"
+   },
+   "text": {
+    "ja": "かつての銅製錬所が2008年に美術館へ生まれ変わり、廃棄スラグから作ったレンガを内部に取り入れている。",
+    "en": "The former copper smelter became an art museum in 2008, and it uses bricks made from waste slag, along with the original tall chimney."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01889.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "33204": [
+  {
+   "id": "33204-jta-R6-00228",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "王子が岳",
+    "en": "Mt. Ojigatake"
+   },
+   "text": {
+    "ja": "高さ234メートルの王子が岳は、ロープなしで岩を登るボルダリングが日本で初めて広まった場所の一つとされる。",
+    "en": "At 234 meters, Mt. Ojigatake is one of the places where bouldering first spread in Japan, with climbers scaling large rocks without ropes or harnesses."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00228.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "33207": [
+  {
+   "id": "33207-jta-R6-00468",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "山成酒造",
+    "en": "Yamanari Sake Brewery"
+   },
+   "text": {
+    "ja": "井原市で現在も操業する唯一の酒造、山成酒造では、夜の山風が吹く非冷蔵の空間で酒を熟成させている。",
+    "en": "Yamanari is the only sake brewery still operating in Ibara, and it ages some of its sake in an unrefrigerated space where cool night mountain winds blow through."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00468.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "33461": [
+  {
+   "id": "33461-jta-R6-00471",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "矢掛の山城",
+    "en": "Yakage's Yamajiro (Mountain Castles)"
+   },
+   "text": {
+    "ja": "矢掛町の山城の一つ猿掛城は、1205年に庄家長が築いたもので、旧山陽道を監視できる場所にある。",
+    "en": "Sarukake Castle, one of Yakage's mountain castles, was built in 1205 by Shō Ienaga on a site positioned to watch over the old Sanyo Road."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00471.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34101": [
+  {
+   "id": "34101-jta-R1-00492",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "原爆ドーム",
+    "en": "Atomic Bomb Dome"
+   },
+   "text": {
+    "ja": "チェコの建築家ヤン・レッツェルが設計した建物の鉄骨は原爆投下後も残り、爆心地から160メートルの地点に立つ。",
+    "en": "Designed by Czech architect Jan Letzel, the building's steel frame survived the atomic bombing, and its twisted, charred remains stand 160 meters from the blast."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00492.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34202": [
+  {
+   "id": "34202-jta-R2-01754",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "御手洗七卿落遺跡",
+    "en": "Flight of the Seven Nobles (Shichikyō-ochi Iseki)"
+   },
+   "text": {
+    "ja": "竹原邸の名は、長州藩へ政治亡命を求めて逃れた7人の公家に由来する。",
+    "en": "The Takehara residence takes its nickname from 7 court nobles who fled to Choshu domain seeking political asylum. The house once belonged to the Tada family, prosperous village-headman merchants of Mitarai."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01754.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34205": [
+  {
+   "id": "34205-jta-R1-01786",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "浄土寺",
+    "en": "Jodoji Temple"
+   },
+   "text": {
+    "ja": "浄土寺の多宝塔は1329年に建てられ、日本三大多宝塔の一つに数えられている。",
+    "en": "Jodoji's Tahoto pagoda, completed in 1329, is regarded as one of Japan's major multi-treasure pagodas, making it a standout among the temple's historic buildings."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01786.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34207": [
+  {
+   "id": "34207-jta-R1-01788",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "神勝寺",
+    "en": "Shinshoji Temple"
+   },
+   "text": {
+    "ja": "神勝寺は古風な趣だが、1965年に造船会社の経営者が海難事故の犠牲者を弔うために建てた比較的新しい寺である。",
+    "en": "Shinshoji looks centuries old, but it dates only from 1965, when a local shipbuilding company owner founded it to honor sea-accident victims. Its halls now double as a Zen museum."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01788.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34213": [
+  {
+   "id": "34213-jta-R1-00513",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "平家納経の網袋",
+    "en": "Net Bag for the Heike Nokyo"
+   },
+   "text": {
+    "ja": "この網袋は、銅製の箱を運ぶ際も箱の表面の金と銀の装飾が見えるよう半透明に作られていた。",
+    "en": "This translucent net bag let the gold and silver designs on the copper box stay visible while it was carried. It held the 33-scroll Heike Nokyo, which Taira no Kiyomori dedicated to the shrine in 1164."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00513.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "34368": [
+  {
+   "id": "34368-jta-R1-01768",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "三段峡 黒淵と黒渕渡船",
+    "en": "Sandankyo: Kurobuchi Pool and Kurobuchi Pool Ferryboat"
+   },
+   "text": {
+    "ja": "黒淵の渡し舟は途中、1926年に旅館として開業した黒淵荘に立ち寄る。",
+    "en": "Kurobuchi pool is calm and safe to approach, ringed by cliffs 100 m high. The old-style ferry stops at Kurobuchi-so, a restaurant that opened as an inn in 1926."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01768.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "35201": [
+  {
+   "id": "35201-jta-R5-00677",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "功山寺",
+    "en": "Kōzanji Temple"
+   },
+   "text": {
+    "ja": "1865年に高杉晋作が挙兵した功山寺では、主に相撲取りで構成された力士隊も兵に加わった。",
+    "en": "At Kozanji in 1865, Takasugi Shinsaku's uprising army included the Rikishitai, a unit made mostly of sumo wrestlers."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00677.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "35203": [
+  {
+   "id": "35203-jta-R5-00313",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "瑠璃光寺五重塔",
+    "en": "Rurikoji Temple Pagoda"
+   },
+   "text": {
+    "ja": "瑠璃光寺の塔は1442年頃に完成して以来、一度も倒壊や再建をしていない。",
+    "en": "This pagoda, completed around 1442, has never collapsed or been rebuilt. Standing 31.2 meters tall, its roof is layered with cypress bark boards."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00313.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "35204": [
+  {
+   "id": "35204-jta-R2-00366",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "萩ジオパーク：萩城下町エリア",
+    "en": "Hagi Geopark: Hagi Castle Town Area"
+   },
+   "text": {
+    "ja": "約100万～130万年前の噴火で川がせき止められ巨大な湖ができ、その決壊が現在の阿武川を生んだ。",
+    "en": "Eruptions around 100万～130万 years ago dammed a river into a huge lake. When the lake's embankment gave way, the water flowed north and formed today's Abu River."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00366.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "35206": [
+  {
+   "id": "35206-jta-H30-01050",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "御神幸祭",
+    "en": "Gojin-kosai Festival"
+   },
+   "text": {
+    "ja": "御神幸祭は、菅原道真の死から101年後の1004年に無実が伝えられたことを祝う祭りである。",
+    "en": "Gojin-kosai commemorates 1004, 101 years after Sugawara no Michizane died, when Emperor Ichijo was told of his innocence. Each November, men carry the deity's palanquin down the shrine's steps."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01050.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "36201": [
+  {
+   "id": "36201-jta-R2-01792",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "徳島城博物館・旧徳島城表御殿庭園",
+    "en": "Tokushima Castle Museum and the Omotegoten Garden"
+   },
+   "text": {
+    "ja": "徳島城は1586年に完成したが1875年に取り壊され、今は石垣だけが残る。",
+    "en": "Tokushima Castle was completed in 1586, but in 1875 it was demolished along with many castles seen as relics of feudal rule. Only its stone walls remain, beside the Omotegoten Garden."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01792.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "36202": [
+  {
+   "id": "36202-jta-R1-02536",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "ヤマモモ",
+    "en": "Yamamomo (Japanese Bayberry; Morella rubra)"
+   },
+   "text": {
+    "ja": "ヤマモモの樹皮は、茶色の染料を作る材料として使われてきた。",
+    "en": "Yamamomo is an evergreen that can reach about 15 meters, and its bark has long been used to make a brown dye. Its tart red berries are also popular in health drinks and cooking."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02536.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "36302": [
+  {
+   "id": "36302-jta-R2-01839",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "農家民宿",
+    "en": "Farm Guesthouses"
+   },
+   "text": {
+    "ja": "上勝の農家民宿には、今も薪で沸かす風呂を残す伝統的な山中の家屋がある。",
+    "en": "Some farm guesthouses in Kamikatsu are traditional mountain houses that still have wood-fired baths. Guests share homemade meals with the owners and can try soba making or wasabi harvesting."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01839.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37201": [
+  {
+   "id": "37201-jta-R3-00402",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "獅子の霊巌からの夕景と夜景",
+    "en": "Sunset and Night Views at Shishi no Reigan"
+   },
+   "text": {
+    "ja": "獅子の霊巌は西向きのため、夕陽百選にも選ばれるほど日没の眺めが印象的である。",
+    "en": "Shishi no Reigan faces west, and it has been named one of Japan's celebrated Yuhi Hyakusen sunset spots. From May to mid-September, the sun sinks into the Seto Inland Sea and paints the sky orange."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00402.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37202": [
+  {
+   "id": "37202-jta-R2-01866",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "丸亀城",
+    "en": "Marugame Castle"
+   },
+   "text": {
+    "ja": "丸亀城の3階建ての木造の砦は1660年に作られ、国内に残る同様の建物で最も小さい。",
+    "en": "Marugame Castle's 3-story wooden keep, built in 1660, stands 15 meters tall. It is the smallest of the 12 surviving wooden keeps of its kind in Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01866.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37203": [
+  {
+   "id": "37203-jta-R2-01871",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "神谷神社本殿",
+    "en": "Kandani Shrine"
+   },
+   "text": {
+    "ja": "神谷神社の本殿は、大正時代の修繕で見つかった棟札の最古のものから1219年の建造と判明した。",
+    "en": "During Taisho-era repairs, the oldest of several roof-beam tablets found in the main hall showed it was built in 1219. It was later designated a national treasure in 1955."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01871.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37204": [
+  {
+   "id": "37204-jta-R1-02552",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "善通寺　砂踏み道場",
+    "en": "Zentsuji Temple: Sunafumi Dojo"
+   },
+   "text": {
+    "ja": "砂踏み道場では、88の寺の本尊像それぞれの前に、各寺から運ばれた砂の袋が赤い絨毯の下に敷かれている。",
+    "en": "Sunafumi Dojo lets pilgrims unable to walk the full 88-temple route visit all 88 temples in one place. Under a red carpet before each statue lies a bag of sand carried from that temple."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02552.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37205": [
+  {
+   "id": "37205-jta-R2-01872",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "琴弾公園",
+    "en": "Kotohiki Park"
+   },
+   "text": {
+    "ja": "琴弾八幡宮へは大鳥居から381段の階段が続き、途中には四国八十八箇所の寺院もある。",
+    "en": "A flight of 381 steps leads from the large torii gate near the park entrance up to the main hall of Kotohiki Hachiman Shrine. Along the way, Shikoku pilgrimage temples also sit on the stairs."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01872.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37206": [
+  {
+   "id": "37206-jta-R2-01881",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大窪寺",
+    "en": "Okuboji Temple"
+   },
+   "text": {
+    "ja": "大窪寺の名は、大きな穴の寺という意味で空海が名付けたと伝えられる。",
+    "en": "Okuboji, the 88th temple on the Shikoku pilgrimage, sits on a mountainside at 774 m. Legend says Kukai carved a Yakushi Buddha in a cave behind the hall and named the temple for its great hole."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01881.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37207": [
+  {
+   "id": "37207-jta-R2-01884",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "讃州井筒屋敷",
+    "en": "Sanshu Izutsu Residence"
+   },
+   "text": {
+    "ja": "讃州井筒屋敷の中庭には、樹齢200年以上の木々が生い茂っている。",
+    "en": "Sanshu Izutsu Residence was built by the Sano family, who ran soy sauce and sake businesses, and its central garden holds trees more than 200 years old. The complex was finished in the early Meiji era."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01884.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37208": [
+  {
+   "id": "37208-jta-R1-02548",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "父母ヶ浜（ちちぶがはま）",
+    "en": "Chichibugahama Beach"
+   },
+   "text": {
+    "ja": "父母ヶ浜では干潮時の水たまりが、風の弱い日に自然の鏡のような役割を果たす。",
+    "en": "At low tide, shallow pools form on Chichibugahama Beach, and on calm days a low camera angle turns them into natural mirrors. Sunset is the best time, with the Seto Inland Sea's islands behind."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02548.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37322": [
+  {
+   "id": "37322-jta-R2-01888",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "豊島：自然の真っ只中の鼓動",
+    "en": "Teshima: Heartbeats in the Midst of Nature"
+   },
+   "text": {
+    "ja": "豊島は1970年代に西部が不法投棄場になったが、住民の努力で島の生態系が回復しつつある。",
+    "en": "In the 1970s, western Teshima became an illegal dumping site, but residents later stopped the dumping and restored the island's ecosystem. Art facilities have opened there since 2010."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01888.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37324": [
+  {
+   "id": "37324-jta-H30-01106",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "中山農村歌舞伎",
+    "en": "Nakayama Rural Kabuki"
+   },
+   "text": {
+    "ja": "中山農村歌舞伎は、島の地主が伊勢参りの帰りに近畿で見た歌舞伎を持ち帰ったとされる。",
+    "en": "Nakayama's rural kabuki is said to have been brought home by island landowners who saw it in the Kinki region after visiting Ise Grand Shrine. Every performer and stagehand is a local resident."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01106.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37364": [
+  {
+   "id": "37364-jta-R2-01887",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "直島：アートはあらゆる場所に",
+    "en": "Naoshima: Art Is All Around"
+   },
+   "text": {
+    "ja": "直島の本村地区では、江戸時代の古民家を地域の歴史に基づく芸術作品に改修する取り組みがある。",
+    "en": "In Honmura on Naoshima, Edo-period traditional houses have been converted by artists into artworks rooted in local history. The island once relied on fish and seaweed farming, and later on copper smelting."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01887.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37386": [
+  {
+   "id": "37386-jta-R2-01900",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "宇多津古街",
+    "en": "Utazu Komachi"
+   },
+   "text": {
+    "ja": "宇多津の古街には9つの寺があり、細長い町家は幅の狭い玄関が特徴的である。",
+    "en": "Utazu's old quarter has 9 temples, and its long, narrow townhouses are recognizable by their narrow entrances. Many date from the mid-1800s and blend with newer Western-style buildings."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01900.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37387": [
+  {
+   "id": "37387-jta-R1-02559",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "主基斎田跡とお田植え祭り",
+    "en": "Sukisaiden Sacred Rice"
+   },
+   "text": {
+    "ja": "大正天皇の即位に際し、1914年の亀卜で香川県が選ばれ、綾川町の田が神聖な米の供給元になった。",
+    "en": "For the enthronement of Taisho, divination in 1914 pointed to Kagawa Prefecture. A paddy in today's Ayagawa was chosen to supply the sacred rice, planted in May 1915 for the Daijosai rite."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02559.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37403": [
+  {
+   "id": "37403-jta-H30-01104",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "讃酒館",
+    "en": "Sanshukan"
+   },
+   "text": {
+    "ja": "讃酒館には、1.8リットル瓶670本分に相当する巨大な酒瓶が展示されている。",
+    "en": "Sanshukan, once a sake shop for Kotohira pilgrims, now displays a giant sake bottle equal to 670 bottles of 1.8 liters each. Visitors are welcome to take photos beside it."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01104.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37404": [
+  {
+   "id": "37404-jta-R2-01905",
+   "category": "people",
+   "priority": 3,
+   "title": {
+    "ja": "道隆寺",
+    "en": "Doryuji Temple"
+   },
+   "text": {
+    "ja": "道隆寺には、盲目だった京極左馬造が薬師如来に祈って視力を回復したという言い伝えがある。",
+    "en": "Legend says Kyogoku Samazo, a blind man of the Edo period, regained his sight after praying at Doryuji's Yakushi Buddha. Along the approach stand 255 bronze Kannon statues."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01905.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "37406": [
+  {
+   "id": "37406-jta-R1-02555",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "満濃池（まんのういけ）",
+    "en": "Manno Reservoir"
+   },
+   "text": {
+    "ja": "満濃池のダムは818年に決壊し、3年後に空海が中国で学んだ技術を使って再建した。",
+    "en": "Manno Reservoir's dam burst in 818, and Kukai rebuilt it 3 years later, drawing on engineering skills he had studied in China. The reservoir now irrigates about 3,000 hectares of farmland."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02555.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "38202": [
+  {
+   "id": "38202-jta-R1-01800",
+   "category": "people",
+   "priority": 3,
+   "title": {
+    "ja": "今治と丹下健三",
+    "en": "Tange Kenzo and Imabari"
+   },
+   "text": {
+    "ja": "建築家の丹下健三は大阪生まれだが、形成期を今治で過ごした。",
+    "en": "Architect Tange Kenzo was born in Osaka but grew up in Imabari. His Hiroshima Peace Memorial Park design drew worldwide attention, and he became among the earliest Japanese architects to work overseas."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01800.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "39201": [
+  {
+   "id": "39201-jta-R1-02462",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "大堂海岸から柏島までを散策する",
+    "en": "Walking from the Odo Coast to Kashiwajima"
+   },
+   "text": {
+    "ja": "柏島近くの観音岩は、仏教の観音菩薩に似ていることからその名が付いた。",
+    "en": "Along the cliff trail, Kannon Rock near Kashiwajima got its name from its resemblance to the Buddhist goddess Kannon. The cliffs along the Odo Coast reach 140 meters high."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02462.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "39209": [
+  {
+   "id": "39209-jta-R1-02487",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "土佐清水の地質学的起源",
+    "en": "The Geological Origins of Tosashimizu"
+   },
+   "text": {
+    "ja": "土佐清水の土地は、深海に堆積した地層がプレートの動きで押し上げられてできた。",
+    "en": "Tosashimizu's land was lifted from deep-sea sediment that piled up over tens of millions of years as plates moved. Traces in its layers date to 1500万～2000万 years ago, when Japan's islands began to split away from the continent."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02487.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "39424": [
+  {
+   "id": "39424-jta-R1-02455",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "大月のサンゴ",
+    "en": "The Corals at Otsuki"
+   },
+   "text": {
+    "ja": "柏島周辺の澄んだ海には、熱帯魚と温帯魚を合わせて約1,000種が暮らすという。",
+    "en": "Clear waters around Kashiwajima host about 1,000 species of tropical and temperate fish. Furumome has a 300-meter Shikoro coral colony, reportedly the largest in Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02455.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40101": [
+  {
+   "id": "40101-jta-R5-00696",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧門司税関",
+    "en": "Former Moji Customs House"
+   },
+   "text": {
+    "ja": "旧門司税関は、1909年の建物が完成直後に焼けた後、1912年に建てられた。",
+    "en": "Completed in 1912, this customs house replaced a building from 1909 that burned soon after it was finished. Designer Tsumaki Yorinaka gave it Neo-Renaissance touches, including projecting dormer windows."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00696.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40202": [
+  {
+   "id": "40202-jta-R6-00511",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "三池港",
+    "en": "Miike Port"
+   },
+   "text": {
+    "ja": "三池港は日本で唯一の閘門式港湾で、1908年に完成した。",
+    "en": "Completed in 1908, Miike Port is the only lock-gated harbor in Japan. Its lock measures 20.12 meters wide and 37.51 meters long, and keeps the dock water above 8.5 meters at low tide."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00511.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40217": [
+  {
+   "id": "40217-jta-R5-00341",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "天拝山",
+    "en": "Mt. Tenpai"
+   },
+   "text": {
+    "ja": "天拝山では、菅原道真が左遷中に暴風雨の頂で無実を天に訴えたと伝えられる。",
+    "en": "Legend says Sugawara no Michizane climbed Mt. Tenpai during a storm and called to heaven to prove his innocence while exiled to Dazaifu. The mountain, 258 meters high, is closely tied to Dazaifu Tenmangu."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00341.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40219": [
+  {
+   "id": "40219-jta-R5-00337",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "牛頸須恵器窯跡 梅ヶ頭窯",
+    "en": "Ushikubi Sue Ware Kiln Ruins: Umegashira Kiln"
+   },
+   "text": {
+    "ja": "牛頸の窯は斜面に掘られた長さ11メートルの土のトンネルで、須恵器を焼いた。",
+    "en": "Ushikubi's Sue ware kiln is a sloping earthen tunnel 11 meters long. Over 600 ancient kiln sites have been found across Onojo, Kasuga and Dazaifu."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00337.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40220": [
+  {
+   "id": "40220-jta-R1-00776",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "沖ノ島の地形と岩礁",
+    "en": "The Landscape of Okinoshima"
+   },
+   "text": {
+    "ja": "沖ノ島は岩ばかりの島だが淡水の湧き水があり、海路の旅人にとって貴重な寄港地になっている。",
+    "en": "Okinoshima lies about 60 kilometers offshore, ringed by hazardous reefs, yet it has freshwater springs that made it a valued stop for sea travelers."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00776.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40221": [
+  {
+   "id": "40221-jta-R1-01822",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "観世音寺梵鐘",
+    "en": "Bonsho Bell"
+   },
+   "text": {
+    "ja": "観世音寺の梵鐘は、同じ工房で鋳造されたもう一つの鐘が京都の妙心寺にある。",
+    "en": "Dating to the late 7th century, this bell is considered Japan's oldest surviving one. It was cast in the same workshop as a twin bell now at Myoshinji in Kyoto."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01822.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40224": [
+  {
+   "id": "40224-jta-R2-00402",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "白石浜",
+    "en": "Shiraishi Beach"
+   },
+   "text": {
+    "ja": "白石浜では、砂地に畳を敷き沖ノ島へ酒と赤飯を供える儀式が20世紀半ばまで続いていた。",
+    "en": "At Shiraishi Beach, people once laid tatami mats on the sand and offered sake and red rice toward Okinoshima to pray for a good harvest. The custom lasted until the mid-20th century."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00402.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "40341": [
+  {
+   "id": "40341-jta-R5-00335",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大野城跡",
+    "en": "Ōnojō Fortress Ruins"
+   },
+   "text": {
+    "ja": "大野城は665年に築かれ、天守や堀はなく、8キロに及ぶ土と石の壁で山頂を囲んでいた。",
+    "en": "Built in 665, Onojo had no tall keep and no moat. Instead, an 8-kilometer wall of earth and stone encircled the mountaintop, and much of it survives after more than 1350 years."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00335.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "41209": [
+  {
+   "id": "41209-jta-R2-01981",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "塩田津の歴史的概観と建物",
+    "en": "Historical Overview of Shiotatsu and Its Buildings"
+   },
+   "text": {
+    "ja": "塩田津は長崎から運ばれた砂糖が通った道沿いの宿場町で、シュガーロードの異名を持つ。",
+    "en": "Shiotatsu was a post town on the Nagasaki Kaido, nicknamed the Sugar Road because sugar arriving from Nagasaki was carried along it to other parts of Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01981.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "41401": [
+  {
+   "id": "41401-jta-R2-01927",
+   "category": "craft",
+   "priority": 3,
+   "title": {
+    "ja": "からくりオルゴール時計",
+    "en": "Karakuri Musical Clock"
+   },
+   "text": {
+    "ja": "有田の13の窯元が共同で作ったからくり時計は、毎正時と30分ごとに文字盤が開く。",
+    "en": "This karakuri clock in Arita's culture hall was made by 13 kiln houses working together. Every hour and half hour its dial opens for a short show, with child dolls dressed for the season."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01927.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42201": [
+  {
+   "id": "42201-jta-H30-01147",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "救助院について",
+    "en": "The Aid Center"
+   },
+   "text": {
+    "ja": "外海のキリシタンは1657年から潜伏の時代を迎え、1865年に信仰が復活した。",
+    "en": "Christians in Sotome entered a hidden period from 1657, and their faith was revived from 1865. The Aid Center itself was founded in 1879, the last date on this timeline."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01147.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42202": [
+  {
+   "id": "42202-jta-R1-00809",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "黒島文化財ガイド（黒島の文化的景観）",
+    "en": "Kuroshima Cultural Heritage Guide"
+   },
+   "text": {
+    "ja": "黒島は2011年9月に全島が重要文化的景観に選定され、植物や地形を生かした暮らしを伝える。",
+    "en": "In September 2011, the whole island of Kuroshima was designated an important cultural landscape. Its people used plants such as akō trees and the terrain to live alongside the island's harsh nature."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00809.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42203": [
+  {
+   "id": "42203-jta-R1-02845",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "四明荘湧水庭園",
+    "en": "Shimeisō Spring Garden"
+   },
+   "text": {
+    "ja": "四明荘では、湧水の温度と水質が200年後の今も変わっていないとされる。",
+    "en": "At Shimeisō, the spring water's temperature and quality have remained unchanged, even 200 years on. The cool spring-fed ponds keep the house comfortable in summer without electricity."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02845.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42205": [
+  {
+   "id": "42205-jta-R5-00724",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "玖島崎稲荷神社",
+    "en": "Kushima Inari Shrine"
+   },
+   "text": {
+    "ja": "玖島崎稲荷神社は玖島城の本丸内に建ち、狐の像2体が本殿を守っている。",
+    "en": "Kushima Inari Shrine sits in the innermost main compound of Kushima Castle, the seat of the Omura family. Two fox statues, messengers of Inari, the deity of rice and prosperity, guard the main hall."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00724.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42207": [
+  {
+   "id": "42207-jta-R2-00422",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "平戸キリシタン丸尾山の物語",
+    "en": "Hirado Christians: The Story of Maruo-yama"
+   },
+   "text": {
+    "ja": "1561年、宣教師アルメイダは春日の信徒が丸尾山に作った墓地と大きな十字架に迎えられた。",
+    "en": "In 1561, the missionary Luis de Almeida was welcomed at the Kasuga hamlet, whose Christians had built a cemetery with a large cross on Maruo Hill."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00422.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42209": [
+  {
+   "id": "42209-jta-R4-00647",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "金田城跡",
+    "en": "Site of Kaneda Fort"
+   },
+   "text": {
+    "ja": "金田城跡の山頂からは、晴れた日に朝鮮半島を望むことができる。",
+    "en": "On clear days, visitors at the summit of Kaneda Fort can see the Korean Peninsula. The fort's stone walls rise as high as 6 meters in places."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00647.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42210": [
+  {
+   "id": "42210-jta-R4-00637",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "原の辻遺跡",
+    "en": "Harunotsuji Site"
+   },
+   "text": {
+    "ja": "原の辻の最も高い場所にあった神殿では、占い師が天の神々と話して未来を予言したとされる。",
+    "en": "At Harunotsuji, the highest point of the capital held a shrine where diviners were said to speak with the heavenly gods and foretell the future. The capital was a trading hub for merchants from Korea, China and mainland Japan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00637.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42211": [
+  {
+   "id": "42211-jta-R5-00520",
+   "category": "other",
+   "priority": 3,
+   "title": {
+    "ja": "鐙瀬ビジターセンター",
+    "en": "Abunze Visitor Center"
+   },
+   "text": {
+    "ja": "鐙瀬ビジターセンターは2023年4月にリニューアルし、島の3Dプロジェクションマッピングを導入した。",
+    "en": "The Abunze Visitor Center, next to dramatic volcanic scenery on Goto, reopened in April 2023 with new exhibits, including 3D projection mapping of the islands. Displays cover the islands' geology, wildlife and culture."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00520.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42213": [
+  {
+   "id": "42213-jta-H30-01122",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "仁田峠",
+    "en": "Nita Pass: Gateway to Mount Unzen"
+   },
+   "text": {
+    "ja": "冬には木々の枝が霜に覆われて宝石のように輝く、霧氷という稀少な現象が見られます。",
+    "en": "In winter, frost coats the tree branches and makes them glitter like gems, a rare sight known as rime ice."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01122.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42214": [
+  {
+   "id": "42214-jta-R1-02839",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "原城跡",
+    "en": "Hara Castle Ruins"
+   },
+   "text": {
+    "ja": "原城は1604年に、キリスト教徒の有馬晴信が建てた城で、その改宗が結果的に藩を破滅へ導きました。",
+    "en": "Hara Castle was built in 1604 by Arima Harunobu, a Christian lord whose conversion ultimately brought his domain to ruin."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02839.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42308": [
+  {
+   "id": "42308-jta-R2-00478",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "日本二十六聖人上陸記念碑",
+    "en": "Monument of the Coming Ashore of the 26 Martyrs"
+   },
+   "text": {
+    "ja": "捕らえられた信徒たちは耳を削がれ、真冬に裸足で約1,000キロもの道のりを歩かされました。",
+    "en": "Captured Christians had their ears cut off and were marched barefoot through midwinter for roughly 1,000 km."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00478.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "42411": [
+  {
+   "id": "42411-jta-R1-00805",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "頭ヶ島天主堂",
+    "en": "Kashiragashima Church"
+   },
+   "text": {
+    "ja": "通常は軟らかい砂岩ですが、この地の砂岩は質が非常に高く、建物に風化による損傷がほとんどありません。",
+    "en": "Sandstone is usually soft, but the stone here is so high in quality that the church shows almost no weathering damage."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00805.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43100": [
+  {
+   "id": "43100-jta-R2-02040",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "新町と古町",
+    "en": "Shinmachi and Furumachi"
+   },
+   "text": {
+    "ja": "1877年の西南戦争で町は大きな被害を受け、現存する最古の民家も1878年のものだけになりました。",
+    "en": "The 1877 Seinan War wrecked much of the old castle town, so the oldest surviving house dates only from 1878."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02040.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43101": [
+  {
+   "id": "43101-jta-R2-02021",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "熊本城",
+    "en": "Special Historic Site: Kumamoto Castle"
+   },
+   "text": {
+    "ja": "熊本城は、1877年の西南戦争や1889年と2016年の大地震を耐え抜き、現在も大規模な修復が進んでいます。",
+    "en": "Kumamoto Castle survived the 1877 Seinan War and major earthquakes in 1889 and 2016, and is now undergoing large-scale restoration."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02021.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43103": [
+  {
+   "id": "43103-jta-R2-02046",
+   "category": "people",
+   "priority": 3,
+   "title": {
+    "ja": "霊巌洞",
+    "en": "Reigando Cave"
+   },
+   "text": {
+    "ja": "剣豪の宮本武蔵は晩年の2年をこの地で過ごし、参拝客は武蔵と同じ水源の水を飲めます。",
+    "en": "Legendary swordsman Miyamoto Musashi spent his final 2 years here, and visitors can drink from the same spring he used."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02046.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43203": [
+  {
+   "id": "43203-jta-R4-00321",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "旧青井家住宅",
+    "en": "Former Aoi Family Residence"
+   },
+   "text": {
+    "ja": "旧青井邸の茶室の木材には、西南戦争の頃に付いたとみられる刀傷が残っています。",
+    "en": "Some wood in the tea room bears sword cuts believed to date from the 1877 rebellion, when local troops backed Saigo."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00321.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43208": [
+  {
+   "id": "43208-jta-R5-00346",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "八千代座",
+    "en": "Yachiyoza Theater"
+   },
+   "text": {
+    "ja": "1970年に閉館した後は荒廃し、取り壊し寸前まで追い込まれましたが、後に復興されました。",
+    "en": "After closing in 1970 the theater fell into ruin and nearly faced demolition, until a revival effort around 1980 saved it."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00346.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43210": [
+  {
+   "id": "43210-jta-R4-00416",
+   "category": "other",
+   "priority": 3,
+   "title": {
+    "ja": "菊池温泉の足湯",
+    "en": "Kikuchi Foot Baths"
+   },
+   "text": {
+    "ja": "菊池温泉の湯は、市中心部の5か所の足湯で無料で楽しめ、最大の足湯は菊池公園の近くにあります。",
+    "en": "Kikuchi's hot spring water can be enjoyed free at 5 foot baths in the town center, the largest near Kikuchi Park."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00416.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43214": [
+  {
+   "id": "43214-jta-R5-00387",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "阿蘇神社の神々",
+    "en": "The Deities of Aso Shrine"
+   },
+   "text": {
+    "ja": "日本の神々は大抵、恵みと災いの両面を持ち、阿蘇の神々の悪い面は破壊的な噴火として表れました。",
+    "en": "Like most Japanese deities, the Aso gods have two faces: their kindness shows in rich rice harvests, and their harsh side in destructive eruptions."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00387.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "43428": [
+  {
+   "id": "43428-jta-H30-01268",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "上色見熊野座神社",
+    "en": "Kamishikimi Kumanoimasu Shrine"
+   },
+   "text": {
+    "ja": "階段の上にある洞窟つきの大岩うげど岩は、鬼八法師が蹴破ったと言われる神話の岩です。",
+    "en": "A large rock with a cave, above the shrine stairs and called Ugedo Rock, is said to have been kicked open by the demon Kihachi, who was chased by the god who made Aso."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01268.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44201": [
+  {
+   "id": "44201-jta-R1-02623",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "桂川",
+    "en": "Katsura River"
+   },
+   "text": {
+    "ja": "ホーランエンヤ祭りでは、見物客が賽銭や酒を奉納し、漕ぎ手が川に飛び込んで回収します。",
+    "en": "During the Horenya festival, spectators offer coins and sake to the river, and rowers dive in to retrieve them."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02623.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44202": [
+  {
+   "id": "44202-jta-R2-02065",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "別府温泉",
+    "en": "Beppu Hot Springs"
+   },
+   "text": {
+    "ja": "別府の地下の温泉網は約5万年前のものと考えられ、火山活動と扇状地の地形が噴出量を日本一にしています。",
+    "en": "Beppu's underground hot spring network is thought to be tens of thousands of years old, and Mount Fuji's groundwater drains away before it can heat up."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02065.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44208": [
+  {
+   "id": "44208-jta-R5-00404",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "岡城跡",
+    "en": "Oka Castle Ruins"
+   },
+   "text": {
+    "ja": "1593年、朝鮮半島への侵攻に失敗した処罰として、志賀家は豊臣秀吉から岡城からの退去を命じられました。",
+    "en": "In 1593, the Shiga family was ordered out of Oka Castle by Toyotomi Hideyoshi as punishment for failing in its invasion of Korea."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00404.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44209": [
+  {
+   "id": "44209-jta-H30-01235",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "富貴寺大堂",
+    "en": "Fukiji Temple"
+   },
+   "text": {
+    "ja": "榧の木で造られた大堂は九州で現存する最古の木造建築で、弧を描く屋根は鳳凰を象徴しています。",
+    "en": "Built of kaya wood, the Great Hall is Kyushu's oldest surviving wooden building, and its curved roof symbolizes the phoenix."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01235.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44211": [
+  {
+   "id": "44211-jta-R3-00230",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "宇佐神宮",
+    "en": "Usa Jingu Shrine"
+   },
+   "text": {
+    "ja": "宇佐神宮は勅使を受け入れる資格を持つわずか17社のひとつで、皇室との歴史的なつながりを示しています。",
+    "en": "Usa Jingu is one of only 17 shrines entitled to receive imperial envoys, a sign of its long bond with the imperial family."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00230.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44213": [
+  {
+   "id": "44213-jta-H30-01294",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "男池",
+    "en": "Oike, A Natural Spring Pond"
+   },
+   "text": {
+    "ja": "海抜850mの高地から湧く男池の水は、年間を通して約12℃と、低地より6〜7℃も低いのです。",
+    "en": "Oike's spring sits at 850 m above sea level, so its water stays around 12°C year-round, 6 to 7 degrees cooler than the lowlands."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01294.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "44214": [
+  {
+   "id": "44214-jta-H30-01241",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "六郷満山",
+    "en": "Rokugo Manzan"
+   },
+   "text": {
+    "ja": "六郷満山は字面では6つの山岳地域を指しますが、実際は半島に点在する寺院群の総称です。",
+    "en": "The name Rokugo Manzan seems to mean 6 mountain areas, but it is really a collective term for the temples scattered across the peninsula."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01241.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45201": [
+  {
+   "id": "45201-jta-R2-02097",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "宮崎神宮の白藤",
+    "en": "Miyazaki Shrine: White Wisteria"
+   },
+   "text": {
+    "ja": "樹齢400年以上と推定される白藤は、幹から南西へ12メートル以上伸び、日本最大級です。",
+    "en": "Estimated to be over 400 years old, this white wisteria spreads more than 12 m to the southwest and is one of Japan's largest."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02097.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45204": [
+  {
+   "id": "45204-jta-R2-02121",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "駒宮神社",
+    "en": "Komamiya Shrine: The Nichinan Shan-shan Uma Tradition"
+   },
+   "text": {
+    "ja": "駒宮神社の近くの立石は、神武天皇が龍神から贈られた愛馬の龍石と別れた場所と伝えられます。",
+    "en": "Near Komamiya Shrine, Tachiishi is where legend says a young Jimmu parted from Ryuseki, a horse given to him by a dragon god."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-02121.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45205": [
+  {
+   "id": "45205-jta-R1-02901",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "霧島の山々",
+    "en": "The Kirishima Mountain Range"
+   },
+   "text": {
+    "ja": "夷守岳は標高1,344メートルの成層火山で、形が富士山に似ていることから生駒富士とも呼ばれます。",
+    "en": "Mount Ibomori, a 1,344 m stratovolcano, is also called Ikoma Fuji because its shape resembles Mount Fuji."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02901.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45209": [
+  {
+   "id": "45209-jta-R2-00828",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "韓国岳",
+    "en": "Mt. Karakunidake: Summit"
+   },
+   "text": {
+    "ja": "韓国岳の南東にある新燃岳には、2017年の噴火で噴出して固まった溶岩が今も黒い筋として残っています。",
+    "en": "On Shinmoe-dake, lava from the 2017 eruption, cooled and hardened, still shows as black streaks on its flanks and in the crater."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00828.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45361": [
+  {
+   "id": "45361-jta-R1-02905",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "霧島東神社",
+    "en": "Kirishima Higashi Shrine"
+   },
+   "text": {
+    "ja": "霧島東神社の宝物の一つである天之逆鉾は、ニニギノミコトが高千穂峰の山頂に突き立てた伝説の槍です。",
+    "en": "The shrine's treasure, the legendary spear Amanosakahoko, was plunged into the summit of Takachiho-no-mine by the god Ninigi."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02905.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "45441": [
+  {
+   "id": "45441-jta-R1-01031",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "高千穂峡",
+    "en": "Takachiho Valley: Overview"
+   },
+   "text": {
+    "ja": "高千穂峡の玄武岩の崖は高さ80メートルから100メートルあり、竜の背中の鱗のような形をしています。",
+    "en": "The basalt cliffs of Takachiho Gorge rise 80 to 100 m and, shaped by cooling and erosion, look like the scales on a dragon's back."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01031.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46201": [
+  {
+   "id": "46201-jta-H30-01402",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "姶良カルデラ",
+    "en": "Origin of Aira Caldera"
+   },
+   "text": {
+    "ja": "約30,000年前の噴火で陥没してできた直径22kmのカルデラに海水が入り込み、錦江湾が生まれました。",
+    "en": "Seawater flooded the 22 km wide caldera left after an eruption about 30,000 years ago, creating what is now Kinko Bay."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01402.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46210": [
+  {
+   "id": "46210-jta-R6-00483",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "橋牟礼川遺跡",
+    "en": "A Prehistoric Pompeii: Hashimure-Gawa Archaeological Site"
+   },
+   "text": {
+    "ja": "1916年に高校生が公園で見つけた土器片は、縄文人と弥生人が同じ地に住んでいたことを示唆しました。",
+    "en": "In 1916 a schoolboy found old pottery shards in the park, hinting that Jomon and Yayoi people had lived side by side."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00483.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46214": [
+  {
+   "id": "46214-jta-H30-01405",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "錦江湾のたぎり",
+    "en": "Tagiri in Kinko Bay"
+   },
+   "text": {
+    "ja": "錦江湾の海底では、火山ガスで水が沸いているように見える現象があり、地元ではたぎりと呼ばれています。",
+    "en": "Gas from undersea volcanic vents makes the water in Kinko Bay look like it is boiling, a phenomenon locals call tagiri, meaning to boil."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01405.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46218": [
+  {
+   "id": "46218-jta-H30-01365",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "霧島錦江湾国立公園",
+    "en": "Kirishima-Kinkowan National Park"
+   },
+   "text": {
+    "ja": "霧島錦江湾国立公園では、変化し続ける桜島から霧島の神秘まで、冒険気分で巡ることができます。",
+    "en": "The park invites adventure, from ever-changing Sakurajima to the mysteries of the Kirishima range."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01365.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46222": [
+  {
+   "id": "46222-jta-R4-00485",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "奄美大島の白い砂浜",
+    "en": "Amami-Oshima’s White Sand: The Handiwork of Waves and Fish"
+   },
+   "text": {
+    "ja": "ブダイなどの魚はサンゴを食べ、消化できない部分を砂として排出するため、1匹で1年に100kg以上の砂を作ります。",
+    "en": "Parrotfish eat coral and excrete what they cannot digest as sand, with a single fish producing over 100 kg of sand a year."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00485.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46223": [
+  {
+   "id": "46223-jta-R1-02921",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "釜蓋神社",
+    "en": "Kamafuta Shrine"
+   },
+   "text": {
+    "ja": "頭に釜の蓋をのせ、落とさずに鳥居から拝殿まで歩けると願いが叶うという言い伝えがあります。",
+    "en": "Legend says that if you can balance an iron pot lid on your head and walk from the torii to the hall without dropping it, your wish comes true."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02921.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46225": [
+  {
+   "id": "46225-jta-H30-01400",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "若尊カルデラ",
+    "en": "Kinko Bay Caldera"
+   },
+   "text": {
+    "ja": "錦江湾の北東の角にある若尊は、約29,000年前の別の噴火でできた小さな海中カルデラです。",
+    "en": "The small undersea caldera called 若尊, at the northeast corner of Kinko Bay, was formed by a separate eruption about 29,000 years ago."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01400.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46491": [
+  {
+   "id": "46491-jta-R1-02914",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "佐多旧薬園",
+    "en": "Sata Former Herb Garden"
+   },
+   "text": {
+    "ja": "北緯31度の温暖な佐多では、肥沃な火山性土壌が薬草の生育を助け、江戸時代末まで医学研究の拠点でした。",
+    "en": "At 31 degrees north, Sata's mild climate and fertile volcanic soil helped herbs thrive, making the garden a medical research hub until the Edo period ended."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02914.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46505": [
+  {
+   "id": "46505-jta-H30-01452",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "屋久島灯台",
+    "en": "Yakushima Lighthouse"
+   },
+   "text": {
+    "ja": "屋久島灯台はイギリスの灯台を基にデザインされ、裏手には漁の神様である恵比寿を祀る小さな祠があります。",
+    "en": "Modeled on a British lighthouse, Yakushima Lighthouse has a small shrine behind it that honors Ebisu, the god of fishing."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01452.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46523": [
+  {
+   "id": "46523-jta-R4-00421",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "湯湾岳",
+    "en": "Descent of the Gods: Mt. Yuwandake"
+   },
+   "text": {
+    "ja": "湯湾岳の山頂には、アマミコとシニレクという2人の神が降り立ち、奄美大島が始まったと伝えられています。",
+    "en": "Legend says two gods, Amamiko and Shinireku, descended on the summit of Mount Yuwan, where the island of Amami is said to have begun."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00421.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46530": [
+  {
+   "id": "46530-jta-R2-00879",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "花徳集落の闘牛場",
+    "en": "Kedoku Village Bull Sumo Ring"
+   },
+   "text": {
+    "ja": "闘牛は、スペインと違って牛同士が戦い、先に背を向けたり逃げたりした方が負けになります。",
+    "en": "Unlike Spanish bullfights, here the bulls fight each other, and the first to turn away or run loses; this ring dates from 1965."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00879.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46531": [
+  {
+   "id": "46531-jta-R1-02983",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "奄美群島国立公園",
+    "en": "Amami Gunto National Park"
+   },
+   "text": {
+    "ja": "奄美群島では、大陸と陸続きだった時代が終わって孤立した環境で、アマミノクロウサギなどの固有種が進化しました。",
+    "en": "Long isolation after the islands last split from the continent let unique species such as the Amami rabbit evolve on their own."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02983.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "46532": [
+  {
+   "id": "46532-jta-R5-00547",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "新田神社",
+    "en": "Arata Shrine"
+   },
+   "text": {
+    "ja": "新田神社では、参拝者が喜念浜の砂を運び、石台に供えて子授けを祈る習わしがありました。",
+    "en": "Visitors once carried sand from Kinen Beach and placed it on a stone platform beside the shrine grounds, praying for children."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00547.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47201": [
+  {
+   "id": "47201-jta-R2-00479",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "首里城",
+    "en": "Shuri Castle and the Kingdom of Ryukyu"
+   },
+   "text": {
+    "ja": "首里城は、1469年から1879年まで続いた第二尚氏王朝の時代に、規模と重要性を大きく広げました。",
+    "en": "Shuri Castle grew greatly in size and importance under the Second Shō Dynasty, which ruled the Ryukyu Kingdom from 1469 to 1879."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00479.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47213": [
+  {
+   "id": "47213-jta-R1-00852",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "勝連城",
+    "en": "Katsuren Castle History"
+   },
+   "text": {
+    "ja": "勝連城の出土品からは、阿麻和利の一族が城の隣の港を使い、盛んに海外貿易を行っていた様子がわかります。",
+    "en": "Artifacts from Katsuren show that Amawari and his successors used the harbor beside the castle for busy overseas trade."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00852.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47301": [
+  {
+   "id": "47301-jta-R1-03020",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "国頭村森林公園",
+    "en": "Kunigami Forest Park: Facilities"
+   },
+   "text": {
+    "ja": "沖縄の人々は、やんばるの森を命の薬という意味のぬちぐすいと呼んでいます。",
+    "en": "Okinawans call the Yanbaru forest nuchigusui, meaning medicine for life, and the park offers many ways to enjoy it."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-03020.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47306": [
+  {
+   "id": "47306-jta-R1-00833",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "今帰仁城跡",
+    "en": "Nakijin Castle Ruins"
+   },
+   "text": {
+    "ja": "今帰仁城の最盛期は、琉球が北山・中山・南山の三国に分かれていた1314〜1429年と重なります。",
+    "en": "Nakijin Castle reached its peak in the 1314 to 1429 era, when the Ryukyu realm was split into three kingdoms: Hokuzan, Chuzan and Nanzan."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00833.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47353": [
+  {
+   "id": "47353-jta-H30-01463",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "無人島",
+    "en": "Desert Island Blues"
+   },
+   "text": {
+    "ja": "阿波連港では底がガラス張りのグラスボートに乗り、無人島の周りで色鮮やかな熱帯魚を眺められます。",
+    "en": "From Aharen Port, a glass-bottomed boat lets you watch colorful tropical fish around this uninhabited island."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-01463.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47354": [
+  {
+   "id": "47354-jta-R2-00920",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "慶良間諸島国立公園",
+    "en": "Keramashoto National Park"
+   },
+   "text": {
+    "ja": "区域の多くを海域が占める海の国立公園で、ケラマブルーと呼ばれる透明度の高い海が特徴です。",
+    "en": "Keramashoto National Park, designated in March 2014, is mostly sea, and its crystal-clear waters are called Kerama Blue."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00920.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "47381": [
+  {
+   "id": "47381-jta-R4-00488",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "西表島",
+    "en": "Welcome to Iriomote, a World Heritage Island"
+   },
+   "text": {
+    "ja": "西表島は2021年に世界遺産入りし、周辺の島々は日本の国土の0.5％ほどなのに、動植物の割合は大きいです。",
+    "en": "Iriomote joined the World Heritage list in 2021, and its island group, just 0.5% of Japan's land, holds a large share of the nation's wildlife."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00488.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01665": [
+  {
+   "id": "01665-jta-R1-01953",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "摩周湖",
+    "en": "Lake Mashu"
+   },
+   "text": {
+    "ja": "摩周湖には流出入する河川や水路がないため、沈泥や藻類が湖水を濁らせることがありません。",
+    "en": "Lake Mashu has no rivers or channels flowing in or out, so silt and algae do not cloud its mostly rainwater."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01953.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01224": [
+  {
+   "id": "01224-jta-R2-00496",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "キウス周堤墓群",
+    "en": "Kiusu Earthwork Burial Circles"
+   },
+   "text": {
+    "ja": "キウス周堤墓群の大きな円形の周堤は直径30〜75メートルあり、複数の共同体が共有した墓地だったと示唆されています。",
+    "en": "Kiusu's earthwork circles, 30 to 75 m across, suggest that several communities shared one burial ground."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00496.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01206": [
+  {
+   "id": "01206-jta-H30-00110",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "阿寒湖遊覧船",
+    "en": "Lake Akan Sightseeing Cruise"
+   },
+   "text": {
+    "ja": "阿寒湖遊覧船はチュウルイ島のマリモ展示観察センターに寄りながら、雄阿寒岳を望む湖の周りを巡ります。",
+    "en": "The cruise calls at Churui Island's marimo observation center and offers views of Mount Oakan across the lake."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00110.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05303": [
+  {
+   "id": "05303-jta-H30-00158",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "十和田湖",
+    "en": "Lake Towada"
+   },
+   "text": {
+    "ja": "和井内貞行はヒメマスを湖に移入して養殖業を興し、今では年間10トン以上の水揚げがあります。",
+    "en": "Wai Sadayuki introduced Himemasu to the lake to start a fish farming industry, which now yields over 10 tons a year."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/H30-00158.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03402": [
+  {
+   "id": "03402-jta-R1-00027",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "かわらけ",
+    "en": "Kawarake plates and bowls"
+   },
+   "text": {
+    "ja": "平泉では、食事や酒、行灯の油に使われた使い捨ての素焼き皿が、約10トンも掘り出されています。",
+    "en": "Hiraizumi has yielded roughly 10 tons of unglazed clay dishes that were meant to be thrown away after one brief use, holding food, sake, or lamp oil."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00027.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "06201": [
+  {
+   "id": "06201-jta-R3-00484",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "中性院",
+    "en": "Chushoin Temple"
+   },
+   "text": {
+    "ja": "中性院では、病を抱える人が賓頭盧像の自分の患部と同じ箇所をなでて、病の回復を願う習わしがあります。",
+    "en": "Visitors with an illness rub the same part of the Binzuru statue as their own affliction, hoping to share in its power to heal."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00484.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "09206": [
+  {
+   "id": "09206-jta-R1-00056",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "日光の社寺",
+    "en": "Shrines and Temples of Nikko"
+   },
+   "text": {
+    "ja": "日光の社寺の建物の多くは、樹齢数百年の巨大な杉に囲まれ、建物と木々が一体となって文化的景観を作っています。",
+    "en": "Many buildings at Nikko's shrines and temples stand among giant cedars several hundred years old, and buildings and trees together form a cultural landscape."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-00056.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01202": [
+  {
+   "id": "01202-jta-R2-00494",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大船遺跡",
+    "en": "Ofune Site"
+   },
+   "text": {
+    "ja": "大船遺跡では、100を超える竪穴建物跡などから、ほぼ1,000年にわたって人が住み続けたと考えられています。",
+    "en": "Evidence from more than 100 pit-dwelling house remains suggests that people lived at the Ofune Site for nearly 1,000 years."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00494.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02201": [
+  {
+   "id": "02201-jta-R2-00492",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "三内丸山遺跡",
+    "en": "Sannai Maruyama Site"
+   },
+   "text": {
+    "ja": "三内丸山遺跡では、紀元前3900年から2200年の間、大きな集落が1,000年以上続いていたことが分かっています。",
+    "en": "At Sannai Maruyama, a large settlement lasted more than 1,000 years, roughly between 3900 and 2200 BC, according to archaeological work."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00492.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05206": [
+  {
+   "id": "05206-jta-R1-01083",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "なまはげ館",
+    "en": "Namahage Museum"
+   },
+   "text": {
+    "ja": "男鹿のなまはげの仮面が赤いのは、赤が山を指す色であり、なまはげが赤神の使いであることを表しています。",
+    "en": "Namahage masks in Oga are red, a color that points to the mountains and marks the figures as messengers of the Red God."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01083.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03214": [
+  {
+   "id": "03214-jta-R1-01096",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "桜松神社のカエデ",
+    "en": "Enmusubi Maples of Sakuramatsu Shrine"
+   },
+   "text": {
+    "ja": "桜松神社の鳥居の内側には、幹が頭上で交わった一対のカエデがあり、縁結びに利益があると信じられています。",
+    "en": "Inside the torii at Sakuramatsu Shrine stand a pair of moss-covered maples whose trunks join high overhead, and they are believed to bring good matches in love."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01096.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05346": [
+  {
+   "id": "05346-jta-R2-01083",
+   "category": "industry",
+   "priority": 3,
+   "title": {
+    "ja": "素波里ダム",
+    "en": "Subari Dam"
+   },
+   "text": {
+    "ja": "1967年にダムの建設が始まると集落は移転し、今は素波里湖の底に沈んでいます。",
+    "en": "When dam work began in 1967, the village in the valley was relocated, and it now lies beneath the Subari reservoir."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01083.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05349": [
+  {
+   "id": "05349-jta-R1-01335",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "真瀬川と三十釜",
+    "en": "Mase River and Sanjūgama Gorge"
+   },
+   "text": {
+    "ja": "三十釜の名は、丸太を約1メートルずつ束ねて釜と呼ばれた塊に由来します。",
+    "en": "The name Sanjūgama comes from lumberjacks who bundled logs into roughly 1-metre clusters called kama before floating them downstream."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01335.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05348": [
+  {
+   "id": "05348-jta-R2-01070",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "房住山",
+    "en": "Mt. Bōjū"
+   },
+   "text": {
+    "ja": "房住山には、声が大きすぎて山寺を壊したという、長面兄弟の長男にまつわる伝説が残っています。",
+    "en": "A legend on Mt. Bōjū tells of the eldest of a family of long-faced brothers whose cry was so loud it destroyed a mountain temple."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01070.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05202": [
+  {
+   "id": "05202-jta-R1-01339",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "料亭金勇",
+    "en": "Kaneyū"
+   },
+   "text": {
+    "ja": "金勇の2階大広間には、大杉の根元から切り出した板で組んだ、200平方メートルもの格天井があります。",
+    "en": "The upstairs great hall of Kaneyū has a 200-square-metre coffered ceiling made from the bases of giant cedar trees."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01339.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01518": [
+  {
+   "id": "01518-jta-R1-01860",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "利尻山",
+    "en": "Mt. Rishiri"
+   },
+   "text": {
+    "ja": "利尻山の南部山頂（1,721メートル）は最も高い地点ですが、安全上の理由から今は立ち入りが禁止されています。",
+    "en": "Mt. Rishiri's southern summit, at 1,721 metres, is the island's highest point, but it is currently closed to visitors for safety reasons."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01860.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01647": [
+  {
+   "id": "01647-jta-R1-01926",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "オンネトー湯の滝",
+    "en": "Onneto Yunotaki Falls"
+   },
+   "text": {
+    "ja": "オンネトー湯の滝は、酸化マンガンが積もった高さ30メートルの温泉の滝で、地球上でも珍しい光景です。",
+    "en": "Onneto Yunotaki is a 30-metre hot-spring waterfall with manganese oxide deposits, a rare sight anywhere on Earth."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01926.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01544": [
+  {
+   "id": "01544-jta-R1-01967",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "津別峠展望台",
+    "en": "Tsubetsu Toge Observatory"
+   },
+   "text": {
+    "ja": "天気が良ければ、津別峠展望台は北海道で3つの国立公園をすべて一度に眺められる唯一の場所です。",
+    "en": "On a clear day, the Tsubetsu Toge observatory is the one spot in Hokkaido where all 3 national parks can be seen at once."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01967.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01661": [
+  {
+   "id": "01661-jta-R1-01971",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "細岡展望台",
+    "en": "Hosooka Observatory"
+   },
+   "text": {
+    "ja": "細岡展望台からは釧路湿原が見渡せ、1924年に再発見されるまで日本で絶滅したと考えられていたタンチョウを時おり望めます。",
+    "en": "From Hosooka Observatory you can overlook Kushiro Marsh, where red-crowned cranes, thought extinct in Japan until they were found here in 1924, are sometimes seen."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01971.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01458": [
+  {
+   "id": "01458-jta-R1-01976",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "旭岳",
+    "en": "Mt. Asahidake"
+   },
+   "text": {
+    "ja": "旭岳の山麓にある馬蹄形の火口、地獄谷は、約2,900年前の山体崩壊でできたと言われています。",
+    "en": "The horseshoe-shaped crater Jigokudani at Mt. Asahidake is said to have formed from a collapse about 2,900 years ago."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01976.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03301": [
+  {
+   "id": "03301-jta-R3-00426",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "鳥越の滝",
+    "en": "Torigoe Waterfall"
+   },
+   "text": {
+    "ja": "鳥越の滝は落差30メートルで、近くの滝ノ上温泉では日帰り入浴も楽しめます。",
+    "en": "Torigoe Waterfall drops 30 metres, and nearby Takinoue Onsen offers day-trip bathing beside the falls."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00426.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05209": [
+  {
+   "id": "05209-jta-R2-00493",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大湯環状列石",
+    "en": "Oyu Stone Circles"
+   },
+   "text": {
+    "ja": "大湯環状列石の石の配置は日時計に似ており、夏至と冬至の間に影が1本の線になるよう並べられていたと考えられています。",
+    "en": "The stones at Oyu Stone Circles are arranged like a sundial, so that shadows fall along a single line between the summer and winter solstices."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00493.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05215": [
+  {
+   "id": "05215-jta-R1-02057",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "小田野家武家屋敷",
+    "en": "Odano House"
+   },
+   "text": {
+    "ja": "屋敷の所有者は、解体新書の図版を描いた小田野直武の子孫でした。",
+    "en": "Odano Naotake, whose descendants owned this house, drew the illustrations for Kaitai Shinsho, the first Japanese translation of a Western medical text."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02057.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04606": [
+  {
+   "id": "04606-jta-R1-02093",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "南三陸・海のビジターセンター",
+    "en": "Minamisanriku Marine Visitor Center"
+   },
+   "text": {
+    "ja": "南三陸・海のビジターセンターは地元の建築材料で建てられ、2階のテラスからは志津川湾を見晴らせます。",
+    "en": "Built from local building materials, the Minamisanriku Marine Visitor Center has an upstairs terrace overlooking Shizugawa Bay."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02093.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04202": [
+  {
+   "id": "04202-jta-R1-02091",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "大盤平",
+    "en": "Obandaira"
+   },
+   "text": {
+    "ja": "大盤平は夏になると地元の乳牛が放牧される草原で、山頂から神聖な金華山を望めます。",
+    "en": "Obandaira is a mountain grassland where local dairy cows graze in summer, and from its top you can see the sacred Kinkasan in the distance."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02091.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04205": [
+  {
+   "id": "04205-jta-R3-00290",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "気仙沼大島",
+    "en": "Kesennuma Oshima Island"
+   },
+   "text": {
+    "ja": "気仙沼大島は東北地方で最大の有人島で、標高235メートルの亀山の展望台からは360度の景色が楽しめます。",
+    "en": "Kesennuma Oshima is the largest inhabited island in the Tohoku region, and from the 235-metre summit of Mt. Kame you get a 360-degree view."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00290.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07402": [
+  {
+   "id": "07402-jta-R1-02118",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "雄国沼",
+    "en": "Oguninuma"
+   },
+   "text": {
+    "ja": "雄国沼は、約40万年前に近くの猫魔ヶ岳が噴火して一部が崩れたときにできた湖です。",
+    "en": "Oguninuma is a lake formed when nearby Mt. Nekoma erupted and part of the mountain collapsed."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-02118.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01233": [
+  {
+   "id": "01233-jta-R2-00497",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "北黄金貝塚",
+    "en": "Kitakogane Shell Mound"
+   },
+   "text": {
+    "ja": "北黄金貝塚の一つからは、儀式によって葬られた14体の遺体と、クジラの骨やシカの角で作られたスプーンが見つかっています。",
+    "en": "A shell mound at Kitakogane yielded 14 bodies buried in ritual fashion, along with a decorated spoon made of whale bone and deer antler."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00497.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02202": [
+  {
+   "id": "02202-jta-R2-00501",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大森勝山遺跡",
+    "en": "Omori Katsuyama Stone Circle"
+   },
+   "text": {
+    "ja": "大森勝山遺跡では、1000を超える石を並べた環状列石の中心から、岩木山の姿をくっきり望めます。",
+    "en": "At Omori Katsuyama, the center of a stone circle built from more than 1000 stones gives a clear view of Mt. Iwaki."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00501.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02203": [
+  {
+   "id": "02203-jta-R2-00612",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "みちのく潮風トレイル",
+    "en": "Michinoku Coastal Trail"
+   },
+   "text": {
+    "ja": "みちのく潮風トレイルは、陸の果てを意味する陸奥の名を冠し、太平洋沿岸を1,025kmにわたって延びています。",
+    "en": "The Michinoku Coastal Trail runs 1,025 km along the Pacific coast, and its name echoes Michinoku, an old word for northeastern Japan meaning the far end of land."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00612.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02209": [
+  {
+   "id": "02209-jta-R2-00503",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "田小屋野貝塚",
+    "en": "Tagoyano Site"
+   },
+   "text": {
+    "ja": "田小屋野の各貝塚は、ほとんどがヤマトシジミの貝殻でできています。",
+    "en": "Each shell mound at Tagoyano is made almost entirely of Yamato-shijimi clam shells, a clue to how its ancient residents lived."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00503.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02307": [
+  {
+   "id": "02307-jta-R2-00505",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大平山元遺跡",
+    "en": "Odai Yamamoto Site"
+   },
+   "text": {
+    "ja": "大平山元遺跡では日本でも最初期の土器が出土し、縄文時代の始まりは紀元前13,000年頃とされています。",
+    "en": "Odai Yamamoto yielded some of Japan's earliest pottery, and the start of the Jomon period is dated to 13,000 BC."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00505.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02402": [
+  {
+   "id": "02402-jta-R2-00506",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "二ツ森貝塚",
+    "en": "Futatsumori Site"
+   },
+   "text": {
+    "ja": "二ツ森貝塚は紀元前3,900年頃には大きな湾を見下ろす場所にあり、その後の海面低下で海岸線が遠ざかりました。",
+    "en": "Futatsumori Shell Mound once overlooked a large bay around 3,900 BC, and as sea levels fell over the centuries the shoreline moved away."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00506.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03524": [
+  {
+   "id": "03524-jta-R2-00507",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "御所野遺跡",
+    "en": "Goshono Site"
+   },
+   "text": {
+    "ja": "御所野遺跡では800を超える竪穴建物跡が見つかっており、中央には配石で示された共同墓地がありました。",
+    "en": "Goshono has yielded more than 800 pit-dwelling house remains, and its center held a shared cemetery marked by stone arrangements."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00507.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05213": [
+  {
+   "id": "05213-jta-R2-00508",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "伊勢堂岱遺跡",
+    "en": "Isedotai Stone Circles"
+   },
+   "text": {
+    "ja": "伊勢堂岱の環状列石に使われた石は、川から最大5kmも運ばれた可能性があると考えられています。",
+    "en": "Archaeologists think the stones for Isedotai's stone circles may have been hauled as far as 5km from local rivers."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00508.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01345": [
+  {
+   "id": "01345-jta-R2-00509",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "鷲ノ木遺跡",
+    "en": "Washinoki Stone Circle"
+   },
+   "text": {
+    "ja": "鷲ノ木遺跡の環状列石は、道内で知られる中で最大の幅37mで、602個の石からできています。",
+    "en": "Washinoki's stone circle, 37m across, is the largest known in Hokkaido and is made of 602 stones, many set into the ground."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00509.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01694": [
+  {
+   "id": "01694-jta-R2-00537",
+   "category": "food",
+   "priority": 3,
+   "title": {
+    "ja": "自分だけの海鮮丼",
+    "en": "Create Your Own Kaisendon"
+   },
+   "text": {
+    "ja": "羅臼町では、水槽から選んだウニのとげだらけの殻を自分で割り、旬の魚と一緒に海鮮丼を作れます。",
+    "en": "In Rausu, you pick a sea urchin from a tank, crack its spiny shell yourself, and build your own kaisendon with fresh seasonal fish."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00537.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "02446": [
+  {
+   "id": "02446-jta-R2-00625",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "館神社",
+    "en": "Tate Jinja Shrine"
+   },
+   "text": {
+    "ja": "館神社の場所には、以前は道仏館という丘城があり、1591年の争乱で壊されましたが、堀の名残が今も見られます。",
+    "en": "Tate Jinja stands on the site of a hill castle built over 500 years ago, which was destroyed in 1591, though traces of its moat can still be seen."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00625.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "09407": [
+  {
+   "id": "09407-jta-R2-00679",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "殺生石",
+    "en": "The Killing Stone"
+   },
+   "text": {
+    "ja": "那須の殺生石は、宮廷の女性に化けた狐が退治された後に巨石へ姿を変えたという伝承の地です。",
+    "en": "In local legend, a fox disguised as a court lady was slain, and its body turned into a boulder whose resentment still lingers at Nasu."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00679.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01101": [
+  {
+   "id": "01101-jta-R2-00968",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "白い恋人PARKAIRジャンプ",
+    "en": "Shiroi Koibito Park Air Jump"
+   },
+   "text": {
+    "ja": "さっぽろ雪まつりの白い恋人PARKAIRジャンプ台は、最大斜度39度の急斜面を、息をのむ速さで選手が駆け下ります。",
+    "en": "The Shiroi Koibito Park Air Jump course reaches a maximum slope of 39 degrees, so skiers and snowboarders hurtle down at breathtaking speed."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00968.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01204": [
+  {
+   "id": "01204-jta-R6-00273",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "上川盆地の歴史",
+    "en": "A History of Humans in the Kamikawa Basin"
+   },
+   "text": {
+    "ja": "上川盆地の古代集落の周辺からは大量のサケの骨が見つかり、擦文時代に大規模なサケ漁が行われていたことがうかがえます。",
+    "en": "Ancient settlements in the Kamikawa Basin yielded heaps of salmon bones, suggesting large-scale salmon fishing during the Satsumon period (600-1200)."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00273.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01229": [
+  {
+   "id": "01229-jta-R2-00995",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "風のガーデン",
+    "en": "Wind Garden"
+   },
+   "text": {
+    "ja": "風のガーデンは2008年のテレビドラマの主な舞台になった庭で、約450品種の花が咲き誇ります。",
+    "en": "The Wind Garden, the main setting of a 2008 TV drama, displays roughly 450 flower varieties whose scents blend in the air."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00995.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01207": [
+  {
+   "id": "01207-jta-R2-00997",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "真鍋庭園",
+    "en": "Manabe Garden"
+   },
+   "text": {
+    "ja": "真鍋庭園の鯉の池には多くの錦鯉がいて、来園者は色鮮やかな鯉にえさを与えることができます。",
+    "en": "Manabe Garden's koi pond is home to many brightly colored koi, and visitors can feed them."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-00997.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01643": [
+  {
+   "id": "01643-jta-R2-01014",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "十勝ヒルズ",
+    "en": "Tokachi Hills"
+   },
+   "text": {
+    "ja": "十勝ヒルズの花の海スカイミラーは、青い空を映し出すように広がっています。",
+    "en": "Tokachi Hills' flower sea, called Sky Mirror, spreads out to reflect the blue sky above."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01014.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01638": [
+  {
+   "id": "01638-jta-R2-01000",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "六花の森",
+    "en": "Rokka no Mori"
+   },
+   "text": {
+    "ja": "六花の森のアートギャラリーは、石と幅広い木の梁で造られたクロアチアの伝統的な古民家を輸入し、再建した建物にあります。",
+    "en": "Rokka no Mori's art gallery sits in a traditional Croatian house of stone and wide wooden beams that was shipped to Japan and rebuilt."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01000.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04203": [
+  {
+   "id": "04203-jta-R2-01023",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "鹽竈神社の神輿",
+    "en": "Shiogama Jinja Shrine Mikoshi"
+   },
+   "text": {
+    "ja": "鹽竈神社の黒漆塗りの神輿は約1トンあり、祭りでは16人だけで202段の石段を下ります。",
+    "en": "Shiogama Jinja's black-lacquered mikoshi weighs about 1 ton, yet during festivals only 16 men carry it down 202 stone steps."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01023.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04209": [
+  {
+   "id": "04209-jta-R2-01041",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "多賀城跡あやめまつり",
+    "en": "Tagajo Iris Festival"
+   },
+   "text": {
+    "ja": "多賀城跡あやめまつりでは、かつての水田跡に約800種のあやめが一面に咲き、紫色の花は6月中旬に見頃を迎えます。",
+    "en": "The Tagajo Iris Festival brings roughly 800 iris varieties into bloom across former paddy fields, with the purple flowers peaking in mid-June."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01041.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04401": [
+  {
+   "id": "04401-jta-R2-01045",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "瑞巌寺",
+    "en": "Zuiganji Temple"
+   },
+   "text": {
+    "ja": "瑞巌寺の御成門は天皇専用の門で、最後に開けられたのは明治天皇の来訪時でした。",
+    "en": "Zuiganji's Onarimon was reserved for the emperor, and it was last opened for a visit by Emperor Meiji."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01045.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04404": [
+  {
+   "id": "04404-jta-R2-01048",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大木囲貝塚",
+    "en": "Daigigakoi Shell Mound"
+   },
+   "text": {
+    "ja": "大木囲貝塚の近くの七ヶ浜歴史資料館には、この地域特有の渦巻き文様の土器が並んでいます。",
+    "en": "The Shichigahama Historical Museum displays spiral-patterned pottery typical of the area, showing how skills advanced in the Jomon period."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01048.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "06203": [
+  {
+   "id": "06203-jta-R2-01115",
+   "category": "culture",
+   "priority": 3,
+   "title": {
+    "ja": "黒川能保存伝習館",
+    "en": "Kurokawa Noh Training Center"
+   },
+   "text": {
+    "ja": "黒川能保存伝習館は1986年に開設され、黒川能の特別公演を見ることができます。",
+    "en": "Kurokawa Noh Training Center, opened in 1986, lets visitors see special performances of Kurokawa Noh, a classical dance drama."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R2-01115.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04101": [
+  {
+   "id": "04101-jta-R3-00007",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "大崎八幡宮",
+    "en": "Osaki Hachimangu Shrine"
+   },
+   "text": {
+    "ja": "大崎八幡宮の本殿では、入り口上の軒天から金箔をほどこした一対の龍が舞い降りるように彫られています。",
+    "en": "Above the entrance of Osaki Hachimangu's main hall, a pair of gilded dragons seems to swoop down from the eaves."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00007.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03203": [
+  {
+   "id": "03203-jta-R3-00303",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "碁石海岸",
+    "en": "Goishi Coast"
+   },
+   "text": {
+    "ja": "碁石浜は、浜を覆う小石が碁の石に似ていることから名付けられました。",
+    "en": "Goishi Beach takes its name from pebbles that resemble the smooth black and white stones of the Japanese board game go."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00303.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03461": [
+  {
+   "id": "03461-jta-R3-00284",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "蓬莱島",
+    "en": "Horaijima Island"
+   },
+   "text": {
+    "ja": "蓬莱島の白い岩肌はマグマが固まった花崗岩で、2011年の津波の後に灯台と神社が再建されました。",
+    "en": "Horaijima's white rock is granite formed from hardened magma, and its lighthouse and shrine were rebuilt after the 2011 tsunami."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00284.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03211": [
+  {
+   "id": "03211-jta-R3-00302",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "三貫島",
+    "en": "Sanganjima Island"
+   },
+   "text": {
+    "ja": "三貫島は面積30ヘクタールの無人島で、水鳥の繁殖地として保護され、上陸は厳しく管理されています。",
+    "en": "Sanganjima is an uninhabited 30-hectare island that serves as a breeding ground for seabirds, and visits are tightly controlled."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00302.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "03210": [
+  {
+   "id": "03210-jta-R3-00304",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "奇跡の一本松",
+    "en": "The Miracle Pine Tree"
+   },
+   "text": {
+    "ja": "津波で松林が壊滅した中、ただ1本残った松の種からいくつかの研究機関が苗木を育てることに成功しました。",
+    "en": "Only one pine survived the 2011 tsunami that destroyed the entire pine grove. Several research institutes later grew seedlings from seeds of that 173-year-old tree."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00304.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07201": [
+  {
+   "id": "07201-jta-R3-00309",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "吾妻小富士",
+    "en": "Mt. Azuma-Kofuji"
+   },
+   "text": {
+    "ja": "1,500年をかけて噴火を繰り返し形成された山で、左右対称の円すい形から富士山と比べられることがあります。",
+    "en": "Built up over 1,500 years of repeated eruptions, this symmetrical cone is why it is often compared with Mt. Fuji. Though relatively young, it has not erupted for a very long time."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00309.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05203": [
+  {
+   "id": "05203-jta-R3-00437",
+   "category": "festival",
+   "priority": 3,
+   "title": {
+    "ja": "横手の送り盆まつり",
+    "en": "Yokote's Okuribon Festival"
+   },
+   "text": {
+    "ja": "江戸時代の三大飢饉で失われた命を弔うため、柳町の住人が大きな藁舟を横手川に流したことが始まりです。",
+    "en": "The festival began to mourn lives lost in the three great Edo-period famines. Residents of Yanagimachi set a large straw boat afloat on the Yokote River, a custom that later spread elsewhere."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00437.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07362": [
+  {
+   "id": "07362-jta-R3-00507",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "大内宿",
+    "en": "Ouchi-juku"
+   },
+   "text": {
+    "ja": "大内宿は1640年頃の成立とみられ、会津と日光を結ぶ主要ルートで栄えた宿場町です。",
+    "en": "Ouchi-juku is thought to date from around 1640 and prospered on the main route linking Aizu-Wakamatsu and Nikko, where weary foot travelers could find food and lodging."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R3-00507.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01634": [
+  {
+   "id": "01634-jta-R4-00348",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "地形の形成と進化",
+    "en": "The Creation and Evolution of Landforms"
+   },
+   "text": {
+    "ja": "一部の地形は何億年もかけて、プレートの動きと風・水・氷による浸食によって生まれたものです。",
+    "en": "Some landforms took hundreds of millions of years to form, shaped by moving tectonic plates and erosion from wind, water and ice. The Tokachi Shikaoi Geopark shows how such land took shape."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00348.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07202": [
+  {
+   "id": "07202-jta-R4-00495",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "会津の戦い",
+    "en": "The Boshin War and the Battle of Aizu"
+   },
+   "text": {
+    "ja": "1868年秋、鶴ヶ城は1か月にわたり包囲され、会津の武士は規律と強い闘争心で知られていました。",
+    "en": "In autumn 1868 Tsuruga Castle in Aizu-Wakamatsu was besieged for a month. Aizu samurai were known for their discipline, skill and fierce fighting spirit."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R4-00495.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "01203": [
+  {
+   "id": "01203-jta-R5-00025",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧三井銀行小樽支店",
+    "en": "Former Otaru Branch of Mitsui Bank"
+   },
+   "text": {
+    "ja": "イタリアの商人邸宅に着想を得たこの銀行は、関東大震災の教訓から鉄骨入りの鉄筋コンクリートで造られました。",
+    "en": "Inspired by 14th- to 15th-century Italian merchant houses, the bank was designed by architect Sone Tatsuzo, who used steel-framed reinforced concrete after the 1923 Kanto earthquake."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R5-00025.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "05201": [
+  {
+   "id": "05201-jta-R6-00003",
+   "category": "history",
+   "priority": 3,
+   "title": {
+    "ja": "秋田城跡",
+    "en": "Akita Fort"
+   },
+   "text": {
+    "ja": "朝廷の地方行政と国際外交を担った機関で、公文書が書かれた木簡が出土しています。",
+    "en": "From the 700s to the mid-900s, Akita Castle served as a government and diplomatic office, and wooden tablets inscribed with official documents are among its finds."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00003.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07364": [
+  {
+   "id": "07364-jta-R6-00186",
+   "category": "nature",
+   "priority": 3,
+   "title": {
+    "ja": "尾瀬の植物と野生生物",
+    "en": "The Plants and Wildlife of Oze"
+   },
+   "text": {
+    "ja": "登山家でもあった植物学者の武田久吉が、尾瀬を「国の宝」と称えました。",
+    "en": "Oze is home to more than 900 vascular plant species and animals from tiny dragonflies to Asian black bears. A botanist and mountaineer once praised it as a national treasure."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00186.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "04212": [
+  {
+   "id": "04212-jta-R6-00312",
+   "category": "architecture",
+   "priority": 3,
+   "title": {
+    "ja": "旧鈴木家武家屋敷",
+    "en": "Former Suzuki Family Samurai House"
+   },
+   "text": {
+    "ja": "1989年まで住宅として使われたこの武家屋敷は、1990年の修復後に「春蘭亭」というカフェが内部に開店しました。",
+    "en": "Used as a private home until 1989, this samurai house was carefully restored in 1990, after which a café called Shunrantei opened inside. It was later donated to the city as cultural property."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00312.html"
+   },
+   "verification": "curated"
+  }
+ ],
+ "07210": [
+  {
+   "id": "07210-jta-R6-00324",
+   "category": "landmark",
+   "priority": 3,
+   "title": {
+    "ja": "二本松城",
+    "en": "Nihonmatsu Castle"
+   },
+   "text": {
+    "ja": "二本松城の本丸にある天守台には、実際の天守閣が建てられたことがありません。",
+    "en": "Nihonmatsu Castle's keep base sits atop the Honmaru, yet no actual keep tower ever stood on it. From there, visitors can look out over the land around Nihonmatsu."
+   },
+   "source": {
+    "name": "観光庁 地域観光資源の多言語解説文データベース",
+    "url": "https://www.mlit.go.jp/tagengo-db/R6-00324.html"
+   },
+   "verification": "curated"
+  }
+ ]
+}

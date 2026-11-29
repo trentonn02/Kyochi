@@ -8,7 +8,7 @@ import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
 import { kindLabel, suffixWord } from '../components/labels';
 import { gradeAnswer, DEFAULT_OPTIONS } from '../srs/scheduler';
-import { renderFact, type Fact } from '../facts/facts';
+import { factTitle, renderFact, type Fact } from '../facts/facts';
 import { ScopePicker } from '../components/ScopePicker';
 import { TypedAnswer } from '../components/TypedAnswer';
 import { PlaceNotes } from '../components/PlaceNotes';
@@ -759,19 +759,24 @@ function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNulla
 }
 
 function FactCard({ unit, fact }: { unit: Unit; fact: Fact | null }) {
-  const { db, settings } = useApp();
+  const { settings } = useApp();
   const t = useT();
   if (!fact) return <div className="fact-card muted">{t('noFacts')}</div>;
+  const title = factTitle(fact, settings.lang);
   return (
     <div className="fact-card">
       <div className="label-small">{t('funFact')}</div>
-      {fact.title && <div className="fact-title">{settings.lang === 'en' && fact.title.en ? fact.title.en : fact.title.ja}</div>}
-      <p>{renderFact(fact, settings.lang, db, unit.code)}</p>
+      {title && <div className="fact-title">{title}</div>}
+      <p>{renderFact(fact, settings.lang)}</p>
       <div className="fact-src">
         {t('source')}:{' '}
-        <a href={fact.source.url} target="_blank" rel="noreferrer" title={fact.type === 'text' ? t('factDerived') : undefined}>
-          {fact.source.name}
-        </a>
+        {fact.source.url ? (
+          <a href={fact.source.url} target="_blank" rel="noreferrer" title={fact.verification === 'curated' ? t('factDerived') : undefined}>
+            {fact.source.name}
+          </a>
+        ) : (
+          <span>{fact.source.name}</span>
+        )}
         {fact.more?.map((m) => (
           <span key={m.url}>
             {' / '}

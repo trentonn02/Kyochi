@@ -1,0 +1,1729 @@
+{
+ "44201": [
+  {
+   "id": "44201-site-Q11411029",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "古宮古墳",
+    "en": "Furumiya Kofun"
+   },
+   "text": {
+    "ja": "古宮古墳（古墳）は国の史跡に指定されています。",
+    "en": "Furumiya Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2895"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11411029"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192172"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11411029"
+  },
+  {
+   "id": "44201-site-Q11370808",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "亀塚古墳",
+    "en": "Kamezuka Kofun"
+   },
+   "text": {
+    "ja": "亀塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kamezuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2899"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11370808"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203086"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11370808"
+  },
+  {
+   "id": "44201-site-Q11633696",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "豊後国分寺",
+    "en": "Bungo Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "豊後国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Bungo Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11633696"
+   },
+   "verification": "wikidata",
+   "qid": "Q11633696"
+  },
+  {
+   "id": "44201-site-Q195715",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "柞原八幡宮",
+    "en": "Yusuhara Hachimangū"
+   },
+   "text": {
+    "ja": "柞原八幡宮（神社）は国の重要文化財です。",
+    "en": "Yusuhara Hachimangū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q195715"
+   },
+   "verification": "wikidata",
+   "qid": "Q195715"
+  },
+  {
+   "id": "44201-site-Q482581",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大分スポーツ公園総合競技場",
+    "en": "Ōita Stadium"
+   },
+   "text": {
+    "ja": "大分スポーツ公園総合競技場（スタジアム）があります。",
+    "en": "Home to Ōita Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q482581"
+   },
+   "verification": "wikidata",
+   "qid": "Q482581"
+  },
+  {
+   "id": "44201-site-Q867370",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "豊予海峡",
+    "en": "Hōyo Strait"
+   },
+   "text": {
+    "ja": "豊予海峡（海峡）があります。",
+    "en": "Home to Hōyo Strait (strait)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q867370"
+   },
+   "verification": "wikidata",
+   "qid": "Q867370"
+  },
+  {
+   "id": "44201-site-Q1142070",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "府内城",
+    "en": "Funai Castle"
+   },
+   "text": {
+    "ja": "府内城（日本の城）があります。",
+    "en": "Home to Funai Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1142070"
+   },
+   "period": {
+    "ja": "1599年",
+    "en": "1599"
+   },
+   "verification": "wikidata",
+   "qid": "Q1142070"
+  },
+  {
+   "id": "44201-born-Q733494",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "清武弘嗣",
+    "en": "Hiroshi Kiyotake"
+   },
+   "text": {
+    "ja": "清武弘嗣（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Kiyotake (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q733494"
+   },
+   "verification": "wikidata",
+   "qid": "Q733494"
+  },
+  {
+   "id": "44201-born-Q310126",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村山富市",
+    "en": "Tomiichi Murayama"
+   },
+   "text": {
+    "ja": "村山富市（政治家・政府の長、1924年生まれ）の出生地です。",
+    "en": "Birthplace of Tomiichi Murayama (politician, head of government, b. 1924)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310126"
+   },
+   "verification": "wikidata",
+   "qid": "Q310126"
+  },
+  {
+   "id": "44201-born-Q530844",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三浦淳寛",
+    "en": "Atsuhiro Miura"
+   },
+   "text": {
+    "ja": "三浦淳寛（サッカー指導者・サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Atsuhiro Miura (association football coach, association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q530844"
+   },
+   "verification": "wikidata",
+   "qid": "Q530844"
+  },
+  {
+   "id": "44201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約503.75 km²で、大分県の18市町村中4番目の広さです。",
+    "en": "Oita covers about 503.75 km², ranking 4 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,016もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,016 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 別府市、臼杵市、竹田市、豊後大野市、由布市 です。",
+    "en": "It shares land borders with Beppu, Usuki, Taketa, Bungo-ono, Yufu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44202": [
+  {
+   "id": "44202-site-Q5709027",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "別府地獄めぐり",
+    "en": "Hells of Beppu"
+   },
+   "text": {
+    "ja": "別府地獄めぐりは国の名勝に指定されています。",
+    "en": "Hells of Beppu is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5709027"
+   },
+   "verification": "wikidata",
+   "qid": "Q5709027"
+  },
+  {
+   "id": "44202-site-Q705288",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "由布岳",
+    "en": "Mount Yufu"
+   },
+   "text": {
+    "ja": "由布岳（成層火山）があります。",
+    "en": "Home to Mount Yufu (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705288"
+   },
+   "verification": "wikidata",
+   "qid": "Q705288"
+  },
+  {
+   "id": "44202-site-Q818646",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "別府タワー",
+    "en": "Beppu Tower"
+   },
+   "text": {
+    "ja": "別府タワー（展望塔）があります。",
+    "en": "Home to Beppu Tower (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q818646"
+   },
+   "period": {
+    "ja": "1957年",
+    "en": "1957"
+   },
+   "verification": "wikidata",
+   "qid": "Q818646"
+  },
+  {
+   "id": "44202-site-Q4890932",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "別府温泉",
+    "en": "Beppu Onsen"
+   },
+   "text": {
+    "ja": "別府温泉（温泉）があります。",
+    "en": "Home to Beppu Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4890932"
+   },
+   "verification": "wikidata",
+   "qid": "Q4890932"
+  },
+  {
+   "id": "44202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約124.83 km²で、大分県の18市町村中15番目の広さです。",
+    "en": "Beppu covers about 124.83 km², ranking 15 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大分市、宇佐市、由布市、日出町 です。",
+    "en": "It shares land borders with Oita, Usa, Yufu, Hiji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44203": [
+  {
+   "id": "44203-site-Q868686",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "耶馬渓",
+    "en": "Yabakei"
+   },
+   "text": {
+    "ja": "耶馬渓は国の名勝に指定されています。",
+    "en": "Yabakei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2853"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q868686"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q868686"
+  },
+  {
+   "id": "44203-site-Q3077886",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "英彦山",
+    "en": "Mount Hiko"
+   },
+   "text": {
+    "ja": "英彦山（山）は国の史跡に指定されています。",
+    "en": "Mount Hiko, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077886"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003970"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q3077886"
+  },
+  {
+   "id": "44203-site-Q11594012",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福澤諭吉旧居",
+    "en": "Former Residence of Yukichi Fukuzawa"
+   },
+   "text": {
+    "ja": "福澤諭吉旧居（歴史的家屋）は国の史跡に指定されています。",
+    "en": "Former Residence of Yukichi Fukuzawa, a historic house, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2889"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11594012"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11594012"
+  },
+  {
+   "id": "44203-site-Q11610836",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "耶馬渓猿飛の甌穴群",
+    "en": "Sarutobi potholes"
+   },
+   "text": {
+    "ja": "耶馬渓猿飛の甌穴群は国の天然記念物に指定されています。",
+    "en": "Sarutobi potholes is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2871"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11610836"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11610836"
+  },
+  {
+   "id": "44203-site-Q3418038",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "羅漢寺",
+    "en": "Rakan-ji Temple"
+   },
+   "text": {
+    "ja": "羅漢寺（仏教寺院）は国の重要文化財です。",
+    "en": "Rakan-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3418038"
+   },
+   "period": {
+    "ja": "1337年",
+    "en": "1337"
+   },
+   "verification": "wikidata",
+   "qid": "Q3418038"
+  },
+  {
+   "id": "44203-site-Q10875792",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "中津城",
+    "en": "Nakatsu Castle"
+   },
+   "text": {
+    "ja": "中津城（日本の城）があります。",
+    "en": "Home to Nakatsu Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10875792"
+   },
+   "period": {
+    "ja": "1587年",
+    "en": "1587"
+   },
+   "verification": "wikidata",
+   "qid": "Q10875792"
+  },
+  {
+   "id": "44203-site-Q11467676",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "山国川",
+    "en": "Yamakuni River"
+   },
+   "text": {
+    "ja": "山国川（川）があります。",
+    "en": "Home to Yamakuni River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11467676"
+   },
+   "verification": "wikidata",
+   "qid": "Q11467676"
+  },
+  {
+   "id": "44203-born-Q635919",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川野淳次",
+    "en": "Junji Kawano"
+   },
+   "text": {
+    "ja": "川野淳次（サッカー選手、1945年生まれ）の出生地です。",
+    "en": "Birthplace of Junji Kawano (association football player, b. 1945)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q635919"
+   },
+   "verification": "wikidata",
+   "qid": "Q635919"
+  },
+  {
+   "id": "44203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約492.58 km²で、大分県の18市町村中5番目の広さです。",
+    "en": "Nakatsu covers about 492.58 km², ranking 5 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊前市、みやこ町、上毛町、築上町、日田市、宇佐市 ほか1 です。",
+    "en": "It shares land borders with Buzen, Miyako, Koge, Chikujo, Hita, Usa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44204": [
+  {
+   "id": "44204-site-Q11633159",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "豆田町",
+    "en": "Mameda-machi"
+   },
+   "text": {
+    "ja": "豆田町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Mameda-machi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000068"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11633159"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192213"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11633159"
+  },
+  {
+   "id": "44204-site-Q11418297",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "咸宜園",
+    "en": "Kangien"
+   },
+   "text": {
+    "ja": "咸宜園は国の史跡に指定されています。",
+    "en": "Kangien is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11418297"
+   },
+   "verification": "wikidata",
+   "qid": "Q11418297"
+  },
+  {
+   "id": "44204-site-Q11296246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "ガランドヤ古墳",
+    "en": "Garandoya Kofun"
+   },
+   "text": {
+    "ja": "ガランドヤ古墳（古墳）は国の史跡に指定されています。",
+    "en": "Garandoya Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2898"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11296246"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173475"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11296246"
+  },
+  {
+   "id": "44204-site-Q11618259",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "草野本家",
+    "en": "Kusano Honke"
+   },
+   "text": {
+    "ja": "草野本家（町屋）は国の重要文化財です。",
+    "en": "Kusano Honke, a machiya, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11618259"
+   },
+   "verification": "wikidata",
+   "qid": "Q11618259"
+  },
+  {
+   "id": "44204-born-Q44395063",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三笘薫",
+    "en": "Kaoru Mitoma"
+   },
+   "text": {
+    "ja": "三笘薫（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Kaoru Mitoma (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q44395063"
+   },
+   "verification": "wikidata",
+   "qid": "Q44395063"
+  },
+  {
+   "id": "44204-born-Q3782468",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "諫山創",
+    "en": "Hajime Isayama"
+   },
+   "text": {
+    "ja": "諫山創（日本の漫画家・イラストレーター、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Hajime Isayama (mangaka, illustrator, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3782468"
+   },
+   "verification": "wikidata",
+   "qid": "Q3782468"
+  },
+  {
+   "id": "44204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約667.82 km²で、大分県の18市町村中2番目の広さです。",
+    "en": "Hita covers about 667.82 km², ranking 2 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八女市、うきは市、朝倉市、東峰村、添田町、山鹿市 ほか6 です。",
+    "en": "It shares land borders with Yame, Ukiha, Asakura, Toho, Soeda, Yamaga and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44205": [
+  {
+   "id": "44205-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "大分県の18市町村の中で最も広い自治体です（約905.64 km²）。",
+    "en": "Saiki is the largest of the 18 municipalities of Oita Prefecture by area (about 905.64 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は967もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 967 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 臼杵市、津久見市、豊後大野市、延岡市、日之影町 です。",
+    "en": "It shares land borders with Usuki, Tsukumi, Bungo-ono, Nobeoka, Hinokage."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44206": [
+  {
+   "id": "44206-site-Q124333731",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下藤キリシタン墓地",
+    "en": "Shimofuji Kirishitan cemetery"
+   },
+   "text": {
+    "ja": "下藤キリシタン墓地（カトリック墓地）は国の史跡に指定されています。",
+    "en": "Shimofuji Kirishitan cemetery, a Catholic cemetery, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q124333731"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004045"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q124333731"
+  },
+  {
+   "id": "44206-site-Q2968355",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "臼杵城",
+    "en": "Usuki Castle"
+   },
+   "text": {
+    "ja": "臼杵城（日本の城）があります。",
+    "en": "Home to Usuki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968355"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968355"
+  },
+  {
+   "id": "44206-born-Q1377200",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "竹腰重丸",
+    "en": "Shigemaru Takenokoshi"
+   },
+   "text": {
+    "ja": "竹腰重丸（教授・サッカー指導者、1906年生まれ）の出生地です。",
+    "en": "Birthplace of Shigemaru Takenokoshi (professor, association football coach, b. 1906)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1377200"
+   },
+   "verification": "wikidata",
+   "qid": "Q1377200"
+  },
+  {
+   "id": "44206-born-Q11414247",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉良知夏",
+    "en": "Chinatsu Kira"
+   },
+   "text": {
+    "ja": "吉良知夏（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Chinatsu Kira (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11414247"
+   },
+   "verification": "wikidata",
+   "qid": "Q11414247"
+  },
+  {
+   "id": "44206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約292.05 km²で、大分県の18市町村中10番目の広さです。",
+    "en": "Usuki covers about 292.05 km², ranking 10 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は65もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 65 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大分市、佐伯市、津久見市、豊後大野市 です。",
+    "en": "It shares land borders with Oita, Saiki, Tsukumi, Bungo-ono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44207": [
+  {
+   "id": "44207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.69 km²で、大分県の18市町村中16番目の広さです。",
+    "en": "Tsukumi covers about 79.69 km², ranking 16 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は190もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 190 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐伯市、臼杵市 です。",
+    "en": "It shares land borders with Saiki, Usuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44208": [
+  {
+   "id": "44208-site-Q8010033",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岡城",
+    "en": "Oka Castle"
+   },
+   "text": {
+    "ja": "岡城（日本の城）は国の史跡に指定されています。",
+    "en": "Oka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8010033"
+   },
+   "period": {
+    "ja": "1185年",
+    "en": "1185"
+   },
+   "verification": "wikidata",
+   "qid": "Q8010033"
+  },
+  {
+   "id": "44208-site-Q2885145",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "白水溜池堰堤",
+    "en": "Hakusui Dam"
+   },
+   "text": {
+    "ja": "白水溜池堰堤（重力式コンクリートダム）があります。",
+    "en": "Home to Hakusui Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2885145"
+   },
+   "period": {
+    "ja": "1938年",
+    "en": "1938"
+   },
+   "verification": "wikidata",
+   "qid": "Q2885145"
+  },
+  {
+   "id": "44208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約478.62 km²で、大分県の18市町村中6番目の広さです。",
+    "en": "Taketa covers about 478.62 km², ranking 6 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿蘇市、産山村、高森町、大分市、豊後大野市、由布市 ほか2 です。",
+    "en": "It shares land borders with Aso, Ubuyama, Takamori, Oita, Bungo-ono, Yufu and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44209": [
+  {
+   "id": "44209-site-Q3090693",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "富貴寺",
+    "en": "Fuki-ji Temple"
+   },
+   "text": {
+    "ja": "富貴寺（仏教寺院）は国宝に指定されています。",
+    "en": "Fuki-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3090693"
+   },
+   "period": {
+    "ja": "718年",
+    "en": "718"
+   },
+   "verification": "wikidata",
+   "qid": "Q3090693"
+  },
+  {
+   "id": "44209-site-Q107020671",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "富貴寺大堂",
+    "en": "Ō-dō, Fuki-ji Temple"
+   },
+   "text": {
+    "ja": "富貴寺大堂（阿弥陀堂）は国宝に指定されています。",
+    "en": "Ō-dō, Fuki-ji Temple, an Amida-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3597"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020671"
+    }
+   ],
+   "period": {
+    "ja": "1907年指定",
+    "en": "designated 1907"
+   },
+   "verification": "official",
+   "qid": "Q107020671"
+  },
+  {
+   "id": "44209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約206.76 km²で、大分県の18市町村中14番目の広さです。",
+    "en": "Bungotakada covers about 206.76 km², ranking 14 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 杵築市、国東市 です。",
+    "en": "It shares land borders with Kitsuki, Kunisaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44210": [
+  {
+   "id": "44210-site-Q11528831",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "杵築城",
+    "en": "Kitsuki Castle"
+   },
+   "text": {
+    "ja": "杵築城（日本の城）があります。",
+    "en": "Home to Kitsuki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11528831"
+   },
+   "period": {
+    "ja": "1394年",
+    "en": "1394"
+   },
+   "verification": "wikidata",
+   "qid": "Q11528831"
+  },
+  {
+   "id": "44210-born-Q467127",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "豊田副武",
+    "en": "Soemu Toyoda"
+   },
+   "text": {
+    "ja": "豊田副武（士官、1885年生まれ）の出生地です。",
+    "en": "Birthplace of Soemu Toyoda (military officer, b. 1885)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q467127"
+   },
+   "verification": "wikidata",
+   "qid": "Q467127"
+  },
+  {
+   "id": "44210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約280.83 km²で、大分県の18市町村中12番目の広さです。",
+    "en": "Kitsuki covers about 280.83 km², ranking 12 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊後高田市、宇佐市、国東市、日出町 です。",
+    "en": "It shares land borders with Bungotakada, Usa, Kunisaki, Hiji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44211": [
+  {
+   "id": "44211-site-Q715632g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宇佐神宮",
+    "en": "Usa Jingū"
+   },
+   "text": {
+    "ja": "宇佐神宮には国宝に指定されたものが3件あります（宇佐神宮二之御殿、宇佐神宮三之御殿、宇佐神宮一之御殿）。",
+    "en": "Usa Jingū holds 3 designated National Treasures of Japan, including 宇佐神宮二之御殿, 宇佐神宮三之御殿, 宇佐神宮一之御殿."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q715632"
+   },
+   "period": {
+    "ja": "725年",
+    "en": "725"
+   },
+   "verification": "wikidata",
+   "qid": "Q715632"
+  },
+  {
+   "id": "44211-site-Q11620871",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "葛原古墳",
+    "en": "Kuzuhara Kofun"
+   },
+   "text": {
+    "ja": "葛原古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kuzuhara Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2881"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11620871"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162618"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11620871"
+  },
+  {
+   "id": "44211-born-Q558890",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "西川周作",
+    "en": "Shusaku Nishikawa"
+   },
+   "text": {
+    "ja": "西川周作（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Shusaku Nishikawa (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558890"
+   },
+   "verification": "wikidata",
+   "qid": "Q558890"
+  },
+  {
+   "id": "44211-born-Q23005609",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岩田智輝",
+    "en": "Tomoki Iwata"
+   },
+   "text": {
+    "ja": "岩田智輝（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoki Iwata (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q23005609"
+   },
+   "verification": "wikidata",
+   "qid": "Q23005609"
+  },
+  {
+   "id": "44211-born-Q6388094",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松原健",
+    "en": "Ken Matsubara"
+   },
+   "text": {
+    "ja": "松原健（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Ken Matsubara (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6388094"
+   },
+   "verification": "wikidata",
+   "qid": "Q6388094"
+  },
+  {
+   "id": "44211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約440.15 km²で、大分県の18市町村中7番目の広さです。",
+    "en": "Usa covers about 440.15 km², ranking 7 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 別府市、中津市、杵築市、由布市、日出町、玖珠町 です。",
+    "en": "It shares land borders with Beppu, Nakatsu, Kitsuki, Yufu, Hiji, Kusu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44212": [
+  {
+   "id": "44212-site-Q3127241",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "原尻の滝",
+    "en": "Harajiri Falls"
+   },
+   "text": {
+    "ja": "原尻の滝（滝）があります。",
+    "en": "Home to Harajiri Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3127241"
+   },
+   "verification": "wikidata",
+   "qid": "Q3127241"
+  },
+  {
+   "id": "44212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約604.8 km²で、大分県の18市町村中3番目の広さです。",
+    "en": "Bungo-ono covers about 604.8 km², ranking 3 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大分市、佐伯市、臼杵市、竹田市、高千穂町、日之影町 です。",
+    "en": "It shares land borders with Oita, Saiki, Usuki, Taketa, Takachiho, Hinokage."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44213": [
+  {
+   "id": "44213-site-Q705288",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "由布岳",
+    "en": "Mount Yufu"
+   },
+   "text": {
+    "ja": "由布岳（成層火山）があります。",
+    "en": "Home to Mount Yufu (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705288"
+   },
+   "verification": "wikidata",
+   "qid": "Q705288"
+  },
+  {
+   "id": "44213-site-Q11264855",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "由布院温泉",
+    "en": "Yufuin Onsen"
+   },
+   "text": {
+    "ja": "由布院温泉（温泉）があります。",
+    "en": "Home to Yufuin Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11264855"
+   },
+   "verification": "wikidata",
+   "qid": "Q11264855"
+  },
+  {
+   "id": "44213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約321.03 km²で、大分県の18市町村中8番目の広さです。",
+    "en": "Yufu covers about 321.03 km², ranking 8 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大分市、別府市、竹田市、宇佐市、九重町、玖珠町 です。",
+    "en": "It shares land borders with Oita, Beppu, Taketa, Usa, Kokonoe, Kusu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44214": [
+  {
+   "id": "44214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約318.93 km²で、大分県の18市町村中9番目の広さです。",
+    "en": "Kunisaki covers about 318.93 km², ranking 9 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は50もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 50 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊後高田市、杵築市 です。",
+    "en": "It shares land borders with Bungotakada, Kitsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44322": [
+  {
+   "id": "44322-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "大分県の18市町村の中で最も狭い自治体です（約7.01 km²）。",
+    "en": "Himeshima is the smallest of the 18 municipalities of Oita Prefecture by area (about 7.01 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44322-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Himeshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東国東郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 東国東郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44341": [
+  {
+   "id": "44341-site-Q2969402",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "日出城",
+    "en": "Hiji Castle"
+   },
+   "text": {
+    "ja": "日出城（日本の城）があります。",
+    "en": "Home to Hiji Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969402"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969402"
+  },
+  {
+   "id": "44341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約73.45 km²で、大分県の18市町村中17番目の広さです。",
+    "en": "Hiji covers about 73.45 km², ranking 17 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "速見郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 速見郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 別府市、杵築市、宇佐市 です。",
+    "en": "It shares land borders with Beppu, Kitsuki, Usa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44461": [
+  {
+   "id": "44461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約272.23 km²で、大分県の18市町村中13番目の広さです。",
+    "en": "Kokonoe covers about 272.23 km², ranking 13 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玖珠郡に属しています（同じ郡：玖珠町）。",
+    "en": "It belongs to 玖珠郡 district, together with Kusu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南小国町、小国町、竹田市、由布市、玖珠町 です。",
+    "en": "It shares land borders with Minamioguni, Oguni, Taketa, Yufu, Kusu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "44462": [
+  {
+   "id": "44462-site-Q11630769",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "角牟礼城",
+    "en": "Tsunomure Castle"
+   },
+   "text": {
+    "ja": "角牟礼城（日本の城）は国の史跡に指定されています。",
+    "en": "Tsunomure Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630769"
+   },
+   "period": {
+    "ja": "1280年",
+    "en": "1280"
+   },
+   "verification": "wikidata",
+   "qid": "Q11630769"
+  },
+  {
+   "id": "44462-site-Q10359310",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "森陣屋",
+    "en": "Mori Jin'ya"
+   },
+   "text": {
+    "ja": "森陣屋は国の名勝に指定されています。",
+    "en": "Mori Jin'ya is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10359310"
+   },
+   "verification": "wikidata",
+   "qid": "Q10359310"
+  },
+  {
+   "id": "44462-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約287.37 km²で、大分県の18市町村中11番目の広さです。",
+    "en": "Kusu covers about 287.37 km², ranking 11 of 18 in Oita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44462-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玖珠郡に属しています（同じ郡：九重町）。",
+    "en": "It belongs to 玖珠郡 district, together with Kokonoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "44462-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小国町、中津市、日田市、宇佐市、由布市、九重町 です。",
+    "en": "It shares land borders with Oguni, Nakatsu, Hita, Usa, Yufu, Kokonoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

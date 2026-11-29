@@ -1,0 +1,2618 @@
+{
+ "06201": [
+  {
+   "id": "06201-site-Q28693146",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "縄文の女神",
+    "en": "Jōmon Goddess"
+   },
+   "text": {
+    "ja": "縄文の女神（土偶）は国宝に指定されています。",
+    "en": "Jōmon Goddess, a dogū, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011534"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28693146"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/273356"
+    }
+   ],
+   "period": {
+    "ja": "1998年指定",
+    "en": "designated 1998"
+   },
+   "verification": "official",
+   "qid": "Q28693146"
+  },
+  {
+   "id": "06201-site-Q15604669",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山形城",
+    "en": "Yamagata Castle"
+   },
+   "text": {
+    "ja": "山形城（日本の城）は国の史跡に指定されています。",
+    "en": "Yamagata Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15604669"
+   },
+   "period": {
+    "ja": "1357年",
+    "en": "1357"
+   },
+   "verification": "wikidata",
+   "qid": "Q15604669"
+  },
+  {
+   "id": "06201-site-Q1760419",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "立石寺",
+    "en": "Yama-dera Temple"
+   },
+   "text": {
+    "ja": "立石寺は国の名勝に指定されています。",
+    "en": "Yama-dera Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/293"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1760419"
+    }
+   ],
+   "period": {
+    "ja": "860年",
+    "en": "860"
+   },
+   "verification": "official",
+   "qid": "Q1760419"
+  },
+  {
+   "id": "06201-site-Q834387",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "山形国際ドキュメンタリー映画祭",
+    "en": "Yamagata International Documentary Film Festival"
+   },
+   "text": {
+    "ja": "山形国際ドキュメンタリー映画祭が行われます。",
+    "en": "Yamagata International Documentary Film Festival is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q834387"
+   },
+   "verification": "wikidata",
+   "qid": "Q834387"
+  },
+  {
+   "id": "06201-site-Q17230538",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "元木の石鳥居",
+    "en": "Motoki Stone Torii"
+   },
+   "text": {
+    "ja": "元木の石鳥居（鳥居）は国の重要文化財です。",
+    "en": "Motoki Stone Torii, a torii, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/179"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17230538"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q17230538"
+  },
+  {
+   "id": "06201-site-Q7159554",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "蔵王温泉",
+    "en": "Zaō Onsen"
+   },
+   "text": {
+    "ja": "蔵王温泉（硫黄泉）があります。",
+    "en": "Home to Zaō Onsen (sulfur spring)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7159554"
+   },
+   "verification": "wikidata",
+   "qid": "Q7159554"
+  },
+  {
+   "id": "06201-site-Q11468661",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "山形美術館",
+    "en": "Yamagata Museum of Art"
+   },
+   "text": {
+    "ja": "山形美術館（美術館）があります。",
+    "en": "Home to Yamagata Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11468661"
+   },
+   "verification": "wikidata",
+   "qid": "Q11468661"
+  },
+  {
+   "id": "06201-site-Q4707630",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "山形県立博物館",
+    "en": "Yamagata Prefectural Museum"
+   },
+   "text": {
+    "ja": "山形県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Yamagata Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4707630"
+   },
+   "verification": "wikidata",
+   "qid": "Q4707630"
+  },
+  {
+   "id": "06201-born-Q7500274",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "土居聖真",
+    "en": "Shōma Doi"
+   },
+   "text": {
+    "ja": "土居聖真（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Shōma Doi (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7500274"
+   },
+   "verification": "wikidata",
+   "qid": "Q7500274"
+  },
+  {
+   "id": "06201-born-Q295839",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "南雲忠一",
+    "en": "Chūichi Nagumo"
+   },
+   "text": {
+    "ja": "南雲忠一（海軍軍人、1887年生まれ）の出生地です。",
+    "en": "Birthplace of Chūichi Nagumo (naval officer, b. 1887)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q295839"
+   },
+   "verification": "wikidata",
+   "qid": "Q295839"
+  },
+  {
+   "id": "06201-born-Q11549505",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "水間百合子",
+    "en": "Yuriko Mizuma"
+   },
+   "text": {
+    "ja": "水間百合子（サッカー選手、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Yuriko Mizuma (association football player, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549505"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549505"
+  },
+  {
+   "id": "06201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約383.32 km²で、山形県の35市町村中6番目の広さです。",
+    "en": "Yamagata covers about 383.32 km², ranking 6 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 仙台市太白区、川崎町、上山市、天童市、東根市、南陽市 ほか2 です。",
+    "en": "It shares land borders with Taihaku, Kawasaki, Kaminoyama, Tendo, Higashine, Nanyo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06202": [
+  {
+   "id": "06202-site-Q11359158",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "上杉家文書",
+    "en": "Uesugi Clan Archives"
+   },
+   "text": {
+    "ja": "上杉家文書（古文書）は国宝に指定されています。",
+    "en": "Uesugi Clan Archives, a komonjo, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9035"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11359158"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11359158"
+  },
+  {
+   "id": "06202-site-Q11359155",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上杉家廟所",
+    "en": "Yonezawa Uesugi clan cemetery"
+   },
+   "text": {
+    "ja": "上杉家廟所（墓地）は国の史跡に指定されています。",
+    "en": "Yonezawa Uesugi clan cemetery, a cemetery, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/315"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11359155"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11359155"
+  },
+  {
+   "id": "06202-site-Q11262656",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "米沢城",
+    "en": "Yonezawa Castle"
+   },
+   "text": {
+    "ja": "米沢城（日本の城）があります。",
+    "en": "Home to Yonezawa Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11262656"
+   },
+   "period": {
+    "ja": "1238年",
+    "en": "1238"
+   },
+   "verification": "wikidata",
+   "qid": "Q11262656"
+  },
+  {
+   "id": "06202-site-Q11549060",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "水窪ダム",
+    "en": "Mizukubo Dam"
+   },
+   "text": {
+    "ja": "水窪ダム（ダム）があります。",
+    "en": "Home to Mizukubo Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549060"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549060"
+  },
+  {
+   "id": "06202-site-Q11565006",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "滑川大滝",
+    "en": "Namekawa Great Falls"
+   },
+   "text": {
+    "ja": "滑川大滝（滝）があります。",
+    "en": "Home to Namekawa Great Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11565006"
+   },
+   "verification": "wikidata",
+   "qid": "Q11565006"
+  },
+  {
+   "id": "06202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約549.42 km²で、山形県の35市町村中4番目の広さです。",
+    "en": "Yonezawa covers about 549.42 km², ranking 4 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高畠町、川西町、飯豊町、福島市、喜多方市、北塩原村 ほか1 です。",
+    "en": "It shares land borders with Takahata, Kawanishi, Iide, Fukushima, Kitakata, Kitashiobara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06203": [
+  {
+   "id": "06203-site-Q11610424",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "羽黒山五重塔",
+    "en": "Five-storied Pagoda, Haguro-san"
+   },
+   "text": {
+    "ja": "羽黒山五重塔（五重塔）は国宝に指定されています。",
+    "en": "Five-storied Pagoda, Haguro-san, a five-storied pagoda, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/199"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11610424"
+    }
+   ],
+   "period": {
+    "ja": "1908年指定",
+    "en": "designated 1908"
+   },
+   "verification": "official",
+   "qid": "Q11610424"
+  },
+  {
+   "id": "06203-site-Q113643746",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "羽黒山のスギ並木",
+    "en": "Hagurosan no Sugi Namiki"
+   },
+   "text": {
+    "ja": "羽黒山のスギ並木は国の特別天然記念物です。",
+    "en": "Hagurosan no Sugi Namiki is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/300"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113643746"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171465"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q113643746"
+  },
+  {
+   "id": "06203-site-Q107044828",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘真光／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘真光／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘真光／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/378"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044828"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107044828"
+  },
+  {
+   "id": "06203-site-Q107044829",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘信房作／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘信房作／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘信房作／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/327"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044829"
+    }
+   ],
+   "period": {
+    "ja": "1931年指定",
+    "en": "designated 1931"
+   },
+   "verification": "official",
+   "qid": "Q107044829"
+  },
+  {
+   "id": "06203-site-Q2963434",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "致道館",
+    "en": "Chidōkan"
+   },
+   "text": {
+    "ja": "致道館は国の史跡に指定されています。",
+    "en": "Chidōkan is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2963434"
+   },
+   "verification": "wikidata",
+   "qid": "Q2963434"
+  },
+  {
+   "id": "06203-site-Q98113983",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "酒井氏庭園",
+    "en": "Sakai clan gardens"
+   },
+   "text": {
+    "ja": "酒井氏庭園は国の名勝に指定されています。",
+    "en": "Sakai clan gardens is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/307"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q98113983"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190172"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q98113983"
+  },
+  {
+   "id": "06203-site-Q110777276",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "文下のケヤキ",
+    "en": "Hodashi no Keyaki"
+   },
+   "text": {
+    "ja": "文下のケヤキは国の天然記念物に指定されています。",
+    "en": "Hodashi no Keyaki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/299"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110777276"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137734"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q110777276"
+  },
+  {
+   "id": "06203-site-Q98078399",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松ヶ岡開墾場",
+    "en": "Matsugaoka Land Reclamation Area"
+   },
+   "text": {
+    "ja": "松ヶ岡開墾場（農場）は国の史跡に指定されています。",
+    "en": "Matsugaoka Land Reclamation Area, a farm, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/322"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q98078399"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q98078399"
+  },
+  {
+   "id": "06203-site-Q98113937",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "玉川寺",
+    "en": "Gyokusen-ji Temple"
+   },
+   "text": {
+    "ja": "玉川寺は国の名勝に指定されています。",
+    "en": "Gyokusen-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q98113937"
+   },
+   "period": {
+    "ja": "1251年",
+    "en": "1251"
+   },
+   "verification": "wikidata",
+   "qid": "Q98113937"
+  },
+  {
+   "id": "06203-site-Q64143408",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "東田川文化記念館",
+    "en": "Higashitagawa Culture Memorial Hall"
+   },
+   "text": {
+    "ja": "東田川文化記念館（博物館）は国の史跡に指定されています。",
+    "en": "Higashitagawa Culture Memorial Hall, a museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q64143408"
+   },
+   "verification": "wikidata",
+   "qid": "Q64143408"
+  },
+  {
+   "id": "06203-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "山形県の35市町村の中で最も広い自治体です（約1,316.36 km²）。",
+    "en": "Tsuruoka is the largest of the 35 municipalities of Yamagata Prefecture by area (about 1,316.36 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は572もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 572 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 酒田市、西川町、三川町、庄内町、村上市 です。",
+    "en": "It shares land borders with Sakata, Nishikawa, Mikawa, Shonai, Murakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06204": [
+  {
+   "id": "06204-site-Q11521018",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "本間美術館",
+    "en": "Homma Museum of Art"
+   },
+   "text": {
+    "ja": "本間美術館は国の名勝に指定されています。",
+    "en": "Homma Museum of Art is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11521018"
+   },
+   "verification": "wikidata",
+   "qid": "Q11521018"
+  },
+  {
+   "id": "06204-site-Q11426288",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "城輪柵",
+    "en": "Kinowanosaku"
+   },
+   "text": {
+    "ja": "城輪柵（城柵）は国の史跡に指定されています。",
+    "en": "Kinowanosaku, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/294"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11426288"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11426288"
+  },
+  {
+   "id": "06204-site-Q11467781",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山居倉庫",
+    "en": "Sankyo Warehouses"
+   },
+   "text": {
+    "ja": "山居倉庫（倉庫）は国の史跡に指定されています。",
+    "en": "Sankyo Warehouses, a warehouse, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004112"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11467781"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/580936"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11467781"
+  },
+  {
+   "id": "06204-site-Q140364173",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "總光寺庭園",
+    "en": "Sōkō-ji Temple Garden"
+   },
+   "text": {
+    "ja": "總光寺庭園は国の名勝に指定されています。",
+    "en": "Sōkō-ji Temple Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/323"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q140364173"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/160648"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q140364173"
+  },
+  {
+   "id": "06204-site-Q713826",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鳥海山",
+    "en": "Mount Chōkai"
+   },
+   "text": {
+    "ja": "鳥海山（火山）があります。",
+    "en": "Home to Mount Chōkai (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713826"
+   },
+   "verification": "wikidata",
+   "qid": "Q713826"
+  },
+  {
+   "id": "06204-site-Q49493",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飛島",
+    "en": "Tobishima"
+   },
+   "text": {
+    "ja": "飛島（島）があります。",
+    "en": "Home to Tobishima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49493"
+   },
+   "verification": "wikidata",
+   "qid": "Q49493"
+  },
+  {
+   "id": "06204-site-Q3539675",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "土門拳記念館",
+    "en": "Ken Domon Museum of Photography"
+   },
+   "text": {
+    "ja": "土門拳記念館（人物記念館）があります。",
+    "en": "Home to Ken Domon Museum of Photography (biographical museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3539675"
+   },
+   "verification": "wikidata",
+   "qid": "Q3539675"
+  },
+  {
+   "id": "06204-born-Q1315977",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中島春雄",
+    "en": "Haruo Nakajima"
+   },
+   "text": {
+    "ja": "中島春雄（俳優・テレビ俳優、1929年生まれ）の出生地です。",
+    "en": "Birthplace of Haruo Nakajima (actor, television actor, b. 1929)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1315977"
+   },
+   "verification": "wikidata",
+   "qid": "Q1315977"
+  },
+  {
+   "id": "06204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約603.84 km²で、山形県の35市町村中3番目の広さです。",
+    "en": "Sakata covers about 603.84 km², ranking 3 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は70もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 70 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 由利本荘市、鶴岡市、真室川町、鮭川村、戸沢村、三川町 ほか2 です。",
+    "en": "It shares land borders with Yurihonjo, Tsuruoka, Mamurogawa, Sakegawa, Tozawa, Mikawa and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06205": [
+  {
+   "id": "06205-site-Q98078906",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "新庄藩主戸沢家墓所",
+    "en": "Shinjō Tozawa clan cemetery"
+   },
+   "text": {
+    "ja": "新庄藩主戸沢家墓所（墓地）は国の重要文化財です。",
+    "en": "Shinjō Tozawa clan cemetery, a cemetery, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q98078906"
+   },
+   "verification": "wikidata",
+   "qid": "Q98078906"
+  },
+  {
+   "id": "06205-site-Q11502191",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "新庄城",
+    "en": "Shinjō Castle"
+   },
+   "text": {
+    "ja": "新庄城（日本の城）があります。",
+    "en": "Home to Shinjō Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11502191"
+   },
+   "period": {
+    "ja": "1622年",
+    "en": "1622"
+   },
+   "verification": "wikidata",
+   "qid": "Q11502191"
+  },
+  {
+   "id": "06205-born-Q550311",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "冨樫義博",
+    "en": "Yoshihiro Togashi"
+   },
+   "text": {
+    "ja": "冨樫義博（グラフィック・アーティスト・日本の漫画家、1966年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshihiro Togashi (graphic artist, mangaka, b. 1966)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q550311"
+   },
+   "verification": "wikidata",
+   "qid": "Q550311"
+  },
+  {
+   "id": "06205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約223.18 km²で、山形県の35市町村中14番目の広さです。",
+    "en": "Shinjo covers about 223.18 km², ranking 14 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯沢市、金山町、最上町、舟形町、真室川町、大蔵村 ほか2 です。",
+    "en": "It shares land borders with Yuzawa, Kaneyama, Mogami, Funagata, Mamurogawa, Okura and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06206": [
+  {
+   "id": "06206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約139.25 km²で、山形県の35市町村中27番目の広さです。",
+    "en": "Sagae covers about 139.25 km², ranking 27 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 村山市、天童市、中山町、河北町、西川町、大江町 ほか1 です。",
+    "en": "It shares land borders with Murayama, Tendo, Nakayama, Kahoku, Nishikawa, Oe and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06207": [
+  {
+   "id": "06207-site-Q847251",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "上山城",
+    "en": "Kaminoyama Castle"
+   },
+   "text": {
+    "ja": "上山城（日本の城）があります。",
+    "en": "Home to Kaminoyama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q847251"
+   },
+   "period": {
+    "ja": "1535年",
+    "en": "1535"
+   },
+   "verification": "wikidata",
+   "qid": "Q847251"
+  },
+  {
+   "id": "06207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約241.66 km²で、山形県の35市町村中13番目の広さです。",
+    "en": "Kaminoyama covers about 241.66 km², ranking 13 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 蔵王町、七ヶ宿町、山形市、南陽市、高畠町 です。",
+    "en": "It shares land borders with Zao, Shichikashuku, Yamagata, Nanyo, Takahata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06208": [
+  {
+   "id": "06208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.28 km²で、山形県の35市町村中19番目の広さです。",
+    "en": "Murayama covers about 197.28 km², ranking 19 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 寒河江市、東根市、尾花沢市、河北町、大石田町、舟形町 ほか1 です。",
+    "en": "It shares land borders with Sagae, Higashine, Obanazawa, Kahoku, Oishida, Funagata and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06209": [
+  {
+   "id": "06209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約215.02 km²で、山形県の35市町村中15番目の広さです。",
+    "en": "Nagai covers about 215.02 km², ranking 15 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南陽市、朝日町、川西町、小国町、白鷹町、飯豊町 です。",
+    "en": "It shares land borders with Nanyo, Asahi, Kawanishi, Oguni, Shirataka, Iide."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06210": [
+  {
+   "id": "06210-site-Q3496105",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "山形県総合運動公園陸上競技場",
+    "en": "ND Soft Stadium Yamagata"
+   },
+   "text": {
+    "ja": "山形県総合運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to ND Soft Stadium Yamagata (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3496105"
+   },
+   "verification": "wikidata",
+   "qid": "Q3496105"
+  },
+  {
+   "id": "06210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約113.19 km²で、山形県の35市町村中30番目の広さです。",
+    "en": "Tendo covers about 113.19 km², ranking 30 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山形市、寒河江市、東根市、中山町、河北町 です。",
+    "en": "It shares land borders with Yamagata, Sagae, Higashine, Nakayama, Kahoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06211": [
+  {
+   "id": "06211-site-Q11527377",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "東根の大ケヤキ",
+    "en": "Higashine-no-Okeyaki"
+   },
+   "text": {
+    "ja": "東根の大ケヤキは国の特別天然記念物です。",
+    "en": "Higashine-no-Okeyaki is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/291"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11527377"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201066"
+    }
+   ],
+   "period": {
+    "ja": "1957年指定",
+    "en": "designated 1957"
+   },
+   "verification": "official",
+   "qid": "Q11527377"
+  },
+  {
+   "id": "06211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約207.25 km²で、山形県の35市町村中18番目の広さです。",
+    "en": "Higashine covers about 207.25 km², ranking 18 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 仙台市青葉区、仙台市太白区、山形市、村山市、天童市、尾花沢市 ほか1 です。",
+    "en": "It shares land borders with Aoba, Taihaku, Yamagata, Murayama, Tendo, Obanazawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06212": [
+  {
+   "id": "06212-site-Q5563313",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "銀山温泉",
+    "en": "Ginzan Onsen"
+   },
+   "text": {
+    "ja": "銀山温泉（温泉）があります。",
+    "en": "Home to Ginzan Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5563313"
+   },
+   "verification": "wikidata",
+   "qid": "Q5563313"
+  },
+  {
+   "id": "06212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約373.09 km²で、山形県の35市町村中8番目の広さです。",
+    "en": "Obanazawa covers about 373.09 km², ranking 8 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 仙台市青葉区、色麻町、加美町、村山市、東根市、大石田町 ほか2 です。",
+    "en": "It shares land borders with Aoba, Shikama, Kami, Murayama, Higashine, Oishida and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06213": [
+  {
+   "id": "06213-site-Q288312",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "熊野神社",
+    "en": "Kumano Shrine"
+   },
+   "text": {
+    "ja": "熊野神社（神社）があります。",
+    "en": "Home to Kumano Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q288312"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q288312"
+  },
+  {
+   "id": "06213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約160.78 km²で、山形県の35市町村中24番目の広さです。",
+    "en": "Nanyo covers about 160.78 km², ranking 24 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山形市、上山市、長井市、山辺町、高畠町、川西町 ほか1 です。",
+    "en": "It shares land borders with Yamagata, Kaminoyama, Nagai, Yamanobe, Takahata, Kawanishi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06301": [
+  {
+   "id": "06301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.55 km²で、山形県の35市町村中32番目の広さです。",
+    "en": "Yamanobe covers about 61.55 km², ranking 32 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東村山郡に属しています（同じ郡：中山町）。",
+    "en": "It belongs to 東村山郡 district, together with Nakayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山形市、南陽市、中山町、朝日町、大江町、白鷹町 です。",
+    "en": "It shares land borders with Yamagata, Nanyo, Nakayama, Asahi, Oe, Shirataka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06302": [
+  {
+   "id": "06302-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "山形県の35市町村の中で最も狭い自治体です（約31.2 km²）。",
+    "en": "Nakayama is the smallest of the 35 municipalities of Yamagata Prefecture by area (about 31.2 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東村山郡に属しています（同じ郡：山辺町）。",
+    "en": "It belongs to 東村山郡 district, together with Yamanobe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山形市、寒河江市、天童市、山辺町、大江町 です。",
+    "en": "It shares land borders with Yamagata, Sagae, Tendo, Yamanobe, Oe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06321": [
+  {
+   "id": "06321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.53 km²で、山形県の35市町村中33番目の広さです。",
+    "en": "Kahoku covers about 52.53 km², ranking 33 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西村山郡に属しています（同じ郡：西川町、朝日町、大江町）。",
+    "en": "It belongs to 西村山郡 district, together with Nishikawa, Asahi, Oe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 寒河江市、村山市、天童市、東根市 です。",
+    "en": "It shares land borders with Sagae, Murayama, Tendo, Higashine."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06322": [
+  {
+   "id": "06322-site-Q65257511",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大井沢の大栗",
+    "en": null
+   },
+   "text": {
+    "ja": "大井沢の大栗は国の天然記念物に指定されています。",
+    "en": "大井沢の大栗 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65257511"
+   },
+   "verification": "wikidata",
+   "qid": "Q65257511"
+  },
+  {
+   "id": "06322-site-Q3174863",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "月山",
+    "en": "Mount Gassan"
+   },
+   "text": {
+    "ja": "月山（山）があります。",
+    "en": "Home to Mount Gassan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3174863"
+   },
+   "verification": "wikidata",
+   "qid": "Q3174863"
+  },
+  {
+   "id": "06322-site-Q3322191",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "湯殿山",
+    "en": "Mount Yudono"
+   },
+   "text": {
+    "ja": "湯殿山（山）があります。",
+    "en": "Home to Mount Yudono (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3322191"
+   },
+   "verification": "wikidata",
+   "qid": "Q3322191"
+  },
+  {
+   "id": "06322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約393.8 km²で、山形県の35市町村中5番目の広さです。",
+    "en": "Nishikawa covers about 393.8 km², ranking 5 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西村山郡に属しています（同じ郡：河北町、朝日町、大江町）。",
+    "en": "It belongs to 西村山郡 district, together with Kahoku, Asahi, Oe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鶴岡市、寒河江市、朝日町、大江町、大蔵村、小国町 ほか2 です。",
+    "en": "It shares land borders with Tsuruoka, Sagae, Asahi, Oe, Okura, Oguni and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06323": [
+  {
+   "id": "06323-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.12 km²で、山形県の35市町村中20番目の広さです。",
+    "en": "Asahi covers about 197.12 km², ranking 20 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06323-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西村山郡に属しています（同じ郡：河北町、西川町、大江町）。",
+    "en": "It belongs to 西村山郡 district, together with Kahoku, Nishikawa, Oe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06323-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長井市、山辺町、西川町、大江町、小国町、白鷹町 です。",
+    "en": "It shares land borders with Nagai, Yamanobe, Nishikawa, Oe, Oguni, Shirataka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06324": [
+  {
+   "id": "06324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約154.32 km²で、山形県の35市町村中26番目の広さです。",
+    "en": "Oe covers about 154.32 km², ranking 26 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西村山郡に属しています（同じ郡：河北町、西川町、朝日町）。",
+    "en": "It belongs to 西村山郡 district, together with Kahoku, Nishikawa, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 寒河江市、山辺町、中山町、西川町、朝日町 です。",
+    "en": "It shares land borders with Sagae, Yamanobe, Nakayama, Nishikawa, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06341": [
+  {
+   "id": "06341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.66 km²で、山形県の35市町村中31番目の広さです。",
+    "en": "Oishida covers about 79.66 km², ranking 31 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北村山郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北村山郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 村山市、尾花沢市、舟形町 です。",
+    "en": "It shares land borders with Murayama, Obanazawa, Funagata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06361": [
+  {
+   "id": "06361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約161.9 km²で、山形県の35市町村中23番目の広さです。",
+    "en": "Kaneyama covers about 161.9 km², ranking 23 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：最上町、舟形町、真室川町、大蔵村、鮭川村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Mogami, Funagata, Mamurogawa, Okura, Sakegawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯沢市、新庄市、真室川町 です。",
+    "en": "It shares land borders with Yuzawa, Shinjo, Mamurogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06362": [
+  {
+   "id": "06362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約330.85 km²で、山形県の35市町村中9番目の広さです。",
+    "en": "Mogami covers about 330.85 km², ranking 9 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、舟形町、真室川町、大蔵村、鮭川村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Funagata, Mamurogawa, Okura, Sakegawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大崎市、加美町、湯沢市、新庄市、尾花沢市、舟形町 です。",
+    "en": "It shares land borders with Osaki, Kami, Yuzawa, Shinjo, Obanazawa, Funagata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06363": [
+  {
+   "id": "06363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約119.21 km²で、山形県の35市町村中29番目の広さです。",
+    "en": "Funagata covers about 119.21 km², ranking 29 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、最上町、真室川町、大蔵村、鮭川村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Mogami, Mamurogawa, Okura, Sakegawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新庄市、村山市、尾花沢市、大石田町、最上町、大蔵村 です。",
+    "en": "It shares land borders with Shinjo, Murayama, Obanazawa, Oishida, Mogami, Okura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06364": [
+  {
+   "id": "06364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約374.75 km²で、山形県の35市町村中7番目の広さです。",
+    "en": "Mamurogawa covers about 374.75 km², ranking 7 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、最上町、舟形町、大蔵村、鮭川村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Mogami, Funagata, Okura, Sakegawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯沢市、由利本荘市、酒田市、新庄市、金山町、鮭川村 です。",
+    "en": "It shares land borders with Yuzawa, Yurihonjo, Sakata, Shinjo, Kaneyama, Sakegawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06365": [
+  {
+   "id": "06365-site-Q3174863",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "月山",
+    "en": "Mount Gassan"
+   },
+   "text": {
+    "ja": "月山（山）があります。",
+    "en": "Home to Mount Gassan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3174863"
+   },
+   "verification": "wikidata",
+   "qid": "Q3174863"
+  },
+  {
+   "id": "06365-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.45 km²で、山形県の35市町村中16番目の広さです。",
+    "en": "Okura covers about 211.45 km², ranking 16 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06365-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、最上町、舟形町、真室川町、鮭川村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Mogami, Funagata, Mamurogawa, Sakegawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06365-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新庄市、寒河江市、村山市、西川町、舟形町、戸沢村 ほか1 です。",
+    "en": "It shares land borders with Shinjo, Sagae, Murayama, Nishikawa, Funagata, Tozawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06366": [
+  {
+   "id": "06366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約122.32 km²で、山形県の35市町村中28番目の広さです。",
+    "en": "Sakegawa covers about 122.32 km², ranking 28 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、最上町、舟形町、真室川町、大蔵村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Mogami, Funagata, Mamurogawa, Okura and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 酒田市、新庄市、真室川町、戸沢村 です。",
+    "en": "It shares land borders with Sakata, Shinjo, Mamurogawa, Tozawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06367": [
+  {
+   "id": "06367-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約262.2 km²で、山形県の35市町村中11番目の広さです。",
+    "en": "Tozawa covers about 262.2 km², ranking 11 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06367-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "最上郡に属しています（同じ郡：金山町、最上町、舟形町、真室川町、大蔵村 ほか1）。",
+    "en": "It belongs to 最上郡 district, together with Kaneyama, Mogami, Funagata, Mamurogawa, Okura and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06367-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 酒田市、新庄市、大蔵村、鮭川村、庄内町 です。",
+    "en": "It shares land borders with Sakata, Shinjo, Okura, Sakegawa, Shonai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06381": [
+  {
+   "id": "06381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約180.56 km²で、山形県の35市町村中21番目の広さです。",
+    "en": "Takahata covers about 180.56 km², ranking 21 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東置賜郡に属しています（同じ郡：川西町）。",
+    "en": "It belongs to 東置賜郡 district, together with Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 七ヶ宿町、米沢市、上山市、南陽市、川西町、福島市 です。",
+    "en": "It shares land borders with Shichikashuku, Yonezawa, Kaminoyama, Nanyo, Kawanishi, Fukushima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06382": [
+  {
+   "id": "06382-site-Q17992895",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下小松古墳群",
+    "en": "Shimokomatsu Kofun Cluster"
+   },
+   "text": {
+    "ja": "下小松古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Shimokomatsu Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3267"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17992895"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17992895"
+  },
+  {
+   "id": "06382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約166.87 km²で、山形県の35市町村中22番目の広さです。",
+    "en": "Kawanishi covers about 166.87 km², ranking 22 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東置賜郡に属しています（同じ郡：高畠町）。",
+    "en": "It belongs to 東置賜郡 district, together with Takahata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米沢市、長井市、南陽市、高畠町、飯豊町 です。",
+    "en": "It shares land borders with Yonezawa, Nagai, Nanyo, Takahata, Iide."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06401": [
+  {
+   "id": "06401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約739.51 km²で、山形県の35市町村中2番目の広さです。",
+    "en": "Oguni covers about 739.51 km², ranking 2 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西置賜郡に属しています（同じ郡：白鷹町、飯豊町）。",
+    "en": "It belongs to 西置賜郡 district, together with Shirataka, Iide."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長井市、西川町、朝日町、飯豊町、喜多方市、新発田市 ほか3 です。",
+    "en": "It shares land borders with Nagai, Nishikawa, Asahi, Iide, Kitakata, Shibata and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06402": [
+  {
+   "id": "06402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約157.96 km²で、山形県の35市町村中25番目の広さです。",
+    "en": "Shirataka covers about 157.96 km², ranking 25 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西置賜郡に属しています（同じ郡：小国町、飯豊町）。",
+    "en": "It belongs to 西置賜郡 district, together with Oguni, Iide."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長井市、南陽市、山辺町、朝日町 です。",
+    "en": "It shares land borders with Nagai, Nanyo, Yamanobe, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06403": [
+  {
+   "id": "06403-site-Q11579693",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "白川ダム",
+    "en": "Shirakawa Dam"
+   },
+   "text": {
+    "ja": "白川ダム（ダム）があります。",
+    "en": "Home to Shirakawa Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11579693"
+   },
+   "period": {
+    "ja": "1968年",
+    "en": "1968"
+   },
+   "verification": "wikidata",
+   "qid": "Q11579693"
+  },
+  {
+   "id": "06403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約329.95 km²で、山形県の35市町村中10番目の広さです。",
+    "en": "Iide covers about 329.95 km², ranking 10 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西置賜郡に属しています（同じ郡：小国町、白鷹町）。",
+    "en": "It belongs to 西置賜郡 district, together with Oguni, Shirataka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米沢市、長井市、川西町、小国町、喜多方市 です。",
+    "en": "It shares land borders with Yonezawa, Nagai, Kawanishi, Oguni, Kitakata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06426": [
+  {
+   "id": "06426-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.27 km²で、山形県の35市町村中34番目の広さです。",
+    "en": "Mikawa covers about 33.27 km², ranking 34 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06426-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東田川郡に属しています（同じ郡：庄内町）。",
+    "en": "It belongs to 東田川郡 district, together with Shonai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06426-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鶴岡市、酒田市、庄内町 です。",
+    "en": "It shares land borders with Tsuruoka, Sakata, Shonai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06428": [
+  {
+   "id": "06428-site-Q3174863",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "月山",
+    "en": "Mount Gassan"
+   },
+   "text": {
+    "ja": "月山（山）があります。",
+    "en": "Home to Mount Gassan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3174863"
+   },
+   "verification": "wikidata",
+   "qid": "Q3174863"
+  },
+  {
+   "id": "06428-site-Q11516052",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "月山神社",
+    "en": "Gassan Shrine"
+   },
+   "text": {
+    "ja": "月山神社（神社）があります。",
+    "en": "Home to Gassan Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11516052"
+   },
+   "period": {
+    "ja": "593年",
+    "en": "593"
+   },
+   "verification": "wikidata",
+   "qid": "Q11516052"
+  },
+  {
+   "id": "06428-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約249.54 km²で、山形県の35市町村中12番目の広さです。",
+    "en": "Shonai covers about 249.54 km², ranking 12 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06428-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東田川郡に属しています（同じ郡：三川町）。",
+    "en": "It belongs to 東田川郡 district, together with Mikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06428-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鶴岡市、酒田市、西川町、大蔵村、戸沢村、三川町 です。",
+    "en": "It shares land borders with Tsuruoka, Sakata, Nishikawa, Okura, Tozawa, Mikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "06461": [
+  {
+   "id": "06461-site-Q109364380",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小山崎遺跡",
+    "en": "Koyamazaki Site"
+   },
+   "text": {
+    "ja": "小山崎遺跡（史跡）は国の史跡に指定されています。",
+    "en": "Koyamazaki Site, a historic site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004090"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109364380"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/378014"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109364380"
+  },
+  {
+   "id": "06461-site-Q34845138",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大師崎",
+    "en": "Cape Daishi"
+   },
+   "text": {
+    "ja": "大師崎は国の名勝に指定されています。",
+    "en": "Cape Daishi is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q34845138"
+   },
+   "verification": "wikidata",
+   "qid": "Q34845138"
+  },
+  {
+   "id": "06461-site-Q713826",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鳥海山",
+    "en": "Mount Chōkai"
+   },
+   "text": {
+    "ja": "鳥海山（火山）があります。",
+    "en": "Home to Mount Chōkai (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713826"
+   },
+   "verification": "wikidata",
+   "qid": "Q713826"
+  },
+  {
+   "id": "06461-site-Q11173679",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "鳥海山大物忌神社",
+    "en": "Chōkaisan Ōmonoimi Shrine"
+   },
+   "text": {
+    "ja": "鳥海山大物忌神社（神社）があります。",
+    "en": "Home to Chōkaisan Ōmonoimi Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11173679"
+   },
+   "verification": "wikidata",
+   "qid": "Q11173679"
+  },
+  {
+   "id": "06461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約208.68 km²で、山形県の35市町村中17番目の広さです。",
+    "en": "Yuza covers about 208.68 km², ranking 17 of 35 in Yamagata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "飽海郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 飽海郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "06461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 由利本荘市、にかほ市、酒田市 です。",
+    "en": "It shares land borders with Yurihonjo, Nikaho, Sakata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

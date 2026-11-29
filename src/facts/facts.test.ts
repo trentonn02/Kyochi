@@ -2,28 +2,36 @@ import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { FactsDB, type Fact } from './facts';
 
-const mk = (n: number, tier: 'rich' | 'basic' = 'rich'): Fact[] =>
-  Array.from({ length: n }, (_, i) => ({ id: `f${tier}${i}`, type: 'text', text: { ja: `${i}` }, source: { name: 's', url: 'u' }, verification: 'curated', tier }));
+const mk = (n: number, priority = 2, p = 'f'): Fact[] =>
+  Array.from({ length: n }, (_, i) => ({ id: `${p}${priority}-${i}`, category: priority ? 'landmark' : 'statistics', priority, text: { ja: `${i}` }, source: { name: 's', url: 'u' }, verification: 'curated' }));
+
+// seeded PRNG so the tests are deterministic
+const rng = (seed = 1) => () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 2 ** 32);
 
 describe('fact rotation', () => {
-  it('shows every fact once per cycle and never repeats back-to-back', () => {
+  it('never repeats a fact back-to-back, and keeps recent ones out', () => {
     for (const n of [2, 3, 5, 9, 14]) {
-      const list = mk(n);
-      const seq = Array.from({ length: n * 6 }, (_, c) => FactsDB.at('13101', list, c).id);
-      for (let k = 0; k < 6; k++) expect(new Set(seq.slice(k * n, (k + 1) * n)).size).toBe(n);
-      for (let i = 1; i < seq.length; i++) expect(seq[i]).not.toBe(seq[i - 1]);
+      const db = new FactsDB({ x: mk(n) }, {}, rng(n));
+      const seq = Array.from({ length: 200 }, () => db.next('x')!.id);
+      const w = Math.max(1, Math.floor(n / 3));
+      for (let i = 1; i < seq.length; i++) expect(seq.slice(Math.max(0, i - w), i)).not.toContain(seq[i]);
+      expect(new Set(seq).size).toBe(n); // every fact eventually appears
     }
   });
-  it('varies the order between cycles', () => {
-    const list = mk(8);
-    const a = Array.from({ length: 8 }, (_, c) => FactsDB.at('26104', list, c).id).join();
-    const b = Array.from({ length: 8 }, (_, c) => FactsDB.at('26104', list, c + 8).id).join();
-    expect(a).not.toBe(b);
+  it('shows a single fact every time', () => {
+    const db = new FactsDB({ x: mk(1) }, {}, rng());
+    expect([db.next('x'), db.next('x')].map((f) => f!.id)).toEqual(['f2-0', 'f2-0']);
   });
-  it('uses basic facts only when nothing richer exists', () => {
-    const db = new FactsDB({ a: [...mk(2), ...mk(3, 'basic')], b: mk(3, 'basic') }, {});
-    expect(db.pool('a').every((f) => f.tier !== 'basic')).toBe(true);
+  it('favours higher-priority facts', () => {
+    const db = new FactsDB({ x: [...mk(3, 3, 'a'), ...mk(3, 1, 'b')] }, {}, rng(7));
+    const seq = Array.from({ length: 600 }, () => db.next('x')!.priority);
+    expect(seq.filter((p) => p === 3).length).toBeGreaterThan(seq.filter((p) => p === 1).length * 2);
+  });
+  it('uses statistics only when nothing better exists', () => {
+    const db = new FactsDB({ a: [...mk(2), ...mk(3, 0)], b: mk(3, 0) }, {});
+    expect(db.pool('a').every((f) => f.priority > 0)).toBe(true);
     expect(db.pool('b')).toHaveLength(3);
     expect(db.pool('zzz')).toHaveLength(0);
+    expect(db.next('zzz')).toBeNull();
   });
 });

@@ -1,0 +1,4567 @@
+{
+ "29201": [
+  {
+   "id": "29201-site-Q460367",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "東大寺",
+    "en": "Tōdai-ji Temple"
+   },
+   "text": {
+    "ja": "東大寺（国分寺）は、世界遺産「古都奈良の文化財」の構成資産です。",
+    "en": "Tōdai-ji Temple, a provincial temple, is a component of the UNESCO World Heritage Site “Historic Monuments of Ancient Nara”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q460367"
+   },
+   "period": {
+    "ja": "752年",
+    "en": "752"
+   },
+   "verification": "wikidata",
+   "qid": "Q460367"
+  },
+  {
+   "id": "29201-site-Q1055749",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古都奈良の文化財",
+    "en": "Historic Monuments of Ancient Nara"
+   },
+   "text": {
+    "ja": "古都奈良の文化財はユネスコの世界遺産に登録されています。",
+    "en": "Historic Monuments of Ancient Nara is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1055749"
+   },
+   "verification": "wikidata",
+   "qid": "Q1055749"
+  },
+  {
+   "id": "29201-site-Q945913",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "薬師寺",
+    "en": "Yakushi-ji Temple"
+   },
+   "text": {
+    "ja": "薬師寺（仏教寺院）は、世界遺産「古都奈良の文化財」の構成資産です。",
+    "en": "Yakushi-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Historic Monuments of Ancient Nara”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q945913"
+   },
+   "period": {
+    "ja": "680年",
+    "en": "680"
+   },
+   "verification": "wikidata",
+   "qid": "Q945913"
+  },
+  {
+   "id": "29201-site-Q1070863g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "興福寺",
+    "en": "Kōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "興福寺には国宝に指定されたものが4件あります（興福寺五重塔、興福寺三重塔、興福寺東金堂など）。",
+    "en": "Kōfuku-ji Temple holds 4 designated National Treasures of Japan, including Five-storied Pagoda, Kofuku-ji, Three-storied Pagoda, Kofuku-ji, Eastern Golden Hall, Kofuku-ji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1070863"
+   },
+   "period": {
+    "ja": "710年",
+    "en": "710"
+   },
+   "verification": "wikidata",
+   "qid": "Q1070863"
+  },
+  {
+   "id": "29201-site-Q107045895",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "牛皮華鬘",
+    "en": "Cowhide Keman"
+   },
+   "text": {
+    "ja": "牛皮華鬘（華鬘）は国宝に指定されています。",
+    "en": "Cowhide Keman, a keman, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/517"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045895"
+    }
+   ],
+   "period": {
+    "ja": "1902年指定",
+    "en": "designated 1902"
+   },
+   "verification": "official",
+   "qid": "Q107045895"
+  },
+  {
+   "id": "29201-site-Q107045902",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "東大寺八角燈籠",
+    "en": "Hakkaku-tōrō"
+   },
+   "text": {
+    "ja": "東大寺八角燈籠（伝統工芸品）は国宝に指定されています。",
+    "en": "Hakkaku-tōrō, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/481"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045902"
+    }
+   ],
+   "period": {
+    "ja": "1901年指定",
+    "en": "designated 1901"
+   },
+   "verification": "official",
+   "qid": "Q107045902"
+  },
+  {
+   "id": "29201-site-Q107045996",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "薬師寺金堂薬師三尊像",
+    "en": "Yakushi Triad"
+   },
+   "text": {
+    "ja": "薬師寺金堂薬師三尊像（仏像）は国宝に指定されています。",
+    "en": "Yakushi Triad, a Buddharupa, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/176"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045996"
+    }
+   ],
+   "period": {
+    "ja": "1897年指定",
+    "en": "designated 1897"
+   },
+   "verification": "official",
+   "qid": "Q107045996"
+  },
+  {
+   "id": "29201-site-Q11482303",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平城京左京三条二坊宮跡庭園",
+    "en": "Kyūseki Teien"
+   },
+   "text": {
+    "ja": "平城京左京三条二坊宮跡庭園は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kyūseki Teien is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2032"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11482303"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139004"
+    }
+   ],
+   "period": {
+    "ja": "1978年指定",
+    "en": "designated 1978"
+   },
+   "verification": "official",
+   "qid": "Q11482303"
+  },
+  {
+   "id": "29201-site-Q139494028",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平城宮東院庭園",
+    "en": "Heijō Palace Tōin Garden"
+   },
+   "text": {
+    "ja": "平城宮東院庭園は国の特別名勝に指定されています。",
+    "en": "Heijō Palace Tōin Garden is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003650"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q139494028"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218549"
+    }
+   ],
+   "period": {
+    "ja": "2010年指定",
+    "en": "designated 2010"
+   },
+   "verification": "official",
+   "qid": "Q139494028"
+  },
+  {
+   "id": "29201-born-Q217734",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福井謙一",
+    "en": "Kenichi Fukui"
+   },
+   "text": {
+    "ja": "福井謙一（化学者・大学教員、1918年生まれ）の出生地です。",
+    "en": "Birthplace of Kenichi Fukui (chemist, university teacher, b. 1918)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q217734"
+   },
+   "verification": "wikidata",
+   "qid": "Q217734"
+  },
+  {
+   "id": "29201-born-Q5933157",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "阿部浩之",
+    "en": "Hiroyuki Abe"
+   },
+   "text": {
+    "ja": "阿部浩之（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroyuki Abe (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5933157"
+   },
+   "verification": "wikidata",
+   "qid": "Q5933157"
+  },
+  {
+   "id": "29201-born-Q271247",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "河瀨直美",
+    "en": "Naomi Kawase"
+   },
+   "text": {
+    "ja": "河瀨直美（脚本家・俳優、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Naomi Kawase (screenwriter, actor, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q271247"
+   },
+   "verification": "wikidata",
+   "qid": "Q271247"
+  },
+  {
+   "id": "29201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約277.6 km²で、奈良県の39市町村中3番目の広さです。",
+    "en": "Nara covers about 277.6 km², ranking 3 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊賀市、木津川市、笠置町、精華町、南山城村、大和郡山市 ほか5 です。",
+    "en": "It shares land borders with Iga, Kizugawa, Kasagi, Seika, Minamiyamashiro, Yamatokoriyama and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29202": [
+  {
+   "id": "29202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.52 km²で、奈良県の39市町村中30番目の広さです。",
+    "en": "Yamatotakada covers about 16.52 km², ranking 30 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 橿原市、御所市、香芝市、葛城市、広陵町 です。",
+    "en": "It shares land borders with Kashihara, Gose, Kashiba, Katsuragi, Koryo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29203": [
+  {
+   "id": "29203-site-Q97576956",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "額田部窯跡",
+    "en": "Nukatabe Kiln Site"
+   },
+   "text": {
+    "ja": "額田部窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Nukatabe Kiln Site, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1967"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97576956"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217059"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q97576956"
+  },
+  {
+   "id": "29203-site-Q11584205",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "矢田坐久志玉比古神社",
+    "en": "Yata ni Imasu Kushitamahiko Shrine"
+   },
+   "text": {
+    "ja": "矢田坐久志玉比古神社（神社）は国の重要文化財です。",
+    "en": "Yata ni Imasu Kushitamahiko Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11584205"
+   },
+   "verification": "wikidata",
+   "qid": "Q11584205"
+  },
+  {
+   "id": "29203-site-Q11529606",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "松尾寺",
+    "en": "Matsuo-dera Temple"
+   },
+   "text": {
+    "ja": "松尾寺（仏教寺院）は国の重要文化財です。",
+    "en": "Matsuo-dera Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11529606"
+   },
+   "period": {
+    "ja": "718年",
+    "en": "718"
+   },
+   "verification": "wikidata",
+   "qid": "Q11529606"
+  },
+  {
+   "id": "29203-site-Q1073899",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "郡山城",
+    "en": "Kōriyama Castle"
+   },
+   "text": {
+    "ja": "郡山城（日本の城）があります。",
+    "en": "Home to Kōriyama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1073899"
+   },
+   "period": {
+    "ja": "1162年",
+    "en": "1162"
+   },
+   "verification": "wikidata",
+   "qid": "Q1073899"
+  },
+  {
+   "id": "29203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約42.79 km²で、奈良県の39市町村中21番目の広さです。",
+    "en": "Yamatokoriyama covers about 42.79 km², ranking 21 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奈良市、天理市、生駒市、斑鳩町、安堵町、川西町 です。",
+    "en": "It shares land borders with Nara, Tenri, Ikoma, Ikaruga, Ando, Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29204": [
+  {
+   "id": "29204-site-Q708859g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "石上神宮",
+    "en": "Isonokami Jingū"
+   },
+   "text": {
+    "ja": "石上神宮には国宝に指定されたものが2件あります（石上神宮摂社出雲建雄神社拝殿、石上神宮拝殿）。",
+    "en": "Isonokami Jingū holds 2 designated National Treasures of Japan, including Haiden, Izumo Takeo Shrine, Isonokami Shrine, Haiden, Isonokami Shrine."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q708859"
+   },
+   "verification": "wikidata",
+   "qid": "Q708859"
+  },
+  {
+   "id": "29204-site-Q3007461",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "観智院本類聚名義抄",
+    "en": "Kanchi-in-bon Ruiju Myōgishō"
+   },
+   "text": {
+    "ja": "観智院本類聚名義抄（古典籍）は国宝に指定されています。",
+    "en": "Kanchi-in-bon Ruiju Myōgishō, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/665"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3007461"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3007461"
+  },
+  {
+   "id": "29204-site-Q1793171",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "黒塚古墳",
+    "en": "Kurozuka Kofun"
+   },
+   "text": {
+    "ja": "黒塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kurozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3283"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1793171"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1793171"
+  },
+  {
+   "id": "29204-site-Q11544664",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "櫛山古墳",
+    "en": "Kushiyama Kofun"
+   },
+   "text": {
+    "ja": "櫛山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kushiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1998"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11544664"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11544664"
+  },
+  {
+   "id": "29204-site-Q85480062",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "赤土山古墳",
+    "en": "Akatsuchiyama Kofun"
+   },
+   "text": {
+    "ja": "赤土山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Akatsuchiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2049"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85480062"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85480062"
+  },
+  {
+   "id": "29204-site-Q11652171",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長岳寺",
+    "en": "Chōgaku-ji Temple"
+   },
+   "text": {
+    "ja": "長岳寺（仏教寺院）は国の重要文化財です。",
+    "en": "Chōgaku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11652171"
+   },
+   "period": {
+    "ja": "824年",
+    "en": "824"
+   },
+   "verification": "wikidata",
+   "qid": "Q11652171"
+  },
+  {
+   "id": "29204-site-Q245731",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大和神社",
+    "en": "Ōyamato Shrine"
+   },
+   "text": {
+    "ja": "大和神社（神社）があります。",
+    "en": "Home to Ōyamato Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q245731"
+   },
+   "period": {
+    "ja": "672年",
+    "en": "672"
+   },
+   "verification": "wikidata",
+   "qid": "Q245731"
+  },
+  {
+   "id": "29204-born-Q1705028",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高市早苗",
+    "en": "Sanae Takaichi"
+   },
+   "text": {
+    "ja": "高市早苗（著作家・教員、1961年生まれ）の出生地です。",
+    "en": "Birthplace of Sanae Takaichi (writer, teacher, b. 1961)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1705028"
+   },
+   "verification": "wikidata",
+   "qid": "Q1705028"
+  },
+  {
+   "id": "29204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約86.63 km²で、奈良県の39市町村中13番目の広さです。",
+    "en": "Tenri covers about 86.63 km², ranking 13 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奈良市、大和郡山市、桜井市、川西町、三宅町、田原本町 です。",
+    "en": "It shares land borders with Nara, Yamatokoriyama, Sakurai, Kawanishi, Miyake, Tawaramoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29205": [
+  {
+   "id": "29205-site-Q11520791",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本薬師寺",
+    "en": "Moto Yakushi-ji"
+   },
+   "text": {
+    "ja": "本薬師寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Moto Yakushi-ji is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1934"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11520791"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202246"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11520791"
+  },
+  {
+   "id": "29205-site-Q11376662",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "今井町",
+    "en": "Imaichō"
+   },
+   "text": {
+    "ja": "今井町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Imaichō is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/22"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11376662"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203259"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11376662"
+  },
+  {
+   "id": "29205-site-Q1470150",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大和三山",
+    "en": "Yamato Sanzan"
+   },
+   "text": {
+    "ja": "大和三山は国の名勝に指定されています。",
+    "en": "Yamato Sanzan is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003462"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1470150"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1470150"
+  },
+  {
+   "id": "29205-site-Q11540500",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "植山古墳",
+    "en": "Ueyama Kofun"
+   },
+   "text": {
+    "ja": "植山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ueyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3324"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11540500"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11540500"
+  },
+  {
+   "id": "29205-site-Q11502665",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新沢千塚古墳群",
+    "en": "Niizawa-Senzuka Kofun Cluster"
+   },
+   "text": {
+    "ja": "新沢千塚古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Niizawa-Senzuka Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2028"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11502665"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11502665"
+  },
+  {
+   "id": "29205-site-Q11630214",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "丸山古墳",
+    "en": "Maruyama Kofun"
+   },
+   "text": {
+    "ja": "丸山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Maruyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2013"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11630214"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11630214"
+  },
+  {
+   "id": "29205-site-Q710333",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "橿原神宮",
+    "en": "Kashihara Jingū"
+   },
+   "text": {
+    "ja": "橿原神宮（神社）は国の重要文化財です。",
+    "en": "Kashihara Jingū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q710333"
+   },
+   "period": {
+    "ja": "1890年",
+    "en": "1890"
+   },
+   "verification": "wikidata",
+   "qid": "Q710333"
+  },
+  {
+   "id": "29205-site-Q3279773",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "今西家住宅",
+    "en": "Imanishi Family Residence"
+   },
+   "text": {
+    "ja": "今西家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Imanishi Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2608"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3279773"
+    }
+   ],
+   "period": {
+    "ja": "1957年指定",
+    "en": "designated 1957"
+   },
+   "verification": "official",
+   "qid": "Q3279773"
+  },
+  {
+   "id": "29205-site-Q11369593",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "久米寺",
+    "en": "Kume-dera Temple"
+   },
+   "text": {
+    "ja": "久米寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kume-dera Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11369593"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q11369593"
+  },
+  {
+   "id": "29205-born-Q241765",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安閑天皇",
+    "en": "Ankan"
+   },
+   "text": {
+    "ja": "安閑天皇（統治者、466年生まれ）の出生地です。",
+    "en": "Birthplace of Ankan (ruler, b. 466)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q241765"
+   },
+   "verification": "wikidata",
+   "qid": "Q241765"
+  },
+  {
+   "id": "29205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約39.66 km²で、奈良県の39市町村中22番目の広さです。",
+    "en": "Kashihara covers about 39.66 km², ranking 22 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和高田市、桜井市、御所市、田原本町、高取町、明日香村 ほか1 です。",
+    "en": "It shares land borders with Yamatotakada, Sakurai, Gose, Tawaramoto, Takatori, Asuka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29206": [
+  {
+   "id": "29206-site-Q1457787",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長谷寺",
+    "en": "Hase-dera Temple"
+   },
+   "text": {
+    "ja": "長谷寺（仏教寺院）は国宝に指定されています。",
+    "en": "Hase-dera Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1457787"
+   },
+   "period": {
+    "ja": "686年",
+    "en": "686"
+   },
+   "verification": "wikidata",
+   "qid": "Q1457787"
+  },
+  {
+   "id": "29206-site-Q3571406",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山田寺",
+    "en": "Yamada-dera"
+   },
+   "text": {
+    "ja": "山田寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Yamada-dera is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1931"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3571406"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q3571406"
+  },
+  {
+   "id": "29206-site-Q24894422",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "文殊院西古墳",
+    "en": "Monju-in Nishi Kofun"
+   },
+   "text": {
+    "ja": "文殊院西古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Monju-in Nishi Kofun is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1944"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24894422"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q24894422"
+  },
+  {
+   "id": "29206-site-Q107020498",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "長谷寺本堂",
+    "en": null
+   },
+   "text": {
+    "ja": "長谷寺本堂（本堂）は国宝に指定されています。",
+    "en": "長谷寺本堂, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2644"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020498"
+    }
+   ],
+   "period": {
+    "ja": "1913年指定",
+    "en": "designated 1913"
+   },
+   "verification": "official",
+   "qid": "Q107020498"
+  },
+  {
+   "id": "29206-site-Q705542",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大神神社",
+    "en": "Ōmiwa Shrine"
+   },
+   "text": {
+    "ja": "大神神社（三輪神社）は国の史跡に指定されています。",
+    "en": "Ōmiwa Shrine, a Miwa shrines, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705542"
+   },
+   "verification": "wikidata",
+   "qid": "Q705542"
+  },
+  {
+   "id": "29206-site-Q11608507",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "纒向遺跡",
+    "en": "Makimuku ruins"
+   },
+   "text": {
+    "ja": "纒向遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Makimuku ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003818"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11608507"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11608507"
+  },
+  {
+   "id": "29206-site-Q120025038",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "与喜山暖帯林",
+    "en": "Yokisan dantai rin"
+   },
+   "text": {
+    "ja": "与喜山暖帯林は国の天然記念物に指定されています。",
+    "en": "Yokisan dantai rin is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2001"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q120025038"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q120025038"
+  },
+  {
+   "id": "29206-site-Q488618",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "談山神社",
+    "en": "Tanzan Shrine"
+   },
+   "text": {
+    "ja": "談山神社（神社）は国の重要文化財です。",
+    "en": "Tanzan Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q488618"
+   },
+   "period": {
+    "ja": "678年",
+    "en": "678"
+   },
+   "verification": "wikidata",
+   "qid": "Q488618"
+  },
+  {
+   "id": "29206-site-Q2821462",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "安倍文殊院",
+    "en": "Abe Monju-in Temple"
+   },
+   "text": {
+    "ja": "安倍文殊院（仏教寺院）は国の重要文化財です。",
+    "en": "Abe Monju-in Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2821462"
+   },
+   "period": {
+    "ja": "645年",
+    "en": "645"
+   },
+   "verification": "wikidata",
+   "qid": "Q2821462"
+  },
+  {
+   "id": "29206-site-Q860627",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三輪山",
+    "en": "Mount Miwa"
+   },
+   "text": {
+    "ja": "三輪山（山）があります。",
+    "en": "Home to Mount Miwa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q860627"
+   },
+   "verification": "wikidata",
+   "qid": "Q860627"
+  },
+  {
+   "id": "29206-born-Q357273",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "清寧天皇",
+    "en": "Seinei"
+   },
+   "text": {
+    "ja": "清寧天皇（統治者、444年生まれ）の出生地です。",
+    "en": "Birthplace of Seinei (ruler, b. 444)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q357273"
+   },
+   "verification": "wikidata",
+   "qid": "Q357273"
+  },
+  {
+   "id": "29206-born-Q1092667",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前田俊介",
+    "en": "Shunsuke Maeda"
+   },
+   "text": {
+    "ja": "前田俊介（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Shunsuke Maeda (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092667"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092667"
+  },
+  {
+   "id": "29206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.15 km²で、奈良県の39市町村中11番目の広さです。",
+    "en": "Sakurai covers about 99.15 km², ranking 11 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奈良市、天理市、橿原市、宇陀市、田原本町、明日香村 ほか1 です。",
+    "en": "It shares land borders with Nara, Tenri, Kashihara, Uda, Tawaramoto, Asuka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29207": [
+  {
+   "id": "29207-site-Q11535667",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "栄山寺",
+    "en": "Eisan-ji Temple"
+   },
+   "text": {
+    "ja": "栄山寺（仏教寺院）は国宝に指定されています。",
+    "en": "Eisan-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11535667"
+   },
+   "period": {
+    "ja": "719年",
+    "en": "719"
+   },
+   "verification": "wikidata",
+   "qid": "Q11535667"
+  },
+  {
+   "id": "29207-site-Q107046076",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "栄山寺梵鐘",
+    "en": "Temple bell, Eisanji"
+   },
+   "text": {
+    "ja": "栄山寺梵鐘（梵鐘）は国宝に指定されています。",
+    "en": "Temple bell, Eisanji, a bonshō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107046076"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/345"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q107046076"
+  },
+  {
+   "id": "29207-site-Q107020445",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "榮山寺八角堂",
+    "en": "Octagonal Hall, Eisanji"
+   },
+   "text": {
+    "ja": "榮山寺八角堂（八角形建築物）は国宝に指定されています。",
+    "en": "Octagonal Hall, Eisanji, an octagonal building, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2655"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020445"
+    }
+   ],
+   "period": {
+    "ja": "1901年指定",
+    "en": "designated 1901"
+   },
+   "verification": "official",
+   "qid": "Q107020445"
+  },
+  {
+   "id": "29207-site-Q17221195",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "五條新町",
+    "en": "Gojō Shinmachi"
+   },
+   "text": {
+    "ja": "五條新町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Gojō Shinmachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000091"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17221195"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218130"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17221195"
+  },
+  {
+   "id": "29207-site-Q119477894",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "二見の大ムク",
+    "en": "Futami no Omuku"
+   },
+   "text": {
+    "ja": "二見の大ムクは国の天然記念物に指定されています。",
+    "en": "Futami no Omuku is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q119477894"
+   },
+   "verification": "wikidata",
+   "qid": "Q119477894"
+  },
+  {
+   "id": "29207-site-Q108557665",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇智川磨崖碑",
+    "en": "Uchi River Rock Carvings"
+   },
+   "text": {
+    "ja": "宇智川磨崖碑（史跡）は国の史跡に指定されています。",
+    "en": "Uchi River Rock Carvings, a historic site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1935"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q108557665"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q108557665"
+  },
+  {
+   "id": "29207-site-Q11535913",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "栗山家住宅",
+    "en": "Kuriyama Residence"
+   },
+   "text": {
+    "ja": "栗山家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Kuriyama Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2660"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11535913"
+    }
+   ],
+   "period": {
+    "ja": "1968年指定",
+    "en": "designated 1968"
+   },
+   "verification": "official",
+   "qid": "Q11535913"
+  },
+  {
+   "id": "29207-site-Q11366977",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "中葛城山",
+    "en": "Mount Naka Katsuragi"
+   },
+   "text": {
+    "ja": "中葛城山（山）があります。",
+    "en": "Home to Mount Naka Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11366977"
+   },
+   "verification": "wikidata",
+   "qid": "Q11366977"
+  },
+  {
+   "id": "29207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約292.74 km²で、奈良県の39市町村中2番目の広さです。",
+    "en": "Gojo covers about 292.74 km², ranking 2 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 河内長野市、千早赤阪村、御所市、大淀町、下市町、黒滝村 ほか6 です。",
+    "en": "It shares land borders with Kawachinagano, Chihayaakasaka, Gose, Oyodo, Shimoichi, Kurotaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29208": [
+  {
+   "id": "29208-site-Q11479770",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "巨勢寺塔跡",
+    "en": "Kose-dera pagoda ruins"
+   },
+   "text": {
+    "ja": "巨勢寺塔跡（廃寺）は国の史跡に指定されています。",
+    "en": "Kose-dera pagoda ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1955"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11479770"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139127"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11479770"
+  },
+  {
+   "id": "29208-site-Q11452994",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "室宮山古墳",
+    "en": "Muro Miya-yama Kofun"
+   },
+   "text": {
+    "ja": "室宮山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Muro Miya-yama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1937"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11452994"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217029"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11452994"
+  },
+  {
+   "id": "29208-site-Q1348310",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金剛山",
+    "en": "Mount Kongō"
+   },
+   "text": {
+    "ja": "金剛山（山）があります。",
+    "en": "Home to Mount Kongō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1348310"
+   },
+   "verification": "wikidata",
+   "qid": "Q1348310"
+  },
+  {
+   "id": "29208-site-Q11433560",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大和葛城山",
+    "en": "Mount Yamato Katsuragi"
+   },
+   "text": {
+    "ja": "大和葛城山（山）があります。",
+    "en": "Home to Mount Yamato Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11433560"
+   },
+   "verification": "wikidata",
+   "qid": "Q11433560"
+  },
+  {
+   "id": "29208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.73 km²で、奈良県の39市町村中17番目の広さです。",
+    "en": "Gose covers about 60.73 km², ranking 17 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千早赤阪村、大和高田市、橿原市、五條市、葛城市、高取町 ほか1 です。",
+    "en": "It shares land borders with Chihayaakasaka, Yamatotakada, Kashihara, Gojo, Katsuragi, Takatori and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29209": [
+  {
+   "id": "29209-site-Q11652985",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長弓寺",
+    "en": "Chōkyū-ji Temple"
+   },
+   "text": {
+    "ja": "長弓寺（仏教寺院）は国宝に指定されています。",
+    "en": "Chōkyū-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11652985"
+   },
+   "verification": "wikidata",
+   "qid": "Q11652985"
+  },
+  {
+   "id": "29209-site-Q107020486",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "長弓寺本堂",
+    "en": "Main Hall, Chōkyū-ji"
+   },
+   "text": {
+    "ja": "長弓寺本堂（本堂）は国宝に指定されています。",
+    "en": "Main Hall, Chōkyū-ji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2664"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020486"
+    }
+   ],
+   "period": {
+    "ja": "1898年指定",
+    "en": "designated 1898"
+   },
+   "verification": "official",
+   "qid": "Q107020486"
+  },
+  {
+   "id": "29209-site-Q246479",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "往馬坐伊古麻都比古神社",
+    "en": "Ikoma Shrine"
+   },
+   "text": {
+    "ja": "往馬坐伊古麻都比古神社（神社）は国の重要文化財です。",
+    "en": "Ikoma Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q246479"
+   },
+   "verification": "wikidata",
+   "qid": "Q246479"
+  },
+  {
+   "id": "29209-site-Q3054531",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "円福寺 (生駒市)",
+    "en": "Enpuku-ji Temple"
+   },
+   "text": {
+    "ja": "円福寺 (生駒市)（仏教寺院）は国の重要文化財です。",
+    "en": "Enpuku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3054531"
+   },
+   "verification": "wikidata",
+   "qid": "Q3054531"
+  },
+  {
+   "id": "29209-site-Q11653540",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長福寺",
+    "en": "Chōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "長福寺（仏教寺院）は国の重要文化財です。",
+    "en": "Chōfuku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11653540"
+   },
+   "verification": "wikidata",
+   "qid": "Q11653540"
+  },
+  {
+   "id": "29209-site-Q996259",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "生駒山",
+    "en": "Mount Ikoma"
+   },
+   "text": {
+    "ja": "生駒山（山）があります。",
+    "en": "Home to Mount Ikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q996259"
+   },
+   "verification": "wikidata",
+   "qid": "Q996259"
+  },
+  {
+   "id": "29209-site-Q11443656",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天野川",
+    "en": "Amano River"
+   },
+   "text": {
+    "ja": "天野川（川）があります。",
+    "en": "Home to Amano River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443656"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443656"
+  },
+  {
+   "id": "29209-born-Q28690600",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "古橋亨梧",
+    "en": "Kyogo Furuhashi"
+   },
+   "text": {
+    "ja": "古橋亨梧（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Kyogo Furuhashi (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q28690600"
+   },
+   "verification": "wikidata",
+   "qid": "Q28690600"
+  },
+  {
+   "id": "29209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.28 km²で、奈良県の39市町村中18番目の広さです。",
+    "en": "Ikoma covers about 53.28 km², ranking 18 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 京田辺市、精華町、枚方市、大東市、東大阪市、四條畷市 ほか5 です。",
+    "en": "It shares land borders with Kyotanabe, Seika, Hirakata, Daito, Higashiosaka, Shijonawate and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29210": [
+  {
+   "id": "29210-site-Q109364823",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平野塚穴山古墳",
+    "en": "Hirano Tsukaanayama Kofun"
+   },
+   "text": {
+    "ja": "平野塚穴山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Hirano Tsukaanayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2022"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109364823"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109364823"
+  },
+  {
+   "id": "29210-site-Q105811232",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "尼寺廃寺跡",
+    "en": "Ninji Haiji"
+   },
+   "text": {
+    "ja": "尼寺廃寺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ninji Haiji, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3326"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105811232"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211980"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105811232"
+  },
+  {
+   "id": "29210-site-Q11465774",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屯鶴峯",
+    "en": "Donzurubō"
+   },
+   "text": {
+    "ja": "屯鶴峯は国の天然記念物に指定されています。",
+    "en": "Donzurubō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11465774"
+   },
+   "verification": "wikidata",
+   "qid": "Q11465774"
+  },
+  {
+   "id": "29210-born-Q331963",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "楢﨑正剛",
+    "en": "Seigō Narazaki"
+   },
+   "text": {
+    "ja": "楢﨑正剛（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Seigō Narazaki (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331963"
+   },
+   "verification": "wikidata",
+   "qid": "Q331963"
+  },
+  {
+   "id": "29210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.32 km²で、奈良県の39市町村中26番目の広さです。",
+    "en": "Kashiba covers about 24.32 km², ranking 26 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 柏原市、羽曳野市、太子町、大和高田市、葛城市、上牧町 ほか2 です。",
+    "en": "It shares land borders with Kashiwara, Habikino, Taishi, Yamatotakada, Katsuragi, Kanmaki and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29211": [
+  {
+   "id": "29211-site-Q478979g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "當麻寺",
+    "en": "Taima-dera Temple"
+   },
+   "text": {
+    "ja": "當麻寺には国宝に指定されたものが3件あります（當麻寺西塔、當麻寺東塔、當麻寺本堂）。",
+    "en": "Taima-dera Temple holds 3 designated National Treasures of Japan, including West Pagoda, Taimadera, East Pagoda, Taimadera, Main Hall, Taimadera."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q478979"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q478979"
+  },
+  {
+   "id": "29211-site-Q107046077",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "當麻寺梵鐘",
+    "en": null
+   },
+   "text": {
+    "ja": "當麻寺梵鐘（梵鐘）は国宝に指定されています。",
+    "en": "當麻寺梵鐘, a bonshō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107046077"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/487"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q107046077"
+  },
+  {
+   "id": "29211-site-Q105092557",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "屋敷山古墳",
+    "en": "Yashikiyama Kofun"
+   },
+   "text": {
+    "ja": "屋敷山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Yashikiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2018"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105092557"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105092557"
+  },
+  {
+   "id": "29211-born-Q116351",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "淵田美津雄",
+    "en": "Mitsuo Fuchida"
+   },
+   "text": {
+    "ja": "淵田美津雄（軍人・飛行士、1902年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuo Fuchida (military personnel, aircraft pilot, b. 1902)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q116351"
+   },
+   "verification": "wikidata",
+   "qid": "Q116351"
+  },
+  {
+   "id": "29211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.8 km²で、奈良県の39市町村中24番目の広さです。",
+    "en": "Katsuragi covers about 33.8 km², ranking 24 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 太子町、河南町、千早赤阪村、大和高田市、御所市、香芝市 です。",
+    "en": "It shares land borders with Taishi, Kanan, Chihayaakasaka, Yamatotakada, Gose, Kashiba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29212": [
+  {
+   "id": "29212-site-Q1088506g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "室生寺",
+    "en": "Murō-ji Temple"
+   },
+   "text": {
+    "ja": "室生寺には国宝に指定されたものが3件あります（室生寺五重塔、室生寺金堂、室生寺本堂）。",
+    "en": "Murō-ji Temple holds 3 designated National Treasures of Japan, including Five-storied Pagoda, Murouji, Golden Hall, Murouji, Main Hall, Murouji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1088506"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q1088506"
+  },
+  {
+   "id": "29212-site-Q3547711g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宇太水分神社",
+    "en": "Uda Mikumari Shrine"
+   },
+   "text": {
+    "ja": "宇太水分神社には国宝に指定されたものが3件あります（宇太水分神社本殿 （第三殿）、宇太水分神社本殿 （第一殿）、宇太水分神社本殿 （第二殿））。",
+    "en": "Uda Mikumari Shrine holds 3 designated National Treasures of Japan, including 宇太水分神社本殿 （第三殿）, 宇太水分神社本殿 （第一殿）, 宇太水分神社本殿 （第二殿）."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3547711"
+   },
+   "period": {
+    "ja": "1320年",
+    "en": "1320"
+   },
+   "verification": "wikidata",
+   "qid": "Q3547711"
+  },
+  {
+   "id": "29212-site-Q3594043",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大野寺",
+    "en": "Ōno-ji Temple"
+   },
+   "text": {
+    "ja": "大野寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Ōno-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3594043"
+   },
+   "verification": "wikidata",
+   "qid": "Q3594043"
+  },
+  {
+   "id": "29212-site-Q11449924",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇陀松山城",
+    "en": "Uda Matsuyama Castle"
+   },
+   "text": {
+    "ja": "宇陀松山城（日本の城）は国の史跡に指定されています。",
+    "en": "Uda Matsuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11449924"
+   },
+   "verification": "wikidata",
+   "qid": "Q11449924"
+  },
+  {
+   "id": "29212-site-Q109359217",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "森野旧薬園",
+    "en": "Morino Medicinal Herb Garden"
+   },
+   "text": {
+    "ja": "森野旧薬園（薬園）は国の史跡に指定されています。",
+    "en": "Morino Medicinal Herb Garden, a pharmacutical garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1952"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109359217"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109359217"
+  },
+  {
+   "id": "29212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約248.1 km²で、奈良県の39市町村中6番目の広さです。",
+    "en": "Uda covers about 248.1 km², ranking 6 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名張市、奈良市、桜井市、山添村、曽爾村、吉野町 ほか1 です。",
+    "en": "It shares land borders with Nabari, Nara, Sakurai, Yamazoe, Soni, Yoshino and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29322": [
+  {
+   "id": "29322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.68 km²で、奈良県の39市町村中15番目の広さです。",
+    "en": "Yamazoe covers about 66.68 km², ranking 15 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山辺郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 山辺郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名張市、伊賀市、奈良市、宇陀市 です。",
+    "en": "It shares land borders with Nabari, Iga, Nara, Uda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29342": [
+  {
+   "id": "29342-site-Q6923605",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "信貴山",
+    "en": "Mount Shigi"
+   },
+   "text": {
+    "ja": "信貴山（山）があります。",
+    "en": "Home to Mount Shigi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923605"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923605"
+  },
+  {
+   "id": "29342-site-Q11092571",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "朝護孫子寺",
+    "en": "Chōgosonshi-ji Temple"
+   },
+   "text": {
+    "ja": "朝護孫子寺（仏教寺院）があります。",
+    "en": "Home to Chōgosonshi-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11092571"
+   },
+   "period": {
+    "ja": "587年",
+    "en": "587"
+   },
+   "verification": "wikidata",
+   "qid": "Q11092571"
+  },
+  {
+   "id": "29342-born-Q733503",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "都築龍太",
+    "en": "Ryota Tsuzuki"
+   },
+   "text": {
+    "ja": "都築龍太（政治家・サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Ryota Tsuzuki (politician, association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q733503"
+   },
+   "verification": "wikidata",
+   "qid": "Q733503"
+  },
+  {
+   "id": "29342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約23.95 km²で、奈良県の39市町村中28番目の広さです。",
+    "en": "Heguri covers about 23.95 km², ranking 28 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "生駒郡に属しています（同じ郡：三郷町、斑鳩町、安堵町）。",
+    "en": "It belongs to 生駒郡 district, together with Sango, Ikaruga, Ando."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八尾市、東大阪市、生駒市、三郷町、斑鳩町 です。",
+    "en": "It shares land borders with Yao, Higashiosaka, Ikoma, Sango, Ikaruga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29343": [
+  {
+   "id": "29343-site-Q246455",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "龍田大社",
+    "en": "Tatsuta Shrine"
+   },
+   "text": {
+    "ja": "龍田大社（神社）があります。",
+    "en": "Home to Tatsuta Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q246455"
+   },
+   "verification": "wikidata",
+   "qid": "Q246455"
+  },
+  {
+   "id": "29343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.82 km²で、奈良県の39市町村中33番目の広さです。",
+    "en": "Sango covers about 8.82 km², ranking 33 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "生駒郡に属しています（同じ郡：平群町、斑鳩町、安堵町）。",
+    "en": "It belongs to 生駒郡 district, together with Heguri, Ikaruga, Ando."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八尾市、柏原市、平群町、斑鳩町、王寺町 です。",
+    "en": "It shares land borders with Yao, Kashiwara, Heguri, Ikaruga, Oji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29344": [
+  {
+   "id": "29344-site-Q261932g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "法隆寺",
+    "en": "Hōryū-ji Temple"
+   },
+   "text": {
+    "ja": "法隆寺には国宝に指定されたものが19件あります（法隆寺西廻廊、法隆寺東廻廊、法隆寺経蔵など）。",
+    "en": "Hōryū-ji Temple holds 19 designated National Treasures of Japan, including Nishi Kairō, Higashi Kairō, Scripture House, Horyu-ji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q261932"
+   },
+   "period": {
+    "ja": "607年",
+    "en": "607"
+   },
+   "verification": "wikidata",
+   "qid": "Q261932"
+  },
+  {
+   "id": "29344-site-Q1333799",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "法隆寺地域の仏教建造物",
+    "en": "Buddhist Monuments in the Hōryū-ji Area"
+   },
+   "text": {
+    "ja": "法隆寺地域の仏教建造物はユネスコの世界遺産に登録されています。",
+    "en": "Buddhist Monuments in the Hōryū-ji Area is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1333799"
+   },
+   "verification": "wikidata",
+   "qid": "Q1333799"
+  },
+  {
+   "id": "29344-site-Q1351209",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "法起寺",
+    "en": "Hokki-ji Temple"
+   },
+   "text": {
+    "ja": "法起寺（仏教寺院）は、世界遺産「法隆寺地域の仏教建造物」の構成資産です。",
+    "en": "Hokki-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Buddhist Monuments in the Hōryū-ji Area”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1351209"
+   },
+   "period": {
+    "ja": "638年",
+    "en": "638"
+   },
+   "verification": "wikidata",
+   "qid": "Q1351209"
+  },
+  {
+   "id": "29344-site-Q7680611",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "玉虫厨子",
+    "en": "Tamamushi Shrine"
+   },
+   "text": {
+    "ja": "玉虫厨子（伝統工芸品）は国宝に指定されています。",
+    "en": "Tamamushi Shrine, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7680611"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/321"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q7680611"
+  },
+  {
+   "id": "29344-site-Q66769241",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "橘夫人厨子",
+    "en": "Tachibana Shrine"
+   },
+   "text": {
+    "ja": "橘夫人厨子（厨子）は国宝に指定されています。",
+    "en": "Tachibana Shrine, a zushi, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66769241"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/236"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q66769241"
+  },
+  {
+   "id": "29344-site-Q3198273",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "藤ノ木古墳",
+    "en": "Fujinoki Kofun"
+   },
+   "text": {
+    "ja": "藤ノ木古墳（古墳）は国の史跡に指定されています。",
+    "en": "Fujinoki Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2048"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3198273"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3198273"
+  },
+  {
+   "id": "29344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.3 km²で、奈良県の39市町村中32番目の広さです。",
+    "en": "Ikaruga covers about 14.3 km², ranking 32 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "生駒郡に属しています（同じ郡：平群町、三郷町、安堵町）。",
+    "en": "It belongs to 生駒郡 district, together with Heguri, Sango, Ando."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和郡山市、生駒市、平群町、三郷町、安堵町、王寺町 ほか1 です。",
+    "en": "It shares land borders with Yamatokoriyama, Ikoma, Heguri, Sango, Ando, Oji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29345": [
+  {
+   "id": "29345-site-Q3788874",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "富本憲吉記念館",
+    "en": "Tomimoto Kenkichi Memorial Museum"
+   },
+   "text": {
+    "ja": "富本憲吉記念館（廃止された博物館）があります。",
+    "en": "Home to Tomimoto Kenkichi Memorial Museum (defunct museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3788874"
+   },
+   "verification": "wikidata",
+   "qid": "Q3788874"
+  },
+  {
+   "id": "29345-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約4.32 km²で、奈良県の39市町村中38番目の広さです。",
+    "en": "Ando covers about 4.32 km², ranking 38 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29345-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "生駒郡に属しています（同じ郡：平群町、三郷町、斑鳩町）。",
+    "en": "It belongs to 生駒郡 district, together with Heguri, Sango, Ikaruga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29345-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和郡山市、斑鳩町、川西町、河合町 です。",
+    "en": "It shares land borders with Yamatokoriyama, Ikaruga, Kawanishi, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29361": [
+  {
+   "id": "29361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約5.95 km²で、奈良県の39市町村中37番目の広さです。",
+    "en": "Kawanishi covers about 5.95 km², ranking 37 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "磯城郡に属しています（同じ郡：三宅町、田原本町）。",
+    "en": "It belongs to 磯城郡 district, together with Miyake, Tawaramoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和郡山市、天理市、安堵町、三宅町、河合町 です。",
+    "en": "It shares land borders with Yamatokoriyama, Tenri, Ando, Miyake, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29362": [
+  {
+   "id": "29362-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "奈良県の39市町村の中で最も狭い自治体です（約4.07 km²）。",
+    "en": "Miyake is the smallest of the 39 municipalities of Nara Prefecture by area (about 4.07 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "磯城郡に属しています（同じ郡：川西町、田原本町）。",
+    "en": "It belongs to 磯城郡 district, together with Kawanishi, Tawaramoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天理市、川西町、田原本町、広陵町、河合町 です。",
+    "en": "It shares land borders with Tenri, Kawanishi, Tawaramoto, Koryo, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29363": [
+  {
+   "id": "29363-site-Q11418520",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "唐古・鍵遺跡",
+    "en": "Karako-Kagi site"
+   },
+   "text": {
+    "ja": "唐古・鍵遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Karako-Kagi site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3220"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11418520"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11418520"
+  },
+  {
+   "id": "29363-site-Q132684714",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "埴輪牛",
+    "en": "Haniwa Cow"
+   },
+   "text": {
+    "ja": "埴輪牛（動物埴輪）は国の重要文化財です。",
+    "en": "Haniwa Cow, an animal-shaped haniwa, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9794"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132684714"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/159311"
+    }
+   ],
+   "period": {
+    "ja": "1958年指定",
+    "en": "designated 1958"
+   },
+   "verification": "official",
+   "qid": "Q132684714"
+  },
+  {
+   "id": "29363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.14 km²で、奈良県の39市町村中29番目の広さです。",
+    "en": "Tawaramoto covers about 21.14 km², ranking 29 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "磯城郡に属しています（同じ郡：川西町、三宅町）。",
+    "en": "It belongs to 磯城郡 district, together with Kawanishi, Miyake."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天理市、橿原市、桜井市、三宅町、広陵町 です。",
+    "en": "It shares land borders with Tenri, Kashihara, Sakurai, Miyake, Koryo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29385": [
+  {
+   "id": "29385-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.88 km²で、奈良県の39市町村中19番目の広さです。",
+    "en": "Soni covers about 47.88 km², ranking 19 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29385-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "宇陀郡に属しています（同じ郡：御杖村）。",
+    "en": "It belongs to 宇陀郡 district, together with Mitsue."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29385-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、名張市、宇陀市、御杖村、東吉野村 です。",
+    "en": "It shares land borders with Tsu, Nabari, Uda, Mitsue, Higashiyoshino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29386": [
+  {
+   "id": "29386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.77 km²で、奈良県の39市町村中14番目の広さです。",
+    "en": "Mitsue covers about 79.77 km², ranking 14 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "宇陀郡に属しています（同じ郡：曽爾村）。",
+    "en": "It belongs to 宇陀郡 district, together with Soni."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、松阪市、曽爾村、東吉野村 です。",
+    "en": "It shares land borders with Tsu, Matsusaka, Soni, Higashiyoshino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29401": [
+  {
+   "id": "29401-site-Q5369622",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高取城",
+    "en": "Takatori Castle"
+   },
+   "text": {
+    "ja": "高取城（日本の城）は国の史跡に指定されています。",
+    "en": "Takatori Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5369622"
+   },
+   "period": {
+    "ja": "1332年",
+    "en": "1332"
+   },
+   "verification": "wikidata",
+   "qid": "Q5369622"
+  },
+  {
+   "id": "29401-site-Q11408073",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "南法華寺",
+    "en": "Minamihokke-ji Temple"
+   },
+   "text": {
+    "ja": "南法華寺（仏教寺院）は国の重要文化財です。",
+    "en": "Minamihokke-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408073"
+   },
+   "period": {
+    "ja": "703年",
+    "en": "703"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408073"
+  },
+  {
+   "id": "29401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.85 km²で、奈良県の39市町村中25番目の広さです。",
+    "en": "Takatori covers about 25.85 km², ranking 25 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高市郡に属しています（同じ郡：明日香村）。",
+    "en": "It belongs to 高市郡 district, together with Asuka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 橿原市、御所市、明日香村、大淀町 です。",
+    "en": "It shares land borders with Kashihara, Gose, Asuka, Oyodo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29402": [
+  {
+   "id": "29402-site-Q1039675",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高松塚古墳",
+    "en": "Takamatsuzuka Tomb"
+   },
+   "text": {
+    "ja": "高松塚古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Takamatsuzuka Tomb is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2020"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1039675"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191422"
+    }
+   ],
+   "period": {
+    "ja": "1973年指定",
+    "en": "designated 1973"
+   },
+   "verification": "official",
+   "qid": "Q1039675"
+  },
+  {
+   "id": "29402-site-Q846393",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "キトラ古墳",
+    "en": "Kitora Tomb"
+   },
+   "text": {
+    "ja": "キトラ古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kitora Tomb is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3293"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q846393"
+    }
+   ],
+   "period": {
+    "ja": "2000年指定",
+    "en": "designated 2000"
+   },
+   "verification": "official",
+   "qid": "Q846393"
+  },
+  {
+   "id": "29402-site-Q3816159",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "石舞台古墳",
+    "en": "Ishibutai Kofun"
+   },
+   "text": {
+    "ja": "石舞台古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Ishibutai Kofun is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1984"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3816159"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q3816159"
+  },
+  {
+   "id": "29402-site-Q779755",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "飛鳥寺",
+    "en": "Asuka-dera Temple"
+   },
+   "text": {
+    "ja": "飛鳥寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Asuka-dera Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q779755"
+   },
+   "period": {
+    "ja": "596年",
+    "en": "596"
+   },
+   "verification": "wikidata",
+   "qid": "Q779755"
+  },
+  {
+   "id": "29402-site-Q3349998",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "岡寺",
+    "en": "Oka-dera Temple"
+   },
+   "text": {
+    "ja": "岡寺（仏教寺院）は国の重要文化財です。",
+    "en": "Oka-dera Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3349998"
+   },
+   "period": {
+    "ja": "663年",
+    "en": "663"
+   },
+   "verification": "wikidata",
+   "qid": "Q3349998"
+  },
+  {
+   "id": "29402-site-Q61058050",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "於美阿志神社",
+    "en": "Omiashi Shrine"
+   },
+   "text": {
+    "ja": "於美阿志神社（神社）は国の重要文化財です。",
+    "en": "Omiashi Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q61058050"
+   },
+   "verification": "wikidata",
+   "qid": "Q61058050"
+  },
+  {
+   "id": "29402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.16 km²で、奈良県の39市町村中27番目の広さです。",
+    "en": "Asuka covers about 24.16 km², ranking 27 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高市郡に属しています（同じ郡：高取町）。",
+    "en": "It belongs to 高市郡 district, together with Takatori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 橿原市、桜井市、高取町、吉野町 です。",
+    "en": "It shares land borders with Kashihara, Sakurai, Takatori, Yoshino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29424": [
+  {
+   "id": "29424-site-Q65247993",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上牧久渡古墳群",
+    "en": "Kanmaki Kudo Kofun Cluster"
+   },
+   "text": {
+    "ja": "上牧久渡古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Kanmaki Kudo Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65247993"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003881"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q65247993"
+  },
+  {
+   "id": "29424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約6.16 km²で、奈良県の39市町村中36番目の広さです。",
+    "en": "Kanmaki covers about 6.16 km², ranking 36 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛城郡に属しています（同じ郡：王寺町、広陵町、河合町）。",
+    "en": "It belongs to 北葛城郡 district, together with Oji, Koryo, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 香芝市、王寺町、広陵町、河合町 です。",
+    "en": "It shares land borders with Kashiba, Oji, Koryo, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29425": [
+  {
+   "id": "29425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約7.03 km²で、奈良県の39市町村中35番目の広さです。",
+    "en": "Oji covers about 7.03 km², ranking 35 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛城郡に属しています（同じ郡：上牧町、広陵町、河合町）。",
+    "en": "It belongs to 北葛城郡 district, together with Kanmaki, Koryo, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 柏原市、香芝市、三郷町、斑鳩町、上牧町、河合町 です。",
+    "en": "It shares land borders with Kashiwara, Kashiba, Sango, Ikaruga, Kanmaki, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29426": [
+  {
+   "id": "29426-site-Q11479418",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "巣山古墳",
+    "en": "Suyama Kofun"
+   },
+   "text": {
+    "ja": "巣山古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Suyama Kofun is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1959"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11479418"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163321"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11479418"
+  },
+  {
+   "id": "29426-site-Q11369896",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "乙女山古墳",
+    "en": "Otomeyama Kofun"
+   },
+   "text": {
+    "ja": "乙女山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Otomeyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1994"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11369896"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202306"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11369896"
+  },
+  {
+   "id": "29426-born-Q433754",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野村忠宏",
+    "en": "Tadahiro Nomura"
+   },
+   "text": {
+    "ja": "野村忠宏（柔道家、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Tadahiro Nomura (judoka, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q433754"
+   },
+   "verification": "wikidata",
+   "qid": "Q433754"
+  },
+  {
+   "id": "29426-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.34 km²で、奈良県の39市町村中31番目の広さです。",
+    "en": "Koryo covers about 16.34 km², ranking 31 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29426-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛城郡に属しています（同じ郡：上牧町、王寺町、河合町）。",
+    "en": "It belongs to 北葛城郡 district, together with Kanmaki, Oji, Kawai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29426-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和高田市、橿原市、香芝市、三宅町、田原本町、上牧町 ほか1 です。",
+    "en": "It shares land borders with Yamatotakada, Kashihara, Kashiba, Miyake, Tawaramoto, Kanmaki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29427": [
+  {
+   "id": "29427-site-Q11383079",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐味田宝塚古墳",
+    "en": "Samita Takarazuka Kofun"
+   },
+   "text": {
+    "ja": "佐味田宝塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Samita Takarazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11383079"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2046"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11383079"
+  },
+  {
+   "id": "29427-site-Q11369896",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "乙女山古墳",
+    "en": "Otomeyama Kofun"
+   },
+   "text": {
+    "ja": "乙女山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Otomeyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1994"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11369896"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202306"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11369896"
+  },
+  {
+   "id": "29427-site-Q132170172",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大塚山古墳群",
+    "en": "Ōtsukayama Kofun Cluster"
+   },
+   "text": {
+    "ja": "大塚山古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ōtsukayama Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1995"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132170172"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139167"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q132170172"
+  },
+  {
+   "id": "29427-site-Q705281",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "廣瀬大社",
+    "en": "Hirose Shrine"
+   },
+   "text": {
+    "ja": "廣瀬大社（神社）があります。",
+    "en": "Home to Hirose Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705281"
+   },
+   "period": {
+    "ja": "675年",
+    "en": "675"
+   },
+   "verification": "wikidata",
+   "qid": "Q705281"
+  },
+  {
+   "id": "29427-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.25 km²で、奈良県の39市町村中34番目の広さです。",
+    "en": "Kawai covers about 8.25 km², ranking 34 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29427-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛城郡に属しています（同じ郡：上牧町、王寺町、広陵町）。",
+    "en": "It belongs to 北葛城郡 district, together with Kanmaki, Oji, Koryo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29427-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 斑鳩町、安堵町、川西町、三宅町、上牧町、王寺町 ほか1 です。",
+    "en": "It shares land borders with Ikaruga, Ando, Kawanishi, Miyake, Kanmaki, Oji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29441": [
+  {
+   "id": "29441-site-Q1036938",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吉野山",
+    "en": "Mount Yoshino"
+   },
+   "text": {
+    "ja": "吉野山（尾根）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Mount Yoshino, a mountain ridge, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1036938"
+   },
+   "verification": "wikidata",
+   "qid": "Q1036938"
+  },
+  {
+   "id": "29441-site-Q1741668",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金峯山寺",
+    "en": "Kimpusen-ji Temple"
+   },
+   "text": {
+    "ja": "金峯山寺（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kimpusen-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1741668"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q1741668"
+  },
+  {
+   "id": "29441-site-Q3529714",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "吉野水分神社",
+    "en": "Yoshino Mikumari Shrine"
+   },
+   "text": {
+    "ja": "吉野水分神社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Yoshino Mikumari Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3529714"
+   },
+   "verification": "wikidata",
+   "qid": "Q3529714"
+  },
+  {
+   "id": "29441-site-Q11455065",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宮滝遺跡",
+    "en": "Miyataki Site"
+   },
+   "text": {
+    "ja": "宮滝遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Miyataki Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2000"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11455065"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191402"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11455065"
+  },
+  {
+   "id": "29441-site-Q11414497",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "吉野神宮",
+    "en": "Yoshino Jingū"
+   },
+   "text": {
+    "ja": "吉野神宮（神社）があります。",
+    "en": "Home to Yoshino Jingū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11414497"
+   },
+   "period": {
+    "ja": "1892年",
+    "en": "1892"
+   },
+   "verification": "wikidata",
+   "qid": "Q11414497"
+  },
+  {
+   "id": "29441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約95.88 km²で、奈良県の39市町村中12番目の広さです。",
+    "en": "Yoshino covers about 95.88 km², ranking 12 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：大淀町、下市町、黒滝村、天川村、野迫川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Oyodo, Shimoichi, Kurotaki, Tenkawa, Nosegawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 桜井市、宇陀市、明日香村、大淀町、下市町、黒滝村 ほか2 です。",
+    "en": "It shares land borders with Sakurai, Uda, Asuka, Oyodo, Shimoichi, Kurotaki and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29442": [
+  {
+   "id": "29442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.19 km²で、奈良県の39市町村中23番目の広さです。",
+    "en": "Oyodo covers about 38.19 km², ranking 23 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、下市町、黒滝村、天川村、野迫川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Shimoichi, Kurotaki, Tenkawa, Nosegawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、御所市、高取町、吉野町、下市町 です。",
+    "en": "It shares land borders with Gojo, Gose, Takatori, Yoshino, Shimoichi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29443": [
+  {
+   "id": "29443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.14 km²で、奈良県の39市町村中16番目の広さです。",
+    "en": "Shimoichi covers about 62.14 km², ranking 16 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、黒滝村、天川村、野迫川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Kurotaki, Tenkawa, Nosegawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、吉野町、大淀町、黒滝村 です。",
+    "en": "It shares land borders with Gojo, Yoshino, Oyodo, Kurotaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29444": [
+  {
+   "id": "29444-site-Q6923622",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "四寸岩山",
+    "en": "Mount Shisuniwa"
+   },
+   "text": {
+    "ja": "四寸岩山（山）があります。",
+    "en": "Home to Mount Shisuniwa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923622"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923622"
+  },
+  {
+   "id": "29444-site-Q6924833",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大天井ヶ岳",
+    "en": "Mount Ōtenjō"
+   },
+   "text": {
+    "ja": "大天井ヶ岳（山）があります。",
+    "en": "Home to Mount Ōtenjō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924833"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924833"
+  },
+  {
+   "id": "29444-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.82 km²で、奈良県の39市町村中20番目の広さです。",
+    "en": "Kurotaki covers about 47.82 km², ranking 20 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29444-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、天川村、野迫川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Tenkawa, Nosegawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29444-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、吉野町、下市町、天川村、川上村 です。",
+    "en": "It shares land borders with Gojo, Yoshino, Shimoichi, Tenkawa, Kawakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29446": [
+  {
+   "id": "29446-site-Q3077344",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大峯山寺",
+    "en": "Ōminesan-ji Temple"
+   },
+   "text": {
+    "ja": "大峯山寺（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Ōminesan-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077344"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077344"
+  },
+  {
+   "id": "29446-site-Q6924833",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大天井ヶ岳",
+    "en": "Mount Ōtenjō"
+   },
+   "text": {
+    "ja": "大天井ヶ岳（山）があります。",
+    "en": "Home to Mount Ōtenjō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924833"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924833"
+  },
+  {
+   "id": "29446-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約176.09 km²で、奈良県の39市町村中7番目の広さです。",
+    "en": "Tenkawa covers about 176.09 km², ranking 7 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29446-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、野迫川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Nosegawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29446-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、黒滝村、上北山村、川上村 です。",
+    "en": "It shares land borders with Gojo, Kurotaki, Kamikitayama, Kawakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29447": [
+  {
+   "id": "29447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約155.29 km²で、奈良県の39市町村中8番目の広さです。",
+    "en": "Nosegawa covers about 155.29 km², ranking 8 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、十津川村、田辺市、かつらぎ町、高野町、有田川町 です。",
+    "en": "It shares land borders with Gojo, Totsukawa, Tanabe, Katsuragi, Koya, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29449": [
+  {
+   "id": "29449-site-Q11572767",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "玉置神社",
+    "en": "Tamaki Shrine"
+   },
+   "text": {
+    "ja": "玉置神社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Tamaki Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11572767"
+   },
+   "verification": "wikidata",
+   "qid": "Q11572767"
+  },
+  {
+   "id": "29449-site-Q11566281",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "瀞八丁",
+    "en": "Doro-Hatchō"
+   },
+   "text": {
+    "ja": "瀞八丁は国の特別名勝に指定されています。",
+    "en": "Doro-Hatchō is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11566281"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3080"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203246"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11566281"
+  },
+  {
+   "id": "29449-site-Q6923579",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "釈迦ヶ岳",
+    "en": "Mount Shaka"
+   },
+   "text": {
+    "ja": "釈迦ヶ岳（山）があります。",
+    "en": "Home to Mount Shaka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923579"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923579"
+  },
+  {
+   "id": "29449-site-Q11665468",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "風屋ダム",
+    "en": "Kazeya Dam"
+   },
+   "text": {
+    "ja": "風屋ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Kazeya Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11665468"
+   },
+   "period": {
+    "ja": "1960年",
+    "en": "1960"
+   },
+   "verification": "wikidata",
+   "qid": "Q11665468"
+  },
+  {
+   "id": "29449-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "奈良県の39市町村の中で最も広い自治体です（約674.08 km²）。",
+    "en": "Totsukawa is the largest of the 39 municipalities of Nara Prefecture by area (about 674.08 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29449-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29449-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、五條市、野迫川村、下北山村、上北山村、田辺市 ほか2 です。",
+    "en": "It shares land borders with Kumano, Gojo, Nosegawa, Shimokitayama, Kamikitayama, Tanabe and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29450": [
+  {
+   "id": "29450-site-Q6923579",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "釈迦ヶ岳",
+    "en": "Mount Shaka"
+   },
+   "text": {
+    "ja": "釈迦ヶ岳（山）があります。",
+    "en": "Home to Mount Shaka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923579"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923579"
+  },
+  {
+   "id": "29450-site-Q11551542",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "池原ダム",
+    "en": "Ikehara Dam"
+   },
+   "text": {
+    "ja": "池原ダム（アーチ式コンクリートダム）があります。",
+    "en": "Home to Ikehara Dam (arch dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11551542"
+   },
+   "period": {
+    "ja": "1964年",
+    "en": "1964"
+   },
+   "verification": "wikidata",
+   "qid": "Q11551542"
+  },
+  {
+   "id": "29450-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約133.72 km²で、奈良県の39市町村中9番目の広さです。",
+    "en": "Shimokitayama covers about 133.72 km², ranking 9 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29450-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29450-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、十津川村、上北山村、北山村 です。",
+    "en": "It shares land borders with Kumano, Totsukawa, Kamikitayama, Kitayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29451": [
+  {
+   "id": "29451-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約274.91 km²で、奈良県の39市町村中4番目の広さです。",
+    "en": "Kamikitayama covers about 274.91 km², ranking 4 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29451-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29451-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 尾鷲市、熊野市、大台町、紀北町、五條市、天川村 ほか3 です。",
+    "en": "It shares land borders with Owase, Kumano, Odai, Kihoku, Gojo, Tenkawa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29452": [
+  {
+   "id": "29452-site-Q6922333",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "明神岳",
+    "en": "Mount Myojin"
+   },
+   "text": {
+    "ja": "明神岳（山）があります。",
+    "en": "Home to Mount Myojin (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922333"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922333"
+  },
+  {
+   "id": "29452-site-Q6923622",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "四寸岩山",
+    "en": "Mount Shisuniwa"
+   },
+   "text": {
+    "ja": "四寸岩山（山）があります。",
+    "en": "Home to Mount Shisuniwa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923622"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923622"
+  },
+  {
+   "id": "29452-site-Q6919549",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "薊岳",
+    "en": "Mount Azami"
+   },
+   "text": {
+    "ja": "薊岳（山）があります。",
+    "en": "Home to Mount Azami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6919549"
+   },
+   "verification": "wikidata",
+   "qid": "Q6919549"
+  },
+  {
+   "id": "29452-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約269.92 km²で、奈良県の39市町村中5番目の広さです。",
+    "en": "Kawakami covers about 269.92 km², ranking 5 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29452-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29452-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松阪市、大台町、吉野町、黒滝村、天川村、上北山村 ほか1 です。",
+    "en": "It shares land borders with Matsusaka, Odai, Yoshino, Kurotaki, Tenkawa, Kamikitayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "29453": [
+  {
+   "id": "29453-site-Q6924017",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高見山",
+    "en": "Mount Takami"
+   },
+   "text": {
+    "ja": "高見山（山）があります。",
+    "en": "Home to Mount Takami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924017"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924017"
+  },
+  {
+   "id": "29453-site-Q246370",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "丹生川上神社",
+    "en": "Niukawakami Shrine"
+   },
+   "text": {
+    "ja": "丹生川上神社（神社）があります。",
+    "en": "Home to Niukawakami Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q246370"
+   },
+   "period": {
+    "ja": "675年",
+    "en": "675"
+   },
+   "verification": "wikidata",
+   "qid": "Q246370"
+  },
+  {
+   "id": "29453-site-Q6919549",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "薊岳",
+    "en": "Mount Azami"
+   },
+   "text": {
+    "ja": "薊岳（山）があります。",
+    "en": "Home to Mount Azami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6919549"
+   },
+   "verification": "wikidata",
+   "qid": "Q6919549"
+  },
+  {
+   "id": "29453-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約131.98 km²で、奈良県の39市町村中10番目の広さです。",
+    "en": "Higashiyoshino covers about 131.98 km², ranking 10 of 39 in Nara Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29453-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉野郡に属しています（同じ郡：吉野町、大淀町、下市町、黒滝村、天川村 ほか5）。",
+    "en": "It belongs to 吉野郡 district, together with Yoshino, Oyodo, Shimoichi, Kurotaki, Tenkawa and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "29453-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松阪市、宇陀市、曽爾村、御杖村、吉野町、川上村 です。",
+    "en": "It shares land borders with Matsusaka, Uda, Soni, Mitsue, Yoshino, Kawakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

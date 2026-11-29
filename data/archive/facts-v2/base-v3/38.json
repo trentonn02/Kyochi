@@ -1,0 +1,2107 @@
+{
+ "38201": [
+  {
+   "id": "38201-site-Q3514066",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "太山寺",
+    "en": "Taisan-ji Temple"
+   },
+   "text": {
+    "ja": "太山寺（仏教寺院）は国宝に指定されています。",
+    "en": "Taisan-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3514066"
+   },
+   "period": {
+    "ja": "587年",
+    "en": "587"
+   },
+   "verification": "wikidata",
+   "qid": "Q3514066"
+  },
+  {
+   "id": "38201-site-Q3155277",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "石手寺",
+    "en": "Ishite-ji Temple"
+   },
+   "text": {
+    "ja": "石手寺（仏教寺院）は国宝に指定されています。",
+    "en": "Ishite-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3155277"
+   },
+   "period": {
+    "ja": "729年",
+    "en": "729"
+   },
+   "verification": "wikidata",
+   "qid": "Q3155277"
+  },
+  {
+   "id": "38201-site-Q3513973",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大宝寺",
+    "en": "Taihō-ji Temple"
+   },
+   "text": {
+    "ja": "大宝寺（仏教寺院）は国宝に指定されています。",
+    "en": "Taihō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3513973"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q3513973"
+  },
+  {
+   "id": "38201-site-Q981357",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松山城",
+    "en": "Matsuyama Castle"
+   },
+   "text": {
+    "ja": "松山城（日本の城）は国の史跡に指定されています。",
+    "en": "Matsuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q981357"
+   },
+   "period": {
+    "ja": "1602年",
+    "en": "1602"
+   },
+   "verification": "wikidata",
+   "qid": "Q981357"
+  },
+  {
+   "id": "38201-site-Q649463",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "湯築城",
+    "en": "Yuzuki Castle"
+   },
+   "text": {
+    "ja": "湯築城（日本の城）は国の史跡に指定されています。",
+    "en": "Yuzuki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q649463"
+   },
+   "period": {
+    "ja": "1335年",
+    "en": "1335"
+   },
+   "verification": "wikidata",
+   "qid": "Q649463"
+  },
+  {
+   "id": "38201-site-Q11426099",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "城山公園",
+    "en": "Shiroyama Park"
+   },
+   "text": {
+    "ja": "城山公園（都市公園）は国の史跡に指定されています。",
+    "en": "Shiroyama Park, an urban park, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11426099"
+   },
+   "verification": "wikidata",
+   "qid": "Q11426099"
+  },
+  {
+   "id": "38201-site-Q3155126",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "伊佐爾波神社",
+    "en": "Isaniwa Shrine"
+   },
+   "text": {
+    "ja": "伊佐爾波神社（神社）は国の重要文化財です。",
+    "en": "Isaniwa Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3155126"
+   },
+   "verification": "wikidata",
+   "qid": "Q3155126"
+  },
+  {
+   "id": "38201-site-Q11641713",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "道後温泉本館",
+    "en": "Dōgo Onsen Honkan"
+   },
+   "text": {
+    "ja": "道後温泉本館（共同浴場）は国の重要文化財です。",
+    "en": "Dōgo Onsen Honkan, a communal bath, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11641713"
+   },
+   "verification": "wikidata",
+   "qid": "Q11641713"
+  },
+  {
+   "id": "38201-site-Q1037748",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "道後温泉",
+    "en": "Dōgo Onsen"
+   },
+   "text": {
+    "ja": "道後温泉（温泉）があります。",
+    "en": "Home to Dōgo Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1037748"
+   },
+   "verification": "wikidata",
+   "qid": "Q1037748"
+  },
+  {
+   "id": "38201-site-Q7038706",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "愛媛県総合運動公園陸上競技場",
+    "en": "Ningineer Stadium"
+   },
+   "text": {
+    "ja": "愛媛県総合運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Ningineer Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7038706"
+   },
+   "verification": "wikidata",
+   "qid": "Q7038706"
+  },
+  {
+   "id": "38201-born-Q315152",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "正岡子規",
+    "en": "Masaoka Shiki"
+   },
+   "text": {
+    "ja": "正岡子規（著作家・詩人、1867年生まれ）の出生地です。",
+    "en": "Birthplace of Masaoka Shiki (writer, poet, b. 1867)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315152"
+   },
+   "verification": "wikidata",
+   "qid": "Q315152"
+  },
+  {
+   "id": "38201-born-Q3081131",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大木勉",
+    "en": "Susumu Oki"
+   },
+   "text": {
+    "ja": "大木勉（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Susumu Oki (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3081131"
+   },
+   "verification": "wikidata",
+   "qid": "Q3081131"
+  },
+  {
+   "id": "38201-born-Q2092890",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "武田治郎",
+    "en": "Jiro Takeda"
+   },
+   "text": {
+    "ja": "武田治郎（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Jiro Takeda (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2092890"
+   },
+   "verification": "wikidata",
+   "qid": "Q2092890"
+  },
+  {
+   "id": "38201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約430.45 km²で、愛媛県の20市町村中6番目の広さです。",
+    "en": "Matsuyama covers about 430.45 km², ranking 6 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は198もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 198 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 今治市、東温市、久万高原町、松前町、砥部町 です。",
+    "en": "It shares land borders with Imabari, Toon, Kumakogen, Masaki, Tobe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38202": [
+  {
+   "id": "38202-site-Q107046980",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊予国奈良原山経塚出土品",
+    "en": null
+   },
+   "text": {
+    "ja": "伊予国奈良原山経塚出土品（考古資料）は国宝に指定されています。",
+    "en": "伊予国奈良原山経塚出土品, an archaeological record, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/854"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046980"
+    }
+   ],
+   "period": {
+    "ja": "1938年指定",
+    "en": "designated 1938"
+   },
+   "verification": "official",
+   "qid": "Q107046980"
+  },
+  {
+   "id": "38202-site-Q9009869",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大三島",
+    "en": "Ōmishima"
+   },
+   "text": {
+    "ja": "大三島は国の名勝に指定されています。",
+    "en": "Ōmishima is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q9009869"
+   },
+   "verification": "wikidata",
+   "qid": "Q9009869"
+  },
+  {
+   "id": "38202-site-Q11611955",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "能島城",
+    "en": "Noshima Castle"
+   },
+   "text": {
+    "ja": "能島城（日本の城）は国の史跡に指定されています。",
+    "en": "Noshima Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11611955"
+   },
+   "verification": "wikidata",
+   "qid": "Q11611955"
+  },
+  {
+   "id": "38202-site-Q48763217",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "妙見山古墳",
+    "en": "Myōkensan Kofun"
+   },
+   "text": {
+    "ja": "妙見山古墳（遺跡）は国の史跡に指定されています。",
+    "en": "Myōkensan Kofun, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003684"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q48763217"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q48763217"
+  },
+  {
+   "id": "38202-site-Q703904",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大山祇神社",
+    "en": "Oyamazumi Shrine"
+   },
+   "text": {
+    "ja": "大山祇神社（神社）は国の重要文化財です。",
+    "en": "Oyamazumi Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q703904"
+   },
+   "verification": "wikidata",
+   "qid": "Q703904"
+  },
+  {
+   "id": "38202-site-Q1539750",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "多々羅大橋",
+    "en": "Tatara Bridge"
+   },
+   "text": {
+    "ja": "多々羅大橋（斜張橋）があります。",
+    "en": "Home to Tatara Bridge (cable-stayed bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1539750"
+   },
+   "period": {
+    "ja": "1999年",
+    "en": "1999"
+   },
+   "verification": "wikidata",
+   "qid": "Q1539750"
+  },
+  {
+   "id": "38202-site-Q1071856",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "今治城",
+    "en": "Imabari Castle"
+   },
+   "text": {
+    "ja": "今治城（日本の城）があります。",
+    "en": "Home to Imabari Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1071856"
+   },
+   "period": {
+    "ja": "1602年",
+    "en": "1602"
+   },
+   "verification": "wikidata",
+   "qid": "Q1071856"
+  },
+  {
+   "id": "38202-site-Q2740666",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "来島海峡大橋",
+    "en": "Kurushima-Kaikyō Bridge"
+   },
+   "text": {
+    "ja": "来島海峡大橋（吊橋）があります。",
+    "en": "Home to Kurushima-Kaikyō Bridge (suspension bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2740666"
+   },
+   "period": {
+    "ja": "1999年",
+    "en": "1999"
+   },
+   "verification": "wikidata",
+   "qid": "Q2740666"
+  },
+  {
+   "id": "38202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約420.27 km²で、愛媛県の20市町村中8番目の広さです。",
+    "en": "Imabari covers about 420.27 km², ranking 8 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は369もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 369 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 尾道市、松山市、西条市、東温市 です。",
+    "en": "It shares land borders with Onomichi, Matsuyama, Saijo, Toon."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38203": [
+  {
+   "id": "38203-site-Q909515",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇和島城",
+    "en": "Uwajima Castle"
+   },
+   "text": {
+    "ja": "宇和島城（日本の城）は国の史跡に指定されています。",
+    "en": "Uwajima Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q909515"
+   },
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "wikidata",
+   "qid": "Q909515"
+  },
+  {
+   "id": "38203-site-Q17218362",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "天赦園",
+    "en": "Tensha-en"
+   },
+   "text": {
+    "ja": "天赦園は国の名勝に指定されています。",
+    "en": "Tensha-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2559"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17218362"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17218362"
+  },
+  {
+   "id": "38203-site-Q11385315",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "佛木寺",
+    "en": "Butsumoku-ji Temple"
+   },
+   "text": {
+    "ja": "佛木寺（仏教寺院）があります。",
+    "en": "Home to Butsumoku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11385315"
+   },
+   "verification": "wikidata",
+   "qid": "Q11385315"
+  },
+  {
+   "id": "38203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約469.43 km²で、愛媛県の20市町村中4番目の広さです。",
+    "en": "Uwajima covers about 469.43 km², ranking 4 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は2,670もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 2,670 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西予市、松野町、鬼北町、愛南町、宿毛市、四万十市 です。",
+    "en": "It shares land borders with Seiyo, Matsuno, Kihoku, Ainan, Sukumo, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38204": [
+  {
+   "id": "38204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約133 km²で、愛媛県の20市町村中15番目の広さです。",
+    "en": "Yawatahama covers about 133 km², ranking 15 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は96もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 96 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大洲市、西予市、伊方町 です。",
+    "en": "It shares land borders with Ozu, Seiyo, Ikata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38205": [
+  {
+   "id": "38205-site-Q24869631",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "広瀬公園",
+    "en": "Hirose Park"
+   },
+   "text": {
+    "ja": "広瀬公園は国の名勝に指定されています。",
+    "en": "Hirose Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24869631"
+   },
+   "verification": "wikidata",
+   "qid": "Q24869631"
+  },
+  {
+   "id": "38205-site-Q11501924",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "新居大島",
+    "en": "Nii Ōshima"
+   },
+   "text": {
+    "ja": "新居大島（島）があります。",
+    "en": "Home to Nii Ōshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11501924"
+   },
+   "verification": "wikidata",
+   "qid": "Q11501924"
+  },
+  {
+   "id": "38205-born-Q467210",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福西崇史",
+    "en": "Takashi Fukunishi"
+   },
+   "text": {
+    "ja": "福西崇史（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Fukunishi (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q467210"
+   },
+   "verification": "wikidata",
+   "qid": "Q467210"
+  },
+  {
+   "id": "38205-born-Q195440",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福田健二",
+    "en": "Kenji Fukuda"
+   },
+   "text": {
+    "ja": "福田健二（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Kenji Fukuda (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q195440"
+   },
+   "verification": "wikidata",
+   "qid": "Q195440"
+  },
+  {
+   "id": "38205-born-Q229347",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "水樹奈々",
+    "en": "Nana Mizuki"
+   },
+   "text": {
+    "ja": "水樹奈々（ファッション・作曲家、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Nana Mizuki (fashion, composer, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q229347"
+   },
+   "verification": "wikidata",
+   "qid": "Q229347"
+  },
+  {
+   "id": "38205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約235.06 km²で、愛媛県の20市町村中12番目の広さです。",
+    "en": "Niihama covers about 235.06 km², ranking 12 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西条市、四国中央市、大川村、いの町 です。",
+    "en": "It shares land borders with Saijo, Shikokuchuo, Okawa, Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38206": [
+  {
+   "id": "38206-site-Q2744214",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "石鎚山",
+    "en": "Mount Ishizuchi"
+   },
+   "text": {
+    "ja": "石鎚山（山）があります。",
+    "en": "Home to Mount Ishizuchi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2744214"
+   },
+   "verification": "wikidata",
+   "qid": "Q2744214"
+  },
+  {
+   "id": "38206-site-Q11414184",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "吉祥寺",
+    "en": "Kichijou-ji Temple"
+   },
+   "text": {
+    "ja": "吉祥寺（仏教寺院）があります。",
+    "en": "Home to Kichijou-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11414184"
+   },
+   "verification": "wikidata",
+   "qid": "Q11414184"
+  },
+  {
+   "id": "38206-born-Q281734",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長友佑都",
+    "en": "Yūto Nagatomo"
+   },
+   "text": {
+    "ja": "長友佑都（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Yūto Nagatomo (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q281734"
+   },
+   "verification": "wikidata",
+   "qid": "Q281734"
+  },
+  {
+   "id": "38206-born-Q3299729",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川又堅碁",
+    "en": "Kengo Kawamata"
+   },
+   "text": {
+    "ja": "川又堅碁（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kengo Kawamata (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3299729"
+   },
+   "verification": "wikidata",
+   "qid": "Q3299729"
+  },
+  {
+   "id": "38206-born-Q1336975",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒河貴矢",
+    "en": "Takaya Kurokawa"
+   },
+   "text": {
+    "ja": "黒河貴矢（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Takaya Kurokawa (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1336975"
+   },
+   "verification": "wikidata",
+   "qid": "Q1336975"
+  },
+  {
+   "id": "38206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約511.31 km²で、愛媛県の20市町村中3番目の広さです。",
+    "en": "Saijo covers about 511.31 km², ranking 3 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 今治市、新居浜市、東温市、久万高原町、いの町 です。",
+    "en": "It shares land borders with Imabari, Niihama, Toon, Kumakogen, Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38207": [
+  {
+   "id": "38207-site-Q1036874",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大洲城",
+    "en": "Ōzu Castle"
+   },
+   "text": {
+    "ja": "大洲城（日本の城）は国の重要文化財です。",
+    "en": "Ōzu Castle, a Japanese castle, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1036874"
+   },
+   "period": {
+    "ja": "1331年",
+    "en": "1331"
+   },
+   "verification": "wikidata",
+   "qid": "Q1036874"
+  },
+  {
+   "id": "38207-site-Q11612440",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "臥龍山荘",
+    "en": "Garyū Sansō"
+   },
+   "text": {
+    "ja": "臥龍山荘（歴史的家屋）は国の重要文化財です。",
+    "en": "Garyū Sansō, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612440"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612440"
+  },
+  {
+   "id": "38207-site-Q11446739",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "如法寺 (大洲市)",
+    "en": null
+   },
+   "text": {
+    "ja": "如法寺 (大洲市)（仏教寺院）は国の重要文化財です。",
+    "en": "如法寺 (大洲市), a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11446739"
+   },
+   "verification": "wikidata",
+   "qid": "Q11446739"
+  },
+  {
+   "id": "38207-site-Q11661371",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "青島",
+    "en": "Aoshima"
+   },
+   "text": {
+    "ja": "青島（島）があります。",
+    "en": "Home to Aoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11661371"
+   },
+   "verification": "wikidata",
+   "qid": "Q11661371"
+  },
+  {
+   "id": "38207-born-Q247059",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森岡茂",
+    "en": "Shigeru Morioka"
+   },
+   "text": {
+    "ja": "森岡茂（サッカー選手・サッカー指導者、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Shigeru Morioka (association football player, association football coach, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q247059"
+   },
+   "verification": "wikidata",
+   "qid": "Q247059"
+  },
+  {
+   "id": "38207-born-Q56808491",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "東俊希",
+    "en": "Shunki Higashi"
+   },
+   "text": {
+    "ja": "東俊希（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Shunki Higashi (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56808491"
+   },
+   "verification": "wikidata",
+   "qid": "Q56808491"
+  },
+  {
+   "id": "38207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約433.23 km²で、愛媛県の20市町村中5番目の広さです。",
+    "en": "Ozu covers about 433.23 km², ranking 5 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は25もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 25 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八幡浜市、伊予市、西予市、内子町 です。",
+    "en": "It shares land borders with Yawatahama, Iyo, Seiyo, Uchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38210": [
+  {
+   "id": "38210-born-Q20039495",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鎌田大地",
+    "en": "Daichi Kamada"
+   },
+   "text": {
+    "ja": "鎌田大地（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Daichi Kamada (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20039495"
+   },
+   "verification": "wikidata",
+   "qid": "Q20039495"
+  },
+  {
+   "id": "38210-born-Q334997",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福岡正信",
+    "en": "Masanobu Fukuoka"
+   },
+   "text": {
+    "ja": "福岡正信（著作家・教員、1913年生まれ）の出生地です。",
+    "en": "Birthplace of Masanobu Fukuoka (writer, teacher, b. 1913)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q334997"
+   },
+   "verification": "wikidata",
+   "qid": "Q334997"
+  },
+  {
+   "id": "38210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約194.94 km²で、愛媛県の20市町村中14番目の広さです。",
+    "en": "Iyo covers about 194.94 km², ranking 14 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大洲市、松前町、砥部町、内子町 です。",
+    "en": "It shares land borders with Ozu, Masaki, Tobe, Uchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38213": [
+  {
+   "id": "38213-site-Q11449416",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇摩向山古墳",
+    "en": "Umamukaiyama Kofun"
+   },
+   "text": {
+    "ja": "宇摩向山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Umamukaiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003718"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11449416"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11449416"
+  },
+  {
+   "id": "38213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約422.31 km²で、愛媛県の20市町村中7番目の広さです。",
+    "en": "Shikokuchuo covers about 422.31 km², ranking 7 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、観音寺市、新居浜市、本山町、大豊町、土佐町 ほか1 です。",
+    "en": "It shares land borders with Miyoshi, Kan'onji, Niihama, Motoyama, Otoyo, Tosa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38214": [
+  {
+   "id": "38214-site-Q11449158",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宇和町卯之町",
+    "en": "Uwachō Unomachi"
+   },
+   "text": {
+    "ja": "宇和町卯之町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Uwachō Unomachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000089"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11449158"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/207533"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11449158"
+  },
+  {
+   "id": "38214-born-Q1524244",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大森健作",
+    "en": "Kensaku Omori"
+   },
+   "text": {
+    "ja": "大森健作（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Kensaku Omori (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1524244"
+   },
+   "verification": "wikidata",
+   "qid": "Q1524244"
+  },
+  {
+   "id": "38214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約515.69 km²で、愛媛県の20市町村中2番目の広さです。",
+    "en": "Seiyo covers about 515.69 km², ranking 2 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は116もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 116 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、八幡浜市、大洲市、久万高原町、内子町、鬼北町 ほか1 です。",
+    "en": "It shares land borders with Uwajima, Yawatahama, Ozu, Kumakogen, Uchiko, Kihoku and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38215": [
+  {
+   "id": "38215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.85 km²で、愛媛県の20市町村中13番目の広さです。",
+    "en": "Toon covers about 211.85 km², ranking 13 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松山市、今治市、西条市、久万高原町 です。",
+    "en": "It shares land borders with Matsuyama, Imabari, Saijo, Kumakogen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38356": [
+  {
+   "id": "38356-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.46 km²で、愛媛県の20市町村中19番目の広さです。",
+    "en": "Kamijima covers about 30.46 km², ranking 19 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38356-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Kamijima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38356-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は52もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 52 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38356-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "越智郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 越智郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38386": [
+  {
+   "id": "38386-site-Q106287814",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "八釜の甌穴群",
+    "en": null
+   },
+   "text": {
+    "ja": "八釜の甌穴群は国の特別天然記念物です。",
+    "en": "八釜の甌穴群 is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2541"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106287814"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173155"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q106287814"
+  },
+  {
+   "id": "38386-site-Q11474382",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "岩屋寺",
+    "en": "Iwaya-ji Temple"
+   },
+   "text": {
+    "ja": "岩屋寺は国の名勝に指定されています。",
+    "en": "Iwaya-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11474382"
+   },
+   "period": {
+    "ja": "815年",
+    "en": "815"
+   },
+   "verification": "wikidata",
+   "qid": "Q11474382"
+  },
+  {
+   "id": "38386-site-Q11360557",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上黒岩岩陰遺跡",
+    "en": "Kamikuroiwa Iwakage Site"
+   },
+   "text": {
+    "ja": "上黒岩岩陰遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kamikuroiwa Iwakage Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2560"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11360557"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139444"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11360557"
+  },
+  {
+   "id": "38386-site-Q11663794",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "面河渓",
+    "en": "Omogo-kei"
+   },
+   "text": {
+    "ja": "面河渓は国の名勝に指定されています。",
+    "en": "Omogo-kei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2540"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11663794"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11663794"
+  },
+  {
+   "id": "38386-site-Q2744214",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "石鎚山",
+    "en": "Mount Ishizuchi"
+   },
+   "text": {
+    "ja": "石鎚山（山）があります。",
+    "en": "Home to Mount Ishizuchi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2744214"
+   },
+   "verification": "wikidata",
+   "qid": "Q2744214"
+  },
+  {
+   "id": "38386-site-Q4246842",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "久万高原天体観測館",
+    "en": "Kuma Kogen Astronomical Observatory"
+   },
+   "text": {
+    "ja": "久万高原天体観測館（天文台）があります。",
+    "en": "Home to Kuma Kogen Astronomical Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4246842"
+   },
+   "verification": "wikidata",
+   "qid": "Q4246842"
+  },
+  {
+   "id": "38386-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "愛媛県の20市町村の中で最も広い自治体です（約585.21 km²）。",
+    "en": "Kumakogen is the largest of the 20 municipalities of Ehime Prefecture by area (about 585.21 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上浮穴郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 上浮穴郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松山市、西条市、西予市、東温市、砥部町、内子町 ほか4 です。",
+    "en": "It shares land borders with Matsuyama, Saijo, Seiyo, Toon, Tobe, Uchiko and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38401": [
+  {
+   "id": "38401-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "愛媛県の20市町村の中で最も狭い自治体です（約20.43 km²）。",
+    "en": "Masaki is the smallest of the 20 municipalities of Ehime Prefecture by area (about 20.43 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊予郡に属しています（同じ郡：砥部町）。",
+    "en": "It belongs to 伊予郡 district, together with Tobe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松山市、伊予市、砥部町 です。",
+    "en": "It shares land borders with Matsuyama, Iyo, Tobe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38402": [
+  {
+   "id": "38402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.85 km²で、愛媛県の20市町村中16番目の広さです。",
+    "en": "Tobe covers about 101.85 km², ranking 16 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊予郡に属しています（同じ郡：松前町）。",
+    "en": "It belongs to 伊予郡 district, together with Masaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松山市、伊予市、久万高原町、松前町、内子町 です。",
+    "en": "It shares land borders with Matsuyama, Iyo, Kumakogen, Masaki, Uchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38422": [
+  {
+   "id": "38422-site-Q11391254",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "八日市護国",
+    "en": "Yōkaichi-Gokoku"
+   },
+   "text": {
+    "ja": "八日市護国は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Yōkaichi-Gokoku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/33"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11391254"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/197000"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11391254"
+  },
+  {
+   "id": "38422-site-Q11393927",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "内子座",
+    "en": "Uchiko-za"
+   },
+   "text": {
+    "ja": "内子座（劇場）は国の重要文化財です。",
+    "en": "Uchiko-za, a theatre building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004825"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11393927"
+    }
+   ],
+   "period": {
+    "ja": "2015年指定",
+    "en": "designated 2015"
+   },
+   "verification": "official",
+   "qid": "Q11393927"
+  },
+  {
+   "id": "38422-site-Q123556061",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "内子町木蠟資料館上芳我邸",
+    "en": "Japanese Wax Museum & Kamihaga Residence"
+   },
+   "text": {
+    "ja": "内子町木蠟資料館上芳我邸（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Japanese Wax Museum & Kamihaga Residence, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123556061"
+   },
+   "verification": "wikidata",
+   "qid": "Q123556061"
+  },
+  {
+   "id": "38422-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約300.22 km²で、愛媛県の20市町村中9番目の広さです。",
+    "en": "Uchiko covers about 300.22 km², ranking 9 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "喜多郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 喜多郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大洲市、伊予市、西予市、久万高原町、砥部町 です。",
+    "en": "It shares land borders with Ozu, Iyo, Seiyo, Kumakogen, Tobe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38442": [
+  {
+   "id": "38442-site-Q867370",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "豊予海峡",
+    "en": "Hōyo Strait"
+   },
+   "text": {
+    "ja": "豊予海峡（海峡）があります。",
+    "en": "Home to Hōyo Strait (strait)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q867370"
+   },
+   "verification": "wikidata",
+   "qid": "Q867370"
+  },
+  {
+   "id": "38442-site-Q1043915",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "佐田岬半島",
+    "en": "Sadamisaki Peninsula"
+   },
+   "text": {
+    "ja": "佐田岬半島（半島）があります。",
+    "en": "Home to Sadamisaki Peninsula (peninsula)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1043915"
+   },
+   "verification": "wikidata",
+   "qid": "Q1043915"
+  },
+  {
+   "id": "38442-born-Q730065",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村修二",
+    "en": "Shuji Nakamura"
+   },
+   "text": {
+    "ja": "中村修二（教授・エンジニア、1954年生まれ）の出生地です。",
+    "en": "Birthplace of Shuji Nakamura (professor, engineer, b. 1954)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q730065"
+   },
+   "verification": "wikidata",
+   "qid": "Q730065"
+  },
+  {
+   "id": "38442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.08 km²で、愛媛県の20市町村中18番目の広さです。",
+    "en": "Ikata covers about 94.08 km², ranking 18 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38442-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は527もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 527 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西宇和郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西宇和郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八幡浜市 です。",
+    "en": "It shares land borders with Yawatahama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38484": [
+  {
+   "id": "38484-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約98.72 km²で、愛媛県の20市町村中17番目の広さです。",
+    "en": "Matsuno covers about 98.72 km², ranking 17 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38484-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北宇和郡に属しています（同じ郡：鬼北町）。",
+    "en": "It belongs to 北宇和郡 district, together with Kihoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38484-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、鬼北町、四万十市、四万十町 です。",
+    "en": "It shares land borders with Uwajima, Kihoku, Shimanto, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38488": [
+  {
+   "id": "38488-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約242.53 km²で、愛媛県の20市町村中10番目の広さです。",
+    "en": "Kihoku covers about 242.53 km², ranking 10 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38488-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北宇和郡に属しています（同じ郡：松野町）。",
+    "en": "It belongs to 北宇和郡 district, together with Matsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38488-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、西予市、松野町、檮原町、四万十町 です。",
+    "en": "It shares land borders with Uwajima, Seiyo, Matsuno, Yusuhara, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "38506": [
+  {
+   "id": "38506-site-Q131823971",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平城貝塚",
+    "en": "Hirajō Shell Mound"
+   },
+   "text": {
+    "ja": "平城貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Hirajō Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q131823971"
+   },
+   "verification": "wikidata",
+   "qid": "Q131823971"
+  },
+  {
+   "id": "38506-site-Q3192685",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "観自在寺",
+    "en": "Kanjizai-ji Temple"
+   },
+   "text": {
+    "ja": "観自在寺（仏教寺院）があります。",
+    "en": "Home to Kanjizai-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3192685"
+   },
+   "verification": "wikidata",
+   "qid": "Q3192685"
+  },
+  {
+   "id": "38506-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約239.6 km²で、愛媛県の20市町村中11番目の広さです。",
+    "en": "Ainan covers about 239.6 km², ranking 11 of 20 in Ehime Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38506-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は679もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 679 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38506-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南宇和郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南宇和郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "38506-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、宿毛市 です。",
+    "en": "It shares land borders with Uwajima, Sukumo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

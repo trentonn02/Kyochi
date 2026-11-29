@@ -1,0 +1,26 @@
+{
+  "name": "example",
+  "file": "example.csv",
+  "sheet": 1,
+  "headerRow": 1,
+  "columns": {
+    "code": "市区町村コード",
+    "pref": "都道府県",
+    "address": "所在地",
+    "titleJa": "名称",
+    "titleEn": "名称（英語）",
+    "textJa": "説明",
+    "textEn": "説明（英語）",
+    "category": "分類",
+    "url": "URL",
+    "period": "時代"
+  },
+  "source": { "name": "Example tourism dataset", "url": "https://example.jp/spots/{ID}" },
+  "id": "{ID}",
+  "category": "landmark",
+  "categoryMap": { "祭": "festival", "食": "food", "工芸": "craft", "自然": "nature", "歴史": "history", "寺": "history", "神社": "history" },
+  "priority": 2,
+  "verification": "imported",
+  "filter": { "column": "分類", "exclude": ["宿泊", "案内板"] },
+  "maxLength": { "ja": 0, "en": 0 }
+}

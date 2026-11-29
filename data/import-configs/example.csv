@@ -1,0 +1,5 @@
+ID,市区町村コード,都道府県,所在地,名称,名称（英語）,説明,説明（英語）,分類,URL,時代
+demo-1,,北海道,北海道旭川市東旭川町倉沼,旭山動物園,Asahiyama Zoo,"動物本来の動きを見せる「行動展示」で知られる動物園です。",A zoo known for "behavioural exhibits" that show animals' natural movements.,観光施設,,
+demo-2,012041,,,旭川ラーメン,Asahikawa ramen,醤油味のスープが特徴のご当地ラーメンです。,A local ramen style known for its soy-sauce broth.,食,,
+demo-3,,東京都,どこか不明,不明なスポット,,場所が特定できない行です。,,自然,,
+demo-4,,千葉県,千葉県香取市佐原,ホテル佐原,,宿泊施設の説明です。,,宿泊,,

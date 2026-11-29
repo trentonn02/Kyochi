@@ -1,0 +1,2281 @@
+{
+ "32201": [
+  {
+   "id": "32201-site-Q151776",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松江城",
+    "en": "Matsue Castle"
+   },
+   "text": {
+    "ja": "松江城（日本の城）は国宝に指定されています。",
+    "en": "Matsue Castle, a Japanese castle, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q151776"
+   },
+   "period": {
+    "ja": "1607年",
+    "en": "1607"
+   },
+   "verification": "wikidata",
+   "qid": "Q151776"
+  },
+  {
+   "id": "32201-site-Q3192477",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "神魂神社",
+    "en": "Kamosu Shrine"
+   },
+   "text": {
+    "ja": "神魂神社（神社）は国宝に指定されています。",
+    "en": "Kamosu Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3192477"
+   },
+   "verification": "wikidata",
+   "qid": "Q3192477"
+  },
+  {
+   "id": "32201-site-Q107020634",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "松江城天守",
+    "en": "Matsue Castle Keep Tower"
+   },
+   "text": {
+    "ja": "松江城天守（天守）は国宝に指定されています。",
+    "en": "Matsue Castle Keep Tower, a tenshu, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2953"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020634"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107020634"
+  },
+  {
+   "id": "32201-site-Q1151248",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "宍道湖",
+    "en": "Lake Shinji"
+   },
+   "text": {
+    "ja": "宍道湖はラムサール条約の登録湿地です。",
+    "en": "Lake Shinji is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151248"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151248"
+  },
+  {
+   "id": "32201-site-Q106714580",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大根島の熔岩隧道",
+    "en": "Daikonjima Island No. 1 Lava Tube Tunnel"
+   },
+   "text": {
+    "ja": "大根島の熔岩隧道は国の特別天然記念物です。",
+    "en": "Daikonjima Island No. 1 Lava Tube Tunnel is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2167"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106714580"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206153"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q106714580"
+  },
+  {
+   "id": "32201-site-Q11466267",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山代二子塚",
+    "en": "Yamashiro Futagozuka Kofun"
+   },
+   "text": {
+    "ja": "山代二子塚（古墳）は国の史跡に指定されています。",
+    "en": "Yamashiro Futagozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2154"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11466267"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210960"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11466267"
+  },
+  {
+   "id": "32201-site-Q11473525",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岡田山古墳",
+    "en": "Okadayama Kofun"
+   },
+   "text": {
+    "ja": "岡田山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Okadayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2216"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11473525"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163561"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11473525"
+  },
+  {
+   "id": "32201-site-Q11395855",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "出雲国府跡",
+    "en": "Izumo Kokufu"
+   },
+   "text": {
+    "ja": "出雲国府跡（国府）は国の史跡に指定されています。",
+    "en": "Izumo Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2221"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11395855"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/220594"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11395855"
+  },
+  {
+   "id": "32201-site-Q11399639",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "加賀の潜戸",
+    "en": "Kaka no kukedo"
+   },
+   "text": {
+    "ja": "加賀の潜戸は国の名勝に指定されています。",
+    "en": "Kaka no kukedo is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2161"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11399639"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139317"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11399639"
+  },
+  {
+   "id": "32201-site-Q3461072",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "佐太神社",
+    "en": "Sada Shrine"
+   },
+   "text": {
+    "ja": "佐太神社（神社）は国の重要文化財です。",
+    "en": "Sada Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3461072"
+   },
+   "verification": "wikidata",
+   "qid": "Q3461072"
+  },
+  {
+   "id": "32201-born-Q2427349",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小村徳男",
+    "en": "Norio Omura"
+   },
+   "text": {
+    "ja": "小村徳男（サッカー指導者・サッカー選手、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Norio Omura (association football coach, association football player, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2427349"
+   },
+   "verification": "wikidata",
+   "qid": "Q2427349"
+  },
+  {
+   "id": "32201-born-Q311222",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "錦織圭",
+    "en": "Kei Nishikori"
+   },
+   "text": {
+    "ja": "錦織圭（テニス選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kei Nishikori (tennis player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q311222"
+   },
+   "verification": "wikidata",
+   "qid": "Q311222"
+  },
+  {
+   "id": "32201-born-Q335177",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "若槻禮次郎",
+    "en": "Wakatsuki Reijirō"
+   },
+   "text": {
+    "ja": "若槻禮次郎（政治家、1866年生まれ）の出生地です。",
+    "en": "Birthplace of Wakatsuki Reijirō (politician, b. 1866)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335177"
+   },
+   "verification": "wikidata",
+   "qid": "Q335177"
+  },
+  {
+   "id": "32201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約574.22 km²で、島根県の19市町村中4番目の広さです。",
+    "en": "Matsue covers about 574.22 km², ranking 4 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は507もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 507 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 境港市、出雲市、安来市、雲南市 です。",
+    "en": "It shares land borders with Sakaiminato, Izumo, Yasugi, Unnan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32202": [
+  {
+   "id": "32202-site-Q121546613",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "周布古墳",
+    "en": "Sufu Kofun"
+   },
+   "text": {
+    "ja": "周布古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sufu Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2189"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q121546613"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q121546613"
+  },
+  {
+   "id": "32202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約692.26 km²で、島根県の19市町村中2番目の広さです。",
+    "en": "Hamada covers about 692.26 km², ranking 2 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,052もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,052 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 益田市、江津市、邑南町、北広島町 です。",
+    "en": "It shares land borders with Masuda, Gotsu, Onan, Kitahiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32203": [
+  {
+   "id": "32203-site-Q696362",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "出雲大社",
+    "en": "Izumo Taisha"
+   },
+   "text": {
+    "ja": "出雲大社（神社）は国宝に指定されています。",
+    "en": "Izumo Taisha, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q696362"
+   },
+   "period": {
+    "ja": "659年",
+    "en": "659"
+   },
+   "verification": "wikidata",
+   "qid": "Q696362"
+  },
+  {
+   "id": "32203-site-Q107046898",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "島根県加茂岩倉遺跡出土銅鐸",
+    "en": "Bronze Bells from the Kamo-Iwakura Site"
+   },
+   "text": {
+    "ja": "島根県加茂岩倉遺跡出土銅鐸（銅鐸）は国宝に指定されています。",
+    "en": "Bronze Bells from the Kamo-Iwakura Site, a dōtaku, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10372"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046898"
+    }
+   ],
+   "period": {
+    "ja": "1999年指定",
+    "en": "designated 1999"
+   },
+   "verification": "official",
+   "qid": "Q107046898"
+  },
+  {
+   "id": "32203-site-Q107020632",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "出雲大社本殿",
+    "en": "Honden of Izumo Taisha"
+   },
+   "text": {
+    "ja": "出雲大社本殿（本殿）は国宝に指定されています。",
+    "en": "Honden of Izumo Taisha, a honden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2971"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020632"
+    }
+   ],
+   "period": {
+    "ja": "1900年指定",
+    "en": "designated 1900"
+   },
+   "verification": "official",
+   "qid": "Q107020632"
+  },
+  {
+   "id": "32203-site-Q1151248",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "宍道湖",
+    "en": "Lake Shinji"
+   },
+   "text": {
+    "ja": "宍道湖はラムサール条約の登録湿地です。",
+    "en": "Lake Shinji is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151248"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151248"
+  },
+  {
+   "id": "32203-site-Q5508550",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "経島",
+    "en": "Fumishima"
+   },
+   "text": {
+    "ja": "経島は国の天然記念物に指定されています。",
+    "en": "Fumishima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5508550"
+   },
+   "verification": "wikidata",
+   "qid": "Q5508550"
+  },
+  {
+   "id": "32203-site-Q106287303",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上島古墳",
+    "en": "Ageshima Kofun"
+   },
+   "text": {
+    "ja": "上島古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ageshima Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2213"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106287303"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162058"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q106287303"
+  },
+  {
+   "id": "32203-site-Q109366133",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "国富中村古墳",
+    "en": "Kunidomi-Nakamura Kofun"
+   },
+   "text": {
+    "ja": "国富中村古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kunidomi-Nakamura Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003784"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109366133"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/240615"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109366133"
+  },
+  {
+   "id": "32203-site-Q122333002",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宝塚古墳",
+    "en": "Takarazuka Kofun"
+   },
+   "text": {
+    "ja": "宝塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Takarazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2168"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q122333002"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139124"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q122333002"
+  },
+  {
+   "id": "32203-site-Q11597754",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "立久恵峡",
+    "en": "Tachikue Gorge"
+   },
+   "text": {
+    "ja": "立久恵峡は国の名勝に指定されています。",
+    "en": "Tachikue Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2159"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11597754"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11597754"
+  },
+  {
+   "id": "32203-site-Q1619446",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日御碕神社",
+    "en": "Hinomisaki Shrine"
+   },
+   "text": {
+    "ja": "日御碕神社（神社）は国の重要文化財です。",
+    "en": "Hinomisaki Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1619446"
+   },
+   "verification": "wikidata",
+   "qid": "Q1619446"
+  },
+  {
+   "id": "32203-born-Q1143704",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "竹内まりや",
+    "en": "Mariya Takeuchi"
+   },
+   "text": {
+    "ja": "竹内まりや（作曲家・歌手、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Mariya Takeuchi (composer, singer, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1143704"
+   },
+   "verification": "wikidata",
+   "qid": "Q1143704"
+  },
+  {
+   "id": "32203-born-Q1771454",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柳楽智和",
+    "en": "Tomokazu Nagira"
+   },
+   "text": {
+    "ja": "柳楽智和（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Tomokazu Nagira (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1771454"
+   },
+   "verification": "wikidata",
+   "qid": "Q1771454"
+  },
+  {
+   "id": "32203-born-Q745045",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青木幹雄",
+    "en": "Mikio Aoki"
+   },
+   "text": {
+    "ja": "青木幹雄（政治家、1934年生まれ）の出生地です。",
+    "en": "Birthplace of Mikio Aoki (politician, b. 1934)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q745045"
+   },
+   "verification": "wikidata",
+   "qid": "Q745045"
+  },
+  {
+   "id": "32203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約625.72 km²で、島根県の19市町村中3番目の広さです。",
+    "en": "Izumo covers about 625.72 km², ranking 3 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は386もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 386 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松江市、大田市、雲南市、飯南町 です。",
+    "en": "It shares land borders with Matsue, Oda, Unnan, Iinan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32204": [
+  {
+   "id": "32204-site-Q11311482",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "スクモ塚古墳",
+    "en": "Sukumozuka Kofun"
+   },
+   "text": {
+    "ja": "スクモ塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sukumozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2205"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11311482"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211010"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11311482"
+  },
+  {
+   "id": "32204-site-Q132396858",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "万福寺庭園",
+    "en": "Manpuku-ji garden"
+   },
+   "text": {
+    "ja": "万福寺庭園（日本の寺院庭園）は国の史跡に指定されています。",
+    "en": "Manpuku-ji garden, a Japanese temple garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2164"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132396858"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210970"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q132396858"
+  },
+  {
+   "id": "32204-site-Q1976445",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "恐羅漢山",
+    "en": "Mount Osorakan"
+   },
+   "text": {
+    "ja": "恐羅漢山（山）があります。",
+    "en": "Home to Mount Osorakan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1976445"
+   },
+   "verification": "wikidata",
+   "qid": "Q1976445"
+  },
+  {
+   "id": "32204-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "島根県の19市町村の中で最も広い自治体です（約734.94 km²）。",
+    "en": "Masuda is the largest of the 19 municipalities of Shimane Prefecture by area (about 734.94 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は140もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 140 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜田市、津和野町、吉賀町、廿日市市、安芸太田町、北広島町 ほか2 です。",
+    "en": "It shares land borders with Hamada, Tsuwano, Yoshika, Hatsukaichi, Akiota, Kitahiroshima and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32205": [
+  {
+   "id": "32205-site-Q174139",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "石見銀山",
+    "en": "Iwami Ginzan Silver Mine"
+   },
+   "text": {
+    "ja": "石見銀山はユネスコの世界遺産に登録されています。",
+    "en": "Iwami Ginzan Silver Mine is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q174139"
+   },
+   "verification": "wikidata",
+   "qid": "Q174139"
+  },
+  {
+   "id": "32205-site-Q11562956",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "温泉津温泉",
+    "en": "Yunotsu Onsen"
+   },
+   "text": {
+    "ja": "温泉津温泉（温泉）は、世界遺産の構成資産です。",
+    "en": "Yunotsu Onsen, an onsen, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11562956"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149571"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11562956"
+  },
+  {
+   "id": "32205-site-Q11383231",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "佐毘売山神社",
+    "en": "Sahimeyama Shrine"
+   },
+   "text": {
+    "ja": "佐毘売山神社（神社）は、世界遺産の構成資産です。",
+    "en": "Sahimeyama Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11383231"
+   },
+   "verification": "wikidata",
+   "qid": "Q11383231"
+  },
+  {
+   "id": "32205-site-Q11356662",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三瓶小豆原埋没林",
+    "en": "Sanbe Azukihara Buried Forest"
+   },
+   "text": {
+    "ja": "三瓶小豆原埋没林は国の天然記念物に指定されています。",
+    "en": "Sanbe Azukihara Buried Forest is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3384"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11356662"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11356662"
+  },
+  {
+   "id": "32205-site-Q4179256",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三瓶山",
+    "en": "Mount Sanbe"
+   },
+   "text": {
+    "ja": "三瓶山（火山）があります。",
+    "en": "Home to Mount Sanbe (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4179256"
+   },
+   "verification": "wikidata",
+   "qid": "Q4179256"
+  },
+  {
+   "id": "32205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約436.33 km²で、島根県の19市町村中6番目の広さです。",
+    "en": "Oda covers about 436.33 km², ranking 6 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は451もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 451 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 出雲市、江津市、飯南町、川本町、美郷町 です。",
+    "en": "It shares land borders with Izumo, Gotsu, Iinan, Kawamoto, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32206": [
+  {
+   "id": "32206-site-Q1077275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中海",
+    "en": "Nakaumi"
+   },
+   "text": {
+    "ja": "中海はラムサール条約の登録湿地です。",
+    "en": "Nakaumi is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1077275"
+   },
+   "verification": "wikidata",
+   "qid": "Q1077275"
+  },
+  {
+   "id": "32206-site-Q1039004",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "月山富田城",
+    "en": "Gassantoda Castle"
+   },
+   "text": {
+    "ja": "月山富田城（日本の城）は国の史跡に指定されています。",
+    "en": "Gassantoda Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1039004"
+   },
+   "period": {
+    "ja": "1396年",
+    "en": "1396"
+   },
+   "verification": "wikidata",
+   "qid": "Q1039004"
+  },
+  {
+   "id": "32206-site-Q122942300",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "荒島古墳群",
+    "en": "Arashima Kofun Cluster"
+   },
+   "text": {
+    "ja": "荒島古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Arashima Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2190"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q122942300"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172875"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q122942300"
+  },
+  {
+   "id": "32206-site-Q17989005",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩舟古墳",
+    "en": "Iwafune Kofun"
+   },
+   "text": {
+    "ja": "岩舟古墳（古墳）は国の史跡に指定されています。",
+    "en": "Iwafune Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2211"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17989005"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202506"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17989005"
+  },
+  {
+   "id": "32206-site-Q3329561",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "足立美術館",
+    "en": "Adachi Museum of Art"
+   },
+   "text": {
+    "ja": "足立美術館（美術館）があります。",
+    "en": "Home to Adachi Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3329561"
+   },
+   "verification": "wikidata",
+   "qid": "Q3329561"
+  },
+  {
+   "id": "32206-site-Q18391310",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "比婆山",
+    "en": "Mount Hiba"
+   },
+   "text": {
+    "ja": "比婆山（山）があります。",
+    "en": "Home to Mount Hiba (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18391310"
+   },
+   "verification": "wikidata",
+   "qid": "Q18391310"
+  },
+  {
+   "id": "32206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約421.87 km²で、島根県の19市町村中7番目の広さです。",
+    "en": "Yasugi covers about 421.87 km², ranking 7 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市、境港市、南部町、日南町、松江市、雲南市 ほか1 です。",
+    "en": "It shares land borders with Yonago, Sakaiminato, Nanbu, Nichinan, Matsue, Unnan and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32207": [
+  {
+   "id": "32207-site-Q11405226",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "千丈渓",
+    "en": null
+   },
+   "text": {
+    "ja": "千丈渓は国の名勝に指定されています。",
+    "en": "千丈渓 is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2170"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11405226"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11405226"
+  },
+  {
+   "id": "32207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約268.86 km²で、島根県の19市町村中13番目の広さです。",
+    "en": "Gotsu covers about 268.86 km², ranking 13 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は127もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 127 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜田市、大田市、川本町、邑南町 です。",
+    "en": "It shares land borders with Hamada, Oda, Kawamoto, Onan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32209": [
+  {
+   "id": "32209-site-Q11398844",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "加茂岩倉遺跡",
+    "en": "Kamo-Iwakura Site"
+   },
+   "text": {
+    "ja": "加茂岩倉遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kamo-Iwakura Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3222"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11398844"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11398844"
+  },
+  {
+   "id": "32209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約554.43 km²で、島根県の19市町村中5番目の広さです。",
+    "en": "Unnan covers about 554.43 km², ranking 5 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松江市、出雲市、安来市、奥出雲町、飯南町、庄原市 です。",
+    "en": "It shares land borders with Matsue, Izumo, Yasugi, Okuizumo, Iinan, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32343": [
+  {
+   "id": "32343-site-Q6923566",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "船通山",
+    "en": "Mount Sentsū"
+   },
+   "text": {
+    "ja": "船通山（山）があります。",
+    "en": "Home to Mount Sentsū (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923566"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923566"
+  },
+  {
+   "id": "32343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約368.84 km²で、島根県の19市町村中9番目の広さです。",
+    "en": "Okuizumo covers about 368.84 km², ranking 9 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "仁多郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 仁多郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日南町、安来市、雲南市、庄原市 です。",
+    "en": "It shares land borders with Nichinan, Yasugi, Unnan, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32386": [
+  {
+   "id": "32386-site-Q4179256",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三瓶山",
+    "en": "Mount Sanbe"
+   },
+   "text": {
+    "ja": "三瓶山（火山）があります。",
+    "en": "Home to Mount Sanbe (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4179256"
+   },
+   "verification": "wikidata",
+   "qid": "Q4179256"
+  },
+  {
+   "id": "32386-site-Q11523683",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "来島ダム",
+    "en": "Kijima Dam"
+   },
+   "text": {
+    "ja": "来島ダム（ダム）があります。",
+    "en": "Home to Kijima Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11523683"
+   },
+   "verification": "wikidata",
+   "qid": "Q11523683"
+  },
+  {
+   "id": "32386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約243.44 km²で、島根県の19市町村中14番目の広さです。",
+    "en": "Iinan covers about 243.44 km², ranking 14 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "飯石郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 飯石郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 出雲市、大田市、雲南市、美郷町、三次市、庄原市 です。",
+    "en": "It shares land borders with Izumo, Oda, Unnan, Misato, Miyoshi, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32441": [
+  {
+   "id": "32441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約106.67 km²で、島根県の19市町村中16番目の広さです。",
+    "en": "Kawamoto covers about 106.67 km², ranking 16 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑智郡に属しています（同じ郡：美郷町、邑南町）。",
+    "en": "It belongs to 邑智郡 district, together with Misato, Onan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大田市、江津市、美郷町、邑南町 です。",
+    "en": "It shares land borders with Oda, Gotsu, Misato, Onan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32448": [
+  {
+   "id": "32448-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約283.57 km²で、島根県の19市町村中12番目の広さです。",
+    "en": "Misato covers about 283.57 km², ranking 12 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32448-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑智郡に属しています（同じ郡：川本町、邑南町）。",
+    "en": "It belongs to 邑智郡 district, together with Kawamoto, Onan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32448-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大田市、飯南町、川本町、邑南町、三次市 です。",
+    "en": "It shares land borders with Oda, Iinan, Kawamoto, Onan, Miyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32449": [
+  {
+   "id": "32449-site-Q11405226",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "千丈渓",
+    "en": null
+   },
+   "text": {
+    "ja": "千丈渓は国の名勝に指定されています。",
+    "en": "千丈渓 is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2170"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11405226"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11405226"
+  },
+  {
+   "id": "32449-site-Q11500845",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "断魚渓",
+    "en": null
+   },
+   "text": {
+    "ja": "断魚渓は国の名勝に指定されています。",
+    "en": "断魚渓 is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2186"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11500845"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11500845"
+  },
+  {
+   "id": "32449-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約420.27 km²で、島根県の19市町村中8番目の広さです。",
+    "en": "Onan covers about 420.27 km², ranking 8 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32449-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑智郡に属しています（同じ郡：川本町、美郷町）。",
+    "en": "It belongs to 邑智郡 district, together with Kawamoto, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32449-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜田市、江津市、川本町、美郷町、三次市、安芸高田市 ほか1 です。",
+    "en": "It shares land borders with Hamada, Gotsu, Kawamoto, Misato, Miyoshi, Akitakata and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32501": [
+  {
+   "id": "32501-site-Q112674539",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "津和野町津和野伝統的建造物群保存地区",
+    "en": "Tsuwano Old Street"
+   },
+   "text": {
+    "ja": "津和野町津和野伝統的建造物群保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tsuwano Old Street is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000107"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q112674539"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/270056"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q112674539"
+  },
+  {
+   "id": "32501-site-Q846305",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "津和野城",
+    "en": "Tsuwano Castle"
+   },
+   "text": {
+    "ja": "津和野城（日本の城）は国の史跡に指定されています。",
+    "en": "Tsuwano Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q846305"
+   },
+   "period": {
+    "ja": "1324年",
+    "en": "1324"
+   },
+   "verification": "wikidata",
+   "qid": "Q846305"
+  },
+  {
+   "id": "32501-site-Q11550103",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "永明寺",
+    "en": "Yōmei-ji Temple"
+   },
+   "text": {
+    "ja": "永明寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Yōmei-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11550103"
+   },
+   "period": {
+    "ja": "1420年",
+    "en": "1420"
+   },
+   "verification": "wikidata",
+   "qid": "Q11550103"
+  },
+  {
+   "id": "32501-site-Q132522315",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "西周旧居",
+    "en": "Former Residence of Nishi Amane"
+   },
+   "text": {
+    "ja": "西周旧居（歴史的家屋）は国の史跡に指定されています。",
+    "en": "Former Residence of Nishi Amane, a historic house, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2225"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132522315"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211030"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q132522315"
+  },
+  {
+   "id": "32501-site-Q11676221",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鷲原八幡宮",
+    "en": "Washibara Hachimangū"
+   },
+   "text": {
+    "ja": "鷲原八幡宮（八幡宮）は国の重要文化財です。",
+    "en": "Washibara Hachimangū, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11676221"
+   },
+   "period": {
+    "ja": "1000年",
+    "en": "1000"
+   },
+   "verification": "wikidata",
+   "qid": "Q11676221"
+  },
+  {
+   "id": "32501-born-Q356960",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森鷗外",
+    "en": "Mori Ōgai"
+   },
+   "text": {
+    "ja": "森鷗外（著作家・医師、1862年生まれ）の出生地です。",
+    "en": "Birthplace of Mori Ōgai (writer, physician, b. 1862)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q356960"
+   },
+   "verification": "wikidata",
+   "qid": "Q356960"
+  },
+  {
+   "id": "32501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約307.78 km²で、島根県の19市町村中11番目の広さです。",
+    "en": "Tsuwano covers about 307.78 km², ranking 11 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿足郡に属しています（同じ郡：吉賀町）。",
+    "en": "It belongs to 鹿足郡 district, together with Yoshika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 益田市、吉賀町、山口市、萩市 です。",
+    "en": "It shares land borders with Masuda, Yoshika, Yamaguchi, Hagi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32505": [
+  {
+   "id": "32505-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約337.33 km²で、島根県の19市町村中10番目の広さです。",
+    "en": "Yoshika covers about 337.33 km², ranking 10 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32505-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿足郡に属しています（同じ郡：津和野町）。",
+    "en": "It belongs to 鹿足郡 district, together with Tsuwano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32505-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 益田市、津和野町、山口市、岩国市、周南市 です。",
+    "en": "It shares land borders with Masuda, Tsuwano, Yamaguchi, Iwakuni, Shunan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32525": [
+  {
+   "id": "32525-site-Q11362796",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "中ノ島",
+    "en": "Nakanoshima"
+   },
+   "text": {
+    "ja": "中ノ島（島）があります。",
+    "en": "Home to Nakanoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11362796"
+   },
+   "verification": "wikidata",
+   "qid": "Q11362796"
+  },
+  {
+   "id": "32525-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.51 km²で、島根県の19市町村中18番目の広さです。",
+    "en": "Ama covers about 33.51 km², ranking 18 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32525-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Ama shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32525-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は159もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 159 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32525-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "隠岐郡に属しています（同じ郡：西ノ島町、知夫村、隠岐の島町）。",
+    "en": "It belongs to 隠岐郡 district, together with Nishinoshima, Chibu, Okinoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32526": [
+  {
+   "id": "32526-site-Q5004035",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "西ノ島",
+    "en": "Nishinoshima Island"
+   },
+   "text": {
+    "ja": "西ノ島（島）があります。",
+    "en": "Home to Nishinoshima Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5004035"
+   },
+   "verification": "wikidata",
+   "qid": "Q5004035"
+  },
+  {
+   "id": "32526-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.08 km²で、島根県の19市町村中17番目の広さです。",
+    "en": "Nishinoshima covers about 56.08 km², ranking 17 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32526-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Nishinoshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32526-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は186もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 186 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32526-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "隠岐郡に属しています（同じ郡：海士町、知夫村、隠岐の島町）。",
+    "en": "It belongs to 隠岐郡 district, together with Ama, Chibu, Okinoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32527": [
+  {
+   "id": "32527-site-Q10449219",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "知夫里島",
+    "en": "Chiburijima"
+   },
+   "text": {
+    "ja": "知夫里島（島）があります。",
+    "en": "Home to Chiburijima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10449219"
+   },
+   "verification": "wikidata",
+   "qid": "Q10449219"
+  },
+  {
+   "id": "32527-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "島根県の19市町村の中で最も狭い自治体です（約13.73 km²）。",
+    "en": "Chibu is the smallest of the 19 municipalities of Shimane Prefecture by area (about 13.73 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32527-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Chibu shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32527-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は67もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 67 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32527-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "隠岐郡に属しています（同じ郡：海士町、西ノ島町、隠岐の島町）。",
+    "en": "It belongs to 隠岐郡 district, together with Ama, Nishinoshima, Okinoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "32528": [
+  {
+   "id": "32528-site-Q11659045",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "隠岐国分寺",
+    "en": "Oki Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "隠岐国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Oki Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2179"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11659045"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172865"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11659045"
+  },
+  {
+   "id": "32528-site-Q11549109",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "水若酢神社",
+    "en": "Mizuwakasu Shrine"
+   },
+   "text": {
+    "ja": "水若酢神社（神社）は国の重要文化財です。",
+    "en": "Mizuwakasu Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549109"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549109"
+  },
+  {
+   "id": "32528-site-Q11572773",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "玉若酢命神社",
+    "en": "Tamawakasu-no-Mikoto Shrine"
+   },
+   "text": {
+    "ja": "玉若酢命神社（神社）は国の重要文化財です。",
+    "en": "Tamawakasu-no-Mikoto Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11572773"
+   },
+   "verification": "wikidata",
+   "qid": "Q11572773"
+  },
+  {
+   "id": "32528-site-Q3623017",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "島後",
+    "en": "Dōgojima"
+   },
+   "text": {
+    "ja": "島後（島）があります。",
+    "en": "Home to Dōgojima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3623017"
+   },
+   "verification": "wikidata",
+   "qid": "Q3623017"
+  },
+  {
+   "id": "32528-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約243.32 km²で、島根県の19市町村中15番目の広さです。",
+    "en": "Okinoshima covers about 243.32 km², ranking 15 of 19 in Shimane Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32528-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Okinoshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32528-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は584もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 584 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "32528-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "隠岐郡に属しています（同じ郡：海士町、西ノ島町、知夫村）。",
+    "en": "It belongs to 隠岐郡 district, together with Ama, Nishinoshima, Chibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

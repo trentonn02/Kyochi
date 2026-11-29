@@ -1,0 +1,3247 @@
+{
+ "10201": [
+  {
+   "id": "10201-site-Q17217330",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宝塔山古墳",
+    "en": "Hōtōzan Kofun"
+   },
+   "text": {
+    "ja": "宝塔山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Hōtōzan Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17217330"
+   },
+   "verification": "wikidata",
+   "qid": "Q17217330"
+  },
+  {
+   "id": "10201-site-Q17221378",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "前橋二子山古墳",
+    "en": "Maebashi-futagoyama-kofun"
+   },
+   "text": {
+    "ja": "前橋二子山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Maebashi-futagoyama-kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/532"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17221378"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17221378"
+  },
+  {
+   "id": "10201-site-Q110953901",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "岩神の飛石",
+    "en": "iwagami no tobiishi"
+   },
+   "text": {
+    "ja": "岩神の飛石は国の天然記念物に指定されています。",
+    "en": "Iwagami no tobiishi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/551"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110953901"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201256"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q110953901"
+  },
+  {
+   "id": "10201-site-Q121545070",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "阿久沢家住宅",
+    "en": "Former Akuzawa house"
+   },
+   "text": {
+    "ja": "阿久沢家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Former Akuzawa house, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/415"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q121545070"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/154955"
+    }
+   ],
+   "period": {
+    "ja": "1970年指定",
+    "en": "designated 1970"
+   },
+   "verification": "official",
+   "qid": "Q121545070"
+  },
+  {
+   "id": "10201-site-Q21655178",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "臨江閣",
+    "en": "Rinkōkaku"
+   },
+   "text": {
+    "ja": "臨江閣（歴史的建造物）は国の重要文化財です。",
+    "en": "Rinkōkaku, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21655178"
+   },
+   "period": {
+    "ja": "1884年",
+    "en": "1884"
+   },
+   "verification": "wikidata",
+   "qid": "Q21655178"
+  },
+  {
+   "id": "10201-site-Q8191836",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "群馬県立敷島公園県営陸上競技場",
+    "en": "Shoda Shoyu Stadium Gunma"
+   },
+   "text": {
+    "ja": "群馬県立敷島公園県営陸上競技場（スタジアム）があります。",
+    "en": "Home to Shoda Shoyu Stadium Gunma (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8191836"
+   },
+   "verification": "wikidata",
+   "qid": "Q8191836"
+  },
+  {
+   "id": "10201-site-Q10898917",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "前橋城",
+    "en": "Maebashi Castle"
+   },
+   "text": {
+    "ja": "前橋城（日本の城）があります。",
+    "en": "Home to Maebashi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10898917"
+   },
+   "period": {
+    "ja": "1863年",
+    "en": "1863"
+   },
+   "verification": "wikidata",
+   "qid": "Q10898917"
+  },
+  {
+   "id": "10201-born-Q287841",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "細貝萌",
+    "en": "Hajime Hosogai"
+   },
+   "text": {
+    "ja": "細貝萌（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Hajime Hosogai (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q287841"
+   },
+   "verification": "wikidata",
+   "qid": "Q287841"
+  },
+  {
+   "id": "10201-born-Q2273624",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小島伸幸",
+    "en": "Nobuyuki Kojima"
+   },
+   "text": {
+    "ja": "小島伸幸（サッカー選手、1966年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuyuki Kojima (association football player, b. 1966)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2273624"
+   },
+   "verification": "wikidata",
+   "qid": "Q2273624"
+  },
+  {
+   "id": "10201-born-Q2535483",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤口光紀",
+    "en": "Mitsunori Fujiguchi"
+   },
+   "text": {
+    "ja": "藤口光紀（サッカー選手、1949年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsunori Fujiguchi (association football player, b. 1949)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2535483"
+   },
+   "verification": "wikidata",
+   "qid": "Q2535483"
+  },
+  {
+   "id": "10201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約312.21 km²で、群馬県の35市町村中7番目の広さです。",
+    "en": "Maebashi covers about 312.21 km², ranking 7 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "赤城山",
+    "en": "Mount Akagi"
+   },
+   "text": {
+    "ja": "域内の最高地点は赤城山（標高1,828 m）です。",
+    "en": "Its highest point is Mount Akagi, at 1,828 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q415251"
+   },
+   "verification": "wikidata",
+   "qid": "Q415251"
+  },
+  {
+   "id": "10201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、桐生市、伊勢崎市、沼田市、渋川市、榛東村 ほか2 です。",
+    "en": "It shares land borders with Takasaki, Kiryu, Isesaki, Numata, Shibukawa, Shinto and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10202": [
+  {
+   "id": "10202-site-Q107044843",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "群馬県綿貫観音山古墳出土品",
+    "en": null
+   },
+   "text": {
+    "ja": "群馬県綿貫観音山古墳出土品（遺物）は国宝に指定されています。",
+    "en": "群馬県綿貫観音山古墳出土品, an archaeological find, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10004"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044843"
+    }
+   ],
+   "period": {
+    "ja": "1982年指定",
+    "en": "designated 1982"
+   },
+   "verification": "official",
+   "qid": "Q107044843"
+  },
+  {
+   "id": "10202-site-Q994006",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "箕輪城",
+    "en": "Minowa Castle"
+   },
+   "text": {
+    "ja": "箕輪城（日本の城）は国の史跡に指定されています。",
+    "en": "Minowa Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q994006"
+   },
+   "period": {
+    "ja": "1512年",
+    "en": "1512"
+   },
+   "verification": "wikidata",
+   "qid": "Q994006"
+  },
+  {
+   "id": "10202-site-Q11385853",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "保渡田古墳群",
+    "en": "Hodota Kofun Cluster"
+   },
+   "text": {
+    "ja": "保渡田古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Hodota Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/570"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11385853"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11385853"
+  },
+  {
+   "id": "10202-site-Q17222413",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "八幡観音塚古墳",
+    "en": "Kannonzuka Kofun"
+   },
+   "text": {
+    "ja": "八幡観音塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kannonzuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/558"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17222413"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204953"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17222413"
+  },
+  {
+   "id": "10202-site-Q3128007",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "榛名神社",
+    "en": "Haruna Shrine"
+   },
+   "text": {
+    "ja": "榛名神社（神社）は国の重要文化財です。",
+    "en": "Haruna Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3128007"
+   },
+   "period": {
+    "ja": "586年",
+    "en": "586"
+   },
+   "verification": "wikidata",
+   "qid": "Q3128007"
+  },
+  {
+   "id": "10202-site-Q1191690",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "榛名山",
+    "en": "Mount Haruna"
+   },
+   "text": {
+    "ja": "榛名山（山脈）があります。",
+    "en": "Home to Mount Haruna (mountain range)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191690"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191690"
+  },
+  {
+   "id": "10202-site-Q3915532",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "烏川",
+    "en": "Karasu River"
+   },
+   "text": {
+    "ja": "烏川（川）があります。",
+    "en": "Home to Karasu River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915532"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915532"
+  },
+  {
+   "id": "10202-site-Q11609688",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "群馬県立近代美術館",
+    "en": "The Museum of Modern Art, Gunma"
+   },
+   "text": {
+    "ja": "群馬県立近代美術館（美術館）があります。",
+    "en": "Home to The Museum of Modern Art, Gunma (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11609688"
+   },
+   "verification": "wikidata",
+   "qid": "Q11609688"
+  },
+  {
+   "id": "10202-born-Q250828",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中曽根康弘",
+    "en": "Yasuhiro Nakasone"
+   },
+   "text": {
+    "ja": "中曽根康弘（政治家、1918年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuhiro Nakasone (politician, b. 1918)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q250828"
+   },
+   "verification": "wikidata",
+   "qid": "Q250828"
+  },
+  {
+   "id": "10202-born-Q583806",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山口素弘",
+    "en": "Motohiro Yamaguchi"
+   },
+   "text": {
+    "ja": "山口素弘（サッカー選手・サッカー指導者、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Motohiro Yamaguchi (association football player, association football coach, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q583806"
+   },
+   "verification": "wikidata",
+   "qid": "Q583806"
+  },
+  {
+   "id": "10202-born-Q315584",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福田赳夫",
+    "en": "Takeo Fukuda"
+   },
+   "text": {
+    "ja": "福田赳夫（政治家、1905年生まれ）の出生地です。",
+    "en": "Birthplace of Takeo Fukuda (politician, b. 1905)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315584"
+   },
+   "verification": "wikidata",
+   "qid": "Q315584"
+  },
+  {
+   "id": "10202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約460.65 km²で、群馬県の35市町村中2番目の広さです。",
+    "en": "Takasaki covers about 460.65 km², ranking 2 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、渋川市、藤岡市、富岡市、安中市、榛東村 ほか6 です。",
+    "en": "It shares land borders with Maebashi, Shibukawa, Fujioka, Tomioka, Annaka, Shinto and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10203": [
+  {
+   "id": "10203-site-Q11537341",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桐生新町",
+    "en": "Kiryū Shinmachi"
+   },
+   "text": {
+    "ja": "桐生新町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kiryū Shinmachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000099"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11537341"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/254060"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11537341"
+  },
+  {
+   "id": "10203-site-Q11487959",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "彦部家住宅",
+    "en": "Hikobe Family Manor"
+   },
+   "text": {
+    "ja": "彦部家住宅（武家屋敷）は国の重要文化財です。",
+    "en": "Hikobe Family Manor, a buke yashiki, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11487959"
+   },
+   "verification": "wikidata",
+   "qid": "Q11487959"
+  },
+  {
+   "id": "10203-site-Q11537340",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桐生明治館",
+    "en": "Kiryū Meijikan"
+   },
+   "text": {
+    "ja": "桐生明治館（歴史的建造物）は国の重要文化財です。",
+    "en": "Kiryū Meijikan, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11537340"
+   },
+   "period": {
+    "ja": "1878年",
+    "en": "1878"
+   },
+   "verification": "wikidata",
+   "qid": "Q11537340"
+  },
+  {
+   "id": "10203-site-Q5157831",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大川美術館",
+    "en": "Okawa Museum of Art"
+   },
+   "text": {
+    "ja": "大川美術館（美術館）があります。",
+    "en": "Home to Okawa Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5157831"
+   },
+   "verification": "wikidata",
+   "qid": "Q5157831"
+  },
+  {
+   "id": "10203-born-Q359732",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松田直樹",
+    "en": "Naoki Matsuda"
+   },
+   "text": {
+    "ja": "松田直樹（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Matsuda (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q359732"
+   },
+   "verification": "wikidata",
+   "qid": "Q359732"
+  },
+  {
+   "id": "10203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約274.99 km²で、群馬県の35市町村中9番目の広さです。",
+    "en": "Kiryu covers about 274.99 km², ranking 9 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 足利市、佐野市、前橋市、伊勢崎市、太田市、沼田市 ほか1 です。",
+    "en": "It shares land borders with Ashikaga, Sano, Maebashi, Isesaki, Ota, Numata and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10204": [
+  {
+   "id": "10204-site-Q17210757",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "田島弥平旧宅",
+    "en": "Tajima Yahei Sericulture Farm"
+   },
+   "text": {
+    "ja": "田島弥平旧宅（家屋）は、世界遺産「富岡製糸場と絹産業遺産群」の構成資産です。",
+    "en": "Tajima Yahei Sericulture Farm, a house, is a component of the UNESCO World Heritage Site “The Tomioka Silk Mill and Related Industrial Heritage”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17210757"
+   },
+   "verification": "wikidata",
+   "qid": "Q17210757"
+  },
+  {
+   "id": "10204-born-Q1395821",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋秀人",
+    "en": "Hideto Takahashi"
+   },
+   "text": {
+    "ja": "高橋秀人（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Hideto Takahashi (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1395821"
+   },
+   "verification": "wikidata",
+   "qid": "Q1395821"
+  },
+  {
+   "id": "10204-born-Q11384094",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐藤春詠",
+    "en": "Harue Sato"
+   },
+   "text": {
+    "ja": "佐藤春詠（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Harue Sato (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11384094"
+   },
+   "verification": "wikidata",
+   "qid": "Q11384094"
+  },
+  {
+   "id": "10204-born-Q351742",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "あだち充",
+    "en": "Mitsuru Adachi"
+   },
+   "text": {
+    "ja": "あだち充（イラストレーター・日本の漫画家、1951年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuru Adachi (illustrator, mangaka, b. 1951)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q351742"
+   },
+   "verification": "wikidata",
+   "qid": "Q351742"
+  },
+  {
+   "id": "10204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約139.72 km²で、群馬県の35市町村中17番目の広さです。",
+    "en": "Isesaki covers about 139.72 km², ranking 17 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、桐生市、太田市、みどり市、玉村町、本庄市 ほか1 です。",
+    "en": "It shares land borders with Maebashi, Kiryu, Ota, Midori, Tamamura, Honjo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10205": [
+  {
+   "id": "10205-site-Q11574473",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "生品神社",
+    "en": "Ikushina Shrine"
+   },
+   "text": {
+    "ja": "生品神社（神社）は国の史跡に指定されています。",
+    "en": "Ikushina Shrine, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11574473"
+   },
+   "verification": "wikidata",
+   "qid": "Q11574473"
+  },
+  {
+   "id": "10205-site-Q11444167",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "太田天神山古墳",
+    "en": "Ōta Tenjin-yama Kofun"
+   },
+   "text": {
+    "ja": "太田天神山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ōta Tenjin-yama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/554"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11444167"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216039"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11444167"
+  },
+  {
+   "id": "10205-site-Q11362533",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "世良田東照宮",
+    "en": "Serada Tōshō-gū"
+   },
+   "text": {
+    "ja": "世良田東照宮（東照宮）は国の史跡に指定されています。",
+    "en": "Serada Tōshō-gū, a Tōshō-gū, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11362533"
+   },
+   "verification": "wikidata",
+   "qid": "Q11362533"
+  },
+  {
+   "id": "10205-site-Q1038062",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "新田金山城",
+    "en": "Kanayama Castle"
+   },
+   "text": {
+    "ja": "新田金山城（日本の城）があります。",
+    "en": "Home to Kanayama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1038062"
+   },
+   "period": {
+    "ja": "1469年",
+    "en": "1469"
+   },
+   "verification": "wikidata",
+   "qid": "Q1038062"
+  },
+  {
+   "id": "10205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約175.89 km²で、群馬県の35市町村中16番目の広さです。",
+    "en": "Ota covers about 175.89 km², ranking 16 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 足利市、桐生市、伊勢崎市、みどり市、大泉町、邑楽町 ほか2 です。",
+    "en": "It shares land borders with Ashikaga, Kiryu, Isesaki, Midori, Oizumi, Ora and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10206": [
+  {
+   "id": "10206-site-Q11416484",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吹割の滝",
+    "en": "Fukiware Falls"
+   },
+   "text": {
+    "ja": "吹割の滝は国の名勝に指定されています。",
+    "en": "Fukiware Falls is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11416484"
+   },
+   "verification": "wikidata",
+   "qid": "Q11416484"
+  },
+  {
+   "id": "10206-site-Q3695420",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "皇海山",
+    "en": "Mount Sukai"
+   },
+   "text": {
+    "ja": "皇海山（成層火山）があります。",
+    "en": "Home to Mount Sukai (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695420"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695420"
+  },
+  {
+   "id": "10206-site-Q11554573",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "沼田城",
+    "en": "Numata Castle"
+   },
+   "text": {
+    "ja": "沼田城（日本の城）があります。",
+    "en": "Home to Numata Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554573"
+   },
+   "period": {
+    "ja": "1532年",
+    "en": "1532"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554573"
+  },
+  {
+   "id": "10206-site-Q7562163",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "薗原ダム",
+    "en": "Sonohara Dam"
+   },
+   "text": {
+    "ja": "薗原ダム（ダム）があります。",
+    "en": "Home to Sonohara Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7562163"
+   },
+   "period": {
+    "ja": "1958年",
+    "en": "1958"
+   },
+   "verification": "wikidata",
+   "qid": "Q7562163"
+  },
+  {
+   "id": "10206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約444.32 km²で、群馬県の35市町村中3番目の広さです。",
+    "en": "Numata covers about 444.32 km², ranking 3 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日光市、前橋市、桐生市、渋川市、みどり市、高山村 ほか4 です。",
+    "en": "It shares land borders with Nikko, Maebashi, Kiryu, Shibukawa, Midori, Takayama and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10207": [
+  {
+   "id": "10207-site-Q11609605",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "つつじが岡公園",
+    "en": "Tsutsujigaoka Park"
+   },
+   "text": {
+    "ja": "つつじが岡公園は国の名勝に指定されています。",
+    "en": "Tsutsujigaoka Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11609605"
+   },
+   "verification": "wikidata",
+   "qid": "Q11609605"
+  },
+  {
+   "id": "10207-site-Q11666959",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "館林城",
+    "en": "Tatebayashi Castle"
+   },
+   "text": {
+    "ja": "館林城（日本の城）があります。",
+    "en": "Home to Tatebayashi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666959"
+   },
+   "period": {
+    "ja": "1590年",
+    "en": "1590"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666959"
+  },
+  {
+   "id": "10207-born-Q234306",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "向井千秋",
+    "en": "Chiaki Mukai"
+   },
+   "text": {
+    "ja": "向井千秋（宇宙飛行士・医師、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Chiaki Mukai (astronaut, physician, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q234306"
+   },
+   "verification": "wikidata",
+   "qid": "Q234306"
+  },
+  {
+   "id": "10207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.09 km²で、群馬県の35市町村中25番目の広さです。",
+    "en": "Tatebayashi covers about 61.09 km², ranking 25 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 足利市、佐野市、板倉町、明和町、千代田町、邑楽町 です。",
+    "en": "It shares land borders with Ashikaga, Sano, Itakura, Meiwa, Chiyoda, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10208": [
+  {
+   "id": "10208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約240.74 km²で、群馬県の35市町村中11番目の広さです。",
+    "en": "Shibukawa covers about 240.74 km², ranking 11 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、高崎市、沼田市、榛東村、吉岡町、中之条町 ほか3 です。",
+    "en": "It shares land borders with Maebashi, Takasaki, Numata, Shinto, Yoshioka, Nakanojo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10209": [
+  {
+   "id": "10209-site-Q17209498",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "高山社",
+    "en": "Takayama-sha"
+   },
+   "text": {
+    "ja": "高山社は、世界遺産「富岡製糸場と絹産業遺産群」の構成資産です。",
+    "en": "Takayama-sha is a component of the UNESCO World Heritage Site “The Tomioka Silk Mill and Related Industrial Heritage”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17209498"
+   },
+   "verification": "wikidata",
+   "qid": "Q17209498"
+  },
+  {
+   "id": "10209-site-Q11356265",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三波石峡",
+    "en": "Sanbaseki Gorge"
+   },
+   "text": {
+    "ja": "三波石峡は国の名勝に指定されています。",
+    "en": "Sanbaseki Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11356265"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3090"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11356265"
+  },
+  {
+   "id": "10209-site-Q7496975",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "下久保ダム",
+    "en": "Shimokubo Dam"
+   },
+   "text": {
+    "ja": "下久保ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Shimokubo Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7496975"
+   },
+   "period": {
+    "ja": "1968年",
+    "en": "1968"
+   },
+   "verification": "wikidata",
+   "qid": "Q7496975"
+  },
+  {
+   "id": "10209-born-Q470531",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "関孝和",
+    "en": "Takakazu Seki"
+   },
+   "text": {
+    "ja": "関孝和（数学者、1642年生まれ）の出生地です。",
+    "en": "Birthplace of Takakazu Seki (mathematician, b. 1642)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q470531"
+   },
+   "verification": "wikidata",
+   "qid": "Q470531"
+  },
+  {
+   "id": "10209-born-Q248029",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "堀越二郎",
+    "en": "Jiro Horikoshi"
+   },
+   "text": {
+    "ja": "堀越二郎（エンジニア・航空機関士、1903年生まれ）の出生地です。",
+    "en": "Birthplace of Jiro Horikoshi (engineer, military flight engineer, b. 1903)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q248029"
+   },
+   "verification": "wikidata",
+   "qid": "Q248029"
+  },
+  {
+   "id": "10209-born-Q6392006",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "関憲太郎",
+    "en": "Kentaro Seki"
+   },
+   "text": {
+    "ja": "関憲太郎（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Kentaro Seki (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6392006"
+   },
+   "verification": "wikidata",
+   "qid": "Q6392006"
+  },
+  {
+   "id": "10209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約180.66 km²で、群馬県の35市町村中15番目の広さです。",
+    "en": "Fujioka covers about 180.66 km², ranking 15 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、神流町、下仁田町、甘楽町、玉村町、秩父市 ほか2 です。",
+    "en": "It shares land borders with Takasaki, Kanna, Shimonita, Kanra, Tamamura, Chichibu and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10210": [
+  {
+   "id": "10210-site-Q7818931",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "富岡製糸場",
+    "en": "Tomioka Silk Mill"
+   },
+   "text": {
+    "ja": "富岡製糸場（産業博物館）は、世界遺産「富岡製糸場と絹産業遺産群」の構成資産です。",
+    "en": "Tomioka Silk Mill, an industry museum, is a component of the UNESCO World Heritage Site “The Tomioka Silk Mill and Related Industrial Heritage”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7818931"
+   },
+   "verification": "wikidata",
+   "qid": "Q7818931"
+  },
+  {
+   "id": "10210-site-Q10863796",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "一之宮貫前神社",
+    "en": "Ichinomiya Nukisaki Shrine"
+   },
+   "text": {
+    "ja": "一之宮貫前神社（神社）は国の重要文化財です。",
+    "en": "Ichinomiya Nukisaki Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10863796"
+   },
+   "period": {
+    "ja": "530年",
+    "en": "530"
+   },
+   "verification": "wikidata",
+   "qid": "Q10863796"
+  },
+  {
+   "id": "10210-site-Q11446997",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "妙義神社",
+    "en": "Myōgi Shrine"
+   },
+   "text": {
+    "ja": "妙義神社（神社）は国の重要文化財です。",
+    "en": "Myōgi Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11446997"
+   },
+   "verification": "wikidata",
+   "qid": "Q11446997"
+  },
+  {
+   "id": "10210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.1 km²で、群馬県の35市町村中19番目の広さです。",
+    "en": "Tomioka covers about 123.1 km², ranking 19 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、安中市、下仁田町、甘楽町 です。",
+    "en": "It shares land borders with Takasaki, Annaka, Shimonita, Kanra."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10211": [
+  {
+   "id": "10211-site-Q130342761",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "安中原市のスギ並木",
+    "en": null
+   },
+   "text": {
+    "ja": "安中原市のスギ並木は国の天然記念物に指定されています。",
+    "en": "安中原市のスギ並木 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/536"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q130342761"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162291"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q130342761"
+  },
+  {
+   "id": "10211-site-Q11587749",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "碓氷第三橋梁",
+    "en": "Usui Bridge No. 3"
+   },
+   "text": {
+    "ja": "碓氷第三橋梁（人道橋）は国の重要文化財です。",
+    "en": "Usui Bridge No. 3, a footbridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11587749"
+   },
+   "period": {
+    "ja": "1893年",
+    "en": "1893"
+   },
+   "verification": "wikidata",
+   "qid": "Q11587749"
+  },
+  {
+   "id": "10211-site-Q847860",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "碓氷峠",
+    "en": "Usui Pass"
+   },
+   "text": {
+    "ja": "碓氷峠（峠）があります。",
+    "en": "Home to Usui Pass (mountain pass)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q847860"
+   },
+   "verification": "wikidata",
+   "qid": "Q847860"
+  },
+  {
+   "id": "10211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約276.86 km²で、群馬県の35市町村中8番目の広さです。",
+    "en": "Annaka covers about 276.86 km², ranking 8 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、富岡市、下仁田町、軽井沢町 です。",
+    "en": "It shares land borders with Takasaki, Tomioka, Shimonita, Karuizawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10212": [
+  {
+   "id": "10212-site-Q53323",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩宿遺跡",
+    "en": "Iwajuku Site"
+   },
+   "text": {
+    "ja": "岩宿遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Iwajuku Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/568"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q53323"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q53323"
+  },
+  {
+   "id": "10212-site-Q6447760",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "草木ダム",
+    "en": "Kusaki Dam"
+   },
+   "text": {
+    "ja": "草木ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Kusaki Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6447760"
+   },
+   "period": {
+    "ja": "1977年",
+    "en": "1977"
+   },
+   "verification": "wikidata",
+   "qid": "Q6447760"
+  },
+  {
+   "id": "10212-born-Q30928074",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大矢歩",
+    "en": "Ayumi Oya"
+   },
+   "text": {
+    "ja": "大矢歩（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Ayumi Oya (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30928074"
+   },
+   "verification": "wikidata",
+   "qid": "Q30928074"
+  },
+  {
+   "id": "10212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約208.83 km²で、群馬県の35市町村中12番目の広さです。",
+    "en": "Midori covers about 208.83 km², ranking 12 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐野市、鹿沼市、日光市、桐生市、伊勢崎市、太田市 ほか1 です。",
+    "en": "It shares land borders with Sano, Kanuma, Nikko, Kiryu, Isesaki, Ota and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10344": [
+  {
+   "id": "10344-site-Q11617227",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "茅野遺跡",
+    "en": "Kayano Site"
+   },
+   "text": {
+    "ja": "茅野遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kayano Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3236"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11617227"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211900"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11617227"
+  },
+  {
+   "id": "10344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.41 km²で、群馬県の35市町村中30番目の広さです。",
+    "en": "Shinto covers about 27.41 km², ranking 30 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北群馬郡に属しています（同じ郡：吉岡町）。",
+    "en": "It belongs to 北群馬郡 district, together with Yoshioka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、高崎市、渋川市、吉岡町 です。",
+    "en": "It shares land borders with Maebashi, Takasaki, Shibukawa, Yoshioka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10345": [
+  {
+   "id": "10345-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.5 km²で、群馬県の35市町村中33番目の広さです。",
+    "en": "Yoshioka covers about 20.5 km², ranking 33 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10345-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北群馬郡に属しています（同じ郡：榛東村）。",
+    "en": "It belongs to 北群馬郡 district, together with Shinto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10345-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、渋川市、榛東村 です。",
+    "en": "It shares land borders with Maebashi, Shibukawa, Shinto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10366": [
+  {
+   "id": "10366-site-Q3892307",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高天原山",
+    "en": "Mount Takamagahara"
+   },
+   "text": {
+    "ja": "高天原山（山）があります。",
+    "en": "Home to Mount Takamagahara (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3892307"
+   },
+   "verification": "wikidata",
+   "qid": "Q3892307"
+  },
+  {
+   "id": "10366-site-Q3891235",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御巣鷹山",
+    "en": "Mount Osutaka"
+   },
+   "text": {
+    "ja": "御巣鷹山（山）があります。",
+    "en": "Home to Mount Osutaka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3891235"
+   },
+   "verification": "wikidata",
+   "qid": "Q3891235"
+  },
+  {
+   "id": "10366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約182.23 km²で、群馬県の35市町村中14番目の広さです。",
+    "en": "Ueno covers about 182.23 km², ranking 14 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多野郡に属しています（同じ郡：神流町）。",
+    "en": "It belongs to 多野郡 district, together with Kanna."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神流町、南牧村、秩父市、川上村、南相木村、北相木村 ほか1 です。",
+    "en": "It shares land borders with Kanna, Nanmoku, Chichibu, Kawakami, Minamiaiki, Kitaaiki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10367": [
+  {
+   "id": "10367-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約114.83 km²で、群馬県の35市町村中21番目の広さです。",
+    "en": "Kanna covers about 114.83 km², ranking 21 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10367-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多野郡に属しています（同じ郡：上野村）。",
+    "en": "It belongs to 多野郡 district, together with Ueno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10367-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 藤岡市、上野村、下仁田町、南牧村、秩父市、小鹿野町 です。",
+    "en": "It shares land borders with Fujioka, Ueno, Shimonita, Nanmoku, Chichibu, Ogano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10382": [
+  {
+   "id": "10382-site-Q66092099",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "荒船風穴",
+    "en": "Arafune Cold Storage"
+   },
+   "text": {
+    "ja": "荒船風穴（風穴）は、世界遺産「富岡製糸場と絹産業遺産群」の構成資産です。",
+    "en": "Arafune Cold Storage, a wind cave, is a component of the UNESCO World Heritage Site “The Tomioka Silk Mill and Related Industrial Heritage”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66092099"
+   },
+   "verification": "wikidata",
+   "qid": "Q66092099"
+  },
+  {
+   "id": "10382-site-Q17191929",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "荒船・東谷風穴蚕種貯蔵所跡",
+    "en": "Arafune-Azumaya Cold Storage Facilities"
+   },
+   "text": {
+    "ja": "荒船・東谷風穴蚕種貯蔵所跡（風穴）は国の史跡に指定されています。",
+    "en": "Arafune-Azumaya Cold Storage Facilities, a wind cave, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003658"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17191929"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17191929"
+  },
+  {
+   "id": "10382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約188.76 km²で、群馬県の35市町村中13番目の広さです。",
+    "en": "Shimonita covers about 188.76 km², ranking 13 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "甘楽郡に属しています（同じ郡：南牧村、甘楽町）。",
+    "en": "It belongs to 甘楽郡 district, together with Nanmoku, Kanra."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 藤岡市、富岡市、安中市、神流町、南牧村、甘楽町 ほか2 です。",
+    "en": "It shares land borders with Fujioka, Tomioka, Annaka, Kanna, Nanmoku, Kanra and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10383": [
+  {
+   "id": "10383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約119.07 km²で、群馬県の35市町村中20番目の広さです。",
+    "en": "Nanmoku covers about 119.07 km², ranking 20 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "甘楽郡に属しています（同じ郡：下仁田町、甘楽町）。",
+    "en": "It belongs to 甘楽郡 district, together with Shimonita, Kanra."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上野村、神流町、下仁田町、佐久市、佐久穂町 です。",
+    "en": "It shares land borders with Ueno, Kanna, Shimonita, Saku, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10384": [
+  {
+   "id": "10384-site-Q11541606",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "楽山園",
+    "en": "Rakusan-en"
+   },
+   "text": {
+    "ja": "楽山園は国の名勝に指定されています。",
+    "en": "Rakusan-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3231"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11541606"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11541606"
+  },
+  {
+   "id": "10384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.73 km²で、群馬県の35市町村中26番目の広さです。",
+    "en": "Kanra covers about 58.73 km², ranking 26 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "甘楽郡に属しています（同じ郡：下仁田町、南牧村）。",
+    "en": "It belongs to 甘楽郡 district, together with Shimonita, Nanmoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、藤岡市、富岡市、下仁田町 です。",
+    "en": "It shares land borders with Takasaki, Fujioka, Tomioka, Shimonita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10421": [
+  {
+   "id": "10421-site-Q107352659",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "芳ヶ平湿地群",
+    "en": "Yoshigadaira Wetlands"
+   },
+   "text": {
+    "ja": "芳ヶ平湿地群はラムサール条約の登録湿地です。",
+    "en": "Yoshigadaira Wetlands is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107352659"
+   },
+   "verification": "wikidata",
+   "qid": "Q107352659"
+  },
+  {
+   "id": "10421-site-Q17191929",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "荒船・東谷風穴蚕種貯蔵所跡",
+    "en": "Arafune-Azumaya Cold Storage Facilities"
+   },
+   "text": {
+    "ja": "荒船・東谷風穴蚕種貯蔵所跡（風穴）は国の史跡に指定されています。",
+    "en": "Arafune-Azumaya Cold Storage Facilities, a wind cave, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003658"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17191929"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17191929"
+  },
+  {
+   "id": "10421-born-Q313339",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小渕恵三",
+    "en": "Keizō Obuchi"
+   },
+   "text": {
+    "ja": "小渕恵三（政治家・外交官、1937年生まれ）の出生地です。",
+    "en": "Birthplace of Keizō Obuchi (politician, diplomat, b. 1937)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q313339"
+   },
+   "verification": "wikidata",
+   "qid": "Q313339"
+  },
+  {
+   "id": "10421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約440.14 km²で、群馬県の35市町村中4番目の広さです。",
+    "en": "Nakanojo covers about 440.14 km², ranking 4 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：長野原町、嬬恋村、草津町、高山村、東吾妻町）。",
+    "en": "It belongs to 吾妻郡 district, together with Naganohara, Tsumagoi, Kusatsu, Takayama, Higashiagatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 渋川市、長野原町、草津町、高山村、東吾妻町、みなかみ町 ほか3 です。",
+    "en": "It shares land borders with Shibukawa, Naganohara, Kusatsu, Takayama, Higashiagatsuma, Minakami and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10424": [
+  {
+   "id": "10424-site-Q11416636",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吾妻渓谷",
+    "en": "Agatsuma Gorge"
+   },
+   "text": {
+    "ja": "吾妻渓谷は国の名勝に指定されています。",
+    "en": "Agatsuma Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11416636"
+   },
+   "verification": "wikidata",
+   "qid": "Q11416636"
+  },
+  {
+   "id": "10424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.11 km²で、群馬県の35市町村中18番目の広さです。",
+    "en": "Naganohara covers about 134.11 km², ranking 18 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：中之条町、嬬恋村、草津町、高山村、東吾妻町）。",
+    "en": "It belongs to 吾妻郡 district, together with Nakanojo, Tsumagoi, Kusatsu, Takayama, Higashiagatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、中之条町、嬬恋村、草津町、東吾妻町、軽井沢町 です。",
+    "en": "It shares land borders with Takasaki, Nakanojo, Tsumagoi, Kusatsu, Higashiagatsuma, Karuizawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10425": [
+  {
+   "id": "10425-site-Q242730",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅間山",
+    "en": "Mount Asama"
+   },
+   "text": {
+    "ja": "浅間山（成層火山）があります。",
+    "en": "Home to Mount Asama (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242730"
+   },
+   "verification": "wikidata",
+   "qid": "Q242730"
+  },
+  {
+   "id": "10425-site-Q3695435",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "四阿山",
+    "en": "Mount Azumaya"
+   },
+   "text": {
+    "ja": "四阿山（成層火山）があります。",
+    "en": "Home to Mount Azumaya (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695435"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695435"
+  },
+  {
+   "id": "10425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約339.1 km²で、群馬県の35市町村中6番目の広さです。",
+    "en": "Tsumagoi covers about 339.1 km², ranking 6 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：中之条町、長野原町、草津町、高山村、東吾妻町）。",
+    "en": "It belongs to 吾妻郡 district, together with Nakanojo, Naganohara, Kusatsu, Takayama, Higashiagatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野原町、草津町、上田市、須坂市、小諸市、東御市 ほか3 です。",
+    "en": "It shares land borders with Naganohara, Kusatsu, Ueda, Suzaka, Komoro, Tomi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10426": [
+  {
+   "id": "10426-site-Q107352659",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "芳ヶ平湿地群",
+    "en": "Yoshigadaira Wetlands"
+   },
+   "text": {
+    "ja": "芳ヶ平湿地群はラムサール条約の登録湿地です。",
+    "en": "Yoshigadaira Wetlands is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107352659"
+   },
+   "verification": "wikidata",
+   "qid": "Q107352659"
+  },
+  {
+   "id": "10426-site-Q279915",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "草津白根山",
+    "en": "Mount Kusatsu-Shirane"
+   },
+   "text": {
+    "ja": "草津白根山（火山）があります。",
+    "en": "Home to Mount Kusatsu-Shirane (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q279915"
+   },
+   "verification": "wikidata",
+   "qid": "Q279915"
+  },
+  {
+   "id": "10426-site-Q3137477",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "草津温泉",
+    "en": "Kusatsu Onsen"
+   },
+   "text": {
+    "ja": "草津温泉（温泉）があります。",
+    "en": "Home to Kusatsu Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3137477"
+   },
+   "verification": "wikidata",
+   "qid": "Q3137477"
+  },
+  {
+   "id": "10426-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.99 km²で、群馬県の35市町村中27番目の広さです。",
+    "en": "Kusatsu covers about 48.99 km², ranking 27 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10426-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "草津白根山",
+    "en": "Mount Kusatsu-Shirane"
+   },
+   "text": {
+    "ja": "域内の最高地点は草津白根山（標高2,160 m）です。",
+    "en": "Its highest point is Mount Kusatsu-Shirane, at 2,160 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q279915"
+   },
+   "verification": "wikidata",
+   "qid": "Q279915"
+  },
+  {
+   "id": "10426-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：中之条町、長野原町、嬬恋村、高山村、東吾妻町）。",
+    "en": "It belongs to 吾妻郡 district, together with Nakanojo, Naganohara, Tsumagoi, Takayama, Higashiagatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10426-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中之条町、長野原町、嬬恋村 です。",
+    "en": "It shares land borders with Nakanojo, Naganohara, Tsumagoi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10428": [
+  {
+   "id": "10428-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.3 km²で、群馬県の35市町村中23番目の広さです。",
+    "en": "Takayama covers about 64.3 km², ranking 23 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10428-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：中之条町、長野原町、嬬恋村、草津町、東吾妻町）。",
+    "en": "It belongs to 吾妻郡 district, together with Nakanojo, Naganohara, Tsumagoi, Kusatsu, Higashiagatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10428-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼田市、渋川市、中之条町、みなかみ町 です。",
+    "en": "It shares land borders with Numata, Shibukawa, Nakanojo, Minakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10429": [
+  {
+   "id": "10429-site-Q2968290",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩櫃城",
+    "en": "Iwabitsu Castle"
+   },
+   "text": {
+    "ja": "岩櫃城（日本の城）は国の史跡に指定されています。",
+    "en": "Iwabitsu Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968290"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968290"
+  },
+  {
+   "id": "10429-site-Q11416636",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吾妻渓谷",
+    "en": "Agatsuma Gorge"
+   },
+   "text": {
+    "ja": "吾妻渓谷は国の名勝に指定されています。",
+    "en": "Agatsuma Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11416636"
+   },
+   "verification": "wikidata",
+   "qid": "Q11416636"
+  },
+  {
+   "id": "10429-site-Q130296651",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "原町の大ケヤキ",
+    "en": null
+   },
+   "text": {
+    "ja": "原町の大ケヤキは国の天然記念物に指定されています。",
+    "en": "原町の大ケヤキ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/537"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q130296651"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190332"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q130296651"
+  },
+  {
+   "id": "10429-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約254.41 km²で、群馬県の35市町村中10番目の広さです。",
+    "en": "Higashiagatsuma covers about 254.41 km², ranking 10 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10429-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾妻郡に属しています（同じ郡：中之条町、長野原町、嬬恋村、草津町、高山村）。",
+    "en": "It belongs to 吾妻郡 district, together with Nakanojo, Naganohara, Tsumagoi, Kusatsu, Takayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10429-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、渋川市、中之条町、長野原町 です。",
+    "en": "It shares land borders with Takasaki, Shibukawa, Nakanojo, Naganohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10443": [
+  {
+   "id": "10443-site-Q2043091",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "尾瀬",
+    "en": "Oze"
+   },
+   "text": {
+    "ja": "尾瀬は国の特別天然記念物です。",
+    "en": "Oze is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2043091"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3089"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173645"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2043091"
+  },
+  {
+   "id": "10443-site-Q11368383",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "丸沼ダム",
+    "en": "Marunuma Dam"
+   },
+   "text": {
+    "ja": "丸沼ダム（ダム）は国の重要文化財です。",
+    "en": "Marunuma Dam, a dam, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11368383"
+   },
+   "period": {
+    "ja": "1928年",
+    "en": "1928"
+   },
+   "verification": "wikidata",
+   "qid": "Q11368383"
+  },
+  {
+   "id": "10443-site-Q2360542",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "日光白根山",
+    "en": "Mount Nikkō-Shirane"
+   },
+   "text": {
+    "ja": "日光白根山（成層火山）があります。",
+    "en": "Home to Mount Nikkō-Shirane (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2360542"
+   },
+   "verification": "wikidata",
+   "qid": "Q2360542"
+  },
+  {
+   "id": "10443-site-Q11545926",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "武尊山",
+    "en": "Mount Hotaka"
+   },
+   "text": {
+    "ja": "武尊山（山）があります。",
+    "en": "Home to Mount Hotaka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545926"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545926"
+  },
+  {
+   "id": "10443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約392.5 km²で、群馬県の35市町村中5番目の広さです。",
+    "en": "Katashina covers about 392.5 km², ranking 5 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "利根郡に属しています（同じ郡：川場村、昭和村、みなかみ町）。",
+    "en": "It belongs to 利根郡 district, together with Kawaba, Showa, Minakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 檜枝岐村、日光市、沼田市、川場村、みなかみ町、魚沼市 です。",
+    "en": "It shares land borders with Hinoemata, Nikko, Numata, Kawaba, Minakami, Uonuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10444": [
+  {
+   "id": "10444-site-Q11545926",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "武尊山",
+    "en": "Mount Hotaka"
+   },
+   "text": {
+    "ja": "武尊山（山）があります。",
+    "en": "Home to Mount Hotaka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545926"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545926"
+  },
+  {
+   "id": "10444-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.41 km²で、群馬県の35市町村中22番目の広さです。",
+    "en": "Kawaba covers about 85.41 km², ranking 22 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10444-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "利根郡に属しています（同じ郡：片品村、昭和村、みなかみ町）。",
+    "en": "It belongs to 利根郡 district, together with Katashina, Showa, Minakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10444-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼田市、片品村、みなかみ町 です。",
+    "en": "It shares land borders with Numata, Katashina, Minakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10448": [
+  {
+   "id": "10448-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.27 km²で、群馬県の35市町村中24番目の広さです。",
+    "en": "Showa covers about 64.27 km², ranking 24 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10448-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "利根郡に属しています（同じ郡：片品村、川場村、みなかみ町）。",
+    "en": "It belongs to 利根郡 district, together with Katashina, Kawaba, Minakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10448-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼田市、渋川市 です。",
+    "en": "It shares land borders with Numata, Shibukawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10449": [
+  {
+   "id": "10449-site-Q11584192",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "矢瀬遺跡",
+    "en": "Yaze Site"
+   },
+   "text": {
+    "ja": "矢瀬遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Yaze Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/577"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11584192"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190372"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11584192"
+  },
+  {
+   "id": "10449-site-Q1109030",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "谷川岳",
+    "en": "Mount Tanigawa"
+   },
+   "text": {
+    "ja": "谷川岳（山）があります。",
+    "en": "Home to Mount Tanigawa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1109030"
+   },
+   "verification": "wikidata",
+   "qid": "Q1109030"
+  },
+  {
+   "id": "10449-site-Q3695438",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "平ヶ岳",
+    "en": "Mount Hiragatake"
+   },
+   "text": {
+    "ja": "平ヶ岳（山）があります。",
+    "en": "Home to Mount Hiragatake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695438"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695438"
+  },
+  {
+   "id": "10449-site-Q1965110",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "奈良俣ダム",
+    "en": "Naramata Dam"
+   },
+   "text": {
+    "ja": "奈良俣ダム（ロックフィルダム）があります。",
+    "en": "Home to Naramata Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1965110"
+   },
+   "period": {
+    "ja": "1990年",
+    "en": "1990"
+   },
+   "verification": "wikidata",
+   "qid": "Q1965110"
+  },
+  {
+   "id": "10449-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "群馬県の35市町村の中で最も広い自治体です（約782.57 km²）。",
+    "en": "Minakami is the largest of the 35 municipalities of Gunma Prefecture by area (about 782.57 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10449-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "利根郡に属しています（同じ郡：片品村、川場村、昭和村）。",
+    "en": "It belongs to 利根郡 district, together with Katashina, Kawaba, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10449-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼田市、中之条町、高山村、片品村、川場村、魚沼市 ほか2 です。",
+    "en": "It shares land borders with Numata, Nakanojo, Takayama, Katashina, Kawaba, Uonuma and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10464": [
+  {
+   "id": "10464-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.83 km²で、群馬県の35市町村中31番目の広さです。",
+    "en": "Tamamura covers about 25.83 km², ranking 31 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10464-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "佐波郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 佐波郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10464-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 前橋市、高崎市、伊勢崎市、藤岡市、本庄市、上里町 です。",
+    "en": "It shares land borders with Maebashi, Takasaki, Isesaki, Fujioka, Honjo, Kamisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10521": [
+  {
+   "id": "10521-site-Q11660224",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "雷電神社",
+    "en": "Raiden Shrine"
+   },
+   "text": {
+    "ja": "雷電神社（神社）は国の重要文化財です。",
+    "en": "Raiden Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11660224"
+   },
+   "period": {
+    "ja": "598年",
+    "en": "598"
+   },
+   "verification": "wikidata",
+   "qid": "Q11660224"
+  },
+  {
+   "id": "10521-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.94 km²で、群馬県の35市町村中28番目の広さです。",
+    "en": "Itakura covers about 41.94 km², ranking 28 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10521-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑楽郡に属しています（同じ郡：明和町、千代田町、大泉町、邑楽町）。",
+    "en": "It belongs to 邑楽郡 district, together with Meiwa, Chiyoda, Oizumi, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10521-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 栃木市、佐野市、館林市、明和町、加須市、羽生市 です。",
+    "en": "It shares land borders with Tochigi, Sano, Tatebayashi, Meiwa, Kazo, Hanyu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10522": [
+  {
+   "id": "10522-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.68 km²で、群馬県の35市町村中34番目の広さです。",
+    "en": "Meiwa covers about 19.68 km², ranking 34 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10522-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑楽郡に属しています（同じ郡：板倉町、千代田町、大泉町、邑楽町）。",
+    "en": "It belongs to 邑楽郡 district, together with Itakura, Chiyoda, Oizumi, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10522-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 館林市、板倉町、千代田町、行田市、羽生市 です。",
+    "en": "It shares land borders with Tatebayashi, Itakura, Chiyoda, Gyoda, Hanyu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10523": [
+  {
+   "id": "10523-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.77 km²で、群馬県の35市町村中32番目の広さです。",
+    "en": "Chiyoda covers about 21.77 km², ranking 32 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10523-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑楽郡に属しています（同じ郡：板倉町、明和町、大泉町、邑楽町）。",
+    "en": "It belongs to 邑楽郡 district, together with Itakura, Meiwa, Oizumi, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10523-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 館林市、明和町、大泉町、邑楽町、熊谷市、行田市 です。",
+    "en": "It shares land borders with Tatebayashi, Meiwa, Oizumi, Ora, Kumagaya, Gyoda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10524": [
+  {
+   "id": "10524-site-Q1610198",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大泉観測所",
+    "en": "Ōizumi Observatory"
+   },
+   "text": {
+    "ja": "大泉観測所（天文台）があります。",
+    "en": "Home to Ōizumi Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1610198"
+   },
+   "verification": "wikidata",
+   "qid": "Q1610198"
+  },
+  {
+   "id": "10524-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "群馬県の35市町村の中で最も狭い自治体です（約18.06 km²）。",
+    "en": "Oizumi is the smallest of the 35 municipalities of Gunma Prefecture by area (about 18.06 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10524-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑楽郡に属しています（同じ郡：板倉町、明和町、千代田町、邑楽町）。",
+    "en": "It belongs to 邑楽郡 district, together with Itakura, Meiwa, Chiyoda, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10524-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 太田市、千代田町、邑楽町、熊谷市 です。",
+    "en": "It shares land borders with Ota, Chiyoda, Ora, Kumagaya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "10525": [
+  {
+   "id": "10525-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.17 km²で、群馬県の35市町村中29番目の広さです。",
+    "en": "Ora covers about 31.17 km², ranking 29 of 35 in Gunma Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10525-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "邑楽郡に属しています（同じ郡：板倉町、明和町、千代田町、大泉町）。",
+    "en": "It belongs to 邑楽郡 district, together with Itakura, Meiwa, Chiyoda, Oizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "10525-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 足利市、太田市、館林市、千代田町、大泉町 です。",
+    "en": "It shares land borders with Ashikaga, Ota, Tatebayashi, Chiyoda, Oizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

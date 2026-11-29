@@ -1,0 +1,1712 @@
+{
+ "18201": [
+  {
+   "id": "18201-site-Q2968274",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "一乗谷朝倉氏遺跡",
+    "en": "Ichijōdani Asakura Family Historic Ruins"
+   },
+   "text": {
+    "ja": "一乗谷朝倉氏遺跡は国の特別名勝に指定されています。",
+    "en": "Ichijōdani Asakura Family Historic Ruins is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1062"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2968274"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/205283"
+    }
+   ],
+   "period": {
+    "ja": "1991年指定",
+    "en": "designated 1991"
+   },
+   "verification": "official",
+   "qid": "Q2968274"
+  },
+  {
+   "id": "18201-site-Q11666839",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "養浩館庭園",
+    "en": "Yōkōkan Garden"
+   },
+   "text": {
+    "ja": "養浩館庭園は国の名勝に指定されています。",
+    "en": "Yōkōkan Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1071"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11666839"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11666839"
+  },
+  {
+   "id": "18201-site-Q11569246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "燈明寺畷新田義貞戦歿伝説地",
+    "en": "Tōmyōji Nawate"
+   },
+   "text": {
+    "ja": "燈明寺畷新田義貞戦歿伝説地（戦場）は国の史跡に指定されています。",
+    "en": "Tōmyōji Nawate, a battlefield, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11569246"
+   },
+   "verification": "wikidata",
+   "qid": "Q11569246"
+  },
+  {
+   "id": "18201-site-Q1073692",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "福井城",
+    "en": "Fukui Castle"
+   },
+   "text": {
+    "ja": "福井城（日本の城）があります。",
+    "en": "Home to Fukui Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1073692"
+   },
+   "period": {
+    "ja": "1606年",
+    "en": "1606"
+   },
+   "verification": "wikidata",
+   "qid": "Q1073692"
+  },
+  {
+   "id": "18201-site-Q2969491",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "北ノ庄城",
+    "en": "Kitanosho Castle"
+   },
+   "text": {
+    "ja": "北ノ庄城（日本の城）があります。",
+    "en": "Home to Kitanosho Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969491"
+   },
+   "period": {
+    "ja": "1575年",
+    "en": "1575"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969491"
+  },
+  {
+   "id": "18201-site-Q11591483",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福井県立歴史博物館",
+    "en": "Fukui Prefectural Museum of Cultural History"
+   },
+   "text": {
+    "ja": "福井県立歴史博物館（都道府県立博物館）があります。",
+    "en": "Home to Fukui Prefectural Museum of Cultural History (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11591483"
+   },
+   "verification": "wikidata",
+   "qid": "Q11591483"
+  },
+  {
+   "id": "18201-born-Q714951",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岡田啓介",
+    "en": "Keisuke Okada"
+   },
+   "text": {
+    "ja": "岡田啓介（政治家・軍人、1868年生まれ）の出生地です。",
+    "en": "Birthplace of Keisuke Okada (politician, military personnel, b. 1868)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714951"
+   },
+   "verification": "wikidata",
+   "qid": "Q714951"
+  },
+  {
+   "id": "18201-born-Q275818",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "橋本早十",
+    "en": "Hayato Hashimoto"
+   },
+   "text": {
+    "ja": "橋本早十（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Hayato Hashimoto (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275818"
+   },
+   "verification": "wikidata",
+   "qid": "Q275818"
+  },
+  {
+   "id": "18201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約537.5 km²で、福井県の17市町村中2番目の広さです。",
+    "en": "Fukui covers about 537.5 km², ranking 2 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は664もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 664 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大野市、勝山市、鯖江市、坂井市、永平寺町、池田町 ほか1 です。",
+    "en": "It shares land borders with Ono, Katsuyama, Sabae, Sakai, Eiheiji, Ikeda and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18202": [
+  {
+   "id": "18202-site-Q11366343",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中池見湿地",
+    "en": "Nakaikemi Wetland"
+   },
+   "text": {
+    "ja": "中池見湿地はラムサール条約の登録湿地です。",
+    "en": "Nakaikemi Wetland is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11366343"
+   },
+   "verification": "wikidata",
+   "qid": "Q11366343"
+  },
+  {
+   "id": "18202-site-Q11129346",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "氣比神宮",
+    "en": "Kehi Jingū"
+   },
+   "text": {
+    "ja": "氣比神宮は国の名勝に指定されています。",
+    "en": "Kehi Jingū is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11129346"
+   },
+   "verification": "wikidata",
+   "qid": "Q11129346"
+  },
+  {
+   "id": "18202-site-Q11646283",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金ヶ崎城",
+    "en": "Kanegasaki Castle"
+   },
+   "text": {
+    "ja": "金ヶ崎城（日本の城）は国の史跡に指定されています。",
+    "en": "Kanegasaki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11646283"
+   },
+   "verification": "wikidata",
+   "qid": "Q11646283"
+  },
+  {
+   "id": "18202-site-Q11548084",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "気比松原",
+    "en": "Kehi no Matsubara"
+   },
+   "text": {
+    "ja": "気比松原は国の名勝に指定されています。",
+    "en": "Kehi no Matsubara is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1034"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11548084"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11548084"
+  },
+  {
+   "id": "18202-site-Q47419034",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "人道の港敦賀ムゼウム",
+    "en": "Port of Humanity Tsuruga Museum"
+   },
+   "text": {
+    "ja": "人道の港敦賀ムゼウム（海事博物館）があります。",
+    "en": "Home to Port of Humanity Tsuruga Museum (maritime museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q47419034"
+   },
+   "verification": "wikidata",
+   "qid": "Q47419034"
+  },
+  {
+   "id": "18202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約252.03 km²で、福井県の17市町村中5番目の広さです。",
+    "en": "Tsuruga covers about 252.03 km², ranking 5 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は238もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 238 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南越前町、美浜町、長浜市、高島市 です。",
+    "en": "It shares land borders with Minami-Echizen, Mihama, Nagahama, Takashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18204": [
+  {
+   "id": "18204-site-Q3331935g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "明通寺",
+    "en": "Myōtsū-ji Temple"
+   },
+   "text": {
+    "ja": "明通寺には国宝に指定されたものが2件あります（明通寺三重塔、明通寺本堂）。",
+    "en": "Myōtsū-ji Temple holds 2 designated National Treasures of Japan, including Three-storied Pagoda, Myōtsū-ji, Main Hall, Myōtsūji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3331935"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q3331935"
+  },
+  {
+   "id": "18204-site-Q11462628",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "小浜西組",
+    "en": "Obama Nishigumi"
+   },
+   "text": {
+    "ja": "小浜西組は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Obama Nishigumi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000085"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11462628"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203319"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11462628"
+  },
+  {
+   "id": "18204-site-Q111917585",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "蒼島暖地性植物群落",
+    "en": null
+   },
+   "text": {
+    "ja": "蒼島暖地性植物群落は国の天然記念物に指定されています。",
+    "en": "蒼島暖地性植物群落 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q111917585"
+   },
+   "verification": "wikidata",
+   "qid": "Q111917585"
+  },
+  {
+   "id": "18204-site-Q11616639",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "若狭神宮寺",
+    "en": "Wakasa Jingū-ji Temple"
+   },
+   "text": {
+    "ja": "若狭神宮寺（神宮寺）は国の重要文化財です。",
+    "en": "Wakasa Jingū-ji Temple, a jingū-ji, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11616639"
+   },
+   "verification": "wikidata",
+   "qid": "Q11616639"
+  },
+  {
+   "id": "18204-site-Q909308",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "小浜城",
+    "en": "Obama Castle"
+   },
+   "text": {
+    "ja": "小浜城（日本の城）があります。",
+    "en": "Home to Obama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q909308"
+   },
+   "period": {
+    "ja": "1641年",
+    "en": "1641"
+   },
+   "verification": "wikidata",
+   "qid": "Q909308"
+  },
+  {
+   "id": "18204-site-Q11462614",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "小浜湾",
+    "en": "Obama Bay"
+   },
+   "text": {
+    "ja": "小浜湾（湾）があります。",
+    "en": "Home to Obama Bay (bay)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11462614"
+   },
+   "verification": "wikidata",
+   "qid": "Q11462614"
+  },
+  {
+   "id": "18204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約233.62 km²で、福井県の17市町村中6番目の広さです。",
+    "en": "Obama covers about 233.62 km², ranking 6 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は242もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 242 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは おおい町、若狭町、高島市 です。",
+    "en": "It shares land borders with Oi, Wakasa, Takashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18205": [
+  {
+   "id": "18205-site-Q5353648",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根尾谷断層",
+    "en": "Neodani Fault"
+   },
+   "text": {
+    "ja": "根尾谷断層は国の特別天然記念物です。",
+    "en": "Neodani Fault is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5353648"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1249"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138374"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q5353648"
+  },
+  {
+   "id": "18205-site-Q1072530",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "大野城",
+    "en": "Ōno Castle"
+   },
+   "text": {
+    "ja": "大野城（博物館）があります。",
+    "en": "Home to Ōno Castle (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1072530"
+   },
+   "period": {
+    "ja": "1580年",
+    "en": "1580"
+   },
+   "verification": "wikidata",
+   "qid": "Q1072530"
+  },
+  {
+   "id": "18205-site-Q6922468",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "能郷白山",
+    "en": "Mount Nōgōhaku"
+   },
+   "text": {
+    "ja": "能郷白山（山）があります。",
+    "en": "Home to Mount Nōgōhaku (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922468"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922468"
+  },
+  {
+   "id": "18205-site-Q11618492",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "荒島岳",
+    "en": "Mount Arashima"
+   },
+   "text": {
+    "ja": "荒島岳（山）があります。",
+    "en": "Home to Mount Arashima (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11618492"
+   },
+   "verification": "wikidata",
+   "qid": "Q11618492"
+  },
+  {
+   "id": "18205-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福井県の17市町村の中で最も広い自治体です（約874.27 km²）。",
+    "en": "Ono is the largest of the 17 municipalities of Fukui Prefecture by area (about 874.27 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白山市、福井市、勝山市、池田町、高山市、関市 ほか3 です。",
+    "en": "It shares land borders with Hakusan, Fukui, Katsuyama, Ikeda, Takayama, Seki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18206": [
+  {
+   "id": "18206-site-Q11483206",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平泉寺白山神社",
+    "en": "Heisenji Hakusan Shrine"
+   },
+   "text": {
+    "ja": "平泉寺白山神社（神社）は国の史跡に指定されています。",
+    "en": "Heisenji Hakusan Shrine, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11483206"
+   },
+   "period": {
+    "ja": "717年",
+    "en": "717"
+   },
+   "verification": "wikidata",
+   "qid": "Q11483206"
+  },
+  {
+   "id": "18206-site-Q3247157",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福井県立恐竜博物館",
+    "en": "Fukui Prefectural Dinosaur Museum"
+   },
+   "text": {
+    "ja": "福井県立恐竜博物館（都道府県立博物館）があります。",
+    "en": "Home to Fukui Prefectural Dinosaur Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3247157"
+   },
+   "verification": "wikidata",
+   "qid": "Q3247157"
+  },
+  {
+   "id": "18206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約254.4 km²で、福井県の17市町村中4番目の広さです。",
+    "en": "Katsuyama covers about 254.4 km², ranking 4 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小松市、加賀市、白山市、福井市、大野市、坂井市 ほか1 です。",
+    "en": "It shares land borders with Komatsu, Kaga, Hakusan, Fukui, Ono, Sakai and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18207": [
+  {
+   "id": "18207-site-Q17990172",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "兜山古墳",
+    "en": "Kabutoyama Kofun"
+   },
+   "text": {
+    "ja": "兜山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kabutoyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1068"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17990172"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216379"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17990172"
+  },
+  {
+   "id": "18207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約84.77 km²で、福井県の17市町村中16番目の広さです。",
+    "en": "Sabae covers about 84.77 km², ranking 16 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福井市、越前市、越前町 です。",
+    "en": "It shares land borders with Fukui, Echizen, Echizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18208": [
+  {
+   "id": "18208-site-Q3572702",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "吉崎御坊",
+    "en": "Yoshizaki-go-bō Temple"
+   },
+   "text": {
+    "ja": "吉崎御坊（仏教寺院）があります。",
+    "en": "Home to Yoshizaki-go-bō Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3572702"
+   },
+   "period": {
+    "ja": "1471年",
+    "en": "1471"
+   },
+   "verification": "wikidata",
+   "qid": "Q3572702"
+  },
+  {
+   "id": "18208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約117.21 km²で、福井県の17市町村中14番目の広さです。",
+    "en": "Awara covers about 117.21 km², ranking 14 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加賀市、坂井市 です。",
+    "en": "It shares land borders with Kaga, Sakai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18209": [
+  {
+   "id": "18209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約231.18 km²で、福井県の17市町村中7番目の広さです。",
+    "en": "Echizen covers about 231.18 km², ranking 7 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鯖江市、池田町、南越前町、越前町 です。",
+    "en": "It shares land borders with Sabae, Ikeda, Minami-Echizen, Echizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18210": [
+  {
+   "id": "18210-site-Q648937",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "東尋坊",
+    "en": "Tōjinbō"
+   },
+   "text": {
+    "ja": "東尋坊は国の天然記念物に指定されています。",
+    "en": "Tōjinbō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1050"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q648937"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q648937"
+  },
+  {
+   "id": "18210-site-Q1143892",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "丸岡城",
+    "en": "Maruoka Castle"
+   },
+   "text": {
+    "ja": "丸岡城（日本の城）は国の重要文化財です。",
+    "en": "Maruoka Castle, a Japanese castle, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1143892"
+   },
+   "period": {
+    "ja": "1576年",
+    "en": "1576"
+   },
+   "verification": "wikidata",
+   "qid": "Q1143892"
+  },
+  {
+   "id": "18210-site-Q11566360",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "瀧谷寺",
+    "en": "Takidan-ji Temple"
+   },
+   "text": {
+    "ja": "瀧谷寺は国の名勝に指定されています。",
+    "en": "Takidan-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11566360"
+   },
+   "period": {
+    "ja": "1377年",
+    "en": "1377"
+   },
+   "verification": "wikidata",
+   "qid": "Q11566360"
+  },
+  {
+   "id": "18210-site-Q18457440",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "六呂瀬山古墳群",
+    "en": "Rokuroseyama Kofun Cluster"
+   },
+   "text": {
+    "ja": "六呂瀬山古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Rokuroseyama Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1073"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18457440"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18457440"
+  },
+  {
+   "id": "18210-site-Q21654086",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "一筆啓上 日本一短い手紙の館",
+    "en": "Brief Messages from the Heart Museum"
+   },
+   "text": {
+    "ja": "一筆啓上 日本一短い手紙の館（博物館）があります。",
+    "en": "Home to Brief Messages from the Heart Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21654086"
+   },
+   "verification": "wikidata",
+   "qid": "Q21654086"
+  },
+  {
+   "id": "18210-born-Q11516633",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "有町紗央里",
+    "en": "Saori Arimachi"
+   },
+   "text": {
+    "ja": "有町紗央里（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Saori Arimachi (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11516633"
+   },
+   "verification": "wikidata",
+   "qid": "Q11516633"
+  },
+  {
+   "id": "18210-born-Q230430",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋愛",
+    "en": "Ai Takahashi"
+   },
+   "text": {
+    "ja": "高橋愛（俳優・モデル、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Ai Takahashi (actor, model, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q230430"
+   },
+   "verification": "wikidata",
+   "qid": "Q230430"
+  },
+  {
+   "id": "18210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約210.1 km²で、福井県の17市町村中9番目の広さです。",
+    "en": "Sakai covers about 210.1 km², ranking 9 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は73もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 73 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加賀市、福井市、勝山市、あわら市、永平寺町 です。",
+    "en": "It shares land borders with Kaga, Fukui, Katsuyama, Awara, Eiheiji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18322": [
+  {
+   "id": "18322-site-Q1303633",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "永平寺",
+    "en": "Eihei-ji Temple"
+   },
+   "text": {
+    "ja": "永平寺（仏教寺院）は国の重要文化財です。",
+    "en": "Eihei-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1303633"
+   },
+   "period": {
+    "ja": "1244年",
+    "en": "1244"
+   },
+   "verification": "wikidata",
+   "qid": "Q1303633"
+  },
+  {
+   "id": "18322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.63 km²で、福井県の17市町村中15番目の広さです。",
+    "en": "Eiheiji covers about 94.63 km², ranking 15 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吉田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 吉田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福井市、勝山市、坂井市 です。",
+    "en": "It shares land borders with Fukui, Katsuyama, Sakai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18382": [
+  {
+   "id": "18382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約195.06 km²で、福井県の17市町村中10番目の広さです。",
+    "en": "Ikeda covers about 195.06 km², ranking 10 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "今立郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 今立郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福井市、大野市、越前市、南越前町、揖斐川町 です。",
+    "en": "It shares land borders with Fukui, Ono, Echizen, Minami-Echizen, Ibigawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18404": [
+  {
+   "id": "18404-site-Q105063771",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "今庄宿",
+    "en": "Imajo-juku"
+   },
+   "text": {
+    "ja": "今庄宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Imajo-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000129"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105063771"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/585183"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105063771"
+  },
+  {
+   "id": "18404-site-Q30925000",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湯尾峠",
+    "en": "Yunoo Pass"
+   },
+   "text": {
+    "ja": "湯尾峠は国の名勝に指定されています。",
+    "en": "Yunoo Pass is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30925000"
+   },
+   "verification": "wikidata",
+   "qid": "Q30925000"
+  },
+  {
+   "id": "18404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約344.41 km²で、福井県の17市町村中3番目の広さです。",
+    "en": "Minami-Echizen covers about 344.41 km², ranking 3 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18404-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は200もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 200 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南条郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南条郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 敦賀市、越前市、池田町、越前町、揖斐川町、長浜市 です。",
+    "en": "It shares land borders with Tsuruga, Echizen, Ikeda, Echizen, Ibigawa, Nagahama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18423": [
+  {
+   "id": "18423-site-Q107045447",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "梵鐘 劔神社",
+    "en": null
+   },
+   "text": {
+    "ja": "梵鐘 劔神社（伝統工芸品）は国宝に指定されています。",
+    "en": "梵鐘 劔神社, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/479"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045447"
+    }
+   ],
+   "period": {
+    "ja": "1902年指定",
+    "en": "designated 1902"
+   },
+   "verification": "official",
+   "qid": "Q107045447"
+  },
+  {
+   "id": "18423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約153.45 km²で、福井県の17市町村中12番目の広さです。",
+    "en": "Echizen covers about 153.45 km², ranking 12 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18423-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は309もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 309 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "丹生郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 丹生郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福井市、鯖江市、越前市、南越前町 です。",
+    "en": "It shares land borders with Fukui, Sabae, Echizen, Minami-Echizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18442": [
+  {
+   "id": "18442-site-Q11355482",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三方五湖",
+    "en": "Mikata Five Lakes"
+   },
+   "text": {
+    "ja": "三方五湖は国の名勝に指定されています。",
+    "en": "Mikata Five Lakes is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1060"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11355482"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11355482"
+  },
+  {
+   "id": "18442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約152.71 km²で、福井県の17市町村中13番目の広さです。",
+    "en": "Mihama covers about 152.71 km², ranking 13 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18442-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は422もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 422 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三方郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三方郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 敦賀市、若狭町、高島市 です。",
+    "en": "It shares land borders with Tsuruga, Wakasa, Takashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18481": [
+  {
+   "id": "18481-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福井県の17市町村の中で最も狭い自治体です（約72.56 km²）。",
+    "en": "Takahama is the smallest of the 17 municipalities of Fukui Prefecture by area (about 72.56 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18481-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は317もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 317 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18481-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大飯郡に属しています（同じ郡：おおい町）。",
+    "en": "It belongs to 大飯郡 district, together with Oi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18481-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは おおい町、舞鶴市、綾部市 です。",
+    "en": "It shares land borders with Oi, Maizuru, Ayabe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18483": [
+  {
+   "id": "18483-site-Q11462614",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "小浜湾",
+    "en": "Obama Bay"
+   },
+   "text": {
+    "ja": "小浜湾（湾）があります。",
+    "en": "Home to Obama Bay (bay)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11462614"
+   },
+   "verification": "wikidata",
+   "qid": "Q11462614"
+  },
+  {
+   "id": "18483-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約212.66 km²で、福井県の17市町村中8番目の広さです。",
+    "en": "Oi covers about 212.66 km², ranking 8 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18483-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は239もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 239 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18483-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大飯郡に属しています（同じ郡：高浜町）。",
+    "en": "It belongs to 大飯郡 district, together with Takahama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18483-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小浜市、高浜町、高島市、綾部市、南丹市 です。",
+    "en": "It shares land borders with Obama, Takahama, Takashima, Ayabe, Nantan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "18501": [
+  {
+   "id": "18501-site-Q11567891",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "熊川宿",
+    "en": "Kumagawa-juku"
+   },
+   "text": {
+    "ja": "熊川宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kumagawa-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/43"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11567891"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203279"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11567891"
+  },
+  {
+   "id": "18501-site-Q11355482",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三方五湖",
+    "en": "Mikata Five Lakes"
+   },
+   "text": {
+    "ja": "三方五湖は国の名勝に指定されています。",
+    "en": "Mikata Five Lakes is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1060"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11355482"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11355482"
+  },
+  {
+   "id": "18501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約178.88 km²で、福井県の17市町村中11番目の広さです。",
+    "en": "Wakasa covers about 178.88 km², ranking 11 of 17 in Fukui Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18501-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は297もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 297 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三方上中郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三方上中郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "18501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小浜市、美浜町、高島市 です。",
+    "en": "It shares land borders with Obama, Mihama, Takashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

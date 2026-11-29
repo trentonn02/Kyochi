@@ -1,0 +1,6534 @@
+{
+ "27100": [
+  {
+   "id": "27100-site-Q107045764",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "飛青磁花生",
+    "en": "BOTTLE, celadon with iron brown spots"
+   },
+   "text": {
+    "ja": "飛青磁花生（伝統工芸品）は国宝に指定されています。",
+    "en": "BOTTLE, celadon with iron brown spots, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/339"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045764"
+    }
+   ],
+   "period": {
+    "ja": "1941年指定",
+    "en": "designated 1941"
+   },
+   "verification": "official",
+   "qid": "Q107045764"
+  },
+  {
+   "id": "27100-site-Q107045772",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "油滴天目茶碗",
+    "en": "Yuteki Tenmoku"
+   },
+   "text": {
+    "ja": "油滴天目茶碗（伝統工芸品）は国宝に指定されています。",
+    "en": "Yuteki Tenmoku, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/296"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045772"
+    }
+   ],
+   "period": {
+    "ja": "1931年指定",
+    "en": "designated 1931"
+   },
+   "verification": "official",
+   "qid": "Q107045772"
+  },
+  {
+   "id": "27100-site-Q107045739",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "石川年足墓誌",
+    "en": "Epitaph of Ishikawa no Toshitari"
+   },
+   "text": {
+    "ja": "石川年足墓誌（エピタフ）は国宝に指定されています。",
+    "en": "Epitaph of Ishikawa no Toshitari, an epitaph, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/835"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045739"
+    }
+   ],
+   "period": {
+    "ja": "1911年指定",
+    "en": "designated 1911"
+   },
+   "verification": "official",
+   "qid": "Q107045739"
+  },
+  {
+   "id": "27100-site-Q3608523",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "難波宮",
+    "en": "Naniwa Palace"
+   },
+   "text": {
+    "ja": "難波宮（宮殿）は国の史跡に指定されています。",
+    "en": "Naniwa Palace, a palace, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3608523"
+   },
+   "verification": "wikidata",
+   "qid": "Q3608523"
+  },
+  {
+   "id": "27100-site-Q5371810",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "天神祭",
+    "en": "Tenjin Matsuri"
+   },
+   "text": {
+    "ja": "天神祭が行われます。",
+    "en": "Tenjin Matsuri is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5371810"
+   },
+   "verification": "wikidata",
+   "qid": "Q5371810"
+  },
+  {
+   "id": "27100-site-Q7105601",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "大阪府立中之島図書館",
+    "en": "Osaka Prefectural Nakanoshima Library"
+   },
+   "text": {
+    "ja": "大阪府立中之島図書館（都道府県立図書館）は国の重要文化財です。",
+    "en": "Osaka Prefectural Nakanoshima Library, a prefectural library of Japan, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7105601"
+   },
+   "verification": "wikidata",
+   "qid": "Q7105601"
+  },
+  {
+   "id": "27100-site-Q11261549",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大江橋",
+    "en": "Ōe Bridge"
+   },
+   "text": {
+    "ja": "大江橋（アーチ橋）は国の重要文化財です。",
+    "en": "Ōe Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11261549"
+   },
+   "period": {
+    "ja": "1935年",
+    "en": "1935"
+   },
+   "verification": "wikidata",
+   "qid": "Q11261549"
+  },
+  {
+   "id": "27100-site-Q11607435",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "綿業会館",
+    "en": "Mengyo Kaikan"
+   },
+   "text": {
+    "ja": "綿業会館（建築物）は国の重要文化財です。",
+    "en": "Mengyo Kaikan, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11607435"
+   },
+   "verification": "wikidata",
+   "qid": "Q11607435"
+  },
+  {
+   "id": "27100-site-Q128836",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大阪ドーム",
+    "en": "Kyocera Dome Osaka"
+   },
+   "text": {
+    "ja": "大阪ドーム（ドーム）があります。",
+    "en": "Home to Kyocera Dome Osaka (dome)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q128836"
+   },
+   "verification": "wikidata",
+   "qid": "Q128836"
+  },
+  {
+   "id": "27100-site-Q1098123",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "石山本願寺",
+    "en": "Ishiyama Hongan-ji"
+   },
+   "text": {
+    "ja": "石山本願寺（廃寺）があります。",
+    "en": "Home to Ishiyama Hongan-ji (former Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1098123"
+   },
+   "period": {
+    "ja": "1496年",
+    "en": "1496"
+   },
+   "verification": "wikidata",
+   "qid": "Q1098123"
+  },
+  {
+   "id": "27100-born-Q43736",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川端康成",
+    "en": "Yasunari Kawabata"
+   },
+   "text": {
+    "ja": "川端康成（脚本家・詩人、1899年生まれ）の出生地です。",
+    "en": "Birthplace of Yasunari Kawabata (screenwriter, poet, b. 1899)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q43736"
+   },
+   "verification": "wikidata",
+   "qid": "Q43736"
+  },
+  {
+   "id": "27100-born-Q331991",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岡田武史",
+    "en": "Takeshi Okada"
+   },
+   "text": {
+    "ja": "岡田武史（サッカー指導者・サッカー選手、1956年生まれ）の出生地です。",
+    "en": "Birthplace of Takeshi Okada (association football coach, association football player, b. 1956)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331991"
+   },
+   "verification": "wikidata",
+   "qid": "Q331991"
+  },
+  {
+   "id": "27100-born-Q210095",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柿谷曜一朗",
+    "en": "Yoichiro Kakitani"
+   },
+   "text": {
+    "ja": "柿谷曜一朗（サッカー選手・サッカー解説者、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Yoichiro Kakitani (association football player, soccer commentator, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q210095"
+   },
+   "verification": "wikidata",
+   "qid": "Q210095"
+  },
+  {
+   "id": "27100-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "大阪府の43市町村の中で最も広い自治体です（約226.02 km²）。",
+    "en": "Osaka is the largest of the 43 municipalities of Osaka Prefecture by area (about 226.02 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市、豊中市、吹田市、守口市、八尾市、松原市 ほか5 です。",
+    "en": "It shares land borders with Sakai, Toyonaka, Suita, Moriguchi, Yao, Matsubara and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27102": [
+  {
+   "id": "27102-site-Q107045980",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "藤田美術館蔵薬師寺経",
+    "en": null
+   },
+   "text": {
+    "ja": "藤田美術館蔵薬師寺経（古典籍）は国宝に指定されています。",
+    "en": "藤田美術館蔵薬師寺経, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/768"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045980"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107045980"
+  },
+  {
+   "id": "27102-site-Q107045855",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "花蝶蒔絵挾軾",
+    "en": null
+   },
+   "text": {
+    "ja": "花蝶蒔絵挾軾（伝統工芸品）は国宝に指定されています。",
+    "en": "花蝶蒔絵挾軾, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/507"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045855"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "official",
+   "qid": "Q107045855"
+  },
+  {
+   "id": "27102-site-Q7450922",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "泉布観",
+    "en": "Senpukan"
+   },
+   "text": {
+    "ja": "泉布観（歴史的建造物）は国の重要文化財です。",
+    "en": "Senpukan, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7450922"
+   },
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "wikidata",
+   "qid": "Q7450922"
+  },
+  {
+   "id": "27102-site-Q11511137",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧造幣寮鋳造所正面玄関",
+    "en": "Old Sakuranomiya Public Hall"
+   },
+   "text": {
+    "ja": "旧造幣寮鋳造所正面玄関（歴史的建造物）は国の重要文化財です。",
+    "en": "Old Sakuranomiya Public Hall, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511137"
+   },
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511137"
+  },
+  {
+   "id": "27102-site-Q3329563",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "藤田美術館",
+    "en": "Fujita Art Museum"
+   },
+   "text": {
+    "ja": "藤田美術館（美術館）があります。",
+    "en": "Home to Fujita Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3329563"
+   },
+   "verification": "wikidata",
+   "qid": "Q3329563"
+  },
+  {
+   "id": "27102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市東淀川区、大阪市旭区、大阪市城東区、大阪市北区、大阪市中央区 です。",
+    "en": "It shares land borders with Higashiyodogawa, Asahi, Joto, Kita, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27103": [
+  {
+   "id": "27103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市此花区、大阪市西区、大阪市西淀川区、大阪市淀川区、大阪市北区 です。",
+    "en": "It shares land borders with Konohana, Nishi, Nishiyodogawa, Yodogawa, Kita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27104": [
+  {
+   "id": "27104-site-Q1375103",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ユニバーサル・スタジオ・ジャパン",
+    "en": "Universal Studios Japan"
+   },
+   "text": {
+    "ja": "ユニバーサル・スタジオ・ジャパン（テーマ・パーク）があります。",
+    "en": "Home to Universal Studios Japan (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1375103"
+   },
+   "verification": "wikidata",
+   "qid": "Q1375103"
+  },
+  {
+   "id": "27104-site-Q11431648",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "夢洲",
+    "en": "Yumeshima"
+   },
+   "text": {
+    "ja": "夢洲（人工島）があります。",
+    "en": "Home to Yumeshima (artificial island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11431648"
+   },
+   "verification": "wikidata",
+   "qid": "Q11431648"
+  },
+  {
+   "id": "27104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市福島区、大阪市西区、大阪市港区、大阪市西淀川区 です。",
+    "en": "It shares land borders with Fukushima, Nishi, Minato, Nishiyodogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27106": [
+  {
+   "id": "27106-site-Q128836",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大阪ドーム",
+    "en": "Kyocera Dome Osaka"
+   },
+   "text": {
+    "ja": "大阪ドーム（ドーム）があります。",
+    "en": "Home to Kyocera Dome Osaka (dome)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q128836"
+   },
+   "verification": "wikidata",
+   "qid": "Q128836"
+  },
+  {
+   "id": "27106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市福島区、大阪市此花区、大阪市港区、大阪市大正区、大阪市浪速区、大阪市北区 ほか1 です。",
+    "en": "It shares land borders with Fukushima, Konohana, Minato, Taisho, Naniwa, Kita and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27107": [
+  {
+   "id": "27107-site-Q1191885",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "海遊館",
+    "en": "Osaka Aquarium Kaiyukan"
+   },
+   "text": {
+    "ja": "海遊館（水族館）があります。",
+    "en": "Home to Osaka Aquarium Kaiyukan (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191885"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191885"
+  },
+  {
+   "id": "27107-born-Q208220",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安藤忠雄",
+    "en": "Tadao Ando"
+   },
+   "text": {
+    "ja": "安藤忠雄（建築家、1941年生まれ）の出生地です。",
+    "en": "Birthplace of Tadao Ando (architect, b. 1941)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q208220"
+   },
+   "verification": "wikidata",
+   "qid": "Q208220"
+  },
+  {
+   "id": "27107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市此花区、大阪市西区、大阪市大正区 です。",
+    "en": "It shares land borders with Konohana, Nishi, Taisho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27108": [
+  {
+   "id": "27108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市西区、大阪市港区、大阪市浪速区、大阪市西成区、大阪市住之江区 です。",
+    "en": "It shares land borders with Nishi, Minato, Naniwa, Nishinari, Suminoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27109": [
+  {
+   "id": "27109-site-Q11400541",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "勝鬘院",
+    "en": "Shōman-in Temple"
+   },
+   "text": {
+    "ja": "勝鬘院（仏教寺院）は国の重要文化財です。",
+    "en": "Shōman-in Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11400541"
+   },
+   "period": {
+    "ja": "593年",
+    "en": "593"
+   },
+   "verification": "wikidata",
+   "qid": "Q11400541"
+  },
+  {
+   "id": "27109-site-Q11419826",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "四天王寺本坊庭園",
+    "en": "Shitennō-ji Honbō Garden"
+   },
+   "text": {
+    "ja": "四天王寺本坊庭園（日本庭園）は国の重要文化財です。",
+    "en": "Shitennō-ji Honbō Garden, a Japanese garden, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11419826"
+   },
+   "verification": "wikidata",
+   "qid": "Q11419826"
+  },
+  {
+   "id": "27109-site-Q339859",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "四天王寺",
+    "en": "Shitennō-ji Temple"
+   },
+   "text": {
+    "ja": "四天王寺（仏教寺院）があります。",
+    "en": "Home to Shitennō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q339859"
+   },
+   "period": {
+    "ja": "593年",
+    "en": "593"
+   },
+   "verification": "wikidata",
+   "qid": "Q339859"
+  },
+  {
+   "id": "27109-site-Q1054648",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "天王寺動物園",
+    "en": "Tennōji Zoo"
+   },
+   "text": {
+    "ja": "天王寺動物園（動物園）があります。",
+    "en": "Home to Tennōji Zoo (zoo)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1054648"
+   },
+   "verification": "wikidata",
+   "qid": "Q1054648"
+  },
+  {
+   "id": "27109-site-Q5364342",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "天王寺公園",
+    "en": "Tennōji Park"
+   },
+   "text": {
+    "ja": "天王寺公園（都市公園）があります。",
+    "en": "Home to Tennōji Park (urban park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5364342"
+   },
+   "verification": "wikidata",
+   "qid": "Q5364342"
+  },
+  {
+   "id": "27109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市浪速区、大阪市東成区、大阪市生野区、大阪市阿倍野区、大阪市西成区、大阪市中央区 です。",
+    "en": "It shares land borders with Naniwa, Higashinari, Ikuno, Abeno, Nishinari, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27111": [
+  {
+   "id": "27111-site-Q105160580",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "髙島屋東別館",
+    "en": "Takashimaya East Building"
+   },
+   "text": {
+    "ja": "髙島屋東別館（建築物）は国の重要文化財です。",
+    "en": "Takashimaya East Building, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005362"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105160580"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/570672"
+    }
+   ],
+   "period": {
+    "ja": "2021年指定",
+    "en": "designated 2021"
+   },
+   "verification": "official",
+   "qid": "Q105160580"
+  },
+  {
+   "id": "27111-site-Q1148463",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "通天閣",
+    "en": "Tsūtenkaku"
+   },
+   "text": {
+    "ja": "通天閣（展望塔）があります。",
+    "en": "Home to Tsūtenkaku (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1148463"
+   },
+   "period": {
+    "ja": "1955年",
+    "en": "1955"
+   },
+   "verification": "wikidata",
+   "qid": "Q1148463"
+  },
+  {
+   "id": "27111-site-Q861117",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大阪スタヂアム",
+    "en": "Osaka Stadium"
+   },
+   "text": {
+    "ja": "大阪スタヂアム（スタジアム）があります。",
+    "en": "Home to Osaka Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q861117"
+   },
+   "period": {
+    "ja": "1949年",
+    "en": "1949"
+   },
+   "verification": "wikidata",
+   "qid": "Q861117"
+  },
+  {
+   "id": "27111-site-Q5191476",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "日本橋",
+    "en": "Nipponbashi"
+   },
+   "text": {
+    "ja": "日本橋（橋）があります。",
+    "en": "Home to Nipponbashi (bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5191476"
+   },
+   "period": {
+    "ja": "1969年",
+    "en": "1969"
+   },
+   "verification": "wikidata",
+   "qid": "Q5191476"
+  },
+  {
+   "id": "27111-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市西区、大阪市大正区、大阪市天王寺区、大阪市西成区、大阪市中央区 です。",
+    "en": "It shares land borders with Nishi, Taisho, Tennoji, Nishinari, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27113": [
+  {
+   "id": "27113-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市福島区、大阪市此花区、大阪市淀川区、尼崎市 です。",
+    "en": "It shares land borders with Fukushima, Konohana, Yodogawa, Amagasaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27114": [
+  {
+   "id": "27114-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市都島区、大阪市旭区、大阪市淀川区、大阪市北区、吹田市、守口市 ほか1 です。",
+    "en": "It shares land borders with Miyakojima, Asahi, Yodogawa, Kita, Suita, Moriguchi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27115": [
+  {
+   "id": "27115-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市天王寺区、大阪市生野区、大阪市城東区、大阪市中央区、東大阪市 です。",
+    "en": "It shares land borders with Tennoji, Ikuno, Joto, Chuo, Higashiosaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27116": [
+  {
+   "id": "27116-born-Q125970",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "東野圭吾",
+    "en": "Keigo Higashino"
+   },
+   "text": {
+    "ja": "東野圭吾（脚本家・著作家、1958年生まれ）の出生地です。",
+    "en": "Birthplace of Keigo Higashino (screenwriter, writer, b. 1958)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q125970"
+   },
+   "verification": "wikidata",
+   "qid": "Q125970"
+  },
+  {
+   "id": "27116-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市天王寺区、大阪市東成区、大阪市阿倍野区、大阪市東住吉区、大阪市平野区、東大阪市 です。",
+    "en": "It shares land borders with Tennoji, Higashinari, Abeno, Higashisumiyoshi, Hirano, Higashiosaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27117": [
+  {
+   "id": "27117-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市都島区、大阪市東淀川区、大阪市城東区、大阪市鶴見区、守口市 です。",
+    "en": "It shares land borders with Miyakojima, Higashiyodogawa, Joto, Tsurumi, Moriguchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27118": [
+  {
+   "id": "27118-born-Q455930",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川上未映子",
+    "en": "Mieko Kawakami"
+   },
+   "text": {
+    "ja": "川上未映子（著作家・詩人、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Mieko Kawakami (writer, poet, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q455930"
+   },
+   "verification": "wikidata",
+   "qid": "Q455930"
+  },
+  {
+   "id": "27118-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市都島区、大阪市東成区、大阪市旭区、大阪市鶴見区、大阪市中央区、東大阪市 です。",
+    "en": "It shares land borders with Miyakojima, Higashinari, Asahi, Tsurumi, Chuo, Higashiosaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27119": [
+  {
+   "id": "27119-site-Q11545402",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "正圓寺",
+    "en": "Shōen-ji Temple"
+   },
+   "text": {
+    "ja": "正圓寺（仏教寺院）があります。",
+    "en": "Home to Shōen-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545402"
+   },
+   "period": {
+    "ja": "939年",
+    "en": "939"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545402"
+  },
+  {
+   "id": "27119-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市天王寺区、大阪市生野区、大阪市住吉区、大阪市東住吉区、大阪市西成区 です。",
+    "en": "It shares land borders with Tennoji, Ikuno, Sumiyoshi, Higashisumiyoshi, Nishinari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27120": [
+  {
+   "id": "27120-site-Q705949g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "住吉大社",
+    "en": "Sumiyoshi Taisha"
+   },
+   "text": {
+    "ja": "住吉大社には国宝に指定されたものが4件あります（住吉大社第四本殿、住吉大社第一本殿、住吉大社第二本殿など）。",
+    "en": "Sumiyoshi Taisha holds 4 designated National Treasures of Japan, including Sumiyoshi-taisha Daiyon-honden, Sumiyoshi-taisha Daiichi-honden, Sumiyoshi-taisha Daini-honden."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705949"
+   },
+   "verification": "wikidata",
+   "qid": "Q705949"
+  },
+  {
+   "id": "27120-site-Q11481047",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "帝塚山古墳",
+    "en": "Tezukayama Kofun"
+   },
+   "text": {
+    "ja": "帝塚山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Tezukayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1809"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11481047"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11481047"
+  },
+  {
+   "id": "27120-site-Q11437478",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大海神社",
+    "en": "Daikai Shrine"
+   },
+   "text": {
+    "ja": "大海神社（神社）は国の重要文化財です。",
+    "en": "Daikai Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11437478"
+   },
+   "verification": "wikidata",
+   "qid": "Q11437478"
+  },
+  {
+   "id": "27120-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市阿倍野区、大阪市東住吉区、大阪市西成区、大阪市住之江区、堺市堺区、堺市北区 ほか1 です。",
+    "en": "It shares land borders with Abeno, Higashisumiyoshi, Nishinari, Suminoe, Sakai, Kita and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27121": [
+  {
+   "id": "27121-site-Q494832",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大阪市長居陸上競技場",
+    "en": "Yanmar Stadium Nagai"
+   },
+   "text": {
+    "ja": "大阪市長居陸上競技場（スタジアム）があります。",
+    "en": "Home to Yanmar Stadium Nagai (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q494832"
+   },
+   "verification": "wikidata",
+   "qid": "Q494832"
+  },
+  {
+   "id": "27121-site-Q11555228",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "法楽寺",
+    "en": "Hōraku-ji Temple"
+   },
+   "text": {
+    "ja": "法楽寺（仏教寺院）があります。",
+    "en": "Home to Hōraku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11555228"
+   },
+   "verification": "wikidata",
+   "qid": "Q11555228"
+  },
+  {
+   "id": "27121-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市生野区、大阪市阿倍野区、大阪市住吉区、大阪市平野区、松原市 です。",
+    "en": "It shares land borders with Ikuno, Abeno, Sumiyoshi, Hirano, Matsubara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27122": [
+  {
+   "id": "27122-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市大正区、大阪市天王寺区、大阪市浪速区、大阪市阿倍野区、大阪市住吉区、大阪市住之江区 です。",
+    "en": "It shares land borders with Taisho, Tennoji, Naniwa, Abeno, Sumiyoshi, Suminoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27123": [
+  {
+   "id": "27123-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市福島区、大阪市西淀川区、大阪市東淀川区、大阪市北区、豊中市、吹田市 ほか1 です。",
+    "en": "It shares land borders with Fukushima, Nishiyodogawa, Higashiyodogawa, Kita, Toyonaka, Suita and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27124": [
+  {
+   "id": "27124-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市旭区、大阪市城東区、守口市、大東市、門真市、東大阪市 です。",
+    "en": "It shares land borders with Asahi, Joto, Moriguchi, Daito, Kadoma, Higashiosaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27125": [
+  {
+   "id": "27125-site-Q867148",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "なにわの海の時空館",
+    "en": "Osaka Maritime Museum"
+   },
+   "text": {
+    "ja": "なにわの海の時空館（海事博物館）があります。",
+    "en": "Home to Osaka Maritime Museum (maritime museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q867148"
+   },
+   "verification": "wikidata",
+   "qid": "Q867148"
+  },
+  {
+   "id": "27125-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市大正区、大阪市住吉区、大阪市西成区、堺市堺区 です。",
+    "en": "It shares land borders with Taisho, Sumiyoshi, Nishinari, Sakai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27126": [
+  {
+   "id": "27126-site-Q1157628",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大念仏寺",
+    "en": "Dainenbutsu-ji Temple"
+   },
+   "text": {
+    "ja": "大念仏寺（仏教寺院）があります。",
+    "en": "Home to Dainenbutsu-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1157628"
+   },
+   "verification": "wikidata",
+   "qid": "Q1157628"
+  },
+  {
+   "id": "27126-site-Q22119156",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "全興寺",
+    "en": "Senkō-ji Temple"
+   },
+   "text": {
+    "ja": "全興寺（仏教寺院）があります。",
+    "en": "Home to Senkō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22119156"
+   },
+   "verification": "wikidata",
+   "qid": "Q22119156"
+  },
+  {
+   "id": "27126-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市生野区、大阪市東住吉区、八尾市、松原市、東大阪市 です。",
+    "en": "It shares land borders with Ikuno, Higashisumiyoshi, Yao, Matsubara, Higashiosaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27127": [
+  {
+   "id": "27127-site-Q107045764",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "飛青磁花生",
+    "en": "BOTTLE, celadon with iron brown spots"
+   },
+   "text": {
+    "ja": "飛青磁花生（伝統工芸品）は国宝に指定されています。",
+    "en": "BOTTLE, celadon with iron brown spots, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/339"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045764"
+    }
+   ],
+   "period": {
+    "ja": "1941年指定",
+    "en": "designated 1941"
+   },
+   "verification": "official",
+   "qid": "Q107045764"
+  },
+  {
+   "id": "27127-site-Q107045772",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "油滴天目茶碗",
+    "en": "Yuteki Tenmoku"
+   },
+   "text": {
+    "ja": "油滴天目茶碗（伝統工芸品）は国宝に指定されています。",
+    "en": "Yuteki Tenmoku, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/296"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045772"
+    }
+   ],
+   "period": {
+    "ja": "1931年指定",
+    "en": "designated 1931"
+   },
+   "verification": "official",
+   "qid": "Q107045772"
+  },
+  {
+   "id": "27127-site-Q7105601",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "大阪府立中之島図書館",
+    "en": "Osaka Prefectural Nakanoshima Library"
+   },
+   "text": {
+    "ja": "大阪府立中之島図書館（都道府県立図書館）は国の重要文化財です。",
+    "en": "Osaka Prefectural Nakanoshima Library, a prefectural library of Japan, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7105601"
+   },
+   "verification": "wikidata",
+   "qid": "Q7105601"
+  },
+  {
+   "id": "27127-site-Q7450922",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "泉布観",
+    "en": "Senpukan"
+   },
+   "text": {
+    "ja": "泉布観（歴史的建造物）は国の重要文化財です。",
+    "en": "Senpukan, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7450922"
+   },
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "wikidata",
+   "qid": "Q7450922"
+  },
+  {
+   "id": "27127-site-Q11261549",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大江橋",
+    "en": "Ōe Bridge"
+   },
+   "text": {
+    "ja": "大江橋（アーチ橋）は国の重要文化財です。",
+    "en": "Ōe Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11261549"
+   },
+   "period": {
+    "ja": "1935年",
+    "en": "1935"
+   },
+   "verification": "wikidata",
+   "qid": "Q11261549"
+  },
+  {
+   "id": "27127-site-Q1055037",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立国際美術館",
+    "en": "National Museum of Art, Osaka"
+   },
+   "text": {
+    "ja": "国立国際美術館（美術館）があります。",
+    "en": "Home to National Museum of Art, Osaka (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1055037"
+   },
+   "verification": "wikidata",
+   "qid": "Q1055037"
+  },
+  {
+   "id": "27127-site-Q852067",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "中之島",
+    "en": "Nakanoshima"
+   },
+   "text": {
+    "ja": "中之島（中州）があります。",
+    "en": "Home to Nakanoshima (river island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q852067"
+   },
+   "verification": "wikidata",
+   "qid": "Q852067"
+  },
+  {
+   "id": "27127-site-Q385793",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大阪天満宮",
+    "en": "Ōsaka Tenmangū"
+   },
+   "text": {
+    "ja": "大阪天満宮（神社）があります。",
+    "en": "Home to Ōsaka Tenmangū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q385793"
+   },
+   "period": {
+    "ja": "949年",
+    "en": "949"
+   },
+   "verification": "wikidata",
+   "qid": "Q385793"
+  },
+  {
+   "id": "27127-born-Q3818116",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大川ミサヲ",
+    "en": "Misao Okawa"
+   },
+   "text": {
+    "ja": "大川ミサヲ（1898年生まれ）の出生地です。",
+    "en": "Birthplace of Misao Okawa (b. 1898)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3818116"
+   },
+   "verification": "wikidata",
+   "qid": "Q3818116"
+  },
+  {
+   "id": "27127-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市都島区、大阪市福島区、大阪市西区、大阪市東淀川区、大阪市淀川区、大阪市中央区 です。",
+    "en": "It shares land borders with Miyakojima, Fukushima, Nishi, Higashiyodogawa, Yodogawa, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27128": [
+  {
+   "id": "27128-site-Q321242",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大坂城",
+    "en": "Osaka Castle"
+   },
+   "text": {
+    "ja": "大坂城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Osaka Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1792"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q321242"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191232"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q321242"
+  },
+  {
+   "id": "27128-site-Q150118",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大阪城公園",
+    "en": "Osaka Castle Park"
+   },
+   "text": {
+    "ja": "大阪城公園は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Osaka Castle Park is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q150118"
+   },
+   "period": {
+    "ja": "1931年",
+    "en": "1931"
+   },
+   "verification": "wikidata",
+   "qid": "Q150118"
+  },
+  {
+   "id": "27128-site-Q1049405",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "適塾",
+    "en": "Tekijuku"
+   },
+   "text": {
+    "ja": "適塾は国の史跡に指定されています。",
+    "en": "Tekijuku is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1049405"
+   },
+   "verification": "wikidata",
+   "qid": "Q1049405"
+  },
+  {
+   "id": "27128-site-Q3608523",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "難波宮",
+    "en": "Naniwa Palace"
+   },
+   "text": {
+    "ja": "難波宮（宮殿）は国の史跡に指定されています。",
+    "en": "Naniwa Palace, a palace, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3608523"
+   },
+   "verification": "wikidata",
+   "qid": "Q3608523"
+  },
+  {
+   "id": "27128-site-Q11559697",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "淀屋橋",
+    "en": "Yodoya Bridge"
+   },
+   "text": {
+    "ja": "淀屋橋（アーチ橋）は国の重要文化財です。",
+    "en": "Yodoya Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11559697"
+   },
+   "period": {
+    "ja": "1935年",
+    "en": "1935"
+   },
+   "verification": "wikidata",
+   "qid": "Q11559697"
+  },
+  {
+   "id": "27128-site-Q11463585",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "小西家住宅",
+    "en": "Former Konishi Family Residence"
+   },
+   "text": {
+    "ja": "小西家住宅（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Former Konishi Family Residence, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11463585"
+   },
+   "verification": "wikidata",
+   "qid": "Q11463585"
+  },
+  {
+   "id": "27128-site-Q11607435",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "綿業会館",
+    "en": "Mengyo Kaikan"
+   },
+   "text": {
+    "ja": "綿業会館（建築物）は国の重要文化財です。",
+    "en": "Mengyo Kaikan, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11607435"
+   },
+   "verification": "wikidata",
+   "qid": "Q11607435"
+  },
+  {
+   "id": "27128-site-Q2201650",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "The Kitahama",
+    "en": "The Kitahama"
+   },
+   "text": {
+    "ja": "The Kitahama（高層建築物）があります。",
+    "en": "Home to The Kitahama (tower block)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2201650"
+   },
+   "period": {
+    "ja": "2009年",
+    "en": "2009"
+   },
+   "verification": "wikidata",
+   "qid": "Q2201650"
+  },
+  {
+   "id": "27128-site-Q11261312",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大阪歴史博物館",
+    "en": "Osaka Museum of History"
+   },
+   "text": {
+    "ja": "大阪歴史博物館（歴史博物館）があります。",
+    "en": "Home to Osaka Museum of History (history museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11261312"
+   },
+   "verification": "wikidata",
+   "qid": "Q11261312"
+  },
+  {
+   "id": "27128-site-Q11563573",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "湯木美術館",
+    "en": "Yuki Museum of Art"
+   },
+   "text": {
+    "ja": "湯木美術館（美術館）があります。",
+    "en": "Home to Yuki Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11563573"
+   },
+   "verification": "wikidata",
+   "qid": "Q11563573"
+  },
+  {
+   "id": "27128-born-Q17466583",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大坂なおみ",
+    "en": "Naomi Osaka"
+   },
+   "text": {
+    "ja": "大坂なおみ（テニス選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Naomi Osaka (tennis player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17466583"
+   },
+   "verification": "wikidata",
+   "qid": "Q17466583"
+  },
+  {
+   "id": "27128-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市都島区、大阪市西区、大阪市天王寺区、大阪市浪速区、大阪市東成区、大阪市城東区 ほか1 です。",
+    "en": "It shares land borders with Miyakojima, Nishi, Tennoji, Naniwa, Higashinari, Joto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27140": [
+  {
+   "id": "27140-site-Q4250584",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "百舌鳥古墳群",
+    "en": "Mozu Tombs"
+   },
+   "text": {
+    "ja": "百舌鳥古墳群（古墳群）は、世界遺産「百舌鳥・古市古墳群」の構成資産です。",
+    "en": "Mozu Tombs, a kofungun, is a component of the UNESCO World Heritage Site “Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4250584"
+   },
+   "verification": "wikidata",
+   "qid": "Q4250584"
+  },
+  {
+   "id": "27140-site-Q5849431",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大仙陵古墳",
+    "en": "Daisen Kofun"
+   },
+   "text": {
+    "ja": "大仙陵古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Daisen Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5849431"
+   },
+   "verification": "wikidata",
+   "qid": "Q5849431"
+  },
+  {
+   "id": "27140-site-Q55524104",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "百舌鳥・古市古墳群",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan"
+   },
+   "text": {
+    "ja": "百舌鳥・古市古墳群はユネスコの世界遺産に登録されています。",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55524104"
+   },
+   "verification": "wikidata",
+   "qid": "Q55524104"
+  },
+  {
+   "id": "27140-site-Q11537864",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桜井神社",
+    "en": "Sakurai Shrine"
+   },
+   "text": {
+    "ja": "桜井神社（神社）は国宝に指定されています。",
+    "en": "Sakurai Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11537864"
+   },
+   "verification": "wikidata",
+   "qid": "Q11537864"
+  },
+  {
+   "id": "27140-site-Q107020413",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "桜井神社拝殿",
+    "en": "Haiden, Sakurai-jinja"
+   },
+   "text": {
+    "ja": "桜井神社拝殿（拝殿）は国宝に指定されています。",
+    "en": "Haiden, Sakurai-jinja, a haiden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2130"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020413"
+    }
+   ],
+   "period": {
+    "ja": "1917年指定",
+    "en": "designated 1917"
+   },
+   "verification": "official",
+   "qid": "Q107020413"
+  },
+  {
+   "id": "27140-site-Q11511016",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧堺燈台",
+    "en": "Old Sakai Lighthouse"
+   },
+   "text": {
+    "ja": "旧堺燈台（木造灯台）は国の史跡に指定されています。",
+    "en": "Old Sakai Lighthouse, a wooden lighthouse, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1817"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11511016"
+    }
+   ],
+   "period": {
+    "ja": "1877年",
+    "en": "1877"
+   },
+   "verification": "official",
+   "qid": "Q11511016"
+  },
+  {
+   "id": "27140-site-Q11407716",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "南宗寺",
+    "en": "Nanshū-ji Temple"
+   },
+   "text": {
+    "ja": "南宗寺は国の名勝に指定されています。",
+    "en": "Nanshū-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11407716"
+   },
+   "period": {
+    "ja": "1557年",
+    "en": "1557"
+   },
+   "verification": "wikidata",
+   "qid": "Q11407716"
+  },
+  {
+   "id": "27140-site-Q11678079",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "黒姫山古墳",
+    "en": "Kurohimeyama Kofun"
+   },
+   "text": {
+    "ja": "黒姫山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kurohimeyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1803"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11678079"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11678079"
+  },
+  {
+   "id": "27140-site-Q705151",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大鳥大社",
+    "en": "Ōtori Taisha"
+   },
+   "text": {
+    "ja": "大鳥大社（住吉神社）があります。",
+    "en": "Home to Ōtori Taisha (Sumiyoshi shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705151"
+   },
+   "verification": "wikidata",
+   "qid": "Q705151"
+  },
+  {
+   "id": "27140-site-Q3331932",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "妙国寺",
+    "en": "Myōkoku-ji Temple"
+   },
+   "text": {
+    "ja": "妙国寺（仏教寺院）があります。",
+    "en": "Home to Myōkoku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3331932"
+   },
+   "verification": "wikidata",
+   "qid": "Q3331932"
+  },
+  {
+   "id": "27140-born-Q151794",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "丹下健三",
+    "en": "Kenzō Tange"
+   },
+   "text": {
+    "ja": "丹下健三（建築家・都市計画家、1913年生まれ）の出生地です。",
+    "en": "Birthplace of Kenzō Tange (architect, urban planner, b. 1913)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q151794"
+   },
+   "verification": "wikidata",
+   "qid": "Q151794"
+  },
+  {
+   "id": "27140-born-Q464104",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "与謝野晶子",
+    "en": "Akiko Yosano"
+   },
+   "text": {
+    "ja": "与謝野晶子（著作家・詩人、1878年生まれ）の出生地です。",
+    "en": "Birthplace of Akiko Yosano (writer, poet, b. 1878)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q464104"
+   },
+   "verification": "wikidata",
+   "qid": "Q464104"
+  },
+  {
+   "id": "27140-born-Q292113",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田中明日菜",
+    "en": "Asuna Tanaka"
+   },
+   "text": {
+    "ja": "田中明日菜（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Asuna Tanaka (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q292113"
+   },
+   "verification": "wikidata",
+   "qid": "Q292113"
+  },
+  {
+   "id": "27140-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約150.19 km²で、大阪府の43市町村中2番目の広さです。",
+    "en": "Sakai covers about 150.19 km², ranking 2 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27140-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市、富田林市、河内長野市、松原市、和泉市、羽曳野市 ほか2 です。",
+    "en": "It shares land borders with Osaka, Tondabayashi, Kawachinagano, Matsubara, Izumi, Habikino and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27141": [
+  {
+   "id": "27141-site-Q5849431",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大仙陵古墳",
+    "en": "Daisen Kofun"
+   },
+   "text": {
+    "ja": "大仙陵古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Daisen Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5849431"
+   },
+   "verification": "wikidata",
+   "qid": "Q5849431"
+  },
+  {
+   "id": "27141-site-Q11576219",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田出井山古墳",
+    "en": "Tadeiyama Kofun"
+   },
+   "text": {
+    "ja": "田出井山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Tadeiyama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11576219"
+   },
+   "verification": "wikidata",
+   "qid": "Q11576219"
+  },
+  {
+   "id": "27141-site-Q11549996",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "永山古墳",
+    "en": "Nagayama Kofun"
+   },
+   "text": {
+    "ja": "永山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Nagayama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549996"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549996"
+  },
+  {
+   "id": "27141-site-Q11511016",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧堺燈台",
+    "en": "Old Sakai Lighthouse"
+   },
+   "text": {
+    "ja": "旧堺燈台（木造灯台）は国の史跡に指定されています。",
+    "en": "Old Sakai Lighthouse, a wooden lighthouse, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1817"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11511016"
+    }
+   ],
+   "period": {
+    "ja": "1877年",
+    "en": "1877"
+   },
+   "verification": "official",
+   "qid": "Q11511016"
+  },
+  {
+   "id": "27141-site-Q11407716",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "南宗寺",
+    "en": "Nanshū-ji Temple"
+   },
+   "text": {
+    "ja": "南宗寺は国の名勝に指定されています。",
+    "en": "Nanshū-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11407716"
+   },
+   "period": {
+    "ja": "1557年",
+    "en": "1557"
+   },
+   "verification": "wikidata",
+   "qid": "Q11407716"
+  },
+  {
+   "id": "27141-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市住吉区、大阪市住之江区、堺市西区、堺市北区 です。",
+    "en": "It shares land borders with Sumiyoshi, Suminoe, Nishi, Kita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27142": [
+  {
+   "id": "27142-site-Q11423145",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "土塔",
+    "en": "Dotō"
+   },
+   "text": {
+    "ja": "土塔（日本の仏塔）は国の史跡に指定されています。",
+    "en": "Dotō, a Japanese pagoda, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1793"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11423145"
+    }
+   ],
+   "period": {
+    "ja": "727年",
+    "en": "727"
+   },
+   "verification": "official",
+   "qid": "Q11423145"
+  },
+  {
+   "id": "27142-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市東区、堺市西区、堺市南区、堺市北区、大阪狭山市 です。",
+    "en": "It shares land borders with Higashi, Nishi, Minami, Kita, Osakasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27143": [
+  {
+   "id": "27143-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市中区、堺市北区、堺市美原区、大阪狭山市 です。",
+    "en": "It shares land borders with Naka, Kita, Mihara, Osakasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27144": [
+  {
+   "id": "27144-site-Q11359978",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上石津ミサンザイ古墳",
+    "en": "Kamiishizu Misanzai Kofun"
+   },
+   "text": {
+    "ja": "上石津ミサンザイ古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Kamiishizu Misanzai Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11359978"
+   },
+   "verification": "wikidata",
+   "qid": "Q11359978"
+  },
+  {
+   "id": "27144-site-Q66124365",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "寺山南山古墳",
+    "en": "Terayama-minamiyama Kofun"
+   },
+   "text": {
+    "ja": "寺山南山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Terayama-minamiyama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66124365"
+   },
+   "verification": "wikidata",
+   "qid": "Q66124365"
+  },
+  {
+   "id": "27144-site-Q705151",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大鳥大社",
+    "en": "Ōtori Taisha"
+   },
+   "text": {
+    "ja": "大鳥大社（住吉神社）があります。",
+    "en": "Home to Ōtori Taisha (Sumiyoshi shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705151"
+   },
+   "verification": "wikidata",
+   "qid": "Q705151"
+  },
+  {
+   "id": "27144-site-Q11455394",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "家原寺",
+    "en": "Ebara-ji Temple"
+   },
+   "text": {
+    "ja": "家原寺（仏教寺院）があります。",
+    "en": "Home to Ebara-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11455394"
+   },
+   "period": {
+    "ja": "704年",
+    "en": "704"
+   },
+   "verification": "wikidata",
+   "qid": "Q11455394"
+  },
+  {
+   "id": "27144-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市堺区、堺市中区、堺市南区、堺市北区、和泉市、高石市 です。",
+    "en": "It shares land borders with Sakai, Naka, Minami, Kita, Izumi, Takaishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27145": [
+  {
+   "id": "27145-site-Q11537864",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桜井神社",
+    "en": "Sakurai Shrine"
+   },
+   "text": {
+    "ja": "桜井神社（神社）は国宝に指定されています。",
+    "en": "Sakurai Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11537864"
+   },
+   "verification": "wikidata",
+   "qid": "Q11537864"
+  },
+  {
+   "id": "27145-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市中区、堺市西区、河内長野市、和泉市、大阪狭山市 です。",
+    "en": "It shares land borders with Naka, Nishi, Kawachinagano, Izumi, Osakasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27146": [
+  {
+   "id": "27146-site-Q11423449",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "土師ニサンザイ古墳",
+    "en": "Haze Nisanzai Kofun"
+   },
+   "text": {
+    "ja": "土師ニサンザイ古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Haze Nisanzai Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11423449"
+   },
+   "verification": "wikidata",
+   "qid": "Q11423449"
+  },
+  {
+   "id": "27146-site-Q11259430",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "いたすけ古墳",
+    "en": "Itasuke Kofun"
+   },
+   "text": {
+    "ja": "いたすけ古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Itasuke Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11259430"
+   },
+   "verification": "wikidata",
+   "qid": "Q11259430"
+  },
+  {
+   "id": "27146-site-Q11489009",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "御廟山古墳",
+    "en": "Gobyōyama Kofun"
+   },
+   "text": {
+    "ja": "御廟山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Gobyōyama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11489009"
+   },
+   "verification": "wikidata",
+   "qid": "Q11489009"
+  },
+  {
+   "id": "27146-site-Q109703825",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "御廟表塚古墳",
+    "en": "Gobyo-Omotezuka kofun"
+   },
+   "text": {
+    "ja": "御廟表塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Gobyo-Omotezuka kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q109703825"
+   },
+   "verification": "wikidata",
+   "qid": "Q109703825"
+  },
+  {
+   "id": "27146-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市住吉区、堺市堺区、堺市中区、堺市東区、堺市西区、堺市美原区 ほか1 です。",
+    "en": "It shares land borders with Sumiyoshi, Sakai, Naka, Higashi, Nishi, Mihara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27147": [
+  {
+   "id": "27147-site-Q11678079",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "黒姫山古墳",
+    "en": "Kurohimeyama Kofun"
+   },
+   "text": {
+    "ja": "黒姫山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kurohimeyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1803"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11678079"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11678079"
+  },
+  {
+   "id": "27147-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市東区、堺市北区、富田林市、松原市、羽曳野市、大阪狭山市 です。",
+    "en": "It shares land borders with Higashi, Kita, Tondabayashi, Matsubara, Habikino, Osakasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27202": [
+  {
+   "id": "27202-site-Q2969493",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "岸和田城",
+    "en": "Kishiwada Castle"
+   },
+   "text": {
+    "ja": "岸和田城は国の名勝に指定されています。",
+    "en": "Kishiwada Castle is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969493"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969493"
+  },
+  {
+   "id": "27202-site-Q11417836",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "和泉葛城山",
+    "en": "Mount Izumi Katsuragi"
+   },
+   "text": {
+    "ja": "和泉葛城山は国の天然記念物に指定されています。",
+    "en": "Mount Izumi Katsuragi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417836"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417836"
+  },
+  {
+   "id": "27202-site-Q11434218",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大威徳寺",
+    "en": "Dai-Itoku-ji Temple"
+   },
+   "text": {
+    "ja": "大威徳寺（仏教寺院）は国の重要文化財です。",
+    "en": "Dai-Itoku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11434218"
+   },
+   "verification": "wikidata",
+   "qid": "Q11434218"
+  },
+  {
+   "id": "27202-born-Q3313730",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松原みき",
+    "en": "Miki Matsubara"
+   },
+   "text": {
+    "ja": "松原みき（作曲家・作詞家、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Miki Matsubara (composer, lyricist, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3313730"
+   },
+   "verification": "wikidata",
+   "qid": "Q3313730"
+  },
+  {
+   "id": "27202-born-Q22704635",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "初瀬亮",
+    "en": "Ryo Hatsuse"
+   },
+   "text": {
+    "ja": "初瀬亮（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Ryo Hatsuse (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22704635"
+   },
+   "verification": "wikidata",
+   "qid": "Q22704635"
+  },
+  {
+   "id": "27202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.9 km²で、大阪府の43市町村中8番目の広さです。",
+    "en": "Kishiwada covers about 72.9 km², ranking 8 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 貝塚市、和泉市、忠岡町、紀の川市、かつらぎ町 です。",
+    "en": "It shares land borders with Kaizuka, Izumi, Tadaoka, Kinokawa, Katsuragi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27203": [
+  {
+   "id": "27203-born-Q359749",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大黒将志",
+    "en": "Masashi Oguro"
+   },
+   "text": {
+    "ja": "大黒将志（サッカー指導者・サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Masashi Oguro (association football coach, association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q359749"
+   },
+   "verification": "wikidata",
+   "qid": "Q359749"
+  },
+  {
+   "id": "27203-born-Q10528474",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長船加奈",
+    "en": "Kana Osafune"
+   },
+   "text": {
+    "ja": "長船加奈（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kana Osafune (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10528474"
+   },
+   "verification": "wikidata",
+   "qid": "Q10528474"
+  },
+  {
+   "id": "27203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.35 km²で、大阪府の43市町村中19番目の広さです。",
+    "en": "Toyonaka covers about 36.35 km², ranking 19 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市淀川区、池田市、吹田市、箕面市、尼崎市、伊丹市 です。",
+    "en": "It shares land borders with Yodogawa, Ikeda, Suita, Minoh, Amagasaki, Itami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27204": [
+  {
+   "id": "27204-site-Q85877933",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "呉服座",
+    "en": "Kureha-za Theater"
+   },
+   "text": {
+    "ja": "呉服座（展示品）は国の重要文化財です。",
+    "en": "Kureha-za Theater, an exhibit, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85877933"
+   },
+   "period": {
+    "ja": "1870年",
+    "en": "1870"
+   },
+   "verification": "wikidata",
+   "qid": "Q85877933"
+  },
+  {
+   "id": "27204-site-Q899319",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "安藤百福発明記念館 大阪池田",
+    "en": "CupNoodles Museum Osaka Ikeda"
+   },
+   "text": {
+    "ja": "安藤百福発明記念館 大阪池田（科学館）があります。",
+    "en": "Home to CupNoodles Museum Osaka Ikeda (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q899319"
+   },
+   "verification": "wikidata",
+   "qid": "Q899319"
+  },
+  {
+   "id": "27204-site-Q11640228",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "逸翁美術館",
+    "en": "Itsuō Art Museum"
+   },
+   "text": {
+    "ja": "逸翁美術館（美術館）があります。",
+    "en": "Home to Itsuō Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11640228"
+   },
+   "verification": "wikidata",
+   "qid": "Q11640228"
+  },
+  {
+   "id": "27204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.19 km²で、大阪府の43市町村中28番目の広さです。",
+    "en": "Ikeda covers about 22.19 km², ranking 28 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊中市、箕面市、伊丹市、川西市 です。",
+    "en": "It shares land borders with Toyonaka, Minoh, Itami, Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27205": [
+  {
+   "id": "27205-site-Q11413133",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "吉志部神社",
+    "en": "Kishibe Shrine"
+   },
+   "text": {
+    "ja": "吉志部神社（神社）は国の史跡に指定されています。",
+    "en": "Kishibe Shrine, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11413133"
+   },
+   "verification": "wikidata",
+   "qid": "Q11413133"
+  },
+  {
+   "id": "27205-site-Q109360155",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "七尾瓦窯跡",
+    "en": "Nanao Tile Kiln Site"
+   },
+   "text": {
+    "ja": "七尾瓦窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nanao Tile Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q109360155"
+   },
+   "verification": "wikidata",
+   "qid": "Q109360155"
+  },
+  {
+   "id": "27205-site-Q147157",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立民族学博物館",
+    "en": "National Museum of Ethnology"
+   },
+   "text": {
+    "ja": "国立民族学博物館（民族誌学博物館）があります。",
+    "en": "Home to National Museum of Ethnology (ethnographic museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q147157"
+   },
+   "verification": "wikidata",
+   "qid": "Q147157"
+  },
+  {
+   "id": "27205-site-Q1384663",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "エキスポランド",
+    "en": "Expoland"
+   },
+   "text": {
+    "ja": "エキスポランド（遊園地）があります。",
+    "en": "Home to Expoland (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1384663"
+   },
+   "verification": "wikidata",
+   "qid": "Q1384663"
+  },
+  {
+   "id": "27205-site-Q4817249",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "万博記念公園",
+    "en": "Expo '70 Commemorative Park"
+   },
+   "text": {
+    "ja": "万博記念公園（記念公園）があります。",
+    "en": "Home to Expo '70 Commemorative Park (memorial park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4817249"
+   },
+   "verification": "wikidata",
+   "qid": "Q4817249"
+  },
+  {
+   "id": "27205-born-Q4701206",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉野彰",
+    "en": "Akira Yoshino"
+   },
+   "text": {
+    "ja": "吉野彰（エンジニア・化学者、1948年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Yoshino (engineer, chemist, b. 1948)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4701206"
+   },
+   "verification": "wikidata",
+   "qid": "Q4701206"
+  },
+  {
+   "id": "27205-born-Q76955",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安田理大",
+    "en": "Michihiro Yasuda"
+   },
+   "text": {
+    "ja": "安田理大（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Michihiro Yasuda (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q76955"
+   },
+   "verification": "wikidata",
+   "qid": "Q76955"
+  },
+  {
+   "id": "27205-born-Q2572970",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "海本慶治",
+    "en": "Keiji Kaimoto"
+   },
+   "text": {
+    "ja": "海本慶治（サッカー選手・サッカー指導者、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Keiji Kaimoto (association football player, association football coach, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2572970"
+   },
+   "verification": "wikidata",
+   "qid": "Q2572970"
+  },
+  {
+   "id": "27205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.18 km²で、大阪府の43市町村中21番目の広さです。",
+    "en": "Suita covers about 36.18 km², ranking 21 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市東淀川区、大阪市淀川区、豊中市、茨木市、箕面市、摂津市 です。",
+    "en": "It shares land borders with Higashiyodogawa, Yodogawa, Toyonaka, Ibaraki, Minoh, Settsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27206": [
+  {
+   "id": "27206-site-Q11551440",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "池上・曽根遺跡",
+    "en": "Ikegami-Sone Site"
+   },
+   "text": {
+    "ja": "池上・曽根遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ikegami-Sone Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1827"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11551440"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11551440"
+  },
+  {
+   "id": "27206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.36 km²で、大阪府の43市町村中35番目の広さです。",
+    "en": "Izumiotsu covers about 14.36 km², ranking 35 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 和泉市、高石市、忠岡町 です。",
+    "en": "It shares land borders with Izumi, Takaishi, Tadaoka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27207": [
+  {
+   "id": "27207-site-Q11376795",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "今城塚古墳",
+    "en": "Imashirozuka Kofun"
+   },
+   "text": {
+    "ja": "今城塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Imashirozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11376795"
+   },
+   "verification": "wikidata",
+   "qid": "Q11376795"
+  },
+  {
+   "id": "27207-site-Q11450946",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安満遺跡",
+    "en": "Ama Site"
+   },
+   "text": {
+    "ja": "安満遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1841"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11450946"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202186"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11450946"
+  },
+  {
+   "id": "27207-site-Q133281927",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新池埴輪製作遺跡",
+    "en": "Shinchi Haniwa Production Site"
+   },
+   "text": {
+    "ja": "新池埴輪製作遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Shinchi Haniwa Production Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q133281927"
+   },
+   "verification": "wikidata",
+   "qid": "Q133281927"
+  },
+  {
+   "id": "27207-site-Q11614735",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "芥川山城",
+    "en": "Akutagawayama Castle"
+   },
+   "text": {
+    "ja": "芥川山城（日本の城跡）があります。",
+    "en": "Home to Akutagawayama Castle (castle ruin in Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11614735"
+   },
+   "period": {
+    "ja": "1515年",
+    "en": "1515"
+   },
+   "verification": "wikidata",
+   "qid": "Q11614735"
+  },
+  {
+   "id": "27207-born-Q210117",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "倉田秋",
+    "en": "Shū Kurata"
+   },
+   "text": {
+    "ja": "倉田秋（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Shū Kurata (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q210117"
+   },
+   "verification": "wikidata",
+   "qid": "Q210117"
+  },
+  {
+   "id": "27207-born-Q2169229",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "西紀寛",
+    "en": "Norihiro Nishi"
+   },
+   "text": {
+    "ja": "西紀寛（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Norihiro Nishi (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2169229"
+   },
+   "verification": "wikidata",
+   "qid": "Q2169229"
+  },
+  {
+   "id": "27207-born-Q2301446",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山田隆裕",
+    "en": "Takahiro Yamada"
+   },
+   "text": {
+    "ja": "山田隆裕（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Takahiro Yamada (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2301446"
+   },
+   "verification": "wikidata",
+   "qid": "Q2301446"
+  },
+  {
+   "id": "27207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約105.54 km²で、大阪府の43市町村中4番目の広さです。",
+    "en": "Takatsuki covers about 105.54 km², ranking 4 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 京都市西京区、亀岡市、枚方市、茨木市、寝屋川市、摂津市 ほか1 です。",
+    "en": "It shares land borders with Nishikyo, Kameoka, Hirakata, Ibaraki, Neyagawa, Settsu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27208": [
+  {
+   "id": "27208-site-Q11448027",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "孝恩寺",
+    "en": "Kōon-ji Temple"
+   },
+   "text": {
+    "ja": "孝恩寺（仏教寺院）は国宝に指定されています。",
+    "en": "Kōon-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11448027"
+   },
+   "verification": "wikidata",
+   "qid": "Q11448027"
+  },
+  {
+   "id": "27208-site-Q107020411",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "孝恩寺観音堂",
+    "en": "Kannon Hall, Kouon-ji"
+   },
+   "text": {
+    "ja": "孝恩寺観音堂（観音堂）は国宝に指定されています。",
+    "en": "Kannon Hall, Kouon-ji, a Kannon-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2164"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020411"
+    }
+   ],
+   "period": {
+    "ja": "1903年指定",
+    "en": "designated 1903"
+   },
+   "verification": "official",
+   "qid": "Q107020411"
+  },
+  {
+   "id": "27208-site-Q11417836",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "和泉葛城山",
+    "en": "Mount Izumi Katsuragi"
+   },
+   "text": {
+    "ja": "和泉葛城山は国の天然記念物に指定されています。",
+    "en": "Mount Izumi Katsuragi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417836"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417836"
+  },
+  {
+   "id": "27208-born-Q49573",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "久川綾",
+    "en": "Aya Hisakawa"
+   },
+   "text": {
+    "ja": "久川綾（歌手・日本の声優、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Aya Hisakawa (singer, seiyū, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49573"
+   },
+   "verification": "wikidata",
+   "qid": "Q49573"
+  },
+  {
+   "id": "27208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.04 km²で、大阪府の43市町村中15番目の広さです。",
+    "en": "Kaizuka covers about 44.04 km², ranking 15 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岸和田市、泉佐野市、熊取町、紀の川市 です。",
+    "en": "It shares land borders with Kishiwada, Izumisano, Kumatori, Kinokawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27209": [
+  {
+   "id": "27209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.74 km²で、大阪府の43市町村中37番目の広さです。",
+    "en": "Moriguchi covers about 12.74 km², ranking 37 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市東淀川区、大阪市旭区、大阪市鶴見区、寝屋川市、門真市、摂津市 です。",
+    "en": "It shares land borders with Higashiyodogawa, Asahi, Tsurumi, Neyagawa, Kadoma, Settsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27210": [
+  {
+   "id": "27210-site-Q11580783",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "百済寺",
+    "en": "Kudara-ji"
+   },
+   "text": {
+    "ja": "百済寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kudara-ji is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1784"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11580783"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138794"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11580783"
+  },
+  {
+   "id": "27210-site-Q11569554",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "片埜神社",
+    "en": "Katano Shrine"
+   },
+   "text": {
+    "ja": "片埜神社（神社）は国の重要文化財です。",
+    "en": "Katano Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11569554"
+   },
+   "verification": "wikidata",
+   "qid": "Q11569554"
+  },
+  {
+   "id": "27210-site-Q11374034",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "交野天神社",
+    "en": "Katanoamatsukami-no-yashiro"
+   },
+   "text": {
+    "ja": "交野天神社（天満宮）は国の重要文化財です。",
+    "en": "Katanoamatsukami-no-yashiro, a Tenmangū (worship), is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11374034"
+   },
+   "verification": "wikidata",
+   "qid": "Q11374034"
+  },
+  {
+   "id": "27210-site-Q302897",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ひらかたパーク",
+    "en": "Hirakata Park"
+   },
+   "text": {
+    "ja": "ひらかたパーク（遊園地）があります。",
+    "en": "Home to Hirakata Park (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q302897"
+   },
+   "verification": "wikidata",
+   "qid": "Q302897"
+  },
+  {
+   "id": "27210-site-Q11443656",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天野川",
+    "en": "Amano River"
+   },
+   "text": {
+    "ja": "天野川（川）があります。",
+    "en": "Home to Amano River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443656"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443656"
+  },
+  {
+   "id": "27210-born-Q337223",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "ヒカル・ナカムラ",
+    "en": "Hikaru Nakamura"
+   },
+   "text": {
+    "ja": "ヒカル・ナカムラ（YouTuber・Twitchストリーマー、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Hikaru Nakamura (YouTuber, Twitch streamer, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q337223"
+   },
+   "verification": "wikidata",
+   "qid": "Q337223"
+  },
+  {
+   "id": "27210-born-Q2082504",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本並健治",
+    "en": "Kenji Honnami"
+   },
+   "text": {
+    "ja": "本並健治（サッカー選手・サッカー指導者、1964年生まれ）の出生地です。",
+    "en": "Birthplace of Kenji Honnami (association football player, association football coach, b. 1964)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2082504"
+   },
+   "verification": "wikidata",
+   "qid": "Q2082504"
+  },
+  {
+   "id": "27210-born-Q268644",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "五嶋みどり",
+    "en": "Midori Gotō"
+   },
+   "text": {
+    "ja": "五嶋みどり（ヴァイオリニスト、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Midori Gotō (violinist, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q268644"
+   },
+   "verification": "wikidata",
+   "qid": "Q268644"
+  },
+  {
+   "id": "27210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.27 km²で、大阪府の43市町村中9番目の広さです。",
+    "en": "Hirakata covers about 65.27 km², ranking 9 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八幡市、京田辺市、高槻市、寝屋川市、交野市、島本町 ほか1 です。",
+    "en": "It shares land borders with Yawata, Kyotanabe, Takatsuki, Neyagawa, Katano, Shimamoto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27211": [
+  {
+   "id": "27211-site-Q11643167",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "郡山宿本陣",
+    "en": "Kōriyama-shuku Honjin"
+   },
+   "text": {
+    "ja": "郡山宿本陣（本陣）は国の史跡に指定されています。",
+    "en": "Kōriyama-shuku Honjin, a honjin, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1790"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11643167"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11643167"
+  },
+  {
+   "id": "27211-site-Q1655766",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "茨木春日丘教会",
+    "en": "Church of the Light"
+   },
+   "text": {
+    "ja": "茨木春日丘教会（教会堂）があります。",
+    "en": "Home to Church of the Light (church building)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1655766"
+   },
+   "period": {
+    "ja": "1989年",
+    "en": "1989"
+   },
+   "verification": "wikidata",
+   "qid": "Q1655766"
+  },
+  {
+   "id": "27211-born-Q2707465",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "林卓人",
+    "en": "Takuto Hayashi"
+   },
+   "text": {
+    "ja": "林卓人（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Takuto Hayashi (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2707465"
+   },
+   "verification": "wikidata",
+   "qid": "Q2707465"
+  },
+  {
+   "id": "27211-born-Q22815740",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "市丸瑞希",
+    "en": "Mizuki Ichimaru"
+   },
+   "text": {
+    "ja": "市丸瑞希（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Mizuki Ichimaru (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22815740"
+   },
+   "verification": "wikidata",
+   "qid": "Q22815740"
+  },
+  {
+   "id": "27211-born-Q1255943",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "池田学",
+    "en": "Manabu Ikeda"
+   },
+   "text": {
+    "ja": "池田学（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Manabu Ikeda (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1255943"
+   },
+   "verification": "wikidata",
+   "qid": "Q1255943"
+  },
+  {
+   "id": "27211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約76.67 km²で、大阪府の43市町村中7番目の広さです。",
+    "en": "Ibaraki covers about 76.67 km², ranking 7 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 亀岡市、吹田市、高槻市、箕面市、摂津市、豊能町 です。",
+    "en": "It shares land borders with Kameoka, Suita, Takatsuki, Minoh, Settsu, Toyono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27212": [
+  {
+   "id": "27212-site-Q11490575",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "心合寺山古墳",
+    "en": "Shionjiyama Kofun"
+   },
+   "text": {
+    "ja": "心合寺山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Shionjiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1812"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11490575"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163211"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11490575"
+  },
+  {
+   "id": "27212-site-Q11499468",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "教興寺",
+    "en": "Kyōkō-ji Temple"
+   },
+   "text": {
+    "ja": "教興寺（仏教寺院）があります。",
+    "en": "Home to Kyōkō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11499468"
+   },
+   "period": {
+    "ja": "588年",
+    "en": "588"
+   },
+   "verification": "wikidata",
+   "qid": "Q11499468"
+  },
+  {
+   "id": "27212-site-Q25248064",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "常光寺",
+    "en": "Jōkō-ji Temple"
+   },
+   "text": {
+    "ja": "常光寺（仏教寺院）があります。",
+    "en": "Home to Jōkō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q25248064"
+   },
+   "verification": "wikidata",
+   "qid": "Q25248064"
+  },
+  {
+   "id": "27212-born-Q185421",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三池崇史",
+    "en": "Takashi Miike"
+   },
+   "text": {
+    "ja": "三池崇史（脚本家・俳優、1960年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Miike (screenwriter, actor, b. 1960)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q185421"
+   },
+   "verification": "wikidata",
+   "qid": "Q185421"
+  },
+  {
+   "id": "27212-born-Q58277880",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "西尾隆矢",
+    "en": "Ryuya Nishio"
+   },
+   "text": {
+    "ja": "西尾隆矢（サッカー選手、2001年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuya Nishio (association football player, b. 2001)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q58277880"
+   },
+   "verification": "wikidata",
+   "qid": "Q58277880"
+  },
+  {
+   "id": "27212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.82 km²で、大阪府の43市町村中16番目の広さです。",
+    "en": "Yao covers about 41.82 km², ranking 16 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市平野区、松原市、柏原市、藤井寺市、東大阪市、平群町 ほか1 です。",
+    "en": "It shares land borders with Hirano, Matsubara, Kashiwara, Fujiidera, Higashiosaka, Heguri and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27213": [
+  {
+   "id": "27213-site-Q11495035",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "慈眼院",
+    "en": "Jigen-in Temple"
+   },
+   "text": {
+    "ja": "慈眼院（仏教寺院）は国宝に指定されています。",
+    "en": "Jigen-in Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11495035"
+   },
+   "period": {
+    "ja": "673年",
+    "en": "673"
+   },
+   "verification": "wikidata",
+   "qid": "Q11495035"
+  },
+  {
+   "id": "27213-site-Q107020414",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "慈眼院多宝塔",
+    "en": null
+   },
+   "text": {
+    "ja": "慈眼院多宝塔（多宝塔）は国宝に指定されています。",
+    "en": "慈眼院多宝塔, a tahōtō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2173"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020414"
+    }
+   ],
+   "period": {
+    "ja": "1903年指定",
+    "en": "designated 1903"
+   },
+   "verification": "official",
+   "qid": "Q107020414"
+  },
+  {
+   "id": "27213-site-Q24874181",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "大木地区",
+    "en": "Ōgi"
+   },
+   "text": {
+    "ja": "大木地区は国の重要文化的景観に選定されています。",
+    "en": "Ōgi is designated an Important Cultural Landscape of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24874181"
+   },
+   "verification": "wikidata",
+   "qid": "Q24874181"
+  },
+  {
+   "id": "27213-site-Q11509543",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日根神社",
+    "en": "Hine Shrine"
+   },
+   "text": {
+    "ja": "日根神社（神社）は国の史跡に指定されています。",
+    "en": "Hine Shrine, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11509543"
+   },
+   "verification": "wikidata",
+   "qid": "Q11509543"
+  },
+  {
+   "id": "27213-born-Q776878",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "南野拓実",
+    "en": "Takumi Minamino"
+   },
+   "text": {
+    "ja": "南野拓実（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Takumi Minamino (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q776878"
+   },
+   "verification": "wikidata",
+   "qid": "Q776878"
+  },
+  {
+   "id": "27213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.64 km²で、大阪府の43市町村中11番目の広さです。",
+    "en": "Izumisano covers about 56.64 km², ranking 11 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 貝塚市、泉南市、熊取町、田尻町、紀の川市 です。",
+    "en": "It shares land borders with Kaizuka, Sennan, Kumatori, Tajiri, Kinokawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27214": [
+  {
+   "id": "27214-site-Q11679279",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "龍泉寺",
+    "en": "Ryūsen-ji Temple"
+   },
+   "text": {
+    "ja": "龍泉寺は国の名勝に指定されています。",
+    "en": "Ryūsen-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11679279"
+   },
+   "period": {
+    "ja": "594年",
+    "en": "594"
+   },
+   "verification": "wikidata",
+   "qid": "Q11679279"
+  },
+  {
+   "id": "27214-born-Q380696",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮本恒靖",
+    "en": "Tsuneyasu Miyamoto"
+   },
+   "text": {
+    "ja": "宮本恒靖（サッカー指導者・サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Tsuneyasu Miyamoto (association football coach, association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q380696"
+   },
+   "verification": "wikidata",
+   "qid": "Q380696"
+  },
+  {
+   "id": "27214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約39.82 km²で、大阪府の43市町村中17番目の広さです。",
+    "en": "Tondabayashi covers about 39.82 km², ranking 17 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市美原区、河内長野市、羽曳野市、大阪狭山市、太子町、河南町 ほか1 です。",
+    "en": "It shares land borders with Mihara, Kawachinagano, Habikino, Osakasayama, Taishi, Kanan and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27215": [
+  {
+   "id": "27215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.76 km²で、大阪府の43市町村中27番目の広さです。",
+    "en": "Neyagawa covers about 24.76 km², ranking 27 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高槻市、守口市、枚方市、大東市、門真市、摂津市 ほか2 です。",
+    "en": "It shares land borders with Takatsuki, Moriguchi, Hirakata, Daito, Kadoma, Settsu and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27216": [
+  {
+   "id": "27216-site-Q1088470",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "観心寺",
+    "en": "Kanshin-ji Temple"
+   },
+   "text": {
+    "ja": "観心寺（仏教寺院）は国宝に指定されています。",
+    "en": "Kanshin-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1088470"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q1088470"
+  },
+  {
+   "id": "27216-site-Q107020410",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "観心寺金堂",
+    "en": "Golden hall, Kanshinji"
+   },
+   "text": {
+    "ja": "観心寺金堂（本堂）は国宝に指定されています。",
+    "en": "Golden hall, Kanshinji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2185"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020410"
+    }
+   ],
+   "period": {
+    "ja": "1897年指定",
+    "en": "designated 1897"
+   },
+   "verification": "official",
+   "qid": "Q107020410"
+  },
+  {
+   "id": "27216-site-Q11646520",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金剛寺",
+    "en": "Kongō-ji Temple"
+   },
+   "text": {
+    "ja": "金剛寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Kongō-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11646520"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q11646520"
+  },
+  {
+   "id": "27216-site-Q11567246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "烏帽子形城",
+    "en": "Eboshigata Castle"
+   },
+   "text": {
+    "ja": "烏帽子形城（日本の城）は国の史跡に指定されています。",
+    "en": "Eboshigata Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11567246"
+   },
+   "period": {
+    "ja": "1332年",
+    "en": "1332"
+   },
+   "verification": "wikidata",
+   "qid": "Q11567246"
+  },
+  {
+   "id": "27216-site-Q11567244",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "烏帽子形八幡神社",
+    "en": "Eboshigata Hachiman Shrine"
+   },
+   "text": {
+    "ja": "烏帽子形八幡神社（八幡宮）は国の重要文化財です。",
+    "en": "Eboshigata Hachiman Shrine, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11567244"
+   },
+   "verification": "wikidata",
+   "qid": "Q11567244"
+  },
+  {
+   "id": "27216-site-Q11475372",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "岩湧寺",
+    "en": "Iwawaki-ji Temple"
+   },
+   "text": {
+    "ja": "岩湧寺（仏教寺院）は国の重要文化財です。",
+    "en": "Iwawaki-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11475372"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q11475372"
+  },
+  {
+   "id": "27216-site-Q11408389",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "南葛城山",
+    "en": "Mount Minami Katsuragi"
+   },
+   "text": {
+    "ja": "南葛城山（山）があります。",
+    "en": "Home to Mount Minami Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408389"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408389"
+  },
+  {
+   "id": "27216-born-Q763939",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "丹羽大輝",
+    "en": "Daiki Niwa"
+   },
+   "text": {
+    "ja": "丹羽大輝（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Daiki Niwa (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q763939"
+   },
+   "verification": "wikidata",
+   "qid": "Q763939"
+  },
+  {
+   "id": "27216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.9 km²で、大阪府の43市町村中3番目の広さです。",
+    "en": "Kawachinagano covers about 109.9 km², ranking 3 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市南区、富田林市、和泉市、大阪狭山市、千早赤阪村、五條市 ほか2 です。",
+    "en": "It shares land borders with Minami, Tondabayashi, Izumi, Osakasayama, Chihayaakasaka, Gojo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27217": [
+  {
+   "id": "27217-born-Q107645285",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "西矢椛",
+    "en": "Momiji Nishiya"
+   },
+   "text": {
+    "ja": "西矢椛（スケートボーダー、2007年生まれ）の出生地です。",
+    "en": "Birthplace of Momiji Nishiya (skateboarder, b. 2007)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107645285"
+   },
+   "verification": "wikidata",
+   "qid": "Q107645285"
+  },
+  {
+   "id": "27217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.7 km²で、大阪府の43市町村中33番目の広さです。",
+    "en": "Matsubara covers about 16.7 km², ranking 33 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市住吉区、大阪市東住吉区、大阪市平野区、堺市北区、堺市美原区、八尾市 ほか2 です。",
+    "en": "It shares land borders with Sumiyoshi, Higashisumiyoshi, Hirano, Kita, Mihara, Yao and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27218": [
+  {
+   "id": "27218-site-Q11666638",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "飯盛山城",
+    "en": "Iimoriyama Castle"
+   },
+   "text": {
+    "ja": "飯盛山城（日本の城）は国の史跡に指定されています。",
+    "en": "Iimoriyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666638"
+   },
+   "period": {
+    "ja": "1333年",
+    "en": "1333"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666638"
+  },
+  {
+   "id": "27218-site-Q3178626",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "慈眼寺",
+    "en": "Jigen-ji Temple"
+   },
+   "text": {
+    "ja": "慈眼寺（仏教寺院）があります。",
+    "en": "Home to Jigen-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3178626"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q3178626"
+  },
+  {
+   "id": "27218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.32 km²で、大阪府の43市町村中30番目の広さです。",
+    "en": "Daito covers about 18.32 km², ranking 30 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市鶴見区、寝屋川市、門真市、東大阪市、四條畷市、生駒市 です。",
+    "en": "It shares land borders with Tsurumi, Neyagawa, Kadoma, Higashiosaka, Shijonawate, Ikoma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27219": [
+  {
+   "id": "27219-site-Q107045745",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "青磁鳳凰耳花生〈銘万声／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "青磁鳳凰耳花生〈銘万声／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "青磁鳳凰耳花生〈銘万声／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/314"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045745"
+    }
+   ],
+   "period": {
+    "ja": "1906年指定",
+    "en": "designated 1906"
+   },
+   "verification": "official",
+   "qid": "Q107045745"
+  },
+  {
+   "id": "27219-site-Q11551440",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "池上・曽根遺跡",
+    "en": "Ikegami-Sone Site"
+   },
+   "text": {
+    "ja": "池上・曽根遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ikegami-Sone Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1827"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11551440"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11551440"
+  },
+  {
+   "id": "27219-site-Q11417846",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "和泉黄金塚古墳",
+    "en": "Izumi Koganezuka Kofun"
+   },
+   "text": {
+    "ja": "和泉黄金塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Izumi Koganezuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003696"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11417846"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11417846"
+  },
+  {
+   "id": "27219-site-Q11554710",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "泉井上神社",
+    "en": "Izumi Inoue Shrine"
+   },
+   "text": {
+    "ja": "泉井上神社（神社）は国の重要文化財です。",
+    "en": "Izumi Inoue Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554710"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554710"
+  },
+  {
+   "id": "27219-site-Q11611103",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "聖神社",
+    "en": "Hijiri Shrine"
+   },
+   "text": {
+    "ja": "聖神社（神社）は国の重要文化財です。",
+    "en": "Hijiri Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11611103"
+   },
+   "verification": "wikidata",
+   "qid": "Q11611103"
+  },
+  {
+   "id": "27219-site-Q11504416",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "施福寺",
+    "en": "Sefuku-ji Temple"
+   },
+   "text": {
+    "ja": "施福寺（仏教寺院）があります。",
+    "en": "Home to Sefuku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11504416"
+   },
+   "verification": "wikidata",
+   "qid": "Q11504416"
+  },
+  {
+   "id": "27219-site-Q11417787",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "和泉市久保惣記念美術館",
+    "en": "Kubosō Memorial Museum of Arts"
+   },
+   "text": {
+    "ja": "和泉市久保惣記念美術館（美術館）があります。",
+    "en": "Home to Kubosō Memorial Museum of Arts (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417787"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417787"
+  },
+  {
+   "id": "27219-born-Q58277598",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤尾翔太",
+    "en": "Shota Fujio"
+   },
+   "text": {
+    "ja": "藤尾翔太（サッカー選手、2001年生まれ）の出生地です。",
+    "en": "Birthplace of Shota Fujio (association football player, b. 2001)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q58277598"
+   },
+   "verification": "wikidata",
+   "qid": "Q58277598"
+  },
+  {
+   "id": "27219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.18 km²で、大阪府の43市町村中6番目の広さです。",
+    "en": "Izumi covers about 85.18 km², ranking 6 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市西区、堺市南区、岸和田市、泉大津市、河内長野市、高石市 ほか2 です。",
+    "en": "It shares land borders with Nishi, Minami, Kishiwada, Izumiotsu, Kawachinagano, Takaishi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27220": [
+  {
+   "id": "27220-site-Q2747522",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "勝尾寺",
+    "en": "Katsuō-ji Temple"
+   },
+   "text": {
+    "ja": "勝尾寺（仏教寺院）があります。",
+    "en": "Home to Katsuō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2747522"
+   },
+   "period": {
+    "ja": "765年",
+    "en": "765"
+   },
+   "verification": "wikidata",
+   "qid": "Q2747522"
+  },
+  {
+   "id": "27220-born-Q769085",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "亀川諒史",
+    "en": "Masashi Kamekawa"
+   },
+   "text": {
+    "ja": "亀川諒史（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Masashi Kamekawa (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q769085"
+   },
+   "verification": "wikidata",
+   "qid": "Q769085"
+  },
+  {
+   "id": "27220-born-Q210107",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "下平匠",
+    "en": "Takumi Shimohira"
+   },
+   "text": {
+    "ja": "下平匠（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Takumi Shimohira (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q210107"
+   },
+   "verification": "wikidata",
+   "qid": "Q210107"
+  },
+  {
+   "id": "27220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.01 km²で、大阪府の43市町村中14番目の広さです。",
+    "en": "Minoh covers about 48.01 km², ranking 14 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊中市、池田市、吹田市、茨木市、豊能町、川西市 です。",
+    "en": "It shares land borders with Toyonaka, Ikeda, Suita, Ibaraki, Toyono, Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27221": [
+  {
+   "id": "27221-site-Q11530088",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松岳山古墳",
+    "en": "Matsuokayama Kofun"
+   },
+   "text": {
+    "ja": "松岳山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Matsuokayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1770"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11530088"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11530088"
+  },
+  {
+   "id": "27221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.39 km²で、大阪府の43市町村中25番目の広さです。",
+    "en": "Kashiwara covers about 25.39 km², ranking 25 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八尾市、羽曳野市、藤井寺市、香芝市、三郷町、王寺町 です。",
+    "en": "It shares land borders with Yao, Habikino, Fujiidera, Kashiba, Sango, Oji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27222": [
+  {
+   "id": "27222-site-Q4250076",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古市古墳群",
+    "en": "Furuichi Kofun Cluster"
+   },
+   "text": {
+    "ja": "古市古墳群（古墳群）は、世界遺産「百舌鳥・古市古墳群」の構成資産です。",
+    "en": "Furuichi Kofun Cluster, a kofungun, is a component of the UNESCO World Heritage Site “Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4250076"
+   },
+   "verification": "wikidata",
+   "qid": "Q4250076"
+  },
+  {
+   "id": "27222-site-Q55524104",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "百舌鳥・古市古墳群",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan"
+   },
+   "text": {
+    "ja": "百舌鳥・古市古墳群はユネスコの世界遺産に登録されています。",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55524104"
+   },
+   "verification": "wikidata",
+   "qid": "Q55524104"
+  },
+  {
+   "id": "27222-site-Q11631432",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "誉田御廟山古墳",
+    "en": "Konda Gobyōyama Kofun"
+   },
+   "text": {
+    "ja": "誉田御廟山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Konda Gobyōyama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11631432"
+   },
+   "verification": "wikidata",
+   "qid": "Q11631432"
+  },
+  {
+   "id": "27222-site-Q11645008",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野中寺",
+    "en": "Yachū-ji Temple"
+   },
+   "text": {
+    "ja": "野中寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Yachū-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11645008"
+   },
+   "verification": "wikidata",
+   "qid": "Q11645008"
+  },
+  {
+   "id": "27222-site-Q109359221",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "誉田白鳥埴輪製作遺跡",
+    "en": "Honda Shiratori Haniwa Production Site"
+   },
+   "text": {
+    "ja": "誉田白鳥埴輪製作遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Honda Shiratori Haniwa Production Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q109359221"
+   },
+   "verification": "wikidata",
+   "qid": "Q109359221"
+  },
+  {
+   "id": "27222-site-Q11413255",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "吉村家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "吉村家住宅（家屋）は国の重要文化財です。",
+    "en": "吉村家住宅, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11413255"
+   },
+   "verification": "wikidata",
+   "qid": "Q11413255"
+  },
+  {
+   "id": "27222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約26.51 km²で、大阪府の43市町村中23番目の広さです。",
+    "en": "Habikino covers about 26.51 km², ranking 23 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市美原区、富田林市、松原市、柏原市、藤井寺市、太子町 ほか1 です。",
+    "en": "It shares land borders with Mihara, Tondabayashi, Matsubara, Kashiwara, Fujiidera, Taishi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27223": [
+  {
+   "id": "27223-born-Q335191",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "幣原喜重郎",
+    "en": "Kijūrō Shidehara"
+   },
+   "text": {
+    "ja": "幣原喜重郎（政治家・外交官、1872年生まれ）の出生地です。",
+    "en": "Birthplace of Kijūrō Shidehara (politician, diplomat, b. 1872)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335191"
+   },
+   "verification": "wikidata",
+   "qid": "Q335191"
+  },
+  {
+   "id": "27223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.33 km²で、大阪府の43市町村中38番目の広さです。",
+    "en": "Kadoma covers about 12.33 km², ranking 38 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市鶴見区、守口市、寝屋川市、大東市 です。",
+    "en": "It shares land borders with Tsurumi, Moriguchi, Neyagawa, Daito."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27224": [
+  {
+   "id": "27224-born-Q202054",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本田圭佑",
+    "en": "Keisuke Honda"
+   },
+   "text": {
+    "ja": "本田圭佑（サッカー指導者・サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Keisuke Honda (association football coach, association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q202054"
+   },
+   "verification": "wikidata",
+   "qid": "Q202054"
+  },
+  {
+   "id": "27224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.91 km²で、大阪府の43市町村中34番目の広さです。",
+    "en": "Settsu covers about 14.91 km², ranking 34 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市東淀川区、吹田市、高槻市、守口市、茨木市、寝屋川市 です。",
+    "en": "It shares land borders with Higashiyodogawa, Suita, Takatsuki, Moriguchi, Ibaraki, Neyagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27225": [
+  {
+   "id": "27225-born-Q2535466",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川淵三郎",
+    "en": "Saburo Kawabuchi"
+   },
+   "text": {
+    "ja": "川淵三郎（サッカー選手・サッカー指導者、1936年生まれ）の出生地です。",
+    "en": "Birthplace of Saburo Kawabuchi (association football player, association football coach, b. 1936)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2535466"
+   },
+   "verification": "wikidata",
+   "qid": "Q2535466"
+  },
+  {
+   "id": "27225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.33 km²で、大阪府の43市町村中40番目の広さです。",
+    "en": "Takaishi covers about 11.33 km², ranking 40 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市西区、泉大津市、和泉市 です。",
+    "en": "It shares land borders with Nishi, Izumiotsu, Izumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27226": [
+  {
+   "id": "27226-site-Q4250076",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古市古墳群",
+    "en": "Furuichi Kofun Cluster"
+   },
+   "text": {
+    "ja": "古市古墳群（古墳群）は、世界遺産「百舌鳥・古市古墳群」の構成資産です。",
+    "en": "Furuichi Kofun Cluster, a kofungun, is a component of the UNESCO World Heritage Site “Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4250076"
+   },
+   "verification": "wikidata",
+   "qid": "Q4250076"
+  },
+  {
+   "id": "27226-site-Q55524104",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "百舌鳥・古市古墳群",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan"
+   },
+   "text": {
+    "ja": "百舌鳥・古市古墳群はユネスコの世界遺産に登録されています。",
+    "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55524104"
+   },
+   "verification": "wikidata",
+   "qid": "Q55524104"
+  },
+  {
+   "id": "27226-site-Q11479972",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "市ノ山古墳",
+    "en": "Ichinoyama Kofun"
+   },
+   "text": {
+    "ja": "市ノ山古墳（古墳）は、世界遺産の構成資産です。",
+    "en": "Ichinoyama Kofun, a kofun, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11479972"
+   },
+   "verification": "wikidata",
+   "qid": "Q11479972"
+  },
+  {
+   "id": "27226-site-Q6406788",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "葛井寺",
+    "en": "Fujii-dera Temple"
+   },
+   "text": {
+    "ja": "葛井寺（仏教寺院）があります。",
+    "en": "Home to Fujii-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6406788"
+   },
+   "verification": "wikidata",
+   "qid": "Q6406788"
+  },
+  {
+   "id": "27226-born-Q945323",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉原宏太",
+    "en": "Kota Yoshihara"
+   },
+   "text": {
+    "ja": "吉原宏太（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Kota Yoshihara (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q945323"
+   },
+   "verification": "wikidata",
+   "qid": "Q945323"
+  },
+  {
+   "id": "27226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.91 km²で、大阪府の43市町村中41番目の広さです。",
+    "en": "Fujiidera covers about 8.91 km², ranking 41 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八尾市、松原市、柏原市、羽曳野市 です。",
+    "en": "It shares land borders with Yao, Matsubara, Kashiwara, Habikino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27227": [
+  {
+   "id": "27227-site-Q996259",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "生駒山",
+    "en": "Mount Ikoma"
+   },
+   "text": {
+    "ja": "生駒山（山）があります。",
+    "en": "Home to Mount Ikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q996259"
+   },
+   "verification": "wikidata",
+   "qid": "Q996259"
+  },
+  {
+   "id": "27227-site-Q32422",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "枚岡神社",
+    "en": "Hiraoka Shrine"
+   },
+   "text": {
+    "ja": "枚岡神社（神社）があります。",
+    "en": "Home to Hiraoka Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q32422"
+   },
+   "verification": "wikidata",
+   "qid": "Q32422"
+  },
+  {
+   "id": "27227-born-Q1150965",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤春廣輝",
+    "en": "Hiroki Fujiharu"
+   },
+   "text": {
+    "ja": "藤春廣輝（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroki Fujiharu (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1150965"
+   },
+   "verification": "wikidata",
+   "qid": "Q1150965"
+  },
+  {
+   "id": "27227-born-Q582606",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柳本啓成",
+    "en": "Hiroshige Yanagimoto"
+   },
+   "text": {
+    "ja": "柳本啓成（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshige Yanagimoto (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q582606"
+   },
+   "verification": "wikidata",
+   "qid": "Q582606"
+  },
+  {
+   "id": "27227-born-Q1150992",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "登里享平",
+    "en": "Kyohei Noborizato"
+   },
+   "text": {
+    "ja": "登里享平（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Kyohei Noborizato (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1150992"
+   },
+   "verification": "wikidata",
+   "qid": "Q1150992"
+  },
+  {
+   "id": "27227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.93 km²で、大阪府の43市町村中10番目の広さです。",
+    "en": "Higashiosaka covers about 61.93 km², ranking 10 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市東成区、大阪市生野区、大阪市城東区、大阪市鶴見区、大阪市平野区、八尾市 ほか3 です。",
+    "en": "It shares land borders with Higashinari, Ikuno, Joto, Tsurumi, Hirano, Yao and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27228": [
+  {
+   "id": "27228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.1 km²で、大阪府の43市町村中13番目の広さです。",
+    "en": "Sennan covers about 49.1 km², ranking 13 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 泉佐野市、阪南市、田尻町、紀の川市、岩出市 です。",
+    "en": "It shares land borders with Izumisano, Hannan, Tajiri, Kinokawa, Iwade."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27229": [
+  {
+   "id": "27229-site-Q11666638",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "飯盛山城",
+    "en": "Iimoriyama Castle"
+   },
+   "text": {
+    "ja": "飯盛山城（日本の城）は国の史跡に指定されています。",
+    "en": "Iimoriyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666638"
+   },
+   "period": {
+    "ja": "1333年",
+    "en": "1333"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666638"
+  },
+  {
+   "id": "27229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.74 km²で、大阪府の43市町村中29番目の広さです。",
+    "en": "Shijonawate covers about 18.74 km², ranking 29 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 寝屋川市、大東市、交野市、生駒市 です。",
+    "en": "It shares land borders with Neyagawa, Daito, Katano, Ikoma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27230": [
+  {
+   "id": "27230-site-Q11443656",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天野川",
+    "en": "Amano River"
+   },
+   "text": {
+    "ja": "天野川（川）があります。",
+    "en": "Home to Amano River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443656"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443656"
+  },
+  {
+   "id": "27230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.61 km²で、大阪府の43市町村中24番目の広さです。",
+    "en": "Katano covers about 25.61 km², ranking 24 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 枚方市、寝屋川市、四條畷市、生駒市 です。",
+    "en": "It shares land borders with Hirakata, Neyagawa, Shijonawate, Ikoma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27231": [
+  {
+   "id": "27231-site-Q11571743",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "狭山池",
+    "en": "Sayama Pond"
+   },
+   "text": {
+    "ja": "狭山池（ため池）は国の史跡に指定されています。",
+    "en": "Sayama Pond, an irrigation reservoir, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003898"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11571743"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11571743"
+  },
+  {
+   "id": "27231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.95 km²で、大阪府の43市町村中39番目の広さです。",
+    "en": "Osakasayama covers about 11.95 km², ranking 39 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27231-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 堺市中区、堺市東区、堺市南区、堺市美原区、富田林市、河内長野市 です。",
+    "en": "It shares land borders with Naka, Higashi, Minami, Mihara, Tondabayashi, Kawachinagano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27232": [
+  {
+   "id": "27232-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.22 km²で、大阪府の43市町村中20番目の広さです。",
+    "en": "Hannan covers about 36.22 km², ranking 20 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27232-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 泉南市、岬町、和歌山市、岩出市 です。",
+    "en": "It shares land borders with Sennan, Misaki, Wakayama, Iwade."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27301": [
+  {
+   "id": "27301-site-Q11537917",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "桜井駅跡",
+    "en": "Sakurai-no-eki"
+   },
+   "text": {
+    "ja": "桜井駅跡（歴史公園）は国の史跡に指定されています。",
+    "en": "Sakurai-no-eki, a historical park, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1768"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11537917"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161668"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11537917"
+  },
+  {
+   "id": "27301-site-Q705121",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "水無瀬神宮",
+    "en": "Minase Jingū"
+   },
+   "text": {
+    "ja": "水無瀬神宮（神社）は国の重要文化財です。",
+    "en": "Minase Jingū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705121"
+   },
+   "period": {
+    "ja": "1240年",
+    "en": "1240"
+   },
+   "verification": "wikidata",
+   "qid": "Q705121"
+  },
+  {
+   "id": "27301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.85 km²で、大阪府の43市町村中32番目の広さです。",
+    "en": "Shimamoto covers about 16.85 km², ranking 32 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三島郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三島郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 京都市西京区、長岡京市、八幡市、大山崎町、高槻市、枚方市 です。",
+    "en": "It shares land borders with Nishikyo, Nagaokakyo, Yawata, Oyamazaki, Takatsuki, Hirakata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27321": [
+  {
+   "id": "27321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.42 km²で、大阪府の43市町村中22番目の広さです。",
+    "en": "Toyono covers about 34.42 km², ranking 22 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "豊能郡に属しています（同じ郡：能勢町）。",
+    "en": "It belongs to 豊能郡 district, together with Nose."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 亀岡市、茨木市、箕面市、能勢町、川西市 です。",
+    "en": "It shares land borders with Kameoka, Ibaraki, Minoh, Nose, Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27322": [
+  {
+   "id": "27322-site-Q65286486",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "野間の大ケヤキ",
+    "en": "Noma-no-Okeyaki"
+   },
+   "text": {
+    "ja": "野間の大ケヤキは国の天然記念物に指定されています。",
+    "en": "Noma-no-Okeyaki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1789"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q65286486"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q65286486"
+  },
+  {
+   "id": "27322-site-Q8528343",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高岳",
+    "en": "Mount Taka"
+   },
+   "text": {
+    "ja": "高岳（山）があります。",
+    "en": "Home to Mount Taka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8528343"
+   },
+   "verification": "wikidata",
+   "qid": "Q8528343"
+  },
+  {
+   "id": "27322-site-Q6921633",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "剣尾山",
+    "en": "Mount Kenpi"
+   },
+   "text": {
+    "ja": "剣尾山（山）があります。",
+    "en": "Home to Mount Kenpi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921633"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921633"
+  },
+  {
+   "id": "27322-site-Q6922225",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "深山",
+    "en": "Mount Miyama"
+   },
+   "text": {
+    "ja": "深山（山）があります。",
+    "en": "Home to Mount Miyama (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922225"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922225"
+  },
+  {
+   "id": "27322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約98.98 km²で、大阪府の43市町村中5番目の広さです。",
+    "en": "Nose covers about 98.98 km², ranking 5 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "豊能郡に属しています（同じ郡：豊能町）。",
+    "en": "It belongs to 豊能郡 district, together with Toyono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 亀岡市、南丹市、豊能町、川西市、丹波篠山市、猪名川町 です。",
+    "en": "It shares land borders with Kameoka, Nantan, Toyono, Kawanishi, Tamba-Sasayama, Inagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27341": [
+  {
+   "id": "27341-site-Q107045752",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "渓林・南獄偈",
+    "en": "Keirin-ge and Nangaku-ge"
+   },
+   "text": {
+    "ja": "渓林・南獄偈（古典籍）は国宝に指定されています。",
+    "en": "Keirin-ge and Nangaku-ge, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/735"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045752"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107045752"
+  },
+  {
+   "id": "27341-site-Q107045767",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "後嵯峨院本白氏詩巻",
+    "en": "Go-Saga-in-bon Hakushi Shikan"
+   },
+   "text": {
+    "ja": "後嵯峨院本白氏詩巻（古典籍）は国宝に指定されています。",
+    "en": "Go-Saga-in-bon Hakushi Shikan, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/734"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045767"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107045767"
+  },
+  {
+   "id": "27341-site-Q107045584",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "三体白氏詩巻",
+    "en": "Santai Hakushi Shikan"
+   },
+   "text": {
+    "ja": "三体白氏詩巻（墨書）は国宝に指定されています。",
+    "en": "Santai Hakushi Shikan, a calligraphic work, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/733"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045584"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107045584"
+  },
+  {
+   "id": "27341-site-Q11545519",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "正木美術館",
+    "en": "Masaki Art Museum"
+   },
+   "text": {
+    "ja": "正木美術館（美術館）があります。",
+    "en": "Home to Masaki Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545519"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545519"
+  },
+  {
+   "id": "27341-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "大阪府の43市町村の中で最も狭い自治体です（約3.98 km²）。",
+    "en": "Tadaoka is the smallest of the 43 municipalities of Osaka Prefecture by area (about 3.98 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "泉北郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 泉北郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岸和田市、泉大津市、和泉市 です。",
+    "en": "It shares land borders with Kishiwada, Izumiotsu, Izumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27361": [
+  {
+   "id": "27361-site-Q112863017",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "降井家書院",
+    "en": "Furui Family Shoin"
+   },
+   "text": {
+    "ja": "降井家書院（建築物）は国の重要文化財です。",
+    "en": "Furui Family Shoin, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q112863017"
+   },
+   "verification": "wikidata",
+   "qid": "Q112863017"
+  },
+  {
+   "id": "27361-site-Q112876335",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "中家住宅 (熊取町)",
+    "en": null
+   },
+   "text": {
+    "ja": "中家住宅 (熊取町)（建築物）は国の重要文化財です。",
+    "en": "中家住宅 (熊取町), a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q112876335"
+   },
+   "verification": "wikidata",
+   "qid": "Q112876335"
+  },
+  {
+   "id": "27361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約17.28 km²で、大阪府の43市町村中31番目の広さです。",
+    "en": "Kumatori covers about 17.28 km², ranking 31 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "泉南郡に属しています（同じ郡：田尻町、岬町）。",
+    "en": "It belongs to 泉南郡 district, together with Tajiri, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 貝塚市、泉佐野市 です。",
+    "en": "It shares land borders with Kaizuka, Izumisano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27362": [
+  {
+   "id": "27362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約5.63 km²で、大阪府の43市町村中42番目の広さです。",
+    "en": "Tajiri covers about 5.63 km², ranking 42 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "泉南郡に属しています（同じ郡：熊取町、岬町）。",
+    "en": "It belongs to 泉南郡 district, together with Kumatori, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 泉佐野市、泉南市 です。",
+    "en": "It shares land borders with Izumisano, Sennan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27366": [
+  {
+   "id": "27366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.26 km²で、大阪府の43市町村中12番目の広さです。",
+    "en": "Misaki covers about 49.26 km², ranking 12 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "泉南郡に属しています（同じ郡：熊取町、田尻町）。",
+    "en": "It belongs to 泉南郡 district, together with Kumatori, Tajiri."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阪南市、和歌山市 です。",
+    "en": "It shares land borders with Hannan, Wakayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27381": [
+  {
+   "id": "27381-site-Q11353283",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "一須賀古墳群",
+    "en": "Ichisuka Kofun Cluster"
+   },
+   "text": {
+    "ja": "一須賀古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ichisuka Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1842"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11353283"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11353283"
+  },
+  {
+   "id": "27381-site-Q11371443",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "二子塚古墳",
+    "en": "Futagozuka Kofun"
+   },
+   "text": {
+    "ja": "二子塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Futagozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1799"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11371443"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11371443"
+  },
+  {
+   "id": "27381-site-Q110819616",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩屋",
+    "en": "Iwaya (Taishi)"
+   },
+   "text": {
+    "ja": "岩屋（史跡）は国の史跡に指定されています。",
+    "en": "Iwaya (Taishi), a historic site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1788"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110819616"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q110819616"
+  },
+  {
+   "id": "27381-site-Q11410732",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "叡福寺",
+    "en": "Eifuku-ji Temple"
+   },
+   "text": {
+    "ja": "叡福寺（仏教寺院）は国の重要文化財です。",
+    "en": "Eifuku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11410732"
+   },
+   "period": {
+    "ja": "724年",
+    "en": "724"
+   },
+   "verification": "wikidata",
+   "qid": "Q11410732"
+  },
+  {
+   "id": "27381-born-Q27990906",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前田大然",
+    "en": "Daizen Maeda"
+   },
+   "text": {
+    "ja": "前田大然（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Daizen Maeda (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27990906"
+   },
+   "verification": "wikidata",
+   "qid": "Q27990906"
+  },
+  {
+   "id": "27381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.2 km²で、大阪府の43市町村中36番目の広さです。",
+    "en": "Taishi covers about 14.2 km², ranking 36 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南河内郡に属しています（同じ郡：河南町、千早赤阪村）。",
+    "en": "It belongs to 南河内郡 district, together with Kanan, Chihayaakasaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富田林市、羽曳野市、河南町、香芝市、葛城市 です。",
+    "en": "It shares land borders with Tondabayashi, Habikino, Kanan, Kashiba, Katsuragi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27382": [
+  {
+   "id": "27382-site-Q11353283",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "一須賀古墳群",
+    "en": "Ichisuka Kofun Cluster"
+   },
+   "text": {
+    "ja": "一須賀古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ichisuka Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1842"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11353283"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11353283"
+  },
+  {
+   "id": "27382-site-Q4557237",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "大阪府立近つ飛鳥博物館",
+    "en": "Osaka Prefectural Chikatsu Asuka Museum"
+   },
+   "text": {
+    "ja": "大阪府立近つ飛鳥博物館（考古学博物館）があります。",
+    "en": "Home to Osaka Prefectural Chikatsu Asuka Museum (archaeological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4557237"
+   },
+   "verification": "wikidata",
+   "qid": "Q4557237"
+  },
+  {
+   "id": "27382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.32 km²で、大阪府の43市町村中26番目の広さです。",
+    "en": "Kanan covers about 25.32 km², ranking 26 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南河内郡に属しています（同じ郡：太子町、千早赤阪村）。",
+    "en": "It belongs to 南河内郡 district, together with Taishi, Chihayaakasaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富田林市、太子町、千早赤阪村、葛城市 です。",
+    "en": "It shares land borders with Tondabayashi, Taishi, Chihayaakasaka, Katsuragi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "27383": [
+  {
+   "id": "27383-site-Q1149573",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "千早城",
+    "en": "Chihaya Castle"
+   },
+   "text": {
+    "ja": "千早城（日本の城）は国の史跡に指定されています。",
+    "en": "Chihaya Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1149573"
+   },
+   "period": {
+    "ja": "1332年",
+    "en": "1332"
+   },
+   "verification": "wikidata",
+   "qid": "Q1149573"
+  },
+  {
+   "id": "27383-site-Q17213418",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下赤坂城",
+    "en": "Shimo-Akasaka Castle"
+   },
+   "text": {
+    "ja": "下赤坂城（日本の城）は国の史跡に指定されています。",
+    "en": "Shimo-Akasaka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17213418"
+   },
+   "verification": "wikidata",
+   "qid": "Q17213418"
+  },
+  {
+   "id": "27383-site-Q4185800",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上赤坂城",
+    "en": "Kami-Akasaka Castle"
+   },
+   "text": {
+    "ja": "上赤坂城（日本の城）は国の史跡に指定されています。",
+    "en": "Kami-Akasaka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4185800"
+   },
+   "verification": "wikidata",
+   "qid": "Q4185800"
+  },
+  {
+   "id": "27383-site-Q11486674",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "建水分神社",
+    "en": "Takemikumari Shrine"
+   },
+   "text": {
+    "ja": "建水分神社（神社）は国の重要文化財です。",
+    "en": "Takemikumari Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11486674"
+   },
+   "verification": "wikidata",
+   "qid": "Q11486674"
+  },
+  {
+   "id": "27383-site-Q1348310",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金剛山",
+    "en": "Mount Kongō"
+   },
+   "text": {
+    "ja": "金剛山（山）があります。",
+    "en": "Home to Mount Kongō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1348310"
+   },
+   "verification": "wikidata",
+   "qid": "Q1348310"
+  },
+  {
+   "id": "27383-site-Q11433560",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大和葛城山",
+    "en": "Mount Yamato Katsuragi"
+   },
+   "text": {
+    "ja": "大和葛城山（山）があります。",
+    "en": "Home to Mount Yamato Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11433560"
+   },
+   "verification": "wikidata",
+   "qid": "Q11433560"
+  },
+  {
+   "id": "27383-site-Q11366977",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "中葛城山",
+    "en": "Mount Naka Katsuragi"
+   },
+   "text": {
+    "ja": "中葛城山（山）があります。",
+    "en": "Home to Mount Naka Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11366977"
+   },
+   "verification": "wikidata",
+   "qid": "Q11366977"
+  },
+  {
+   "id": "27383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.39 km²で、大阪府の43市町村中18番目の広さです。",
+    "en": "Chihayaakasaka covers about 37.39 km², ranking 18 of 43 in Osaka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南河内郡に属しています（同じ郡：太子町、河南町）。",
+    "en": "It belongs to 南河内郡 district, together with Taishi, Kanan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "27383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富田林市、河内長野市、河南町、五條市、御所市、葛城市 です。",
+    "en": "It shares land borders with Tondabayashi, Kawachinagano, Kanan, Gojo, Gose, Katsuragi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

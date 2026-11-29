@@ -1,0 +1,1967 @@
+{
+ "17201": [
+  {
+   "id": "17201-site-Q998239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "兼六園",
+    "en": "Kenroku-en"
+   },
+   "text": {
+    "ja": "兼六園は国の特別名勝に指定されています。",
+    "en": "Kenroku-en is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/986"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q998239"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210040"
+    }
+   ],
+   "period": {
+    "ja": "1985年指定",
+    "en": "designated 1985"
+   },
+   "verification": "official",
+   "qid": "Q998239"
+  },
+  {
+   "id": "17201-site-Q5897562",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "東山ひがし",
+    "en": "Higashiyama-Higashi"
+   },
+   "text": {
+    "ja": "東山ひがしは国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Higashiyama-Higashi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/61"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5897562"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188516"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q5897562"
+  },
+  {
+   "id": "17201-site-Q11368794",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "主計町",
+    "en": "Kazuemachi"
+   },
+   "text": {
+    "ja": "主計町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kazuemachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000084"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11368794"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148088"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11368794"
+  },
+  {
+   "id": "17201-site-Q511412",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金沢城",
+    "en": "Kanazawa Castle"
+   },
+   "text": {
+    "ja": "金沢城（日本の城）は国の史跡に指定されています。",
+    "en": "Kanazawa Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q511412"
+   },
+   "period": {
+    "ja": "1583年",
+    "en": "1583"
+   },
+   "verification": "wikidata",
+   "qid": "Q511412"
+  },
+  {
+   "id": "17201-site-Q7446985",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "成巽閣",
+    "en": "Seisonkaku"
+   },
+   "text": {
+    "ja": "成巽閣は国の名勝に指定されています。",
+    "en": "Seisonkaku is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/764"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7446985"
+    }
+   ],
+   "period": {
+    "ja": "1938年指定",
+    "en": "designated 1938"
+   },
+   "verification": "official",
+   "qid": "Q7446985"
+  },
+  {
+   "id": "17201-site-Q11317883",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "チカモリ遺跡",
+    "en": "Chikamori Site"
+   },
+   "text": {
+    "ja": "チカモリ遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Chikamori Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1018"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11317883"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190652"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11317883"
+  },
+  {
+   "id": "17201-site-Q11637884",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "辰巳用水",
+    "en": "Tatsumi Canal"
+   },
+   "text": {
+    "ja": "辰巳用水（用水路）は国の史跡に指定されています。",
+    "en": "Tatsumi Canal, an aqueduct, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11637884"
+   },
+   "verification": "wikidata",
+   "qid": "Q11637884"
+  },
+  {
+   "id": "17201-site-Q111585833",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "堂形のシイノキ",
+    "en": "Dōgata no Shiinoki"
+   },
+   "text": {
+    "ja": "堂形のシイノキは国の天然記念物に指定されています。",
+    "en": "Dōgata no Shiinoki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/999"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q111585833"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q111585833"
+  },
+  {
+   "id": "17201-site-Q11519786",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "末浄水場",
+    "en": "Sue Water Treatment Plant"
+   },
+   "text": {
+    "ja": "末浄水場は国の名勝に指定されています。",
+    "en": "Sue Water Treatment Plant is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11519786"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/170008"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11519786"
+  },
+  {
+   "id": "17201-site-Q998709",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "尾山神社",
+    "en": "Oyama Shrine"
+   },
+   "text": {
+    "ja": "尾山神社（神社）は国の重要文化財です。",
+    "en": "Oyama Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q998709"
+   },
+   "period": {
+    "ja": "1873年",
+    "en": "1873"
+   },
+   "verification": "wikidata",
+   "qid": "Q998709"
+  },
+  {
+   "id": "17201-born-Q972323",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "越田剛史",
+    "en": "Takeshi Koshida"
+   },
+   "text": {
+    "ja": "越田剛史（サッカー選手、1960年生まれ）の出生地です。",
+    "en": "Birthplace of Takeshi Koshida (association football player, b. 1960)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q972323"
+   },
+   "verification": "wikidata",
+   "qid": "Q972323"
+  },
+  {
+   "id": "17201-born-Q315574",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "阿部信行",
+    "en": "Nobuyuki Abe"
+   },
+   "text": {
+    "ja": "阿部信行（政治家・士官、1875年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuyuki Abe (politician, military officer, b. 1875)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315574"
+   },
+   "verification": "wikidata",
+   "qid": "Q315574"
+  },
+  {
+   "id": "17201-born-Q22128944",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "北川ひかる",
+    "en": "Hikaru Kitagawa"
+   },
+   "text": {
+    "ja": "北川ひかる（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Hikaru Kitagawa (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22128944"
+   },
+   "verification": "wikidata",
+   "qid": "Q22128944"
+  },
+  {
+   "id": "17201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約469.74 km²で、石川県の19市町村中2番目の広さです。",
+    "en": "Kanazawa covers about 469.74 km², ranking 2 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "奈良岳",
+    "en": "Mount Nara"
+   },
+   "text": {
+    "ja": "域内の最高地点は奈良岳（標高1,644 m）です。",
+    "en": "Its highest point is Mount Nara, at 1,644 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11445062"
+   },
+   "verification": "wikidata",
+   "qid": "Q11445062"
+  },
+  {
+   "id": "17201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小矢部市、南砺市、白山市、野々市市、津幡町、内灘町 です。",
+    "en": "It shares land borders with Oyabe, Nanto, Hakusan, Nonoichi, Tsubata, Uchinada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17202": [
+  {
+   "id": "17202-site-Q8011662",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "七尾城",
+    "en": "Nanao Castle"
+   },
+   "text": {
+    "ja": "七尾城（日本の城）は国の史跡に指定されています。",
+    "en": "Nanao Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8011662"
+   },
+   "period": {
+    "ja": "1408年",
+    "en": "1408"
+   },
+   "verification": "wikidata",
+   "qid": "Q8011662"
+  },
+  {
+   "id": "17202-site-Q11612018",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "能登国分寺",
+    "en": "Noto Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "能登国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Noto Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612018"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612018"
+  },
+  {
+   "id": "17202-site-Q11664581",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "須曽蝦夷穴古墳",
+    "en": "Susoezoana Kofun"
+   },
+   "text": {
+    "ja": "須曽蝦夷穴古墳（古墳）は国の史跡に指定されています。",
+    "en": "Susoezoana Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1012"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11664581"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11664581"
+  },
+  {
+   "id": "17202-site-Q11612025",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "能登島",
+    "en": "Notojima"
+   },
+   "text": {
+    "ja": "能登島（島）があります。",
+    "en": "Home to Notojima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612025"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612025"
+  },
+  {
+   "id": "17202-site-Q7961227",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "和倉温泉",
+    "en": "Wakura Onsen"
+   },
+   "text": {
+    "ja": "和倉温泉（温泉）があります。",
+    "en": "Home to Wakura Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7961227"
+   },
+   "verification": "wikidata",
+   "qid": "Q7961227"
+  },
+  {
+   "id": "17202-site-Q11585933",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "石川県七尾美術館",
+    "en": "Ishikawa Nanao Art Museum"
+   },
+   "text": {
+    "ja": "石川県七尾美術館（美術館）があります。",
+    "en": "Home to Ishikawa Nanao Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11585933"
+   },
+   "period": {
+    "ja": "1995年",
+    "en": "1995"
+   },
+   "verification": "wikidata",
+   "qid": "Q11585933"
+  },
+  {
+   "id": "17202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約318.97 km²で、石川県の19市町村中5番目の広さです。",
+    "en": "Nanao covers about 318.97 km², ranking 5 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は88もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 88 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 氷見市、志賀町、中能登町、穴水町 です。",
+    "en": "It shares land borders with Himi, Shika, Nakanoto, Anamizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17203": [
+  {
+   "id": "17203-site-Q11642859",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "那谷寺",
+    "en": "Nata-dera Temple"
+   },
+   "text": {
+    "ja": "那谷寺は国の名勝に指定されています。",
+    "en": "Nata-dera Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11642859"
+   },
+   "period": {
+    "ja": "717年",
+    "en": "717"
+   },
+   "verification": "wikidata",
+   "qid": "Q11642859"
+  },
+  {
+   "id": "17203-site-Q11538771",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "梯川",
+    "en": "Kakehashi River"
+   },
+   "text": {
+    "ja": "梯川（川）があります。",
+    "en": "Home to Kakehashi River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11538771"
+   },
+   "verification": "wikidata",
+   "qid": "Q11538771"
+  },
+  {
+   "id": "17203-born-Q333114",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "豊田陽平",
+    "en": "Yohei Toyoda"
+   },
+   "text": {
+    "ja": "豊田陽平（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Yohei Toyoda (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q333114"
+   },
+   "verification": "wikidata",
+   "qid": "Q333114"
+  },
+  {
+   "id": "17203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約371.8 km²で、石川県の19市町村中4番目の広さです。",
+    "en": "Komatsu covers about 371.8 km², ranking 4 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加賀市、白山市、能美市、勝山市 です。",
+    "en": "It shares land borders with Kaga, Hakusan, Nomi, Katsuyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17204": [
+  {
+   "id": "17204-site-Q2238334",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "あえのこと",
+    "en": "Oku-noto no Aenokoto"
+   },
+   "text": {
+    "ja": "あえのことが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Oku-noto no Aenokoto is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2238334"
+   },
+   "verification": "wikidata",
+   "qid": "Q2238334"
+  },
+  {
+   "id": "17204-site-Q11580283",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白米千枚田",
+    "en": "Shiroyone Senmaida"
+   },
+   "text": {
+    "ja": "白米千枚田は国の名勝に指定されています。",
+    "en": "Shiroyone Senmaida is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3286"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11580283"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11580283"
+  },
+  {
+   "id": "17204-site-Q11515248",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "曽々木海岸",
+    "en": "Sosogi Coast"
+   },
+   "text": {
+    "ja": "曽々木海岸は国の名勝に指定されています。",
+    "en": "Sosogi Coast is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/998"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11515248"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11515248"
+  },
+  {
+   "id": "17204-site-Q49507",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "舳倉島",
+    "en": "Hegurajima"
+   },
+   "text": {
+    "ja": "舳倉島（島）があります。",
+    "en": "Home to Hegurajima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49507"
+   },
+   "verification": "wikidata",
+   "qid": "Q49507"
+  },
+  {
+   "id": "17204-site-Q11586047",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "石川県輪島漆芸美術館",
+    "en": "Wajima Museum of Urushi Art"
+   },
+   "text": {
+    "ja": "石川県輪島漆芸美術館（美術館）があります。",
+    "en": "Home to Wajima Museum of Urushi Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11586047"
+   },
+   "verification": "wikidata",
+   "qid": "Q11586047"
+  },
+  {
+   "id": "17204-site-Q49503",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "七ツ島",
+    "en": "Nanatsujima"
+   },
+   "text": {
+    "ja": "七ツ島（島嶼群）があります。",
+    "en": "Home to Nanatsujima (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49503"
+   },
+   "verification": "wikidata",
+   "qid": "Q49503"
+  },
+  {
+   "id": "17204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約430.31 km²で、石川県の19市町村中3番目の広さです。",
+    "en": "Wajima covers about 430.31 km², ranking 3 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,011もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,011 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 珠洲市、志賀町、穴水町、能登町 です。",
+    "en": "It shares land borders with Suzu, Shika, Anamizu, Noto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17205": [
+  {
+   "id": "17205-site-Q2238334",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "あえのこと",
+    "en": "Oku-noto no Aenokoto"
+   },
+   "text": {
+    "ja": "あえのことが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Oku-noto no Aenokoto is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2238334"
+   },
+   "verification": "wikidata",
+   "qid": "Q2238334"
+  },
+  {
+   "id": "17205-site-Q94714",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "見附島",
+    "en": "Mitsukejima"
+   },
+   "text": {
+    "ja": "見附島（島）があります。",
+    "en": "Home to Mitsukejima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q94714"
+   },
+   "verification": "wikidata",
+   "qid": "Q94714"
+  },
+  {
+   "id": "17205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約249.37 km²で、石川県の19市町村中8番目の広さです。",
+    "en": "Suzu covers about 249.37 km², ranking 8 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,051もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,051 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 輪島市、能登町 です。",
+    "en": "It shares land borders with Wajima, Noto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17206": [
+  {
+   "id": "17206-site-Q11399695",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "加賀橋立",
+    "en": "Kaga Hashitate"
+   },
+   "text": {
+    "ja": "加賀橋立は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kaga Hashitate is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000072"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11399695"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125387"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11399695"
+  },
+  {
+   "id": "17206-site-Q11569976",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "片野鴨池",
+    "en": "Katano Kamoike"
+   },
+   "text": {
+    "ja": "片野鴨池はラムサール条約の登録湿地です。",
+    "en": "Katano Kamoike is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11569976"
+   },
+   "verification": "wikidata",
+   "qid": "Q11569976"
+  },
+  {
+   "id": "17206-site-Q5600400",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "栢野大杉",
+    "en": "Great sugi of Kayano"
+   },
+   "text": {
+    "ja": "栢野大杉は国の天然記念物に指定されています。",
+    "en": "Great sugi of Kayano is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/988"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5600400"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q5600400"
+  },
+  {
+   "id": "17206-site-Q3571451",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "山中温泉",
+    "en": "Yamanaka Onsen"
+   },
+   "text": {
+    "ja": "山中温泉（温泉）があります。",
+    "en": "Home to Yamanaka Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3571451"
+   },
+   "verification": "wikidata",
+   "qid": "Q3571451"
+  },
+  {
+   "id": "17206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約306.49 km²で、石川県の19市町村中6番目の広さです。",
+    "en": "Kaga covers about 306.49 km², ranking 6 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は23もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 23 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小松市、勝山市、あわら市、坂井市 です。",
+    "en": "It shares land borders with Komatsu, Katsuyama, Awara, Sakai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17207": [
+  {
+   "id": "17207-site-Q11457760",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "寺家遺跡",
+    "en": "Jike Site"
+   },
+   "text": {
+    "ja": "寺家遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Jike Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003746"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11457760"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/197318"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11457760"
+  },
+  {
+   "id": "17207-site-Q11129340",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "気多大社",
+    "en": "Keta Shrine"
+   },
+   "text": {
+    "ja": "気多大社（神社）は国の重要文化財です。",
+    "en": "Keta Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11129340"
+   },
+   "verification": "wikidata",
+   "qid": "Q11129340"
+  },
+  {
+   "id": "17207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約82 km²で、石川県の19市町村中15番目の広さです。",
+    "en": "Hakui covers about 82 km², ranking 15 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 氷見市、志賀町、宝達志水町、中能登町 です。",
+    "en": "It shares land borders with Himi, Shika, Hodatsu-shimizu, Nakanoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17209": [
+  {
+   "id": "17209-born-Q45125",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "西田幾多郎",
+    "en": "Kitarō Nishida"
+   },
+   "text": {
+    "ja": "西田幾多郎（著作家・大学教員、1870年生まれ）の出生地です。",
+    "en": "Birthplace of Kitarō Nishida (writer, university teacher, b. 1870)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q45125"
+   },
+   "verification": "wikidata",
+   "qid": "Q45125"
+  },
+  {
+   "id": "17209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.48 km²で、石川県の19市町村中16番目の広さです。",
+    "en": "Kahoku covers about 64.48 km², ranking 16 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津幡町、内灘町、宝達志水町 です。",
+    "en": "It shares land borders with Tsubata, Uchinada, Hodatsu-shimizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17210": [
+  {
+   "id": "17210-site-Q97141219",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "白山市白峰",
+    "en": "Shiramine"
+   },
+   "text": {
+    "ja": "白山市白峰は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Shiramine is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000100"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97141219"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206601"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q97141219"
+  },
+  {
+   "id": "17210-site-Q11526475",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "東大寺領横江荘荘家跡",
+    "en": null
+   },
+   "text": {
+    "ja": "東大寺領横江荘荘家跡（遺跡）は国の史跡に指定されています。",
+    "en": "東大寺領横江荘荘家跡, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11526475"
+   },
+   "verification": "wikidata",
+   "qid": "Q11526475"
+  },
+  {
+   "id": "17210-site-Q2639098",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白山",
+    "en": "Mount Haku"
+   },
+   "text": {
+    "ja": "白山（火山）があります。",
+    "en": "Home to Mount Haku (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2639098"
+   },
+   "verification": "wikidata",
+   "qid": "Q2639098"
+  },
+  {
+   "id": "17210-site-Q6922490",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笈ヶ岳",
+    "en": "Mount Oizuru"
+   },
+   "text": {
+    "ja": "笈ヶ岳（山）があります。",
+    "en": "Home to Mount Oizuru (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922490"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922490"
+  },
+  {
+   "id": "17210-site-Q2399960",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "手取川ダム",
+    "en": "Tedorigawa Dam"
+   },
+   "text": {
+    "ja": "手取川ダム（ロックフィルダム）があります。",
+    "en": "Home to Tedorigawa Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2399960"
+   },
+   "verification": "wikidata",
+   "qid": "Q2399960"
+  },
+  {
+   "id": "17210-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "石川県の19市町村の中で最も広い自治体です（約756.45 km²）。",
+    "en": "Hakusan is the largest of the 19 municipalities of Ishikawa Prefecture by area (about 756.45 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南砺市、金沢市、小松市、能美市、野々市市、川北町 ほか4 です。",
+    "en": "It shares land borders with Nanto, Kanazawa, Komatsu, Nomi, Nonoichi, Kawakita and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17211": [
+  {
+   "id": "17211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約84.3 km²で、石川県の19市町村中14番目の広さです。",
+    "en": "Nomi covers about 84.3 km², ranking 14 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小松市、白山市、川北町 です。",
+    "en": "It shares land borders with Komatsu, Hakusan, Kawakita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17212": [
+  {
+   "id": "17212-site-Q11489258",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "御経塚遺跡",
+    "en": "Okyōzuka Site"
+   },
+   "text": {
+    "ja": "御経塚遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Okyōzuka Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11489258"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1009"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11489258"
+  },
+  {
+   "id": "17212-site-Q60746303",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "末松廃寺跡",
+    "en": "Suematsu Haiji"
+   },
+   "text": {
+    "ja": "末松廃寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Suematsu Haiji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/996"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60746303"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210050"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60746303"
+  },
+  {
+   "id": "17212-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "石川県の19市町村の中で最も狭い自治体です（約13.58 km²）。",
+    "en": "Nonoichi is the smallest of the 19 municipalities of Ishikawa Prefecture by area (about 13.58 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 金沢市、白山市 です。",
+    "en": "It shares land borders with Kanazawa, Hakusan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17324": [
+  {
+   "id": "17324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.67 km²で、石川県の19市町村中18番目の広さです。",
+    "en": "Kawakita covers about 14.67 km², ranking 18 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "能美郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 能美郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白山市、能美市 です。",
+    "en": "It shares land borders with Hakusan, Nomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17361": [
+  {
+   "id": "17361-site-Q60746294",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "加茂遺跡 (津幡町)",
+    "en": "Kamo Site"
+   },
+   "text": {
+    "ja": "加茂遺跡 (津幡町)（遺跡）は国の史跡に指定されています。",
+    "en": "Kamo Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003892"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60746294"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/282053"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60746294"
+  },
+  {
+   "id": "17361-born-Q17129302",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川井梨紗子",
+    "en": "Risako Kawai"
+   },
+   "text": {
+    "ja": "川井梨紗子（アマチュアレスラー、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Risako Kawai (amateur wrestler, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17129302"
+   },
+   "verification": "wikidata",
+   "qid": "Q17129302"
+  },
+  {
+   "id": "17361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.8 km²で、石川県の19市町村中12番目の広さです。",
+    "en": "Tsubata covers about 110.8 km², ranking 12 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河北郡に属しています（同じ郡：内灘町）。",
+    "en": "It belongs to 河北郡 district, together with Uchinada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高岡市、小矢部市、金沢市、かほく市、内灘町、宝達志水町 です。",
+    "en": "It shares land borders with Takaoka, Oyabe, Kanazawa, Kahoku, Uchinada, Hodatsu-shimizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17365": [
+  {
+   "id": "17365-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.37 km²で、石川県の19市町村中17番目の広さです。",
+    "en": "Uchinada covers about 20.37 km², ranking 17 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17365-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河北郡に属しています（同じ郡：津幡町）。",
+    "en": "It belongs to 河北郡 district, together with Tsubata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17365-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 金沢市、かほく市、津幡町 です。",
+    "en": "It shares land borders with Kanazawa, Kahoku, Tsubata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17384": [
+  {
+   "id": "17384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約247.45 km²で、石川県の19市町村中9番目の広さです。",
+    "en": "Shika covers about 247.45 km², ranking 9 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17384-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は395もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 395 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "羽咋郡に属しています（同じ郡：宝達志水町）。",
+    "en": "It belongs to 羽咋郡 district, together with Hodatsu-shimizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 七尾市、輪島市、羽咋市、中能登町、穴水町 です。",
+    "en": "It shares land borders with Nanao, Wajima, Hakui, Nakanoto, Anamizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17386": [
+  {
+   "id": "17386-site-Q18336996",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "散田金谷古墳",
+    "en": "Sandenkanaya Kofun"
+   },
+   "text": {
+    "ja": "散田金谷古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sandenkanaya Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1013"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18336996"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18336996"
+  },
+  {
+   "id": "17386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約111.73 km²で、石川県の19市町村中11番目の広さです。",
+    "en": "Hodatsu-shimizu covers about 111.73 km², ranking 11 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "羽咋郡に属しています（同じ郡：志賀町）。",
+    "en": "It belongs to 羽咋郡 district, together with Shika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高岡市、氷見市、羽咋市、かほく市、津幡町 です。",
+    "en": "It shares land borders with Takaoka, Himi, Hakui, Kahoku, Tsubata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17407": [
+  {
+   "id": "17407-site-Q11585200",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "石動山",
+    "en": "Mount Sekidō"
+   },
+   "text": {
+    "ja": "石動山（山）は国の史跡に指定されています。",
+    "en": "Mount Sekidō, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1010"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11585200"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11585200"
+  },
+  {
+   "id": "17407-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約89.61 km²で、石川県の19市町村中13番目の広さです。",
+    "en": "Nakanoto covers about 89.61 km², ranking 13 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17407-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿島郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 鹿島郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17407-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 氷見市、七尾市、羽咋市、志賀町 です。",
+    "en": "It shares land borders with Himi, Nanao, Hakui, Shika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17461": [
+  {
+   "id": "17461-site-Q2238334",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "あえのこと",
+    "en": "Oku-noto no Aenokoto"
+   },
+   "text": {
+    "ja": "あえのことが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Oku-noto no Aenokoto is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2238334"
+   },
+   "verification": "wikidata",
+   "qid": "Q2238334"
+  },
+  {
+   "id": "17461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約183.07 km²で、石川県の19市町村中10番目の広さです。",
+    "en": "Anamizu covers about 183.07 km², ranking 10 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鳳珠郡に属しています（同じ郡：能登町）。",
+    "en": "It belongs to 鳳珠郡 district, together with Noto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 七尾市、輪島市、志賀町、能登町 です。",
+    "en": "It shares land borders with Nanao, Wajima, Shika, Noto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "17463": [
+  {
+   "id": "17463-site-Q11583492",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "真脇遺跡",
+    "en": "Mawaki Site"
+   },
+   "text": {
+    "ja": "真脇遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mawaki Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1019"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11583492"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/205253"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11583492"
+  },
+  {
+   "id": "17463-site-Q2238334",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "あえのこと",
+    "en": "Oku-noto no Aenokoto"
+   },
+   "text": {
+    "ja": "あえのことが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Oku-noto no Aenokoto is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2238334"
+   },
+   "verification": "wikidata",
+   "qid": "Q2238334"
+  },
+  {
+   "id": "17463-site-Q11531732",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "松波城",
+    "en": "Matsunami Castle"
+   },
+   "text": {
+    "ja": "松波城は国の名勝に指定されています。",
+    "en": "Matsunami Castle is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11531732"
+   },
+   "period": {
+    "ja": "1475年",
+    "en": "1475"
+   },
+   "verification": "wikidata",
+   "qid": "Q11531732"
+  },
+  {
+   "id": "17463-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約273.76 km²で、石川県の19市町村中7番目の広さです。",
+    "en": "Noto covers about 273.76 km², ranking 7 of 19 in Ishikawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17463-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は117もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 117 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17463-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鳳珠郡に属しています（同じ郡：穴水町）。",
+    "en": "It belongs to 鳳珠郡 district, together with Anamizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "17463-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 輪島市、珠洲市、穴水町 です。",
+    "en": "It shares land borders with Wajima, Suzu, Anamizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

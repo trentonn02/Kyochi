@@ -1,0 +1,3540 @@
+{
+ "03201": [
+  {
+   "id": "03201-site-Q251650",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "盛岡城",
+    "en": "Morioka Castle"
+   },
+   "text": {
+    "ja": "盛岡城（日本の城）は国の史跡に指定されています。",
+    "en": "Morioka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251650"
+   },
+   "period": {
+    "ja": "1598年",
+    "en": "1598"
+   },
+   "verification": "wikidata",
+   "qid": "Q251650"
+  },
+  {
+   "id": "03201-site-Q11491083",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志波城",
+    "en": "Shiwa Castle"
+   },
+   "text": {
+    "ja": "志波城（城柵）は国の史跡に指定されています。",
+    "en": "Shiwa Castle, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/167"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11491083"
+    }
+   ],
+   "period": {
+    "ja": "803年",
+    "en": "803"
+   },
+   "verification": "official",
+   "qid": "Q11491083"
+  },
+  {
+   "id": "03201-site-Q60997423",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "瀧源寺のシダレカツラ",
+    "en": null
+   },
+   "text": {
+    "ja": "瀧源寺のシダレカツラは国の天然記念物に指定されています。",
+    "en": "瀧源寺のシダレカツラ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60997423"
+   },
+   "verification": "wikidata",
+   "qid": "Q60997423"
+  },
+  {
+   "id": "03201-site-Q289513",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "チャグチャグ馬コ",
+    "en": "Chagu Chagu Umakko"
+   },
+   "text": {
+    "ja": "チャグチャグ馬コが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Chagu Chagu Umakko is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q289513"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203563"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q289513"
+  },
+  {
+   "id": "03201-site-Q27528891",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "岩手銀行赤レンガ館",
+    "en": "Bank of Iwate Red Brick Building"
+   },
+   "text": {
+    "ja": "岩手銀行赤レンガ館（銀行建築）は国の重要文化財です。",
+    "en": "Bank of Iwate Red Brick Building, a bank building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/96"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q27528891"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/184246"
+    }
+   ],
+   "period": {
+    "ja": "1994年指定",
+    "en": "designated 1994"
+   },
+   "verification": "official",
+   "qid": "Q27528891"
+  },
+  {
+   "id": "03201-site-Q48754469",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "もりおか啄木・賢治青春館",
+    "en": "Morioka Takuboku & Kenji Youth Museum"
+   },
+   "text": {
+    "ja": "もりおか啄木・賢治青春館（文学館）は国の重要文化財です。",
+    "en": "Morioka Takuboku & Kenji Youth Museum, a literary museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003845"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q48754469"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177082"
+    }
+   ],
+   "period": {
+    "ja": "2004年指定",
+    "en": "designated 2004"
+   },
+   "verification": "official",
+   "qid": "Q48754469"
+  },
+  {
+   "id": "03201-site-Q3298581",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岩手県立美術館",
+    "en": "Iwate Museum of Art"
+   },
+   "text": {
+    "ja": "岩手県立美術館（美術館）があります。",
+    "en": "Home to Iwate Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3298581"
+   },
+   "verification": "wikidata",
+   "qid": "Q3298581"
+  },
+  {
+   "id": "03201-site-Q11474715",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岩手県立博物館",
+    "en": "Iwate Prefectural Museum"
+   },
+   "text": {
+    "ja": "岩手県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Iwate Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11474715"
+   },
+   "verification": "wikidata",
+   "qid": "Q11474715"
+  },
+  {
+   "id": "03201-site-Q11581351",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "盛岡八幡宮",
+    "en": "Morioka Hachimangū"
+   },
+   "text": {
+    "ja": "盛岡八幡宮（神社）があります。",
+    "en": "Home to Morioka Hachimangū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11581351"
+   },
+   "period": {
+    "ja": "1062年",
+    "en": "1062"
+   },
+   "verification": "wikidata",
+   "qid": "Q11581351"
+  },
+  {
+   "id": "03201-born-Q359741",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小笠原満男",
+    "en": "Mitsuo Ogasawara"
+   },
+   "text": {
+    "ja": "小笠原満男（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuo Ogasawara (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q359741"
+   },
+   "verification": "wikidata",
+   "qid": "Q359741"
+  },
+  {
+   "id": "03201-born-Q2147047",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "瀬田龍彦",
+    "en": "Tatsuhiko Seta"
+   },
+   "text": {
+    "ja": "瀬田龍彦（サッカー選手、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Tatsuhiko Seta (association football player, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2147047"
+   },
+   "verification": "wikidata",
+   "qid": "Q2147047"
+  },
+  {
+   "id": "03201-born-Q315553",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "原敬",
+    "en": "Hara Takashi"
+   },
+   "text": {
+    "ja": "原敬（著作家・外交官、1856年生まれ）の出生地です。",
+    "en": "Birthplace of Hara Takashi (writer, diplomat, b. 1856)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315553"
+   },
+   "verification": "wikidata",
+   "qid": "Q315553"
+  },
+  {
+   "id": "03201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約887.57 km²で、岩手県の33市町村中6番目の広さです。",
+    "en": "Morioka covers about 887.57 km², ranking 6 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮古市、花巻市、八幡平市、滝沢市、雫石町、葛巻町 ほか4 です。",
+    "en": "It shares land borders with Miyako, Hanamaki, Hachimantai, Takizawa, Shizukuishi, Kuzumaki and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03202": [
+  {
+   "id": "03202-site-Q3695496",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "早池峰山",
+    "en": "Mount Hayachine"
+   },
+   "text": {
+    "ja": "早池峰山は国の特別天然記念物です。",
+    "en": "Mount Hayachine is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695496"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695496"
+  },
+  {
+   "id": "03202-site-Q11271084",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "浄土ヶ浜",
+    "en": "Jōdogahama"
+   },
+   "text": {
+    "ja": "浄土ヶ浜は国の名勝に指定されています。",
+    "en": "Jōdogahama is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11271084"
+   },
+   "verification": "wikidata",
+   "qid": "Q11271084"
+  },
+  {
+   "id": "03202-site-Q11504920",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "日出島",
+    "en": "Hideshima islet"
+   },
+   "text": {
+    "ja": "日出島は国の天然記念物に指定されています。",
+    "en": "Hideshima islet is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11504920"
+   },
+   "verification": "wikidata",
+   "qid": "Q11504920"
+  },
+  {
+   "id": "03202-site-Q30634839",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "崎山貝塚",
+    "en": "Sakiyama Shell Mound"
+   },
+   "text": {
+    "ja": "崎山貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Sakiyama Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/170"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30634839"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30634839"
+  },
+  {
+   "id": "03202-site-Q11565687",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "崎山の潮吹穴",
+    "en": "Sakiyama Blowhole"
+   },
+   "text": {
+    "ja": "崎山の潮吹穴は国の天然記念物に指定されています。",
+    "en": "Sakiyama Blowhole is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/147"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11565687"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11565687"
+  },
+  {
+   "id": "03202-born-Q2394025",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菊地功",
+    "en": "Tarcisio Isao Kikuchi"
+   },
+   "text": {
+    "ja": "菊地功（司教・カトリック教会の司祭、1958年生まれ）の出生地です。",
+    "en": "Birthplace of Tarcisio Isao Kikuchi (Catholic bishop, Catholic priest, b. 1958)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2394025"
+   },
+   "verification": "wikidata",
+   "qid": "Q2394025"
+  },
+  {
+   "id": "03202-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岩手県の33市町村の中で最も広い自治体です（約1,260.6 km²）。",
+    "en": "Miyako is the largest of the 33 municipalities of Iwate Prefecture by area (about 1,260.6 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,823もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,823 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、花巻市、遠野市、大槌町、山田町、岩泉町 です。",
+    "en": "It shares land borders with Morioka, Hanamaki, Tono, Otsuchi, Yamada, Iwaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03203": [
+  {
+   "id": "03203-site-Q248622",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "碁石海岸",
+    "en": "Goishi Coast"
+   },
+   "text": {
+    "ja": "碁石海岸は国の名勝に指定されています。",
+    "en": "Goishi Coast is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/142"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q248622"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q248622"
+  },
+  {
+   "id": "03203-site-Q96404941",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "珊琥島",
+    "en": "Sangojima"
+   },
+   "text": {
+    "ja": "珊琥島は国の名勝に指定されています。",
+    "en": "Sangojima is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q96404941"
+   },
+   "verification": "wikidata",
+   "qid": "Q96404941"
+  },
+  {
+   "id": "03203-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約320.43 km²で、岩手県の33市町村中18番目の広さです。",
+    "en": "Ofunato covers about 320.43 km², ranking 18 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,773もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,773 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 陸前高田市、釜石市、住田町 です。",
+    "en": "It shares land borders with Rikuzentakata, Kamaishi, Sumita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03205": [
+  {
+   "id": "03205-site-Q3695496",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "早池峰山",
+    "en": "Mount Hayachine"
+   },
+   "text": {
+    "ja": "早池峰山は国の特別天然記念物です。",
+    "en": "Mount Hayachine is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695496"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695496"
+  },
+  {
+   "id": "03205-site-Q34752754",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "釜淵ノ滝",
+    "en": "Kamabuchi Falls"
+   },
+   "text": {
+    "ja": "釜淵ノ滝は国の名勝に指定されています。",
+    "en": "Kamabuchi Falls is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q34752754"
+   },
+   "verification": "wikidata",
+   "qid": "Q34752754"
+  },
+  {
+   "id": "03205-site-Q11372680",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "五輪峠",
+    "en": "Gorin Pass"
+   },
+   "text": {
+    "ja": "五輪峠は国の名勝に指定されています。",
+    "en": "Gorin Pass is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372680"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372680"
+  },
+  {
+   "id": "03205-site-Q60989846",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "伊藤家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "伊藤家住宅（建築物）は国の重要文化財です。",
+    "en": "伊藤家住宅, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60989846"
+   },
+   "verification": "wikidata",
+   "qid": "Q60989846"
+  },
+  {
+   "id": "03205-site-Q60989857",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧小原家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "旧小原家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "旧小原家住宅, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/106"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60989857"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q60989857"
+  },
+  {
+   "id": "03205-site-Q1072753",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "早池峰国定公園",
+    "en": "Hayachine Quasi-National Park"
+   },
+   "text": {
+    "ja": "早池峰国定公園（国定公園）があります。",
+    "en": "Home to Hayachine Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1072753"
+   },
+   "verification": "wikidata",
+   "qid": "Q1072753"
+  },
+  {
+   "id": "03205-born-Q513591",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "八重樫茂生",
+    "en": "Shigeo Yaegashi"
+   },
+   "text": {
+    "ja": "八重樫茂生（サッカー指導者・サッカー選手、1933年生まれ）の出生地です。",
+    "en": "Birthplace of Shigeo Yaegashi (association football coach, association football player, b. 1933)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q513591"
+   },
+   "verification": "wikidata",
+   "qid": "Q513591"
+  },
+  {
+   "id": "03205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約909.58 km²で、岩手県の33市町村中5番目の広さです。",
+    "en": "Hanamaki covers about 909.58 km², ranking 5 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、宮古市、北上市、遠野市、奥州市、雫石町 ほか2 です。",
+    "en": "It shares land borders with Morioka, Miyako, Kitakami, Tono, Oshu, Shizukuishi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03206": [
+  {
+   "id": "03206-site-Q115771871",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "夏油温泉の石灰華",
+    "en": "Geto Onsen no Sekkaika"
+   },
+   "text": {
+    "ja": "夏油温泉の石灰華は国の特別天然記念物です。",
+    "en": "Geto Onsen no Sekkaika is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/151"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q115771871"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190052"
+    }
+   ],
+   "period": {
+    "ja": "1957年指定",
+    "en": "designated 1957"
+   },
+   "verification": "official",
+   "qid": "Q115771871"
+  },
+  {
+   "id": "03206-site-Q30639130",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "樺山遺跡",
+    "en": "Kabayama Site"
+   },
+   "text": {
+    "ja": "樺山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kabayama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/163"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30639130"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137634"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30639130"
+  },
+  {
+   "id": "03206-site-Q11551374",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "江釣子古墳群",
+    "en": "Ezuriko Kofun Cluster"
+   },
+   "text": {
+    "ja": "江釣子古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ezuriko Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/166"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11551374"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137837"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11551374"
+  },
+  {
+   "id": "03206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約438.14 km²で、岩手県の33市町村中13番目の広さです。",
+    "en": "Kitakami covers about 438.14 km², ranking 13 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 花巻市、奥州市、西和賀町、金ケ崎町 です。",
+    "en": "It shares land borders with Hanamaki, Oshu, Nishiwaga, Kanegasaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03207": [
+  {
+   "id": "03207-site-Q11394644",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "内間木洞",
+    "en": "Uchimagi Cave"
+   },
+   "text": {
+    "ja": "内間木洞は国の天然記念物に指定されています。",
+    "en": "Uchimagi Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11394644"
+   },
+   "verification": "wikidata",
+   "qid": "Q11394644"
+  },
+  {
+   "id": "03207-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約624.18 km²で、岩手県の33市町村中9番目の広さです。",
+    "en": "Kuji covers about 624.18 km², ranking 9 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は804もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 804 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 葛巻町、岩泉町、軽米町、野田村、九戸村、洋野町 です。",
+    "en": "It shares land borders with Kuzumaki, Iwaizumi, Karumai, Noda, Kunohe, Hirono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03208": [
+  {
+   "id": "03208-site-Q3695496",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "早池峰山",
+    "en": "Mount Hayachine"
+   },
+   "text": {
+    "ja": "早池峰山は国の特別天然記念物です。",
+    "en": "Mount Hayachine is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695496"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695496"
+  },
+  {
+   "id": "03208-site-Q11596393",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "種山ヶ原",
+    "en": "Taneyamagahara"
+   },
+   "text": {
+    "ja": "種山ヶ原は国の名勝に指定されています。",
+    "en": "Taneyamagahara is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596393"
+   },
+   "verification": "wikidata",
+   "qid": "Q11596393"
+  },
+  {
+   "id": "03208-site-Q17227017",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鍋倉城",
+    "en": "Nabekura Castle"
+   },
+   "text": {
+    "ja": "鍋倉城（日本の城）は国の史跡に指定されています。",
+    "en": "Nabekura Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004171"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17227017"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/527414"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17227017"
+  },
+  {
+   "id": "03208-site-Q11372680",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "五輪峠",
+    "en": "Gorin Pass"
+   },
+   "text": {
+    "ja": "五輪峠は国の名勝に指定されています。",
+    "en": "Gorin Pass is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372680"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372680"
+  },
+  {
+   "id": "03208-site-Q11405983",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "千葉家住宅",
+    "en": "Chiba Family Magariya"
+   },
+   "text": {
+    "ja": "千葉家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Chiba Family Magariya, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11405983"
+   },
+   "verification": "wikidata",
+   "qid": "Q11405983"
+  },
+  {
+   "id": "03208-site-Q1072753",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "早池峰国定公園",
+    "en": "Hayachine Quasi-National Park"
+   },
+   "text": {
+    "ja": "早池峰国定公園（国定公園）があります。",
+    "en": "Home to Hayachine Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1072753"
+   },
+   "verification": "wikidata",
+   "qid": "Q1072753"
+  },
+  {
+   "id": "03208-born-Q2399721",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菊池新吉",
+    "en": "Shinkichi Kikuchi"
+   },
+   "text": {
+    "ja": "菊池新吉（サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Shinkichi Kikuchi (association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2399721"
+   },
+   "verification": "wikidata",
+   "qid": "Q2399721"
+  },
+  {
+   "id": "03208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約827.06 km²で、岩手県の33市町村中8番目の広さです。",
+    "en": "Tono covers about 827.06 km², ranking 8 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮古市、花巻市、釜石市、奥州市、住田町、大槌町 です。",
+    "en": "It shares land borders with Miyako, Hanamaki, Kamaishi, Oshu, Sumita, Otsuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03209": [
+  {
+   "id": "03209-site-Q20043133",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "一関本寺の農村景観",
+    "en": "Farm Village of Hondera area, Ichinoseki"
+   },
+   "text": {
+    "ja": "一関本寺の農村景観は国の重要文化的景観に選定されています。",
+    "en": "Farm Village of Hondera area, Ichinoseki is designated an Important Cultural Landscape of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/412/00003491"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20043133"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/174005"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q20043133"
+  },
+  {
+   "id": "03209-site-Q3100169",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "猊鼻渓",
+    "en": "Geibikei"
+   },
+   "text": {
+    "ja": "猊鼻渓は国の名勝に指定されています。",
+    "en": "Geibikei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/121"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3100169"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3100169"
+  },
+  {
+   "id": "03209-site-Q3100364",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "厳美渓",
+    "en": "Genbikei"
+   },
+   "text": {
+    "ja": "厳美渓は国の名勝に指定されています。",
+    "en": "Genbikei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/123"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3100364"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3100364"
+  },
+  {
+   "id": "03209-site-Q11536102",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "栗駒山",
+    "en": "Mount Kurikoma"
+   },
+   "text": {
+    "ja": "栗駒山（火山）があります。",
+    "en": "Home to Mount Kurikoma (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536102"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536102"
+  },
+  {
+   "id": "03209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,258.21 km²で、岩手県の33市町村中2番目の広さです。",
+    "en": "Ichinoseki covers about 1,258.21 km², ranking 2 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 陸前高田市、奥州市、平泉町、住田町、気仙沼市、登米市 ほか2 です。",
+    "en": "It shares land borders with Rikuzentakata, Oshu, Hiraizumi, Sumita, Kesennuma, Tome and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03210": [
+  {
+   "id": "03210-site-Q11541018",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "椿島",
+    "en": "Tsubakishima"
+   },
+   "text": {
+    "ja": "椿島は国の天然記念物に指定されています。",
+    "en": "Tsubakishima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11541018"
+   },
+   "verification": "wikidata",
+   "qid": "Q11541018"
+  },
+  {
+   "id": "03210-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03210-site-Q6125832",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高田松原",
+    "en": "Takata Matsubara"
+   },
+   "text": {
+    "ja": "高田松原（砂州）があります。",
+    "en": "Home to Takata Matsubara (shoal)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6125832"
+   },
+   "verification": "wikidata",
+   "qid": "Q6125832"
+  },
+  {
+   "id": "03210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約232.04 km²で、岩手県の33市町村中24番目の広さです。",
+    "en": "Rikuzentakata covers about 232.04 km², ranking 24 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は353もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 353 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大船渡市、一関市、住田町、気仙沼市 です。",
+    "en": "It shares land borders with Ofunato, Ichinoseki, Sumita, Kesennuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03211": [
+  {
+   "id": "03211-site-Q11544148",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "橋野高炉跡",
+    "en": "Hashino iron mining and smelting site"
+   },
+   "text": {
+    "ja": "橋野高炉跡（高炉）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Hashino iron mining and smelting site, a blast furnace, is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11544148"
+   },
+   "verification": "wikidata",
+   "qid": "Q11544148"
+  },
+  {
+   "id": "03211-site-Q11357318",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三貫島",
+    "en": "Sangan Island"
+   },
+   "text": {
+    "ja": "三貫島は国の天然記念物に指定されています。",
+    "en": "Sangan Island is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11357318"
+   },
+   "verification": "wikidata",
+   "qid": "Q11357318"
+  },
+  {
+   "id": "03211-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03211-born-Q2757102",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三浦俊也",
+    "en": "Toshiya Miura"
+   },
+   "text": {
+    "ja": "三浦俊也（サッカー指導者・サッカー選手、1963年生まれ）の出生地です。",
+    "en": "Birthplace of Toshiya Miura (association football coach, association football player, b. 1963)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2757102"
+   },
+   "verification": "wikidata",
+   "qid": "Q2757102"
+  },
+  {
+   "id": "03211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約442.84 km²で、岩手県の33市町村中12番目の広さです。",
+    "en": "Kamaishi covers about 442.84 km², ranking 12 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,230もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,230 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大船渡市、遠野市、住田町、大槌町 です。",
+    "en": "It shares land borders with Ofunato, Tono, Sumita, Otsuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03213": [
+  {
+   "id": "03213-site-Q10855488",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "九戸城",
+    "en": "Kunohe Castle"
+   },
+   "text": {
+    "ja": "九戸城（日本の城）は国の史跡に指定されています。",
+    "en": "Kunohe Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855488"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855488"
+  },
+  {
+   "id": "03213-born-Q1092185",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "飯尾一慶",
+    "en": "Kazunori Iio"
+   },
+   "text": {
+    "ja": "飯尾一慶（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Kazunori Iio (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092185"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092185"
+  },
+  {
+   "id": "03213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約420.89 km²で、岩手県の33市町村中15番目の広さです。",
+    "en": "Ninohe covers about 420.89 km², ranking 15 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三戸町、田子町、南部町、八幡平市、軽米町、九戸村 ほか1 です。",
+    "en": "It shares land borders with Sannohe, Takko, Nanbu, Hachimantai, Karumai, Kunohe and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03214": [
+  {
+   "id": "03214-site-Q11567680",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "焼走り熔岩流",
+    "en": "Yakehashiri lava flow"
+   },
+   "text": {
+    "ja": "焼走り熔岩流は国の特別天然記念物です。",
+    "en": "Yakehashiri lava flow is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11567680"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/155"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/200966"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11567680"
+  },
+  {
+   "id": "03214-site-Q713836",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "岩手山",
+    "en": "Mount Iwate"
+   },
+   "text": {
+    "ja": "岩手山（火山）があります。",
+    "en": "Home to Mount Iwate (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713836"
+   },
+   "verification": "wikidata",
+   "qid": "Q713836"
+  },
+  {
+   "id": "03214-site-Q3075593",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八幡平",
+    "en": "Hachimantai"
+   },
+   "text": {
+    "ja": "八幡平（山）があります。",
+    "en": "Home to Hachimantai (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3075593"
+   },
+   "verification": "wikidata",
+   "qid": "Q3075593"
+  },
+  {
+   "id": "03214-site-Q11361582",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "不動の滝",
+    "en": "Fudō Falls"
+   },
+   "text": {
+    "ja": "不動の滝（滝）があります。",
+    "en": "Home to Fudō Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361582"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361582"
+  },
+  {
+   "id": "03214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約863.32 km²で、岩手県の33市町村中7番目の広さです。",
+    "en": "Hachimantai covers about 863.32 km², ranking 7 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田子町、盛岡市、二戸市、滝沢市、雫石町、岩手町 ほか3 です。",
+    "en": "It shares land borders with Takko, Morioka, Ninohe, Takizawa, Shizukuishi, Iwate and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03215": [
+  {
+   "id": "03215-site-Q11523630",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "束稲山",
+    "en": "Mount Tabashine"
+   },
+   "text": {
+    "ja": "束稲山は国の名勝に指定されています。",
+    "en": "Mount Tabashine is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11523630"
+   },
+   "verification": "wikidata",
+   "qid": "Q11523630"
+  },
+  {
+   "id": "03215-site-Q11611683",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "胆沢城",
+    "en": "Isawa Castle"
+   },
+   "text": {
+    "ja": "胆沢城（城柵）は国の史跡に指定されています。",
+    "en": "Isawa Castle, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/118"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11611683"
+    }
+   ],
+   "period": {
+    "ja": "802年",
+    "en": "802"
+   },
+   "verification": "official",
+   "qid": "Q11611683"
+  },
+  {
+   "id": "03215-site-Q11630689",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "角塚古墳",
+    "en": "Tsunozuka Kofun"
+   },
+   "text": {
+    "ja": "角塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Tsunozuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630689"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/168"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/215759"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11630689"
+  },
+  {
+   "id": "03215-site-Q11596393",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "種山ヶ原",
+    "en": "Taneyamagahara"
+   },
+   "text": {
+    "ja": "種山ヶ原は国の名勝に指定されています。",
+    "en": "Taneyamagahara is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596393"
+   },
+   "verification": "wikidata",
+   "qid": "Q11596393"
+  },
+  {
+   "id": "03215-site-Q60988858",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧後藤家住宅",
+    "en": "Former Gotō Family Residence"
+   },
+   "text": {
+    "ja": "旧後藤家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Former Gotō Family Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/105"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60988858"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/154645"
+    }
+   ],
+   "period": {
+    "ja": "1965年指定",
+    "en": "designated 1965"
+   },
+   "verification": "official",
+   "qid": "Q60988858"
+  },
+  {
+   "id": "03215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,000.91 km²で、岩手県の33市町村中3番目の広さです。",
+    "en": "Oshu covers about 1,000.91 km², ranking 3 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 花巻市、北上市、遠野市、一関市、西和賀町、金ケ崎町 ほか3 です。",
+    "en": "It shares land borders with Hanamaki, Kitakami, Tono, Ichinoseki, Nishiwaga, Kanegasaki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03216": [
+  {
+   "id": "03216-site-Q289513",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "チャグチャグ馬コ",
+    "en": "Chagu Chagu Umakko"
+   },
+   "text": {
+    "ja": "チャグチャグ馬コが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Chagu Chagu Umakko is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q289513"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203563"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q289513"
+  },
+  {
+   "id": "03216-site-Q11571793",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "狼森",
+    "en": "Mount Oinomori"
+   },
+   "text": {
+    "ja": "狼森は国の名勝に指定されています。",
+    "en": "Mount Oinomori is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11571793"
+   },
+   "verification": "wikidata",
+   "qid": "Q11571793"
+  },
+  {
+   "id": "03216-site-Q713836",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "岩手山",
+    "en": "Mount Iwate"
+   },
+   "text": {
+    "ja": "岩手山（火山）があります。",
+    "en": "Home to Mount Iwate (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713836"
+   },
+   "verification": "wikidata",
+   "qid": "Q713836"
+  },
+  {
+   "id": "03216-born-Q270776",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岩清水梓",
+    "en": "Azusa Iwashimizu"
+   },
+   "text": {
+    "ja": "岩清水梓（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Azusa Iwashimizu (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q270776"
+   },
+   "verification": "wikidata",
+   "qid": "Q270776"
+  },
+  {
+   "id": "03216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約182.68 km²で、岩手県の33市町村中26番目の広さです。",
+    "en": "Takizawa covers about 182.68 km², ranking 26 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、八幡平市、雫石町 です。",
+    "en": "It shares land borders with Morioka, Hachimantai, Shizukuishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03301": [
+  {
+   "id": "03301-site-Q115100769",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "葛根田の大岩屋",
+    "en": "Kakkonda no Ōiwaya"
+   },
+   "text": {
+    "ja": "葛根田の大岩屋は国の天然記念物に指定されています。",
+    "en": "Kakkonda no Ōiwaya is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/153"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q115100769"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q115100769"
+  },
+  {
+   "id": "03301-site-Q11571793",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "狼森",
+    "en": "Mount Oinomori"
+   },
+   "text": {
+    "ja": "狼森は国の名勝に指定されています。",
+    "en": "Mount Oinomori is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11571793"
+   },
+   "verification": "wikidata",
+   "qid": "Q11571793"
+  },
+  {
+   "id": "03301-site-Q713836",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "岩手山",
+    "en": "Mount Iwate"
+   },
+   "text": {
+    "ja": "岩手山（火山）があります。",
+    "en": "Home to Mount Iwate (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713836"
+   },
+   "verification": "wikidata",
+   "qid": "Q713836"
+  },
+  {
+   "id": "03301-site-Q419247",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋田駒ヶ岳",
+    "en": "Akita-Komagatake"
+   },
+   "text": {
+    "ja": "秋田駒ヶ岳（火山）があります。",
+    "en": "Home to Akita-Komagatake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q419247"
+   },
+   "verification": "wikidata",
+   "qid": "Q419247"
+  },
+  {
+   "id": "03301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約609.58 km²で、岩手県の33市町村中10番目の広さです。",
+    "en": "Shizukuishi covers about 609.58 km², ranking 10 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩手郡に属しています（同じ郡：葛巻町、岩手町）。",
+    "en": "It belongs to 岩手郡 district, together with Kuzumaki, Iwate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、花巻市、八幡平市、滝沢市、紫波町、矢巾町 ほか2 です。",
+    "en": "It shares land borders with Morioka, Hanamaki, Hachimantai, Takizawa, Shiwa, Yahaba and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03302": [
+  {
+   "id": "03302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約435.47 km²で、岩手県の33市町村中14番目の広さです。",
+    "en": "Kuzumaki covers about 435.47 km², ranking 14 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩手郡に属しています（同じ郡：雫石町、岩手町）。",
+    "en": "It belongs to 岩手郡 district, together with Shizukuishi, Iwate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、久慈市、岩手町、岩泉町、九戸村、一戸町 です。",
+    "en": "It shares land borders with Morioka, Kuji, Iwate, Iwaizumi, Kunohe, Ichinohe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03303": [
+  {
+   "id": "03303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約360.89 km²で、岩手県の33市町村中16番目の広さです。",
+    "en": "Iwate covers about 360.89 km², ranking 16 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩手郡に属しています（同じ郡：雫石町、葛巻町）。",
+    "en": "It belongs to 岩手郡 district, together with Shizukuishi, Kuzumaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、八幡平市、葛巻町、一戸町 です。",
+    "en": "It shares land borders with Morioka, Hachimantai, Kuzumaki, Ichinohe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03321": [
+  {
+   "id": "03321-born-Q47761",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田暢",
+    "en": "Toru Yoshida"
+   },
+   "text": {
+    "ja": "吉田暢（サッカー指導者・サッカー選手、1965年生まれ）の出生地です。",
+    "en": "Birthplace of Toru Yoshida (association football coach, association football player, b. 1965)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q47761"
+   },
+   "verification": "wikidata",
+   "qid": "Q47761"
+  },
+  {
+   "id": "03321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約239.28 km²で、岩手県の33市町村中23番目の広さです。",
+    "en": "Shiwa covers about 239.28 km², ranking 23 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "紫波郡に属しています（同じ郡：矢巾町）。",
+    "en": "It belongs to 紫波郡 district, together with Yahaba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、花巻市、雫石町、矢巾町 です。",
+    "en": "It shares land borders with Morioka, Hanamaki, Shizukuishi, Yahaba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03322": [
+  {
+   "id": "03322-site-Q11489487",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "徳丹城",
+    "en": "Tokutan Castle"
+   },
+   "text": {
+    "ja": "徳丹城（城柵）は国の史跡に指定されています。",
+    "en": "Tokutan Castle, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/159"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11489487"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209480"
+    }
+   ],
+   "period": {
+    "ja": "812年",
+    "en": "812"
+   },
+   "verification": "official",
+   "qid": "Q11489487"
+  },
+  {
+   "id": "03322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.41 km²で、岩手県の33市町村中32番目の広さです。",
+    "en": "Yahaba covers about 67.41 km², ranking 32 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "紫波郡に属しています（同じ郡：紫波町）。",
+    "en": "It belongs to 紫波郡 district, together with Shiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、雫石町、紫波町 です。",
+    "en": "It shares land borders with Morioka, Shizukuishi, Shiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03366": [
+  {
+   "id": "03366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約591.51 km²で、岩手県の33市町村中11番目の広さです。",
+    "en": "Nishiwaga covers about 591.51 km², ranking 11 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "和賀郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 和賀郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 花巻市、北上市、奥州市、雫石町、横手市、大仙市 ほか3 です。",
+    "en": "It shares land borders with Hanamaki, Kitakami, Oshu, Shizukuishi, Yokote, Daisen and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03381": [
+  {
+   "id": "03381-site-Q11675033",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鳥海柵",
+    "en": "Tonomi Palisade"
+   },
+   "text": {
+    "ja": "鳥海柵（日本の城）は国の史跡に指定されています。",
+    "en": "Tonomi Palisade, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003816"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11675033"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11675033"
+  },
+  {
+   "id": "03381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約173.31 km²で、岩手県の33市町村中27番目の広さです。",
+    "en": "Kanegasaki covers about 173.31 km², ranking 27 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "胆沢郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 胆沢郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北上市、奥州市 です。",
+    "en": "It shares land borders with Kitakami, Oshu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03402": [
+  {
+   "id": "03402-site-Q2896261",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平泉",
+    "en": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land"
+   },
+   "text": {
+    "ja": "平泉はユネスコの世界遺産に登録されています。",
+    "en": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2896261"
+   },
+   "verification": "wikidata",
+   "qid": "Q2896261"
+  },
+  {
+   "id": "03402-site-Q2660144",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "中尊寺",
+    "en": "Chūson-ji Temple"
+   },
+   "text": {
+    "ja": "中尊寺（仏教寺院）は、世界遺産「平泉」の構成資産です。",
+    "en": "Chūson-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2660144"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/200976"
+    }
+   ],
+   "period": {
+    "ja": "1979年指定",
+    "en": "designated 1979"
+   },
+   "verification": "wikidata",
+   "qid": "Q2660144"
+  },
+  {
+   "id": "03402-site-Q975227",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "毛越寺",
+    "en": "Mōtsū-ji Temple"
+   },
+   "text": {
+    "ja": "毛越寺（仏教寺院）は、世界遺産「平泉」の構成資産です。",
+    "en": "Mōtsū-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q975227"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137787"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "wikidata",
+   "qid": "Q975227"
+  },
+  {
+   "id": "03402-site-Q11523630",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "束稲山",
+    "en": "Mount Tabashine"
+   },
+   "text": {
+    "ja": "束稲山は国の名勝に指定されています。",
+    "en": "Mount Tabashine is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11523630"
+   },
+   "verification": "wikidata",
+   "qid": "Q11523630"
+  },
+  {
+   "id": "03402-site-Q11626375",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高舘義経堂",
+    "en": "Takadachi Gikeidō"
+   },
+   "text": {
+    "ja": "高舘義経堂は国の名勝に指定されています。",
+    "en": "Takadachi Gikeidō is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11626375"
+   },
+   "verification": "wikidata",
+   "qid": "Q11626375"
+  },
+  {
+   "id": "03402-site-Q11641901",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "達谷窟",
+    "en": "Takkoku-no-Iwaya"
+   },
+   "text": {
+    "ja": "達谷窟（洞窟）は国の史跡に指定されています。",
+    "en": "Takkoku-no-Iwaya, a cave, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3414"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11641901"
+    }
+   ],
+   "period": {
+    "ja": "801年",
+    "en": "801"
+   },
+   "verification": "official",
+   "qid": "Q11641901"
+  },
+  {
+   "id": "03402-site-Q11534074",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "柳之御所遺跡",
+    "en": "Yanagi no Gosho Site"
+   },
+   "text": {
+    "ja": "柳之御所遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Yanagi no Gosho Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11534074"
+   },
+   "verification": "wikidata",
+   "qid": "Q11534074"
+  },
+  {
+   "id": "03402-site-Q134587198",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白山神社能舞台",
+    "en": "Noh stage, Hakusan Jinja"
+   },
+   "text": {
+    "ja": "白山神社能舞台（能舞台）は国の重要文化財です。",
+    "en": "Noh stage, Hakusan Jinja, a noh stage, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1937"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134587198"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/186086"
+    }
+   ],
+   "period": {
+    "ja": "2003年指定",
+    "en": "designated 2003"
+   },
+   "verification": "official",
+   "qid": "Q134587198"
+  },
+  {
+   "id": "03402-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岩手県の33市町村の中で最も狭い自治体です（約63.93 km²）。",
+    "en": "Hiraizumi is the smallest of the 33 municipalities of Iwate Prefecture by area (about 63.93 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西磐井郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西磐井郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 一関市、奥州市 です。",
+    "en": "It shares land borders with Ichinoseki, Oshu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03441": [
+  {
+   "id": "03441-site-Q11596393",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "種山ヶ原",
+    "en": "Taneyamagahara"
+   },
+   "text": {
+    "ja": "種山ヶ原は国の名勝に指定されています。",
+    "en": "Taneyamagahara is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596393"
+   },
+   "verification": "wikidata",
+   "qid": "Q11596393"
+  },
+  {
+   "id": "03441-site-Q133453837",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "栗木鉄山",
+    "en": "Kuriki Ironworks"
+   },
+   "text": {
+    "ja": "栗木鉄山は国の史跡に指定されています。",
+    "en": "Kuriki Ironworks is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004139"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q133453837"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/520787"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q133453837"
+  },
+  {
+   "id": "03441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約335.3 km²で、岩手県の33市町村中17番目の広さです。",
+    "en": "Sumita covers about 335.3 km², ranking 17 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "気仙郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 気仙郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大船渡市、遠野市、一関市、陸前高田市、釜石市、奥州市 です。",
+    "en": "It shares land borders with Ofunato, Tono, Ichinoseki, Rikuzentakata, Kamaishi, Oshu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03461": [
+  {
+   "id": "03461-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約200.67 km²で、岩手県の33市町村中25番目の広さです。",
+    "en": "Otsuchi covers about 200.67 km², ranking 25 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03461-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は154もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 154 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上閉伊郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 上閉伊郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮古市、遠野市、釜石市、山田町 です。",
+    "en": "It shares land borders with Miyako, Tono, Kamaishi, Yamada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03482": [
+  {
+   "id": "03482-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03482-born-Q315551",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木善幸",
+    "en": "Zenkō Suzuki"
+   },
+   "text": {
+    "ja": "鈴木善幸（政治家、1911年生まれ）の出生地です。",
+    "en": "Birthplace of Zenkō Suzuki (politician, b. 1911)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315551"
+   },
+   "verification": "wikidata",
+   "qid": "Q315551"
+  },
+  {
+   "id": "03482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約263.08 km²で、岩手県の33市町村中21番目の広さです。",
+    "en": "Yamada covers about 263.08 km², ranking 21 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03482-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は624もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 624 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下閉伊郡に属しています（同じ郡：岩泉町、田野畑村、普代村）。",
+    "en": "It belongs to 下閉伊郡 district, together with Iwaizumi, Tanohata, Fudai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮古市、大槌町 です。",
+    "en": "It shares land borders with Miyako, Otsuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03483": [
+  {
+   "id": "03483-site-Q11450564",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "安家洞",
+    "en": "Akkadō"
+   },
+   "text": {
+    "ja": "安家洞は国の天然記念物に指定されています。",
+    "en": "Akkadō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11450564"
+   },
+   "verification": "wikidata",
+   "qid": "Q11450564"
+  },
+  {
+   "id": "03483-site-Q7385643",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "龍泉洞",
+    "en": "Ryusendo Cave"
+   },
+   "text": {
+    "ja": "龍泉洞は国の天然記念物に指定されています。",
+    "en": "Ryusendo Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7385643"
+   },
+   "verification": "wikidata",
+   "qid": "Q7385643"
+  },
+  {
+   "id": "03483-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03483-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約990.74 km²で、岩手県の33市町村中4番目の広さです。",
+    "en": "Iwaizumi covers about 990.74 km², ranking 4 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03483-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は235もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 235 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03483-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下閉伊郡に属しています（同じ郡：山田町、田野畑村、普代村）。",
+    "en": "It belongs to 下閉伊郡 district, together with Yamada, Tanohata, Fudai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03483-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 盛岡市、宮古市、久慈市、葛巻町、田野畑村、普代村 ほか1 です。",
+    "en": "It shares land borders with Morioka, Miyako, Kuji, Kuzumaki, Tanohata, Fudai and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03484": [
+  {
+   "id": "03484-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03484-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約156.36 km²で、岩手県の33市町村中28番目の広さです。",
+    "en": "Tanohata covers about 156.36 km², ranking 28 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03484-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は511もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 511 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03484-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下閉伊郡に属しています（同じ郡：山田町、岩泉町、普代村）。",
+    "en": "It belongs to 下閉伊郡 district, together with Yamada, Iwaizumi, Fudai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03484-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岩泉町、普代村 です。",
+    "en": "It shares land borders with Iwaizumi, Fudai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03485": [
+  {
+   "id": "03485-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03485-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約69.68 km²で、岩手県の33市町村中31番目の広さです。",
+    "en": "Fudai covers about 69.68 km², ranking 31 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03485-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は302もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 302 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03485-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下閉伊郡に属しています（同じ郡：山田町、岩泉町、田野畑村）。",
+    "en": "It belongs to 下閉伊郡 district, together with Yamada, Iwaizumi, Tanohata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03485-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岩泉町、田野畑村、野田村 です。",
+    "en": "It shares land borders with Iwaizumi, Tanohata, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03501": [
+  {
+   "id": "03501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約246.09 km²で、岩手県の33市町村中22番目の広さです。",
+    "en": "Karumai covers about 246.09 km², ranking 22 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "九戸郡に属しています（同じ郡：野田村、九戸村、洋野町）。",
+    "en": "It belongs to 九戸郡 district, together with Noda, Kunohe, Hirono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八戸市、南部町、階上町、久慈市、二戸市、九戸村 ほか1 です。",
+    "en": "It shares land borders with Hachinohe, Nanbu, Hashikami, Kuji, Ninohe, Kunohe and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03503": [
+  {
+   "id": "03503-site-Q1206082",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三陸復興国立公園",
+    "en": "Sanriku Fukko National Park"
+   },
+   "text": {
+    "ja": "三陸復興国立公園（日本の国立公園）があります。",
+    "en": "Home to Sanriku Fukko National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1206082"
+   },
+   "verification": "wikidata",
+   "qid": "Q1206082"
+  },
+  {
+   "id": "03503-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約83.63 km²で、岩手県の33市町村中30番目の広さです。",
+    "en": "Noda covers about 83.63 km², ranking 30 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03503-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は80もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 80 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03503-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "九戸郡に属しています（同じ郡：軽米町、九戸村、洋野町）。",
+    "en": "It belongs to 九戸郡 district, together with Karumai, Kunohe, Hirono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03503-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久慈市、岩泉町、普代村 です。",
+    "en": "It shares land borders with Kuji, Iwaizumi, Fudai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03506": [
+  {
+   "id": "03506-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.17 km²で、岩手県の33市町村中29番目の広さです。",
+    "en": "Kunohe covers about 134.17 km², ranking 29 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03506-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "九戸郡に属しています（同じ郡：軽米町、野田村、洋野町）。",
+    "en": "It belongs to 九戸郡 district, together with Karumai, Noda, Hirono."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03506-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久慈市、二戸市、葛巻町、軽米町、一戸町 です。",
+    "en": "It shares land borders with Kuji, Ninohe, Kuzumaki, Karumai, Ichinohe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03507": [
+  {
+   "id": "03507-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約303.26 km²で、岩手県の33市町村中19番目の広さです。",
+    "en": "Hirono covers about 303.26 km², ranking 19 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03507-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は318もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 318 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03507-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "九戸郡に属しています（同じ郡：軽米町、野田村、九戸村）。",
+    "en": "It belongs to 九戸郡 district, together with Karumai, Noda, Kunohe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03507-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 階上町、久慈市、軽米町 です。",
+    "en": "It shares land borders with Hashikami, Kuji, Karumai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "03524": [
+  {
+   "id": "03524-site-Q11489085",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "御所野遺跡",
+    "en": "Goshono Site"
+   },
+   "text": {
+    "ja": "御所野遺跡（遺跡）は、世界遺産「北海道・北東北の縄文遺跡群」の構成資産です。",
+    "en": "Goshono Site, an archaeological site, is a component of the UNESCO World Heritage Site “Jōmon Prehistoric Sites in Northern Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11489085"
+   },
+   "verification": "wikidata",
+   "qid": "Q11489085"
+  },
+  {
+   "id": "03524-site-Q11536242",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根反の大珪化木",
+    "en": "Nesori no dai keikaboku"
+   },
+   "text": {
+    "ja": "根反の大珪化木は国の特別天然記念物です。",
+    "en": "Nesori no dai keikaboku is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/139"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11536242"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209460"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11536242"
+  },
+  {
+   "id": "03524-site-Q113877814",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "実相寺のイチョウ",
+    "en": "Jissoji no Icho"
+   },
+   "text": {
+    "ja": "実相寺のイチョウは国の天然記念物に指定されています。",
+    "en": "Jissoji no Icho is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q113877814"
+   },
+   "verification": "wikidata",
+   "qid": "Q113877814"
+  },
+  {
+   "id": "03524-site-Q114067722",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平糠のイヌブナ自然林",
+    "en": "Hiranuka no Inubuna shizenrin"
+   },
+   "text": {
+    "ja": "平糠のイヌブナ自然林は国の天然記念物に指定されています。",
+    "en": "Hiranuka no Inubuna shizenrin is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q114067722"
+   },
+   "verification": "wikidata",
+   "qid": "Q114067722"
+  },
+  {
+   "id": "03524-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約300.37 km²で、岩手県の33市町村中20番目の広さです。",
+    "en": "Ichinohe covers about 300.37 km², ranking 20 of 33 in Iwate Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03524-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "二戸郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 二戸郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "03524-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 二戸市、八幡平市、葛巻町、岩手町、九戸村 です。",
+    "en": "It shares land borders with Ninohe, Hachimantai, Kuzumaki, Iwate, Kunohe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

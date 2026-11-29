@@ -1,0 +1,3451 @@
+{
+ "43100": [
+  {
+   "id": "43100-site-Q613355",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "熊本城",
+    "en": "Kumamoto Castle"
+   },
+   "text": {
+    "ja": "熊本城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kumamoto Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2809"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q613355"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203006"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q613355"
+  },
+  {
+   "id": "43100-site-Q1090968",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水前寺成趣園",
+    "en": "Suizen-ji Jōju-en"
+   },
+   "text": {
+    "ja": "水前寺成趣園は国の名勝に指定されています。",
+    "en": "Suizen-ji Jōju-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2808"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1090968"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1090968"
+  },
+  {
+   "id": "43100-site-Q24866261",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "釜尾古墳",
+    "en": "Kamao Kofun"
+   },
+   "text": {
+    "ja": "釜尾古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kamao Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2798"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24866261"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q24866261"
+  },
+  {
+   "id": "43100-site-Q55532800",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "塚原古墳群",
+    "en": "Tsukawara Kofun Cluster"
+   },
+   "text": {
+    "ja": "塚原古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tsukawara Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55532800"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2835"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q55532800"
+  },
+  {
+   "id": "43100-site-Q1856438",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "霊巌洞",
+    "en": "Reigandō"
+   },
+   "text": {
+    "ja": "霊巌洞（洞窟）があります。",
+    "en": "Home to Reigandō (cave)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1856438"
+   },
+   "verification": "wikidata",
+   "qid": "Q1856438"
+  },
+  {
+   "id": "43100-site-Q6443417",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "熊本県民総合運動公園陸上競技場",
+    "en": "Kumamoto Athletics Stadium"
+   },
+   "text": {
+    "ja": "熊本県民総合運動公園陸上競技場（多目的スタジアム）があります。",
+    "en": "Home to Kumamoto Athletics Stadium (multi-purpose stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6443417"
+   },
+   "verification": "wikidata",
+   "qid": "Q6443417"
+  },
+  {
+   "id": "43100-site-Q4556482",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "熊本県立美術館",
+    "en": "Kumamoto Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "熊本県立美術館（美術館）があります。",
+    "en": "Home to Kumamoto Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4556482"
+   },
+   "verification": "wikidata",
+   "qid": "Q4556482"
+  },
+  {
+   "id": "43100-born-Q2010",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "尾田栄一郎",
+    "en": "Eiichiro Oda"
+   },
+   "text": {
+    "ja": "尾田栄一郎（脚本家・日本の漫画家、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Eiichiro Oda (screenwriter, mangaka, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2010"
+   },
+   "verification": "wikidata",
+   "qid": "Q2010"
+  },
+  {
+   "id": "43100-born-Q17160970",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "谷口彰悟",
+    "en": "Shōgo Taniguchi"
+   },
+   "text": {
+    "ja": "谷口彰悟（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Shōgo Taniguchi (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17160970"
+   },
+   "verification": "wikidata",
+   "qid": "Q17160970"
+  },
+  {
+   "id": "43100-born-Q467206",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "土肥洋一",
+    "en": "Yōichi Doi"
+   },
+   "text": {
+    "ja": "土肥洋一（サッカー選手・サッカー指導者、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Yōichi Doi (association football player, association football coach, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q467206"
+   },
+   "verification": "wikidata",
+   "qid": "Q467206"
+  },
+  {
+   "id": "43100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約391.53 km²で、熊本県の45市町村中4番目の広さです。",
+    "en": "Kumamoto covers about 391.53 km², ranking 4 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 玉名市、山鹿市、菊池市、宇土市、宇城市、合志市 ほか6 です。",
+    "en": "It shares land borders with Tamana, Yamaga, Kikuchi, Uto, Uki, Koshi and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43101": [
+  {
+   "id": "43101-site-Q613355",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "熊本城",
+    "en": "Kumamoto Castle"
+   },
+   "text": {
+    "ja": "熊本城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kumamoto Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2809"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q613355"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203006"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q613355"
+  },
+  {
+   "id": "43101-site-Q1090968",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水前寺成趣園",
+    "en": "Suizen-ji Jōju-en"
+   },
+   "text": {
+    "ja": "水前寺成趣園は国の名勝に指定されています。",
+    "en": "Suizen-ji Jōju-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2808"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1090968"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1090968"
+  },
+  {
+   "id": "43101-site-Q4556482",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "熊本県立美術館",
+    "en": "Kumamoto Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "熊本県立美術館（美術館）があります。",
+    "en": "Home to Kumamoto Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4556482"
+   },
+   "verification": "wikidata",
+   "qid": "Q4556482"
+  },
+  {
+   "id": "43101-site-Q137707",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "加藤神社",
+    "en": "Katō Shrine"
+   },
+   "text": {
+    "ja": "加藤神社（神社）があります。",
+    "en": "Home to Katō Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q137707"
+   },
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "wikidata",
+   "qid": "Q137707"
+  },
+  {
+   "id": "43101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市東区、熊本市西区、熊本市南区、熊本市北区 です。",
+    "en": "It shares land borders with Higashi, Nishi, Minami, Kita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43102": [
+  {
+   "id": "43102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市中央区、熊本市南区、熊本市北区、菊陽町、嘉島町、益城町 です。",
+    "en": "It shares land borders with Chuo, Minami, Kita, Kikuyo, Kashima, Mashiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43103": [
+  {
+   "id": "43103-site-Q1856438",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "霊巌洞",
+    "en": "Reigandō"
+   },
+   "text": {
+    "ja": "霊巌洞（洞窟）があります。",
+    "en": "Home to Reigandō (cave)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1856438"
+   },
+   "verification": "wikidata",
+   "qid": "Q1856438"
+  },
+  {
+   "id": "43103-site-Q11647034",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金峰山",
+    "en": "Mount Kinbo"
+   },
+   "text": {
+    "ja": "金峰山（火山）があります。",
+    "en": "Home to Mount Kinbo (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11647034"
+   },
+   "verification": "wikidata",
+   "qid": "Q11647034"
+  },
+  {
+   "id": "43103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市中央区、熊本市南区、熊本市北区、玉名市、玉東町 です。",
+    "en": "It shares land borders with Chuo, Minami, Kita, Tamana, Gyokuto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43104": [
+  {
+   "id": "43104-site-Q55532800",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "塚原古墳群",
+    "en": "Tsukawara Kofun Cluster"
+   },
+   "text": {
+    "ja": "塚原古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tsukawara Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55532800"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2835"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q55532800"
+  },
+  {
+   "id": "43104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市中央区、熊本市東区、熊本市西区、宇土市、宇城市、御船町 ほか2 です。",
+    "en": "It shares land borders with Chuo, Higashi, Nishi, Uto, Uki, Mifune and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43105": [
+  {
+   "id": "43105-site-Q24866261",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "釜尾古墳",
+    "en": "Kamao Kofun"
+   },
+   "text": {
+    "ja": "釜尾古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kamao Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2798"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24866261"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q24866261"
+  },
+  {
+   "id": "43105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市中央区、熊本市東区、熊本市西区、山鹿市、菊池市、合志市 ほか2 です。",
+    "en": "It shares land borders with Chuo, Higashi, Nishi, Yamaga, Kikuchi, Koshi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43202": [
+  {
+   "id": "43202-site-Q11390511",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "八代城",
+    "en": "Yatsushiro Castle"
+   },
+   "text": {
+    "ja": "八代城（日本の城）は国の史跡に指定されています。",
+    "en": "Yatsushiro Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11390511"
+   },
+   "period": {
+    "ja": "1622年",
+    "en": "1622"
+   },
+   "verification": "wikidata",
+   "qid": "Q11390511"
+  },
+  {
+   "id": "43202-site-Q11548461",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "水島",
+    "en": "Mizushima"
+   },
+   "text": {
+    "ja": "水島は国の名勝に指定されています。",
+    "en": "Mizushima is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11548461"
+   },
+   "verification": "wikidata",
+   "qid": "Q11548461"
+  },
+  {
+   "id": "43202-site-Q11531742",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "松浜軒",
+    "en": "Shōhin-ken"
+   },
+   "text": {
+    "ja": "松浜軒は国の名勝に指定されています。",
+    "en": "Shōhin-ken is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11531742"
+   },
+   "verification": "wikidata",
+   "qid": "Q11531742"
+  },
+  {
+   "id": "43202-site-Q11390512",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "八代宮",
+    "en": "Yatsushiro-gū"
+   },
+   "text": {
+    "ja": "八代宮（神社）があります。",
+    "en": "Home to Yatsushiro-gū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11390512"
+   },
+   "period": {
+    "ja": "1884年",
+    "en": "1884"
+   },
+   "verification": "wikidata",
+   "qid": "Q11390512"
+  },
+  {
+   "id": "43202-born-Q311669",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "麻原彰晃",
+    "en": "Shōkō Asahara"
+   },
+   "text": {
+    "ja": "麻原彰晃（著作家・シリアルキラー、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Shōkō Asahara (writer, serial killer, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q311669"
+   },
+   "verification": "wikidata",
+   "qid": "Q311669"
+  },
+  {
+   "id": "43202-born-Q2464450",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上村健一",
+    "en": "Kenichi Uemura"
+   },
+   "text": {
+    "ja": "上村健一（サッカー選手・サッカー指導者、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Kenichi Uemura (association football player, association football coach, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2464450"
+   },
+   "verification": "wikidata",
+   "qid": "Q2464450"
+  },
+  {
+   "id": "43202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約683.24 km²で、熊本県の45市町村中2番目の広さです。",
+    "en": "Yatsushiro covers about 683.24 km², ranking 2 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は22もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 22 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇城市、美里町、山都町、氷川町、芦北町、水上村 ほか3 です。",
+    "en": "It shares land borders with Uki, Misato, Yamato, Hikawa, Ashikita, Mizukami and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43203": [
+  {
+   "id": "43203-site-Q2857960g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "青井阿蘇神社",
+    "en": "Aoi Aso Shrine"
+   },
+   "text": {
+    "ja": "青井阿蘇神社には国宝に指定されたものが5件あります（青井阿蘇神社本殿、青井阿蘇神社楼門、青井阿蘇神社拝殿など）。",
+    "en": "Aoi Aso Shrine holds 5 designated National Treasures of Japan, including Aoi Aso Shrine Honden, 青井阿蘇神社楼門, 青井阿蘇神社拝殿."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2857960"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q2857960"
+  },
+  {
+   "id": "43203-site-Q8011484",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "人吉城",
+    "en": "Hitoyoshi Castle"
+   },
+   "text": {
+    "ja": "人吉城（日本の城）は国の史跡に指定されています。",
+    "en": "Hitoyoshi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2831"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q8011484"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139887"
+    }
+   ],
+   "period": {
+    "ja": "1199年",
+    "en": "1199"
+   },
+   "verification": "official",
+   "qid": "Q8011484"
+  },
+  {
+   "id": "43203-site-Q97220287",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大村横穴群",
+    "en": "Ōmura Cave Tombs"
+   },
+   "text": {
+    "ja": "大村横穴群（横穴墓）は国の史跡に指定されています。",
+    "en": "Ōmura Cave Tombs, a cave tomb, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q97220287"
+   },
+   "verification": "wikidata",
+   "qid": "Q97220287"
+  },
+  {
+   "id": "43203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.16 km²で、熊本県の45市町村中10番目の広さです。",
+    "en": "Hitoyoshi covers about 211.16 km², ranking 10 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 錦町、相良村、山江村、球磨村、えびの市 です。",
+    "en": "It shares land borders with Nishiki, Sagara, Yamae, Kuma, Ebino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43204": [
+  {
+   "id": "43204-site-Q20043007",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "荒尾干潟",
+    "en": "Arao Higata"
+   },
+   "text": {
+    "ja": "荒尾干潟はラムサール条約の登録湿地です。",
+    "en": "Arao Higata is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20043007"
+   },
+   "verification": "wikidata",
+   "qid": "Q20043007"
+  },
+  {
+   "id": "43204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.53 km²で、熊本県の45市町村中37番目の広さです。",
+    "en": "Arao covers about 57.53 km², ranking 37 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大牟田市、玉名市、南関町、長洲町 です。",
+    "en": "It shares land borders with Omuta, Tamana, Nankan, Nagasu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43205": [
+  {
+   "id": "43205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約163.77 km²で、熊本県の45市町村中16番目の広さです。",
+    "en": "Minamata covers about 163.77 km², ranking 16 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は25もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 25 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 芦北町、津奈木町、出水市、伊佐市 です。",
+    "en": "It shares land borders with Ashikita, Tsunagi, Izumi, Isa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43206": [
+  {
+   "id": "43206-site-Q49319273",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "石貫穴観音横穴",
+    "en": "Ishinuki Anakannon Cave Tombs"
+   },
+   "text": {
+    "ja": "石貫穴観音横穴（横穴墓）は国の史跡に指定されています。",
+    "en": "Ishinuki Anakannon Cave Tombs, a cave tomb, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2800"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q49319273"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162548"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q49319273"
+  },
+  {
+   "id": "43206-born-Q967229",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "金栗四三",
+    "en": "Shiso Kanakuri"
+   },
+   "text": {
+    "ja": "金栗四三（教員・マラソン選手、1891年生まれ）の出生地です。",
+    "en": "Birthplace of Shiso Kanakuri (teacher, marathon runner, b. 1891)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q967229"
+   },
+   "verification": "wikidata",
+   "qid": "Q967229"
+  },
+  {
+   "id": "43206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約152.75 km²で、熊本県の45市町村中18番目の広さです。",
+    "en": "Tamana covers about 152.75 km², ranking 18 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市西区、荒尾市、玉東町、南関町、長洲町、和水町 です。",
+    "en": "It shares land borders with Nishi, Arao, Gyokuto, Nankan, Nagasu, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43208": [
+  {
+   "id": "43208-site-Q11658919",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "隈部館",
+    "en": "Kumabe Clan Yakata"
+   },
+   "text": {
+    "ja": "隈部館（日本の城）は国の史跡に指定されています。",
+    "en": "Kumabe Clan Yakata, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003646"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11658919"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11658919"
+  },
+  {
+   "id": "43208-site-Q104889430",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鍋田横穴",
+    "en": "Nabeta Cave Tombs"
+   },
+   "text": {
+    "ja": "鍋田横穴（遺跡）は国の史跡に指定されています。",
+    "en": "Nabeta Cave Tombs, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2803"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104889430"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164051"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104889430"
+  },
+  {
+   "id": "43208-site-Q17221956",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "八千代座",
+    "en": "Yachiyo-za"
+   },
+   "text": {
+    "ja": "八千代座（劇場）は国の重要文化財です。",
+    "en": "Yachiyo-za, a theatre building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3574"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17221956"
+    }
+   ],
+   "period": {
+    "ja": "1988年指定",
+    "en": "designated 1988"
+   },
+   "verification": "official",
+   "qid": "Q17221956"
+  },
+  {
+   "id": "43208-site-Q4557656",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "熊本県立装飾古墳館",
+    "en": "Kumamoto Prefectural Ancient Burial Mound Museum"
+   },
+   "text": {
+    "ja": "熊本県立装飾古墳館（考古学博物館）があります。",
+    "en": "Home to Kumamoto Prefectural Ancient Burial Mound Museum (archaeological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4557656"
+   },
+   "verification": "wikidata",
+   "qid": "Q4557656"
+  },
+  {
+   "id": "43208-born-Q86061850",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "荒木遼太郎",
+    "en": "Ryōtarō Araki"
+   },
+   "text": {
+    "ja": "荒木遼太郎（サッカー選手、2002年生まれ）の出生地です。",
+    "en": "Birthplace of Ryōtarō Araki (association football player, b. 2002)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q86061850"
+   },
+   "verification": "wikidata",
+   "qid": "Q86061850"
+  },
+  {
+   "id": "43208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約300.51 km²で、熊本県の45市町村中6番目の広さです。",
+    "en": "Yamaga covers about 300.51 km², ranking 6 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八女市、熊本市北区、菊池市、玉東町、和水町、日田市 です。",
+    "en": "It shares land borders with Yame, Kita, Kikuchi, Gyokuto, Nagomi, Hita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43210": [
+  {
+   "id": "43210-site-Q94317",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "菊池神社",
+    "en": "Kikuchi Shrine"
+   },
+   "text": {
+    "ja": "菊池神社（神社）があります。",
+    "en": "Home to Kikuchi Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q94317"
+   },
+   "verification": "wikidata",
+   "qid": "Q94317"
+  },
+  {
+   "id": "43210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約277.61 km²で、熊本県の45市町村中7番目の広さです。",
+    "en": "Kikuchi covers about 277.61 km², ranking 7 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市北区、山鹿市、阿蘇市、合志市、大津町、日田市 です。",
+    "en": "It shares land borders with Kita, Yamaga, Aso, Koshi, Ozu, Hita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43211": [
+  {
+   "id": "43211-site-Q166976",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇土城",
+    "en": "Uto Castle"
+   },
+   "text": {
+    "ja": "宇土城（日本の城）は国の史跡に指定されています。",
+    "en": "Uto Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2837"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q166976"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206723"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q166976"
+  },
+  {
+   "id": "43211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.51 km²で、熊本県の45市町村中31番目の広さです。",
+    "en": "Uto covers about 74.51 km², ranking 31 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市南区、宇城市 です。",
+    "en": "It shares land borders with Minami, Uki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43212": [
+  {
+   "id": "43212-site-Q11563518",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "湯島",
+    "en": "Yushima"
+   },
+   "text": {
+    "ja": "湯島（島）があります。",
+    "en": "Home to Yushima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11563518"
+   },
+   "verification": "wikidata",
+   "qid": "Q11563518"
+  },
+  {
+   "id": "43212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約127.04 km²で、熊本県の45市町村中22番目の広さです。",
+    "en": "Kamiamakusa covers about 127.04 km², ranking 22 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は283もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 283 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天草市 です。",
+    "en": "It shares land borders with Amakusa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43213": [
+  {
+   "id": "43213-born-Q10860995",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "植田直通",
+    "en": "Naomichi Ueda"
+   },
+   "text": {
+    "ja": "植田直通（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Naomichi Ueda (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10860995"
+   },
+   "verification": "wikidata",
+   "qid": "Q10860995"
+  },
+  {
+   "id": "43213-born-Q732967",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "礒貝洋光",
+    "en": "Hiromitsu Isogai"
+   },
+   "text": {
+    "ja": "礒貝洋光（サッカー選手・ゴルファー、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Hiromitsu Isogai (association football player, golfer, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q732967"
+   },
+   "verification": "wikidata",
+   "qid": "Q732967"
+  },
+  {
+   "id": "43213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約189.08 km²で、熊本県の45市町村中13番目の広さです。",
+    "en": "Uki covers about 189.08 km², ranking 13 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43213-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は26もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 26 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市南区、八代市、宇土市、氷川町 です。",
+    "en": "It shares land borders with Minami, Yatsushiro, Uto, Hikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43214": [
+  {
+   "id": "43214-site-Q31454860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "草千里ヶ浜",
+    "en": "Kusa-Senrigahama"
+   },
+   "text": {
+    "ja": "草千里ヶ浜は国の名勝に指定されています。",
+    "en": "Kusa-Senrigahama is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31454860"
+   },
+   "verification": "wikidata",
+   "qid": "Q31454860"
+  },
+  {
+   "id": "43214-site-Q31454691",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "米塚",
+    "en": "Komezuka"
+   },
+   "text": {
+    "ja": "米塚は国の名勝に指定されています。",
+    "en": "Komezuka is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31454691"
+   },
+   "verification": "wikidata",
+   "qid": "Q31454691"
+  },
+  {
+   "id": "43214-site-Q715639",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "阿蘇神社",
+    "en": "Aso Shrine"
+   },
+   "text": {
+    "ja": "阿蘇神社（神社）は国の重要文化財です。",
+    "en": "Aso Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q715639"
+   },
+   "verification": "wikidata",
+   "qid": "Q715639"
+  },
+  {
+   "id": "43214-site-Q4807478",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "阿蘇火山博物館",
+    "en": "Aso Volcano Museum"
+   },
+   "text": {
+    "ja": "阿蘇火山博物館（火山博物館）があります。",
+    "en": "Home to Aso Volcano Museum (volcanological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4807478"
+   },
+   "verification": "wikidata",
+   "qid": "Q4807478"
+  },
+  {
+   "id": "43214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約375.47 km²で、熊本県の45市町村中5番目の広さです。",
+    "en": "Aso covers about 375.47 km², ranking 5 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 菊池市、大津町、南小国町、産山村、高森町、南阿蘇村 ほか2 です。",
+    "en": "It shares land borders with Kikuchi, Ozu, Minamioguni, Ubuyama, Takamori, Minamiaso and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43215": [
+  {
+   "id": "43215-site-Q93643",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "長崎と天草地方の潜伏キリシタン関連遺産",
+    "en": "Hidden Christian Sites in the Nagasaki Region"
+   },
+   "text": {
+    "ja": "長崎と天草地方の潜伏キリシタン関連遺産はユネスコの世界遺産に登録されています。",
+    "en": "Hidden Christian Sites in the Nagasaki Region is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q93643"
+   },
+   "verification": "wikidata",
+   "qid": "Q93643"
+  },
+  {
+   "id": "43215-site-Q109567644",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "崎津天主堂",
+    "en": "Sakitsu Church"
+   },
+   "text": {
+    "ja": "崎津天主堂（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Sakitsu Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q109567644"
+   },
+   "verification": "wikidata",
+   "qid": "Q109567644"
+  },
+  {
+   "id": "43215-site-Q21653164",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "﨑津集落",
+    "en": "Sakitsu Village"
+   },
+   "text": {
+    "ja": "﨑津集落は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Sakitsu Village is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653164"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653164"
+  },
+  {
+   "id": "43215-site-Q49645530",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "龍仙島",
+    "en": "Ryūsentō"
+   },
+   "text": {
+    "ja": "龍仙島は国の天然記念物に指定されています。",
+    "en": "Ryūsentō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2818"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q49645530"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q49645530"
+  },
+  {
+   "id": "43215-site-Q128378685",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "棚底城",
+    "en": "Tanasoko Castle"
+   },
+   "text": {
+    "ja": "棚底城（日本の城跡）は国の史跡に指定されています。",
+    "en": "Tanasoko Castle, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003647"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q128378685"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203766"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q128378685"
+  },
+  {
+   "id": "43215-site-Q11588435",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "祇園橋",
+    "en": "Gion Bridge"
+   },
+   "text": {
+    "ja": "祇園橋（石橋）は国の重要文化財です。",
+    "en": "Gion Bridge, a stone bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3573"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11588435"
+    }
+   ],
+   "period": {
+    "ja": "1997年指定",
+    "en": "designated 1997"
+   },
+   "verification": "official",
+   "qid": "Q11588435"
+  },
+  {
+   "id": "43215-site-Q11443445",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "天草キリシタン館",
+    "en": "Amakusa Christian Museum"
+   },
+   "text": {
+    "ja": "天草キリシタン館（キリスト教博物館）があります。",
+    "en": "Home to Amakusa Christian Museum (Christian museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443445"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443445"
+  },
+  {
+   "id": "43215-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "熊本県の45市町村の中で最も広い自治体です（約685.78 km²）。",
+    "en": "Amakusa is the largest of the 45 municipalities of Kumamoto Prefecture by area (about 685.78 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,507もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,507 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上天草市、苓北町 です。",
+    "en": "It shares land borders with Kamiamakusa, Reihoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43216": [
+  {
+   "id": "43216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.34 km²で、熊本県の45市町村中38番目の広さです。",
+    "en": "Koshi covers about 53.34 km², ranking 38 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市北区、菊池市、大津町、菊陽町 です。",
+    "en": "It shares land borders with Kita, Kikuchi, Ozu, Kikuyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43348": [
+  {
+   "id": "43348-site-Q11660696",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "霊台橋",
+    "en": "Reidai Bridge"
+   },
+   "text": {
+    "ja": "霊台橋（人道橋）は国の重要文化財です。",
+    "en": "Reidai Bridge, a footbridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3576"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11660696"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191413"
+    }
+   ],
+   "period": {
+    "ja": "1967年指定",
+    "en": "designated 1967"
+   },
+   "verification": "official",
+   "qid": "Q11660696"
+  },
+  {
+   "id": "43348-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144.4 km²で、熊本県の45市町村中19番目の広さです。",
+    "en": "Misato covers about 144.4 km², ranking 19 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43348-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下益城郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 下益城郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43348-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、御船町、甲佐町、山都町 です。",
+    "en": "It shares land borders with Yatsushiro, Mifune, Kosa, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43364": [
+  {
+   "id": "43364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.4 km²で、熊本県の45市町村中43番目の広さです。",
+    "en": "Gyokuto covers about 24.4 km², ranking 43 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玉名郡に属しています（同じ郡：南関町、長洲町、和水町）。",
+    "en": "It belongs to 玉名郡 district, together with Nankan, Nagasu, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市西区、熊本市北区、玉名市、山鹿市、和水町 です。",
+    "en": "It shares land borders with Nishi, Kita, Tamana, Yamaga, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43367": [
+  {
+   "id": "43367-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約69.37 km²で、熊本県の45市町村中32番目の広さです。",
+    "en": "Nankan covers about 69.37 km², ranking 32 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43367-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玉名郡に属しています（同じ郡：玉東町、長洲町、和水町）。",
+    "en": "It belongs to 玉名郡 district, together with Gyokuto, Nagasu, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43367-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大牟田市、みやま市、荒尾市、玉名市、和水町 です。",
+    "en": "It shares land borders with Omuta, Miyama, Arao, Tamana, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43368": [
+  {
+   "id": "43368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.49 km²で、熊本県の45市町村中44番目の広さです。",
+    "en": "Nagasu covers about 19.49 km², ranking 44 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玉名郡に属しています（同じ郡：玉東町、南関町、和水町）。",
+    "en": "It belongs to 玉名郡 district, together with Gyokuto, Nankan, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 荒尾市、玉名市 です。",
+    "en": "It shares land borders with Arao, Tamana."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43369": [
+  {
+   "id": "43369-site-Q11259227",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "江田船山古墳",
+    "en": "Eta Funayama Kofun"
+   },
+   "text": {
+    "ja": "江田船山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Eta Funayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11259227"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2825"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11259227"
+  },
+  {
+   "id": "43369-site-Q127163728",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "江田穴観音古墳",
+    "en": "Eta Anakannon Kofun"
+   },
+   "text": {
+    "ja": "江田穴観音古墳（古墳）は国の史跡に指定されています。",
+    "en": "Eta Anakannon Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2824"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q127163728"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211530"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q127163728"
+  },
+  {
+   "id": "43369-site-Q4557656",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "熊本県立装飾古墳館",
+    "en": "Kumamoto Prefectural Ancient Burial Mound Museum"
+   },
+   "text": {
+    "ja": "熊本県立装飾古墳館（考古学博物館）があります。",
+    "en": "Home to Kumamoto Prefectural Ancient Burial Mound Museum (archaeological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4557656"
+   },
+   "verification": "wikidata",
+   "qid": "Q4557656"
+  },
+  {
+   "id": "43369-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.05 km²で、熊本県の45市町村中26番目の広さです。",
+    "en": "Nagomi covers about 99.05 km², ranking 26 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43369-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "玉名郡に属しています（同じ郡：玉東町、南関町、長洲町）。",
+    "en": "It belongs to 玉名郡 district, together with Gyokuto, Nankan, Nagasu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43369-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八女市、みやま市、玉名市、山鹿市、玉東町、南関町 です。",
+    "en": "It shares land borders with Yame, Miyama, Tamana, Yamaga, Gyokuto, Nankan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43403": [
+  {
+   "id": "43403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約97.62 km²で、熊本県の45市町村中27番目の広さです。",
+    "en": "Ozu covers about 97.62 km², ranking 27 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "菊池郡に属しています（同じ郡：菊陽町）。",
+    "en": "It belongs to 菊池郡 district, together with Kikuyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 菊池市、阿蘇市、合志市、菊陽町、西原村、南阿蘇村 ほか1 です。",
+    "en": "It shares land borders with Kikuchi, Aso, Koshi, Kikuyo, Nishihara, Minamiaso and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43404": [
+  {
+   "id": "43404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.57 km²で、熊本県の45市町村中40番目の広さです。",
+    "en": "Kikuyo covers about 37.57 km², ranking 40 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "菊池郡に属しています（同じ郡：大津町）。",
+    "en": "It belongs to 菊池郡 district, together with Ozu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市東区、熊本市北区、合志市、大津町、益城町 です。",
+    "en": "It shares land borders with Higashi, Kita, Koshi, Ozu, Mashiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43423": [
+  {
+   "id": "43423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約116.21 km²で、熊本県の45市町村中24番目の広さです。",
+    "en": "Minamioguni covers about 116.21 km², ranking 24 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：小国町、産山村、高森町、西原村、南阿蘇村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Oguni, Ubuyama, Takamori, Nishihara, Minamiaso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿蘇市、小国町、日田市、九重町 です。",
+    "en": "It shares land borders with Aso, Oguni, Hita, Kokonoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43424": [
+  {
+   "id": "43424-site-Q115685772",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "下の城のイチョウ",
+    "en": "Shimojō no Ōichō"
+   },
+   "text": {
+    "ja": "下の城のイチョウは国の天然記念物に指定されています。",
+    "en": "Shimojō no Ōichō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q115685772"
+   },
+   "verification": "wikidata",
+   "qid": "Q115685772"
+  },
+  {
+   "id": "43424-born-Q442225",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "北里柴三郎",
+    "en": "Kitasato Shibasaburō"
+   },
+   "text": {
+    "ja": "北里柴三郎（医師・政治家、1853年生まれ）の出生地です。",
+    "en": "Birthplace of Kitasato Shibasaburō (physician, politician, b. 1853)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q442225"
+   },
+   "verification": "wikidata",
+   "qid": "Q442225"
+  },
+  {
+   "id": "43424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約137.4 km²で、熊本県の45市町村中21番目の広さです。",
+    "en": "Oguni covers about 137.4 km², ranking 21 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：南小国町、産山村、高森町、西原村、南阿蘇村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Minamioguni, Ubuyama, Takamori, Nishihara, Minamiaso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南小国町、日田市、九重町、玖珠町 です。",
+    "en": "It shares land borders with Minamioguni, Hita, Kokonoe, Kusu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43425": [
+  {
+   "id": "43425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.47 km²で、熊本県の45市町村中35番目の広さです。",
+    "en": "Ubuyama covers about 60.47 km², ranking 35 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：南小国町、小国町、高森町、西原村、南阿蘇村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Minamioguni, Oguni, Takamori, Nishihara, Minamiaso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿蘇市、竹田市 です。",
+    "en": "It shares land borders with Aso, Taketa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43428": [
+  {
+   "id": "43428-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約175.55 km²で、熊本県の45市町村中14番目の広さです。",
+    "en": "Takamori covers about 175.55 km², ranking 14 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43428-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：南小国町、小国町、産山村、西原村、南阿蘇村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Minamioguni, Oguni, Ubuyama, Nishihara, Minamiaso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43428-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿蘇市、南阿蘇村、山都町、竹田市、高千穂町 です。",
+    "en": "It shares land borders with Aso, Minamiaso, Yamato, Taketa, Takachiho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43432": [
+  {
+   "id": "43432-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約77.44 km²で、熊本県の45市町村中30番目の広さです。",
+    "en": "Nishihara covers about 77.44 km², ranking 30 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43432-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：南小国町、小国町、産山村、高森町、南阿蘇村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Minamioguni, Oguni, Ubuyama, Takamori, Minamiaso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43432-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津町、南阿蘇村、御船町、益城町、山都町 です。",
+    "en": "It shares land borders with Ozu, Minamiaso, Mifune, Mashiki, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43433": [
+  {
+   "id": "43433-site-Q31454860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "草千里ヶ浜",
+    "en": "Kusa-Senrigahama"
+   },
+   "text": {
+    "ja": "草千里ヶ浜は国の名勝に指定されています。",
+    "en": "Kusa-Senrigahama is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31454860"
+   },
+   "verification": "wikidata",
+   "qid": "Q31454860"
+  },
+  {
+   "id": "43433-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約141.84 km²で、熊本県の45市町村中20番目の広さです。",
+    "en": "Minamiaso covers about 141.84 km², ranking 20 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43433-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "阿蘇郡に属しています（同じ郡：南小国町、小国町、産山村、高森町、西原村）。",
+    "en": "It belongs to 阿蘇郡 district, together with Minamioguni, Oguni, Ubuyama, Takamori, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43433-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿蘇市、大津町、高森町、西原村、山都町 です。",
+    "en": "It shares land borders with Aso, Ozu, Takamori, Nishihara, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43441": [
+  {
+   "id": "43441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.31 km²で、熊本県の45市町村中25番目の広さです。",
+    "en": "Mifune covers about 99.31 km², ranking 25 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上益城郡に属しています（同じ郡：嘉島町、益城町、甲佐町、山都町）。",
+    "en": "It belongs to 上益城郡 district, together with Kashima, Mashiki, Kosa, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市南区、美里町、西原村、嘉島町、益城町、甲佐町 ほか1 です。",
+    "en": "It shares land borders with Minami, Misato, Nishihara, Kashima, Mashiki, Kosa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43442": [
+  {
+   "id": "43442-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "熊本県の45市町村の中で最も狭い自治体です（約16.7 km²）。",
+    "en": "Kashima is the smallest of the 45 municipalities of Kumamoto Prefecture by area (about 16.7 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上益城郡に属しています（同じ郡：御船町、益城町、甲佐町、山都町）。",
+    "en": "It belongs to 上益城郡 district, together with Mifune, Mashiki, Kosa, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市東区、熊本市南区、御船町、益城町 です。",
+    "en": "It shares land borders with Higashi, Minami, Mifune, Mashiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43443": [
+  {
+   "id": "43443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.87 km²で、熊本県の45市町村中34番目の広さです。",
+    "en": "Mashiki covers about 65.87 km², ranking 34 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上益城郡に属しています（同じ郡：御船町、嘉島町、甲佐町、山都町）。",
+    "en": "It belongs to 上益城郡 district, together with Mifune, Kashima, Kosa, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市東区、大津町、菊陽町、西原村、御船町、嘉島町 です。",
+    "en": "It shares land borders with Higashi, Ozu, Kikuyo, Nishihara, Mifune, Kashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43444": [
+  {
+   "id": "43444-site-Q128378245",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "陣ノ内城",
+    "en": "Jinnouchi Castle"
+   },
+   "text": {
+    "ja": "陣ノ内城（日本の城跡）は国の史跡に指定されています。",
+    "en": "Jinnouchi Castle, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004148"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q128378245"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/592450"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q128378245"
+  },
+  {
+   "id": "43444-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.09 km²で、熊本県の45市町村中36番目の広さです。",
+    "en": "Kosa covers about 58.09 km², ranking 36 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43444-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上益城郡に属しています（同じ郡：御船町、嘉島町、益城町、山都町）。",
+    "en": "It belongs to 上益城郡 district, together with Mifune, Kashima, Mashiki, Yamato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43444-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊本市南区、美里町、御船町 です。",
+    "en": "It shares land borders with Minami, Misato, Mifune."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43447": [
+  {
+   "id": "43447-site-Q3077059",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "通潤橋",
+    "en": "Tsūjun Bridge"
+   },
+   "text": {
+    "ja": "通潤橋（石造アーチ橋）は国宝に指定されています。",
+    "en": "Tsūjun Bridge, a stone arch bridge, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3578"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3077059"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158115"
+    }
+   ],
+   "period": {
+    "ja": "1960年指定",
+    "en": "designated 1960"
+   },
+   "verification": "official",
+   "qid": "Q3077059"
+  },
+  {
+   "id": "43447-born-Q55526218",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "國武愛美",
+    "en": "Aimi Kunitake"
+   },
+   "text": {
+    "ja": "國武愛美（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Aimi Kunitake (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55526218"
+   },
+   "verification": "wikidata",
+   "qid": "Q55526218"
+  },
+  {
+   "id": "43447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約546.2 km²で、熊本県の45市町村中3番目の広さです。",
+    "en": "Yamato covers about 546.2 km², ranking 3 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上益城郡に属しています（同じ郡：御船町、嘉島町、益城町、甲佐町）。",
+    "en": "It belongs to 上益城郡 district, together with Mifune, Kashima, Mashiki, Kosa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、美里町、高森町、西原村、南阿蘇村、御船町 ほか3 です。",
+    "en": "It shares land borders with Yatsushiro, Misato, Takamori, Nishihara, Minamiaso, Mifune and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43468": [
+  {
+   "id": "43468-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.4 km²で、熊本県の45市町村中42番目の広さです。",
+    "en": "Hikawa covers about 33.4 km², ranking 42 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43468-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八代郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 八代郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43468-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、宇城市 です。",
+    "en": "It shares land borders with Yatsushiro, Uki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43482": [
+  {
+   "id": "43482-site-Q11383191",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐敷城",
+    "en": "Sashiki Castle"
+   },
+   "text": {
+    "ja": "佐敷城（日本の城）は国の史跡に指定されています。",
+    "en": "Sashiki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003580"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11383191"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164751"
+    }
+   ],
+   "period": {
+    "ja": "1588年",
+    "en": "1588"
+   },
+   "verification": "official",
+   "qid": "Q11383191"
+  },
+  {
+   "id": "43482-born-Q218862",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岡本公三",
+    "en": null
+   },
+   "text": {
+    "ja": "岡本公三（政治活動家・武闘派、1947年生まれ）の出生地です。",
+    "en": "Birthplace of 岡本公三 (political activist, militant, b. 1947)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q218862"
+   },
+   "verification": "wikidata",
+   "qid": "Q218862"
+  },
+  {
+   "id": "43482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約234.68 km²で、熊本県の45市町村中9番目の広さです。",
+    "en": "Ashikita covers about 234.68 km², ranking 9 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43482-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は24もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 24 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "葦北郡に属しています（同じ郡：津奈木町）。",
+    "en": "It belongs to 葦北郡 district, together with Tsunagi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、水俣市、津奈木町、球磨村 です。",
+    "en": "It shares land borders with Yatsushiro, Minamata, Tsunagi, Kuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43484": [
+  {
+   "id": "43484-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.18 km²で、熊本県の45市町村中41番目の広さです。",
+    "en": "Tsunagi covers about 34.18 km², ranking 41 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43484-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は20もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 20 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43484-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "葦北郡に属しています（同じ郡：芦北町）。",
+    "en": "It belongs to 葦北郡 district, together with Ashikita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43484-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水俣市、芦北町 です。",
+    "en": "It shares land borders with Minamata, Ashikita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43501": [
+  {
+   "id": "43501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.29 km²で、熊本県の45市町村中29番目の広さです。",
+    "en": "Nishiki covers about 85.29 km², ranking 29 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：多良木町、湯前町、水上村、相良村、五木村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Taragi, Yunomae, Mizukami, Sagara, Itsuki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 人吉市、相良村、あさぎり町 です。",
+    "en": "It shares land borders with Hitoyoshi, Sagara, Asagiri."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43505": [
+  {
+   "id": "43505-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約166.34 km²で、熊本県の45市町村中15番目の広さです。",
+    "en": "Taragi covers about 166.34 km², ranking 15 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43505-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、湯前町、水上村、相良村、五木村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Yunomae, Mizukami, Sagara, Itsuki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43505-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯前町、水上村、相良村、五木村、あさぎり町、小林市 ほか1 です。",
+    "en": "It shares land borders with Yunomae, Mizukami, Sagara, Itsuki, Asagiri, Kobayashi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43506": [
+  {
+   "id": "43506-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.51 km²で、熊本県の45市町村中39番目の広さです。",
+    "en": "Yunomae covers about 48.51 km², ranking 39 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43506-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、水上村、相良村、五木村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Mizukami, Sagara, Itsuki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43506-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多良木町、水上村、西米良村 です。",
+    "en": "It shares land borders with Taragi, Mizukami, Nishimera."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43507": [
+  {
+   "id": "43507-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約191.51 km²で、熊本県の45市町村中12番目の広さです。",
+    "en": "Mizukami covers about 191.51 km², ranking 12 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43507-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、相良村、五木村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Sagara, Itsuki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43507-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、多良木町、湯前町、五木村、西米良村、椎葉村 です。",
+    "en": "It shares land borders with Yatsushiro, Taragi, Yunomae, Itsuki, Nishimera, Shiiba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43510": [
+  {
+   "id": "43510-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.82 km²で、熊本県の45市町村中28番目の広さです。",
+    "en": "Sagara covers about 94.82 km², ranking 28 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43510-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、水上村、五木村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Mizukami, Itsuki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43510-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 人吉市、錦町、多良木町、五木村、山江村、あさぎり町 です。",
+    "en": "It shares land borders with Hitoyoshi, Nishiki, Taragi, Itsuki, Yamae, Asagiri."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43511": [
+  {
+   "id": "43511-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約253.64 km²で、熊本県の45市町村中8番目の広さです。",
+    "en": "Itsuki covers about 253.64 km², ranking 8 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43511-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、水上村、相良村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Mizukami, Sagara and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43511-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、多良木町、水上村、相良村、山江村 です。",
+    "en": "It shares land borders with Yatsushiro, Taragi, Mizukami, Sagara, Yamae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43512": [
+  {
+   "id": "43512-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約121.54 km²で、熊本県の45市町村中23番目の広さです。",
+    "en": "Yamae covers about 121.54 km², ranking 23 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43512-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、水上村、相良村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Mizukami, Sagara and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43512-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 人吉市、相良村、五木村、球磨村 です。",
+    "en": "It shares land borders with Hitoyoshi, Sagara, Itsuki, Kuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43513": [
+  {
+   "id": "43513-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約208.18 km²で、熊本県の45市町村中11番目の広さです。",
+    "en": "Kuma covers about 208.18 km², ranking 11 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43513-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、水上村、相良村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Mizukami, Sagara and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43513-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、人吉市、芦北町、山江村、伊佐市 です。",
+    "en": "It shares land borders with Yatsushiro, Hitoyoshi, Ashikita, Yamae, Isa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43514": [
+  {
+   "id": "43514-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約160.03 km²で、熊本県の45市町村中17番目の広さです。",
+    "en": "Asagiri covers about 160.03 km², ranking 17 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43514-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "球磨郡に属しています（同じ郡：錦町、多良木町、湯前町、水上村、相良村 ほか3）。",
+    "en": "It belongs to 球磨郡 district, together with Nishiki, Taragi, Yunomae, Mizukami, Sagara and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43514-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 錦町、多良木町、相良村、えびの市 です。",
+    "en": "It shares land borders with Nishiki, Taragi, Sagara, Ebino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "43531": [
+  {
+   "id": "43531-site-Q2970819",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "富岡城",
+    "en": "Tomioka Castle"
+   },
+   "text": {
+    "ja": "富岡城（日本の城）があります。",
+    "en": "Home to Tomioka Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2970819"
+   },
+   "period": {
+    "ja": "1605年",
+    "en": "1605"
+   },
+   "verification": "wikidata",
+   "qid": "Q2970819"
+  },
+  {
+   "id": "43531-born-Q2633169",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田嶋幸三",
+    "en": "Kozo Tashima"
+   },
+   "text": {
+    "ja": "田嶋幸三（サッカー選手・大学教員、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Kozo Tashima (association football player, university teacher, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2633169"
+   },
+   "verification": "wikidata",
+   "qid": "Q2633169"
+  },
+  {
+   "id": "43531-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.77 km²で、熊本県の45市町村中33番目の広さです。",
+    "en": "Reihoku covers about 67.77 km², ranking 33 of 45 in Kumamoto Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43531-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は80もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 80 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43531-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "天草郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 天草郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "43531-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天草市 です。",
+    "en": "It shares land borders with Amakusa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

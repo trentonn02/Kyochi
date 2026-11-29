@@ -21,7 +21,7 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
   };
   const level = progress.level(unit.code);
   // the panel already shows area, 郡, neighbours and wards, so only list the distinctive facts here
-  const list = facts.of(unit.code).filter((f) => f.tier !== 'basic' && !['neighbors', 'wards', 'parentCity', 'gun', 'population'].includes(f.type));
+  const list = facts.of(unit.code).filter((f) => f.priority > 0);
 
   return (
     <div className="unit-info">
@@ -125,10 +125,14 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
           <ul>
             {list.slice(0, 8).map((f) => (
               <li key={f.id}>
-                {renderFact(f, lang, db, unit.code)}{' '}
-                <a className="src" href={f.source.url} target="_blank" rel="noreferrer">
-                  {f.source.name}
-                </a>
+                {renderFact(f, lang)}{' '}
+                {f.source.url ? (
+                  <a className="src" href={f.source.url} target="_blank" rel="noreferrer">
+                    {f.source.name}
+                  </a>
+                ) : (
+                  <span className="src">{f.source.name}</span>
+                )}
               </li>
             ))}
           </ul>

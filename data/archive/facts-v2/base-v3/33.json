@@ -1,0 +1,2659 @@
+{
+ "33100": [
+  {
+   "id": "33100-site-Q1377689",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "後楽園",
+    "en": "Kōraku-en"
+   },
+   "text": {
+    "ja": "後楽園は国の特別名勝に指定されています。",
+    "en": "Kōraku-en is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2245"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1377689"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1377689"
+  },
+  {
+   "id": "33100-site-Q107046914",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "九鬼正宗",
+    "en": "Kuki Masamune"
+   },
+   "text": {
+    "ja": "九鬼正宗（短刀）は国宝に指定されています。",
+    "en": "Kuki Masamune, a tantō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/502"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046914"
+    }
+   ],
+   "period": {
+    "ja": "1937年指定",
+    "en": "designated 1937"
+   },
+   "verification": "official",
+   "qid": "Q107046914"
+  },
+  {
+   "id": "33100-site-Q107046912",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘吉房／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘吉房／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘吉房／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/470"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046912"
+    }
+   ],
+   "period": {
+    "ja": "1933年指定",
+    "en": "designated 1933"
+   },
+   "verification": "official",
+   "qid": "Q107046912"
+  },
+  {
+   "id": "33100-site-Q107046902",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "赤韋威鎧〈兜、大袖付／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "赤韋威鎧〈兜、大袖付／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "赤韋威鎧〈兜、大袖付／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6968"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046902"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q107046902"
+  },
+  {
+   "id": "33100-site-Q11556083",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "津島遺跡",
+    "en": "Tsushima Site"
+   },
+   "text": {
+    "ja": "津島遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Tsushima Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2289"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11556083"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11556083"
+  },
+  {
+   "id": "33100-site-Q11558379",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浦間茶臼山古墳",
+    "en": "Urama Chausuyama Kofun"
+   },
+   "text": {
+    "ja": "浦間茶臼山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Urama Chausuyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2293"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11558379"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11558379"
+  },
+  {
+   "id": "33100-site-Q28685132",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "尾上車山古墳",
+    "en": "Onoue Kurumayama Kofun"
+   },
+   "text": {
+    "ja": "尾上車山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Onoue Kurumayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2291"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28685132"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28685132"
+  },
+  {
+   "id": "33100-site-Q11621126",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "葦守八幡宮",
+    "en": "Ashimori-hachimangu"
+   },
+   "text": {
+    "ja": "葦守八幡宮（八幡宮）は国の重要文化財です。",
+    "en": "Ashimori-hachimangu, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11621126"
+   },
+   "verification": "wikidata",
+   "qid": "Q11621126"
+  },
+  {
+   "id": "33100-site-Q5363497",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岡山県総合グラウンド陸上競技場",
+    "en": "Kanko Stadium"
+   },
+   "text": {
+    "ja": "岡山県総合グラウンド陸上競技場（スタジアム）があります。",
+    "en": "Home to Kanko Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5363497"
+   },
+   "verification": "wikidata",
+   "qid": "Q5363497"
+  },
+  {
+   "id": "33100-site-Q75322",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "犬島",
+    "en": "Inujima"
+   },
+   "text": {
+    "ja": "犬島（島）があります。",
+    "en": "Home to Inujima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q75322"
+   },
+   "verification": "wikidata",
+   "qid": "Q75322"
+  },
+  {
+   "id": "33100-born-Q354687",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "犬養毅",
+    "en": "Inukai Tsuyoshi"
+   },
+   "text": {
+    "ja": "犬養毅（政治家・政府の長、1855年生まれ）の出生地です。",
+    "en": "Birthplace of Inukai Tsuyoshi (politician, head of government, b. 1855)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q354687"
+   },
+   "verification": "wikidata",
+   "qid": "Q354687"
+  },
+  {
+   "id": "33100-born-Q449473",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小川洋子",
+    "en": "Yoko Ogawa"
+   },
+   "text": {
+    "ja": "小川洋子（著作家・小説家、1962年生まれ）の出生地です。",
+    "en": "Birthplace of Yoko Ogawa (writer, novelist, b. 1962)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q449473"
+   },
+   "verification": "wikidata",
+   "qid": "Q449473"
+  },
+  {
+   "id": "33100-born-Q646768",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "土田尚史",
+    "en": "Hisashi Tsuchida"
+   },
+   "text": {
+    "ja": "土田尚史（サッカー選手・サッカー指導者、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Hisashi Tsuchida (association football player, association football coach, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q646768"
+   },
+   "verification": "wikidata",
+   "qid": "Q646768"
+  },
+  {
+   "id": "33100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約796.92 km²で、岡山県の27市町村中2番目の広さです。",
+    "en": "Okayama covers about 796.92 km², ranking 2 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉敷市、玉野市、総社市、備前市、瀬戸内市、赤磐市 ほか4 です。",
+    "en": "It shares land borders with Kurashiki, Tamano, Soja, Bizen, Setouchi, Akaiwa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33101": [
+  {
+   "id": "33101-site-Q1377689",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "後楽園",
+    "en": "Kōraku-en"
+   },
+   "text": {
+    "ja": "後楽園は国の特別名勝に指定されています。",
+    "en": "Kōraku-en is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2245"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1377689"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1377689"
+  },
+  {
+   "id": "33101-site-Q107046902",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "赤韋威鎧〈兜、大袖付／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "赤韋威鎧〈兜、大袖付／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "赤韋威鎧〈兜、大袖付／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6968"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046902"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q107046902"
+  },
+  {
+   "id": "33101-site-Q1013448",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岡山城",
+    "en": "Okayama Castle"
+   },
+   "text": {
+    "ja": "岡山城（日本の城）は国の史跡に指定されています。",
+    "en": "Okayama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1013448"
+   },
+   "period": {
+    "ja": "1346年",
+    "en": "1346"
+   },
+   "verification": "wikidata",
+   "qid": "Q1013448"
+  },
+  {
+   "id": "33101-site-Q11621126",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "葦守八幡宮",
+    "en": "Ashimori-hachimangu"
+   },
+   "text": {
+    "ja": "葦守八幡宮（八幡宮）は国の重要文化財です。",
+    "en": "Ashimori-hachimangu, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11621126"
+   },
+   "verification": "wikidata",
+   "qid": "Q11621126"
+  },
+  {
+   "id": "33101-site-Q5363497",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岡山県総合グラウンド陸上競技場",
+    "en": "Kanko Stadium"
+   },
+   "text": {
+    "ja": "岡山県総合グラウンド陸上競技場（スタジアム）があります。",
+    "en": "Home to Kanko Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5363497"
+   },
+   "verification": "wikidata",
+   "qid": "Q5363497"
+  },
+  {
+   "id": "33101-site-Q4677150",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岡山県立美術館",
+    "en": "Okayama Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "岡山県立美術館（美術館）があります。",
+    "en": "Home to Okayama Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4677150"
+   },
+   "verification": "wikidata",
+   "qid": "Q4677150"
+  },
+  {
+   "id": "33101-site-Q3247162",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "岡山県立博物館",
+    "en": "Okayama Prefectural Museum"
+   },
+   "text": {
+    "ja": "岡山県立博物館（博物館）があります。",
+    "en": "Home to Okayama Prefectural Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3247162"
+   },
+   "verification": "wikidata",
+   "qid": "Q3247162"
+  },
+  {
+   "id": "33101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市中区、岡山市東区、岡山市南区、倉敷市、総社市、赤磐市 ほか4 です。",
+    "en": "It shares land borders with Naka, Higashi, Minami, Kurashiki, Soja, Akaiwa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33102": [
+  {
+   "id": "33102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市東区、岡山市南区 です。",
+    "en": "It shares land borders with Kita, Higashi, Minami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33103": [
+  {
+   "id": "33103-site-Q75322",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "犬島",
+    "en": "Inujima"
+   },
+   "text": {
+    "ja": "犬島（島）があります。",
+    "en": "Home to Inujima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q75322"
+   },
+   "verification": "wikidata",
+   "qid": "Q75322"
+  },
+  {
+   "id": "33103-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は52もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 52 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市中区、備前市、瀬戸内市、赤磐市 です。",
+    "en": "It shares land borders with Kita, Naka, Bizen, Setouchi, Akaiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33104": [
+  {
+   "id": "33104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市中区、倉敷市、玉野市、早島町 です。",
+    "en": "It shares land borders with Kita, Naka, Kurashiki, Tamano, Hayashima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33202": [
+  {
+   "id": "33202-site-Q11386772",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "倉敷美観地区",
+    "en": "Kurashiki Bikan Historical Quarter"
+   },
+   "text": {
+    "ja": "倉敷美観地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kurashiki Bikan Historical Quarter is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/24"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11386772"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149531"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11386772"
+  },
+  {
+   "id": "33202-site-Q11603302",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "箭田大塚古墳",
+    "en": "Yata Ōtsuka Kofun"
+   },
+   "text": {
+    "ja": "箭田大塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Yata Ōtsuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2258"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11603302"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11603302"
+  },
+  {
+   "id": "33202-site-Q11436586",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大橋家住宅",
+    "en": "Ohashi House"
+   },
+   "text": {
+    "ja": "大橋家住宅（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Ohashi House, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11436586"
+   },
+   "verification": "wikidata",
+   "qid": "Q11436586"
+  },
+  {
+   "id": "33202-site-Q11372540",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "五流尊瀧院",
+    "en": "Goryu-sonryu-in Temple"
+   },
+   "text": {
+    "ja": "五流尊瀧院（仏教寺院）は国の重要文化財です。",
+    "en": "Goryu-sonryu-in Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372540"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372540"
+  },
+  {
+   "id": "33202-site-Q11511021",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧大原家住宅",
+    "en": "Old Ohara House"
+   },
+   "text": {
+    "ja": "旧大原家住宅（町屋）は国の重要文化財です。",
+    "en": "Old Ohara House, a machiya, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511021"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511021"
+  },
+  {
+   "id": "33202-site-Q2977589",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大原美術館",
+    "en": "Ohara Museum of Art"
+   },
+   "text": {
+    "ja": "大原美術館（美術館）があります。",
+    "en": "Home to Ohara Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2977589"
+   },
+   "verification": "wikidata",
+   "qid": "Q2977589"
+  },
+  {
+   "id": "33202-born-Q499652",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青山敏弘",
+    "en": "Toshihiro Aoyama"
+   },
+   "text": {
+    "ja": "青山敏弘（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Toshihiro Aoyama (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q499652"
+   },
+   "verification": "wikidata",
+   "qid": "Q499652"
+  },
+  {
+   "id": "33202-born-Q11398635",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加戸由佳",
+    "en": "Yuka Kado"
+   },
+   "text": {
+    "ja": "加戸由佳（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Yuka Kado (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11398635"
+   },
+   "verification": "wikidata",
+   "qid": "Q11398635"
+  },
+  {
+   "id": "33202-born-Q312943",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安英学",
+    "en": "An Yong-hak"
+   },
+   "text": {
+    "ja": "安英学（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of An Yong-hak (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q312943"
+   },
+   "verification": "wikidata",
+   "qid": "Q312943"
+  },
+  {
+   "id": "33202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約356.93 km²で、岡山県の27市町村中8番目の広さです。",
+    "en": "Kurashiki covers about 356.93 km², ranking 8 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は85もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 85 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市南区、玉野市、総社市、浅口市、早島町 ほか1 です。",
+    "en": "It shares land borders with Kita, Minami, Tamano, Soja, Asakuchi, Hayashima and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33203": [
+  {
+   "id": "33203-site-Q11426213",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "城東町並み保存地区",
+    "en": "Jōtō Street"
+   },
+   "text": {
+    "ja": "城東町並み保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Jōtō Street is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000108"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11426213"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206917"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11426213"
+  },
+  {
+   "id": "33203-site-Q767818",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "津山城",
+    "en": "Tsuyama Castle"
+   },
+   "text": {
+    "ja": "津山城（日本の城）は国の史跡に指定されています。",
+    "en": "Tsuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q767818"
+   },
+   "period": {
+    "ja": "1441年",
+    "en": "1441"
+   },
+   "verification": "wikidata",
+   "qid": "Q767818"
+  },
+  {
+   "id": "33203-site-Q11625972",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "衆楽園",
+    "en": "Shūraku-en"
+   },
+   "text": {
+    "ja": "衆楽園は国の名勝に指定されています。",
+    "en": "Shūraku-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11625972"
+   },
+   "verification": "wikidata",
+   "qid": "Q11625972"
+  },
+  {
+   "id": "33203-site-Q17992278",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三成古墳",
+    "en": "Sannari Kofun"
+   },
+   "text": {
+    "ja": "三成古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sannari Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2298"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17992278"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17992278"
+  },
+  {
+   "id": "33203-site-Q53865655",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "箕作阮甫旧宅",
+    "en": "former residence of Mitsukuri Genpo"
+   },
+   "text": {
+    "ja": "箕作阮甫旧宅（歴史的家屋の博物館）は国の史跡に指定されています。",
+    "en": "Former residence of Mitsukuri Genpo, a historic house museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q53865655"
+   },
+   "verification": "wikidata",
+   "qid": "Q53865655"
+  },
+  {
+   "id": "33203-site-Q11364246",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "中山神社",
+    "en": "Nakayama Shrine"
+   },
+   "text": {
+    "ja": "中山神社（神社）は国の重要文化財です。",
+    "en": "Nakayama Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11364246"
+   },
+   "period": {
+    "ja": "707年",
+    "en": "707"
+   },
+   "verification": "wikidata",
+   "qid": "Q11364246"
+  },
+  {
+   "id": "33203-site-Q11675940",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鶴山八幡宮",
+    "en": "Tsuruyama Hachimangū"
+   },
+   "text": {
+    "ja": "鶴山八幡宮（八幡宮）は国の重要文化財です。",
+    "en": "Tsuruyama Hachimangū, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11675940"
+   },
+   "verification": "wikidata",
+   "qid": "Q11675940"
+  },
+  {
+   "id": "33203-born-Q65029955",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐野海舟",
+    "en": "Kaishu Sano"
+   },
+   "text": {
+    "ja": "佐野海舟（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Kaishu Sano (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65029955"
+   },
+   "verification": "wikidata",
+   "qid": "Q65029955"
+  },
+  {
+   "id": "33203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約507.48 km²で、岡山県の27市町村中5番目の広さです。",
+    "en": "Tsuyama covers about 507.48 km², ranking 5 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、智頭町、真庭市、鏡野町、勝央町、奈義町 ほか1 です。",
+    "en": "It shares land borders with Tottori, Chizu, Maniwa, Kagamino, Shoo, Nagi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33204": [
+  {
+   "id": "33204-site-Q11373491",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "井島",
+    "en": "Ishima"
+   },
+   "text": {
+    "ja": "井島（島）があります。",
+    "en": "Home to Ishima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11373491"
+   },
+   "verification": "wikidata",
+   "qid": "Q11373491"
+  },
+  {
+   "id": "33204-born-Q55403",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大島渚",
+    "en": "Nagisa Ōshima"
+   },
+   "text": {
+    "ja": "大島渚（脚本家・映画監督、1932年生まれ）の出生地です。",
+    "en": "Birthplace of Nagisa Ōshima (screenwriter, film director, b. 1932)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55403"
+   },
+   "verification": "wikidata",
+   "qid": "Q55403"
+  },
+  {
+   "id": "33204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約106.35 km²で、岡山県の27市町村中18番目の広さです。",
+    "en": "Tamano covers about 106.35 km², ranking 18 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は29もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 29 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市南区、倉敷市、高松市、直島町 です。",
+    "en": "It shares land borders with Minami, Kurashiki, Takamatsu, Naoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33205": [
+  {
+   "id": "33205-site-Q7498240",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白石島",
+    "en": "Shiraishi Island"
+   },
+   "text": {
+    "ja": "白石島は国の名勝に指定されています。",
+    "en": "Shiraishi Island is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2274"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7498240"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q7498240"
+  },
+  {
+   "id": "33205-site-Q11580170",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白石島の鎧岩",
+    "en": "Yoroi-iwa"
+   },
+   "text": {
+    "ja": "白石島の鎧岩は国の天然記念物に指定されています。",
+    "en": "Yoroi-iwa is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2273"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11580170"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11580170"
+  },
+  {
+   "id": "33205-site-Q6374018",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笠岡諸島",
+    "en": "Kasaoka Islands"
+   },
+   "text": {
+    "ja": "笠岡諸島（島嶼群）があります。",
+    "en": "Home to Kasaoka Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6374018"
+   },
+   "verification": "wikidata",
+   "qid": "Q6374018"
+  },
+  {
+   "id": "33205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約136.39 km²で、岡山県の27市町村中16番目の広さです。",
+    "en": "Kasaoka covers about 136.39 km², ranking 16 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は91もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 91 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 井原市、浅口市、里庄町、矢掛町、福山市 です。",
+    "en": "It shares land borders with Ibara, Asakuchi, Satosho, Yakage, Fukuyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33207": [
+  {
+   "id": "33207-site-Q4087274",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "美星スペースガードセンター",
+    "en": "Bisei Spaceguard Center"
+   },
+   "text": {
+    "ja": "美星スペースガードセンター（天文台）があります。",
+    "en": "Home to Bisei Spaceguard Center (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4087274"
+   },
+   "verification": "wikidata",
+   "qid": "Q4087274"
+  },
+  {
+   "id": "33207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約244.12 km²で、岡山県の27市町村中11番目の広さです。",
+    "en": "Ibara covers about 244.12 km², ranking 11 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 笠岡市、総社市、高梁市、矢掛町、福山市、神石高原町 です。",
+    "en": "It shares land borders with Kasaoka, Soja, Takahashi, Yakage, Fukuyama, Jinsekikogen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33208": [
+  {
+   "id": "33208-site-Q1064626",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鬼ノ城",
+    "en": "Ki Castle"
+   },
+   "text": {
+    "ja": "鬼ノ城は国の史跡に指定されています。",
+    "en": "Ki Castle is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1064626"
+   },
+   "verification": "wikidata",
+   "qid": "Q1064626"
+  },
+  {
+   "id": "33208-site-Q10889244",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "備中国分寺",
+    "en": "Bitchū Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "備中国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Bitchū Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2287"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10889244"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217349"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10889244"
+  },
+  {
+   "id": "33208-site-Q11266204",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "こうもり塚古墳",
+    "en": "Kōmori-zuka Burial Mound"
+   },
+   "text": {
+    "ja": "こうもり塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kōmori-zuka Burial Mound, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2286"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11266204"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11266204"
+  },
+  {
+   "id": "33208-born-Q309374",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "橋本龍太郎",
+    "en": "Ryutaro Hashimoto"
+   },
+   "text": {
+    "ja": "橋本龍太郎（政治家、1937年生まれ）の出生地です。",
+    "en": "Birthplace of Ryutaro Hashimoto (politician, b. 1937)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q309374"
+   },
+   "verification": "wikidata",
+   "qid": "Q309374"
+  },
+  {
+   "id": "33208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約212.51 km²で、岡山県の27市町村中13番目の広さです。",
+    "en": "Soja covers about 212.51 km², ranking 13 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、倉敷市、井原市、高梁市、矢掛町、吉備中央町 です。",
+    "en": "It shares land borders with Kita, Kurashiki, Ibara, Takahashi, Yakage, Kibi-chuo Cho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33209": [
+  {
+   "id": "33209-site-Q11416500",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "吹屋",
+    "en": "Fukiya"
+   },
+   "text": {
+    "ja": "吹屋は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Fukiya is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/25"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11416500"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177572"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11416500"
+  },
+  {
+   "id": "33209-site-Q577273",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "備中松山城",
+    "en": "Bitchū Matsuyama Castle"
+   },
+   "text": {
+    "ja": "備中松山城（日本の城）は国の史跡に指定されています。",
+    "en": "Bitchū Matsuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q577273"
+   },
+   "period": {
+    "ja": "1240年",
+    "en": "1240"
+   },
+   "verification": "wikidata",
+   "qid": "Q577273"
+  },
+  {
+   "id": "33209-site-Q2385052",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "頼久寺",
+    "en": "Raikyū-ji Temple"
+   },
+   "text": {
+    "ja": "頼久寺は国の名勝に指定されています。",
+    "en": "Raikyū-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2385052"
+   },
+   "verification": "wikidata",
+   "qid": "Q2385052"
+  },
+  {
+   "id": "33209-site-Q38277879",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧片山家住宅",
+    "en": "Former Katayama Residence"
+   },
+   "text": {
+    "ja": "旧片山家住宅（町屋）は国の重要文化財です。",
+    "en": "Former Katayama Residence, a machiya, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38277879"
+   },
+   "verification": "wikidata",
+   "qid": "Q38277879"
+  },
+  {
+   "id": "33209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約548.28 km²で、岡山県の27市町村中4番目の広さです。",
+    "en": "Takahashi covers about 548.28 km², ranking 4 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 井原市、総社市、新見市、真庭市、吉備中央町、庄原市 ほか1 です。",
+    "en": "It shares land borders with Ibara, Soja, Niimi, Maniwa, Kibi-chuo Cho, Shobara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33210": [
+  {
+   "id": "33210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約795.12 km²で、岡山県の27市町村中3番目の広さです。",
+    "en": "Niimi covers about 795.12 km², ranking 3 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日南町、日野町、高梁市、真庭市、新庄村、庄原市 です。",
+    "en": "It shares land borders with Nichinan, Hino, Takahashi, Maniwa, Shinjo, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33211": [
+  {
+   "id": "33211-site-Q847290",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "閑谷学校",
+    "en": "Shizutani School"
+   },
+   "text": {
+    "ja": "閑谷学校は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Shizutani School is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2242"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q847290"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139184"
+    }
+   ],
+   "period": {
+    "ja": "1954年指定",
+    "en": "designated 1954"
+   },
+   "verification": "official",
+   "qid": "Q847290"
+  },
+  {
+   "id": "33211-site-Q107020636",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧閑谷学校講堂",
+    "en": "Auditorium, Shizutani school"
+   },
+   "text": {
+    "ja": "旧閑谷学校講堂（オーディトリアム）は国宝に指定されています。",
+    "en": "Auditorium, Shizutani school, an auditorium, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3053"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020636"
+    }
+   ],
+   "period": {
+    "ja": "1938年指定",
+    "en": "designated 1938"
+   },
+   "verification": "official",
+   "qid": "Q107020636"
+  },
+  {
+   "id": "33211-site-Q11417258",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "和意谷池田家墓所",
+    "en": "Ikeda clan's Waidani Graveyard"
+   },
+   "text": {
+    "ja": "和意谷池田家墓所は国の史跡に指定されています。",
+    "en": "Ikeda clan's Waidani Graveyard is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417258"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417258"
+  },
+  {
+   "id": "33211-site-Q11582863",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "真光寺",
+    "en": "Shinkō-ji Temple"
+   },
+   "text": {
+    "ja": "真光寺（仏教寺院）は国の重要文化財です。",
+    "en": "Shinkō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11582863"
+   },
+   "period": {
+    "ja": "739年",
+    "en": "739"
+   },
+   "verification": "wikidata",
+   "qid": "Q11582863"
+  },
+  {
+   "id": "33211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約258.74 km²で、岡山県の27市町村中10番目の広さです。",
+    "en": "Bizen covers about 258.74 km², ranking 10 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は43もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 43 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 赤穂市、上郡町、佐用町、岡山市東区、瀬戸内市、赤磐市 ほか2 です。",
+    "en": "It shares land borders with Ako, Kamigori, Sayo, Higashi, Setouchi, Akaiwa and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33212": [
+  {
+   "id": "33212-site-Q11520785",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本蓮寺",
+    "en": "Honren-ji Temple"
+   },
+   "text": {
+    "ja": "本蓮寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Honren-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11520785"
+   },
+   "period": {
+    "ja": "1338年",
+    "en": "1338"
+   },
+   "verification": "wikidata",
+   "qid": "Q11520785"
+  },
+  {
+   "id": "33212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約125.76 km²で、岡山県の27市町村中17番目の広さです。",
+    "en": "Setouchi covers about 125.76 km², ranking 17 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は57もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 57 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市東区、備前市 です。",
+    "en": "It shares land borders with Higashi, Bizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33213": [
+  {
+   "id": "33213-site-Q11567876",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "熊山遺跡",
+    "en": "Kumayama ruins"
+   },
+   "text": {
+    "ja": "熊山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kumayama ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2279"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11567876"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163611"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11567876"
+  },
+  {
+   "id": "33213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約209.85 km²で、岡山県の27市町村中14番目の広さです。",
+    "en": "Akaiwa covers about 209.85 km², ranking 14 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市東区、備前市、和気町、久米南町、美咲町 です。",
+    "en": "It shares land borders with Kita, Higashi, Bizen, Wake, Kumenan, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33214": [
+  {
+   "id": "33214-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岡山県の27市町村の中で最も広い自治体です（約830.42 km²）。",
+    "en": "Maniwa is the largest of the 27 municipalities of Okayama Prefecture by area (about 830.42 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉吉市、三朝町、江府町、津山市、高梁市、新見市 ほか4 です。",
+    "en": "It shares land borders with Kurayoshi, Misasa, Kofu, Tsuyama, Takahashi, Niimi and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33215": [
+  {
+   "id": "33215-site-Q6924286",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "後山",
+    "en": "Mount Ushiro"
+   },
+   "text": {
+    "ja": "後山（山）があります。",
+    "en": "Home to Mount Ushiro (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924286"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924286"
+  },
+  {
+   "id": "33215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約430.01 km²で、岡山県の27市町村中6番目の広さです。",
+    "en": "Mimasaka covers about 430.01 km², ranking 6 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宍粟市、佐用町、智頭町、備前市、和気町、勝央町 ほか3 です。",
+    "en": "It shares land borders with Shiso, Sayo, Chizu, Bizen, Wake, Shoo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33216": [
+  {
+   "id": "33216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.62 km²で、岡山県の27市町村中23番目の広さです。",
+    "en": "Asakuchi covers about 66.62 km², ranking 23 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉敷市、笠岡市、里庄町、矢掛町 です。",
+    "en": "It shares land borders with Kurashiki, Kasaoka, Satosho, Yakage."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33346": [
+  {
+   "id": "33346-site-Q11511022",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧大國家住宅",
+    "en": "Former Okuni Residence"
+   },
+   "text": {
+    "ja": "旧大國家住宅（家屋）は国の重要文化財です。",
+    "en": "Former Okuni Residence, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511022"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511022"
+  },
+  {
+   "id": "33346-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144.55 km²で、岡山県の27市町村中15番目の広さです。",
+    "en": "Wake covers about 144.55 km², ranking 15 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33346-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "和気郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 和気郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33346-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 備前市、赤磐市、美作市、美咲町 です。",
+    "en": "It shares land borders with Bizen, Akaiwa, Mimasaka, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33423": [
+  {
+   "id": "33423-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "岡山県の27市町村の中で最も狭い自治体です（約7.64 km²）。",
+    "en": "Hayashima is the smallest of the 27 municipalities of Okayama Prefecture by area (about 7.64 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "都窪郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 都窪郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、岡山市南区、倉敷市 です。",
+    "en": "It shares land borders with Kita, Minami, Kurashiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33445": [
+  {
+   "id": "33445-born-Q561569",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "仁科芳雄",
+    "en": "Yoshio Nishina"
+   },
+   "text": {
+    "ja": "仁科芳雄（物理学者・核科学者、1890年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshio Nishina (physicist, nuclear physicist, b. 1890)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q561569"
+   },
+   "verification": "wikidata",
+   "qid": "Q561569"
+  },
+  {
+   "id": "33445-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.26 km²で、岡山県の27市町村中26番目の広さです。",
+    "en": "Satosho covers about 12.26 km², ranking 26 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33445-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "浅口郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 浅口郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33445-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 笠岡市、浅口市 です。",
+    "en": "It shares land borders with Kasaoka, Asakuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33461": [
+  {
+   "id": "33461-site-Q117530271",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下道氏墓",
+    "en": "Shimotsumichi clan grave"
+   },
+   "text": {
+    "ja": "下道氏墓は国の史跡に指定されています。",
+    "en": "Shimotsumichi clan grave is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2247"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q117530271"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q117530271"
+  },
+  {
+   "id": "33461-site-Q38277849",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧矢掛本陣石井家",
+    "en": "Former Yakage Honjin Ishii Family Residence"
+   },
+   "text": {
+    "ja": "旧矢掛本陣石井家（本陣）は国の重要文化財です。",
+    "en": "Former Yakage Honjin Ishii Family Residence, a honjin, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38277849"
+   },
+   "verification": "wikidata",
+   "qid": "Q38277849"
+  },
+  {
+   "id": "33461-site-Q141892221",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧矢掛脇本陣高草家住宅",
+    "en": "Former Yakage Waki-honjin Takakusa Family Residence"
+   },
+   "text": {
+    "ja": "旧矢掛脇本陣高草家住宅（本陣）は国の重要文化財です。",
+    "en": "Former Yakage Waki-honjin Takakusa Family Residence, a honjin, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q141892221"
+   },
+   "verification": "wikidata",
+   "qid": "Q141892221"
+  },
+  {
+   "id": "33461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.84 km²で、岡山県の27市町村中19番目の広さです。",
+    "en": "Yakage covers about 90.84 km², ranking 19 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "小田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 小田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉敷市、笠岡市、井原市、総社市、浅口市 です。",
+    "en": "It shares land borders with Kurashiki, Kasaoka, Ibara, Soja, Asakuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33586": [
+  {
+   "id": "33586-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.26 km²で、岡山県の27市町村中22番目の広さです。",
+    "en": "Shinjo covers about 67.26 km², ranking 22 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33586-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "真庭郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 真庭郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33586-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日野町、江府町、新見市、真庭市 です。",
+    "en": "It shares land borders with Hino, Kofu, Niimi, Maniwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33606": [
+  {
+   "id": "33606-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約420.63 km²で、岡山県の27市町村中7番目の広さです。",
+    "en": "Kagamino covers about 420.63 km², ranking 7 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33606-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "苫田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 苫田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33606-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、三朝町、津山市、真庭市 です。",
+    "en": "It shares land borders with Tottori, Misasa, Tsuyama, Maniwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33622": [
+  {
+   "id": "33622-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約54.17 km²で、岡山県の27市町村中25番目の広さです。",
+    "en": "Shoo covers about 54.17 km², ranking 25 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33622-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "勝田郡に属しています（同じ郡：奈義町）。",
+    "en": "It belongs to 勝田郡 district, together with Nagi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33622-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津山市、美作市、奈義町、美咲町 です。",
+    "en": "It shares land borders with Tsuyama, Mimasaka, Nagi, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33623": [
+  {
+   "id": "33623-site-Q6922351",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "那岐山",
+    "en": "Mount Nagi"
+   },
+   "text": {
+    "ja": "那岐山（山）があります。",
+    "en": "Home to Mount Nagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922351"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922351"
+  },
+  {
+   "id": "33623-site-Q15933226",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "奈義町現代美術館",
+    "en": "Nagi Museum of Contemporary Art"
+   },
+   "text": {
+    "ja": "奈義町現代美術館（現代美術館）があります。",
+    "en": "Home to Nagi Museum of Contemporary Art (contemporary art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15933226"
+   },
+   "verification": "wikidata",
+   "qid": "Q15933226"
+  },
+  {
+   "id": "33623-born-Q1993",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岸本斉史",
+    "en": "Masashi Kishimoto"
+   },
+   "text": {
+    "ja": "岸本斉史（脚本家・芸術家、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Masashi Kishimoto (screenwriter, artist, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1993"
+   },
+   "verification": "wikidata",
+   "qid": "Q1993"
+  },
+  {
+   "id": "33623-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約69.68 km²で、岡山県の27市町村中21番目の広さです。",
+    "en": "Nagi covers about 69.68 km², ranking 21 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33623-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "勝田郡に属しています（同じ郡：勝央町）。",
+    "en": "It belongs to 勝田郡 district, together with Shoo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33623-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 智頭町、津山市、美作市、勝央町 です。",
+    "en": "It shares land borders with Chizu, Tsuyama, Mimasaka, Shoo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33643": [
+  {
+   "id": "33643-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.1 km²で、岡山県の27市町村中24番目の広さです。",
+    "en": "Nishiawakura covers about 58.1 km², ranking 24 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33643-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "英田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 英田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33643-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宍粟市、若桜町、智頭町、美作市 です。",
+    "en": "It shares land borders with Shiso, Wakasa, Chizu, Mimasaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33663": [
+  {
+   "id": "33663-site-Q11631487",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "誕生寺",
+    "en": "Tanjō-ji Temple"
+   },
+   "text": {
+    "ja": "誕生寺（仏教寺院）は国の重要文化財です。",
+    "en": "Tanjō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11631487"
+   },
+   "period": {
+    "ja": "1193年",
+    "en": "1193"
+   },
+   "verification": "wikidata",
+   "qid": "Q11631487"
+  },
+  {
+   "id": "33663-born-Q1194361",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "片山潜",
+    "en": "Sen Katayama"
+   },
+   "text": {
+    "ja": "片山潜（政治家・教員、1859年生まれ）の出生地です。",
+    "en": "Birthplace of Sen Katayama (politician, teacher, b. 1859)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1194361"
+   },
+   "verification": "wikidata",
+   "qid": "Q1194361"
+  },
+  {
+   "id": "33663-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.83 km²で、岡山県の27市町村中20番目の広さです。",
+    "en": "Kumenan covers about 78.83 km², ranking 20 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33663-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "久米郡に属しています（同じ郡：美咲町）。",
+    "en": "It belongs to 久米郡 district, together with Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33663-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、赤磐市、美咲町 です。",
+    "en": "It shares land borders with Kita, Akaiwa, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33666": [
+  {
+   "id": "33666-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約232.98 km²で、岡山県の27市町村中12番目の広さです。",
+    "en": "Misaki covers about 232.98 km², ranking 12 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33666-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "久米郡に属しています（同じ郡：久米南町）。",
+    "en": "It belongs to 久米郡 district, together with Kumenan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33666-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、津山市、赤磐市、真庭市、美作市、和気町 ほか3 です。",
+    "en": "It shares land borders with Kita, Tsuyama, Akaiwa, Maniwa, Mimasaka, Wake and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "33681": [
+  {
+   "id": "33681-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約269.3 km²で、岡山県の27市町村中9番目の広さです。",
+    "en": "Kibi-chuo Cho covers about 269.3 km², ranking 9 of 27 in Okayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33681-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加賀郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 加賀郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "33681-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡山市北区、総社市、高梁市、真庭市、美咲町 です。",
+    "en": "It shares land borders with Kita, Soja, Takahashi, Maniwa, Misaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

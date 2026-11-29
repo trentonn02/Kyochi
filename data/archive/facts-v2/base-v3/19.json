@@ -1,0 +1,2392 @@
+{
+ "19201": [
+  {
+   "id": "19201-site-Q9336171",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "昇仙峡",
+    "en": "Shōsenkyō"
+   },
+   "text": {
+    "ja": "昇仙峡は国の特別名勝に指定されています。",
+    "en": "Shōsenkyō is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1095"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q9336171"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161158"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q9336171"
+  },
+  {
+   "id": "19201-site-Q969909",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "甲府城",
+    "en": "Maizuru Castle Park"
+   },
+   "text": {
+    "ja": "甲府城（日本の城）は国の史跡に指定されています。",
+    "en": "Maizuru Castle Park, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q969909"
+   },
+   "period": {
+    "ja": "1583年",
+    "en": "1583"
+   },
+   "verification": "wikidata",
+   "qid": "Q969909"
+  },
+  {
+   "id": "19201-site-Q11637200",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "躑躅ヶ崎館",
+    "en": "Tsutsujigasaki Castle"
+   },
+   "text": {
+    "ja": "躑躅ヶ崎館（日本の城）は国の史跡に指定されています。",
+    "en": "Tsutsujigasaki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11637200"
+   },
+   "period": {
+    "ja": "1519年",
+    "en": "1519"
+   },
+   "verification": "wikidata",
+   "qid": "Q11637200"
+  },
+  {
+   "id": "19201-site-Q11630039",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "要害山城",
+    "en": "Yogaisan Castle"
+   },
+   "text": {
+    "ja": "要害山城（日本の城）は国の史跡に指定されています。",
+    "en": "Yogaisan Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630039"
+   },
+   "period": {
+    "ja": "1520年",
+    "en": "1520"
+   },
+   "verification": "wikidata",
+   "qid": "Q11630039"
+  },
+  {
+   "id": "19201-site-Q11597204",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "穴切大神社",
+    "en": "Anagiri Daijinja"
+   },
+   "text": {
+    "ja": "穴切大神社（神社）は国の重要文化財です。",
+    "en": "Anagiri Daijinja, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11597204"
+   },
+   "verification": "wikidata",
+   "qid": "Q11597204"
+  },
+  {
+   "id": "19201-site-Q402368",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "武田神社",
+    "en": "Takeda Shrine"
+   },
+   "text": {
+    "ja": "武田神社（神社）があります。",
+    "en": "Home to Takeda Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q402368"
+   },
+   "period": {
+    "ja": "1919年",
+    "en": "1919"
+   },
+   "verification": "wikidata",
+   "qid": "Q402368"
+  },
+  {
+   "id": "19201-site-Q6921689",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金峰山",
+    "en": "Mount Kinpu"
+   },
+   "text": {
+    "ja": "金峰山（山）があります。",
+    "en": "Home to Mount Kinpu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921689"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921689"
+  },
+  {
+   "id": "19201-site-Q11469670",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "山梨県小瀬スポーツ公園陸上競技場",
+    "en": "JIT Recycle Ink Stadium"
+   },
+   "text": {
+    "ja": "山梨県小瀬スポーツ公園陸上競技場（スタジアム）があります。",
+    "en": "Home to JIT Recycle Ink Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11469670"
+   },
+   "verification": "wikidata",
+   "qid": "Q11469670"
+  },
+  {
+   "id": "19201-born-Q128725",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中田英寿",
+    "en": "Hidetoshi Nakata"
+   },
+   "text": {
+    "ja": "中田英寿（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Hidetoshi Nakata (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q128725"
+   },
+   "verification": "wikidata",
+   "qid": "Q128725"
+  },
+  {
+   "id": "19201-born-Q767675",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "保坂司",
+    "en": "Tsukasa Hosaka"
+   },
+   "text": {
+    "ja": "保坂司（サッカー指導者・政治家、1937年生まれ）の出生地です。",
+    "en": "Birthplace of Tsukasa Hosaka (association football coach, politician, b. 1937)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q767675"
+   },
+   "verification": "wikidata",
+   "qid": "Q767675"
+  },
+  {
+   "id": "19201-born-Q229724",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "武内直子",
+    "en": "Naoko Takeuchi"
+   },
+   "text": {
+    "ja": "武内直子（日本の漫画家・薬剤師、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Naoko Takeuchi (mangaka, pharmacist, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q229724"
+   },
+   "verification": "wikidata",
+   "qid": "Q229724"
+  },
+  {
+   "id": "19201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約212.93 km²で、山梨県の27市町村中8番目の広さです。",
+    "en": "Kofu covers about 212.93 km², ranking 8 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "金峰山",
+    "en": "Mount Kinpu"
+   },
+   "text": {
+    "ja": "域内の最高地点は金峰山（標高2,599 m）です。",
+    "en": "Its highest point is Mount Kinpu, at 2,599 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921689"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921689"
+  },
+  {
+   "id": "19201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山梨市、北杜市、甲斐市、笛吹市、中央市、市川三郷町 ほか4 です。",
+    "en": "It shares land borders with Yamanashi, Hokuto, Kai, Fuefuki, Chuo, Ichikawamisato and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19202": [
+  {
+   "id": "19202-site-Q11401286",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北口本宮冨士浅間神社",
+    "en": "Kitaguchi Hongū Fuji Sengen Shrine"
+   },
+   "text": {
+    "ja": "北口本宮冨士浅間神社（神社）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Kitaguchi Hongū Fuji Sengen Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11401286"
+   },
+   "period": {
+    "ja": "788年",
+    "en": "788"
+   },
+   "verification": "wikidata",
+   "qid": "Q11401286"
+  },
+  {
+   "id": "19202-site-Q66089879",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧外川家住宅",
+    "en": "former house of the Togawa Family"
+   },
+   "text": {
+    "ja": "旧外川家住宅（家屋）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Former house of the Togawa Family, a house, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66089879"
+   },
+   "verification": "wikidata",
+   "qid": "Q66089879"
+  },
+  {
+   "id": "19202-site-Q66089914",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吉田胎内樹型",
+    "en": "Yoshida Lava Tree Molds"
+   },
+   "text": {
+    "ja": "吉田胎内樹型（礼拝所）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Yoshida Lava Tree Molds, a structure of worship, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66089914"
+   },
+   "verification": "wikidata",
+   "qid": "Q66089914"
+  },
+  {
+   "id": "19202-site-Q1192174",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "富士急ハイランド",
+    "en": "Fuji-Q Highland"
+   },
+   "text": {
+    "ja": "富士急ハイランド（遊園地）があります。",
+    "en": "Home to Fuji-Q Highland (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1192174"
+   },
+   "verification": "wikidata",
+   "qid": "Q1192174"
+  },
+  {
+   "id": "19202-site-Q21652375",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新倉山浅間公園",
+    "en": "Arakurayama Sengen Park"
+   },
+   "text": {
+    "ja": "新倉山浅間公園（公園）があります。",
+    "en": "Home to Arakurayama Sengen Park (park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21652375"
+   },
+   "verification": "wikidata",
+   "qid": "Q21652375"
+  },
+  {
+   "id": "19202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約125.95 km²で、山梨県の27市町村中15番目の広さです。",
+    "en": "Fujiyoshida covers about 125.95 km², ranking 15 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19202-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "富士山",
+    "en": "Mount Fuji"
+   },
+   "text": {
+    "ja": "域内の最高地点は富士山（標高3,777 m）です。",
+    "en": "Its highest point is Mount Fuji, at 3,777 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q39231"
+   },
+   "verification": "wikidata",
+   "qid": "Q39231"
+  },
+  {
+   "id": "19202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都留市、西桂町、忍野村、山中湖村、鳴沢村、富士河口湖町 ほか1 です。",
+    "en": "It shares land borders with Tsuru, Nishikatsura, Oshino, Yamanakako, Narusawa, Fujikawaguchiko and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19204": [
+  {
+   "id": "19204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約161.98 km²で、山梨県の27市町村中12番目の広さです。",
+    "en": "Tsuru covers about 161.98 km², ranking 12 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富士吉田市、大月市、上野原市、道志村、西桂町、忍野村 ほか2 です。",
+    "en": "It shares land borders with Fujiyoshida, Otsuki, Uenohara, Doshi, Nishikatsura, Oshino and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19205": [
+  {
+   "id": "19205-site-Q3477895",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "清白寺",
+    "en": "Seihaku-ji Temple"
+   },
+   "text": {
+    "ja": "清白寺（仏教寺院）は国宝に指定されています。",
+    "en": "Seihaku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3477895"
+   },
+   "period": {
+    "ja": "1333年",
+    "en": "1333"
+   },
+   "verification": "wikidata",
+   "qid": "Q3477895"
+  },
+  {
+   "id": "19205-site-Q107020337",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "清白寺仏殿",
+    "en": "Buddha Hall, Seihaku-ji"
+   },
+   "text": {
+    "ja": "清白寺仏殿（仏堂）は国宝に指定されています。",
+    "en": "Buddha Hall, Seihaku-ji, a dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/865"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020337"
+    }
+   ],
+   "period": {
+    "ja": "1907年指定",
+    "en": "designated 1907"
+   },
+   "verification": "official",
+   "qid": "Q107020337"
+  },
+  {
+   "id": "19205-site-Q11577943",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲武信ヶ岳",
+    "en": "Mount Kobushi"
+   },
+   "text": {
+    "ja": "甲武信ヶ岳（山）があります。",
+    "en": "Home to Mount Kobushi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11577943"
+   },
+   "verification": "wikidata",
+   "qid": "Q11577943"
+  },
+  {
+   "id": "19205-site-Q15506069",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "山梨県笛吹川フルーツ公園",
+    "en": "Yamanashi Fuefukigawa Fruit Park"
+   },
+   "text": {
+    "ja": "山梨県笛吹川フルーツ公園（都市公園）があります。",
+    "en": "Home to Yamanashi Fuefukigawa Fruit Park (urban park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15506069"
+   },
+   "verification": "wikidata",
+   "qid": "Q15506069"
+  },
+  {
+   "id": "19205-born-Q775534",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "深井正樹",
+    "en": "Masaki Fukai"
+   },
+   "text": {
+    "ja": "深井正樹（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Masaki Fukai (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q775534"
+   },
+   "verification": "wikidata",
+   "qid": "Q775534"
+  },
+  {
+   "id": "19205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約290.42 km²で、山梨県の27市町村中4番目の広さです。",
+    "en": "Yamanashi covers about 290.42 km², ranking 4 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、甲府市、笛吹市、甲州市、川上村 です。",
+    "en": "It shares land borders with Chichibu, Kofu, Fuefuki, Koshu, Kawakami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19206": [
+  {
+   "id": "19206-site-Q4329112",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "猿橋",
+    "en": "Saruhashi Bridge"
+   },
+   "text": {
+    "ja": "猿橋は国の名勝に指定されています。",
+    "en": "Saruhashi Bridge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1115"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4329112"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q4329112"
+  },
+  {
+   "id": "19206-site-Q5507584",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "深城ダム",
+    "en": "Fukashiro Dam"
+   },
+   "text": {
+    "ja": "深城ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Fukashiro Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5507584"
+   },
+   "period": {
+    "ja": "2004年",
+    "en": "2004"
+   },
+   "verification": "wikidata",
+   "qid": "Q5507584"
+  },
+  {
+   "id": "19206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約280.86 km²で、山梨県の27市町村中5番目の広さです。",
+    "en": "Otsuki covers about 280.86 km², ranking 5 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都留市、笛吹市、上野原市、甲州市、富士河口湖町、小菅村 です。",
+    "en": "It shares land borders with Tsuru, Fuefuki, Uenohara, Koshu, Fujikawaguchiko, Kosuge."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19207": [
+  {
+   "id": "19207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144 km²で、山梨県の27市町村中14番目の広さです。",
+    "en": "Nirasaki covers about 144 km², ranking 14 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、北杜市、甲斐市 です。",
+    "en": "It shares land borders with Minami-Alps, Hokuto, Kai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19208": [
+  {
+   "id": "19208-site-Q11355416",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三恵の大ケヤキ",
+    "en": "Mitsue-no-Okeyaki"
+   },
+   "text": {
+    "ja": "三恵の大ケヤキは国の天然記念物に指定されています。",
+    "en": "Mitsue-no-Okeyaki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1100"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11355416"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/205303"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11355416"
+  },
+  {
+   "id": "19208-site-Q961873",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "北岳",
+    "en": "Mount Kita"
+   },
+   "text": {
+    "ja": "北岳（山）があります。",
+    "en": "Home to Mount Kita (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q961873"
+   },
+   "verification": "wikidata",
+   "qid": "Q961873"
+  },
+  {
+   "id": "19208-site-Q3695492",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "間ノ岳",
+    "en": "Ainodake"
+   },
+   "text": {
+    "ja": "間ノ岳（山）があります。",
+    "en": "Home to Ainodake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695492"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695492"
+  },
+  {
+   "id": "19208-site-Q3695490",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "仙丈ヶ岳",
+    "en": "Mount Senjō"
+   },
+   "text": {
+    "ja": "仙丈ヶ岳（山）があります。",
+    "en": "Home to Mount Senjō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695490"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695490"
+  },
+  {
+   "id": "19208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約264.71 km²で、山梨県の27市町村中6番目の広さです。",
+    "en": "Minami-Alps covers about 264.71 km², ranking 6 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 韮崎市、北杜市、甲斐市、中央市、市川三郷町、早川町 ほか4 です。",
+    "en": "It shares land borders with Nirasaki, Hokuto, Kai, Chuo, Ichikawamisato, Hayakawa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19209": [
+  {
+   "id": "19209-site-Q10860801",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "神代桜",
+    "en": "Jindai Zakura"
+   },
+   "text": {
+    "ja": "神代桜は国の天然記念物に指定されています。",
+    "en": "Jindai Zakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1094"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10860801"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10860801"
+  },
+  {
+   "id": "19209-site-Q11647655",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金生遺跡",
+    "en": "Kinsei ruins"
+   },
+   "text": {
+    "ja": "金生遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kinsei ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1132"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11647655"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11647655"
+  },
+  {
+   "id": "19209-site-Q11632921",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "谷戸城",
+    "en": "Yato Castle"
+   },
+   "text": {
+    "ja": "谷戸城（日本の城）は国の史跡に指定されています。",
+    "en": "Yato Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11632921"
+   },
+   "verification": "wikidata",
+   "qid": "Q11632921"
+  },
+  {
+   "id": "19209-site-Q11536245",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "根古屋神社の大ケヤキ",
+    "en": null
+   },
+   "text": {
+    "ja": "根古屋神社の大ケヤキは国の天然記念物に指定されています。",
+    "en": "根古屋神社の大ケヤキ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1128"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11536245"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210150"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11536245"
+  },
+  {
+   "id": "19209-site-Q3695507",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲斐駒ヶ岳",
+    "en": "Mount Kaikoma"
+   },
+   "text": {
+    "ja": "甲斐駒ヶ岳（山）があります。",
+    "en": "Home to Mount Kaikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695507"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695507"
+  },
+  {
+   "id": "19209-site-Q6922447",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鋸岳",
+    "en": "Mount Nokogiri"
+   },
+   "text": {
+    "ja": "鋸岳（山）があります。",
+    "en": "Home to Mount Nokogiri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922447"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922447"
+  },
+  {
+   "id": "19209-site-Q5421529",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "清里フォトアートミュージアム",
+    "en": "Kiyosato Museum of Photographic Arts"
+   },
+   "text": {
+    "ja": "清里フォトアートミュージアム（美術館）があります。",
+    "en": "Home to Kiyosato Museum of Photographic Arts (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5421529"
+   },
+   "verification": "wikidata",
+   "qid": "Q5421529"
+  },
+  {
+   "id": "19209-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "山梨県の27市町村の中で最も広い自治体です（約603.76 km²）。",
+    "en": "Hokuto is the largest of the 27 municipalities of Yamanashi Prefecture by area (about 603.76 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、韮崎市、南アルプス市、甲斐市、伊那市、川上村 ほか3 です。",
+    "en": "It shares land borders with Kofu, Nirasaki, Minami-Alps, Kai, Ina, Kawakami and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19210": [
+  {
+   "id": "19210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.1 km²で、山梨県の27市町村中21番目の広さです。",
+    "en": "Kai covers about 72.1 km², ranking 21 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、韮崎市、南アルプス市、北杜市、昭和町 です。",
+    "en": "It shares land borders with Kofu, Nirasaki, Minami-Alps, Hokuto, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19211": [
+  {
+   "id": "19211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約202.36 km²で、山梨県の27市町村中9番目の広さです。",
+    "en": "Fuefuki covers about 202.36 km², ranking 9 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、山梨市、大月市、甲州市、富士河口湖町 です。",
+    "en": "It shares land borders with Kofu, Yamanashi, Otsuki, Koshu, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19212": [
+  {
+   "id": "19212-site-Q95146936",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "上野原の大ケヤキ",
+    "en": "Uenohara no Okeyaki"
+   },
+   "text": {
+    "ja": "上野原の大ケヤキは国の天然記念物に指定されています。",
+    "en": "Uenohara no Okeyaki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1125"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q95146936"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138497"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q95146936"
+  },
+  {
+   "id": "19212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約170.94 km²で、山梨県の27市町村中11番目の広さです。",
+    "en": "Uenohara covers about 170.94 km², ranking 11 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 檜原村、奥多摩町、相模原市緑区、都留市、大月市、道志村 ほか1 です。",
+    "en": "It shares land borders with Hinohara, Okutama, Midori, Tsuru, Otsuki, Doshi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19213": [
+  {
+   "id": "19213-site-Q11433634",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大善寺",
+    "en": "Daizen-ji Temple"
+   },
+   "text": {
+    "ja": "大善寺（仏教寺院）は国宝に指定されています。",
+    "en": "Daizen-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11433634"
+   },
+   "period": {
+    "ja": "718年",
+    "en": "718"
+   },
+   "verification": "wikidata",
+   "qid": "Q11433634"
+  },
+  {
+   "id": "19213-site-Q107020338",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "大善寺本堂",
+    "en": "Yakushi Hall, Daizen-ji"
+   },
+   "text": {
+    "ja": "大善寺本堂（薬師堂）は国宝に指定されています。",
+    "en": "Yakushi Hall, Daizen-ji, a Yakushidō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/882"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020338"
+    }
+   ],
+   "period": {
+    "ja": "1907年指定",
+    "en": "designated 1907"
+   },
+   "verification": "official",
+   "qid": "Q107020338"
+  },
+  {
+   "id": "19213-site-Q3198275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "向嶽寺",
+    "en": "Kōgaku-ji Temple"
+   },
+   "text": {
+    "ja": "向嶽寺は国の名勝に指定されています。",
+    "en": "Kōgaku-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3198275"
+   },
+   "period": {
+    "ja": "1380年",
+    "en": "1380"
+   },
+   "verification": "wikidata",
+   "qid": "Q3198275"
+  },
+  {
+   "id": "19213-site-Q11438685",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大菩薩嶺",
+    "en": "Mount Daibosatsu"
+   },
+   "text": {
+    "ja": "大菩薩嶺（山）があります。",
+    "en": "Home to Mount Daibosatsu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11438685"
+   },
+   "verification": "wikidata",
+   "qid": "Q11438685"
+  },
+  {
+   "id": "19213-site-Q6430158",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "恵林寺",
+    "en": "Erin-ji Temple"
+   },
+   "text": {
+    "ja": "恵林寺（仏教寺院）があります。",
+    "en": "Home to Erin-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6430158"
+   },
+   "period": {
+    "ja": "1380年",
+    "en": "1380"
+   },
+   "verification": "wikidata",
+   "qid": "Q6430158"
+  },
+  {
+   "id": "19213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約264.68 km²で、山梨県の27市町村中7番目の広さです。",
+    "en": "Koshu covers about 264.68 km², ranking 7 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、山梨市、大月市、笛吹市、小菅村、丹波山村 です。",
+    "en": "It shares land borders with Chichibu, Yamanashi, Otsuki, Fuefuki, Kosuge, Tabayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19214": [
+  {
+   "id": "19214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.76 km²で、山梨県の27市町村中24番目の広さです。",
+    "en": "Chuo covers about 31.76 km², ranking 24 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、南アルプス市、市川三郷町、昭和町 です。",
+    "en": "It shares land borders with Kofu, Minami-Alps, Ichikawamisato, Showa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19346": [
+  {
+   "id": "19346-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.35 km²で、山梨県の27市町村中20番目の広さです。",
+    "en": "Ichikawamisato covers about 75.35 km², ranking 20 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19346-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西八代郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西八代郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19346-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、南アルプス市、中央市、身延町、富士川町 です。",
+    "en": "It shares land borders with Kofu, Minami-Alps, Chuo, Minobu, Fujikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19364": [
+  {
+   "id": "19364-site-Q11635757",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "赤沢",
+    "en": "Akasawa"
+   },
+   "text": {
+    "ja": "赤沢は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Akasawa is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/8"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11635757"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158855"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11635757"
+  },
+  {
+   "id": "19364-site-Q3695492",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "間ノ岳",
+    "en": "Ainodake"
+   },
+   "text": {
+    "ja": "間ノ岳（山）があります。",
+    "en": "Home to Ainodake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695492"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695492"
+  },
+  {
+   "id": "19364-site-Q3695494",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "農鳥岳",
+    "en": "Mount Nōtori"
+   },
+   "text": {
+    "ja": "農鳥岳（山）があります。",
+    "en": "Home to Mount Nōtori (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695494"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695494"
+  },
+  {
+   "id": "19364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約370.78 km²で、山梨県の27市町村中2番目の広さです。",
+    "en": "Hayakawa covers about 370.78 km², ranking 2 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南巨摩郡に属しています（同じ郡：身延町、南部町、富士川町）。",
+    "en": "It belongs to 南巨摩郡 district, together with Minobu, Nanbu, Fujikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、身延町、富士川町、静岡市葵区 です。",
+    "en": "It shares land borders with Minami-Alps, Minobu, Fujikawa, Aoi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19365": [
+  {
+   "id": "19365-site-Q952163",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "富士五湖",
+    "en": "Fuji Five Lakes"
+   },
+   "text": {
+    "ja": "富士五湖（湖群）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Fuji Five Lakes, a group of lakes, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q952163"
+   },
+   "verification": "wikidata",
+   "qid": "Q952163"
+  },
+  {
+   "id": "19365-site-Q1262329",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "本栖湖",
+    "en": "Lake Motosu"
+   },
+   "text": {
+    "ja": "本栖湖（堰止湖）は、世界遺産の構成資産です。",
+    "en": "Lake Motosu, a landslide-dammed lake, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1262329"
+   },
+   "verification": "wikidata",
+   "qid": "Q1262329"
+  },
+  {
+   "id": "19365-site-Q65249079",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "八木沢のオハツキイチョウ",
+    "en": "Yagisawa no Ohatsuki Icho"
+   },
+   "text": {
+    "ja": "八木沢のオハツキイチョウは国の天然記念物に指定されています。",
+    "en": "Yagisawa no Ohatsuki Icho is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65249079"
+   },
+   "verification": "wikidata",
+   "qid": "Q65249079"
+  },
+  {
+   "id": "19365-site-Q1516881",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "久遠寺",
+    "en": "Kuon-ji Temple"
+   },
+   "text": {
+    "ja": "久遠寺（仏教寺院）があります。",
+    "en": "Home to Kuon-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1516881"
+   },
+   "period": {
+    "ja": "1274年",
+    "en": "1274"
+   },
+   "verification": "wikidata",
+   "qid": "Q1516881"
+  },
+  {
+   "id": "19365-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約304.61 km²で、山梨県の27市町村中3番目の広さです。",
+    "en": "Minobu covers about 304.61 km², ranking 3 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19365-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南巨摩郡に属しています（同じ郡：早川町、南部町、富士川町）。",
+    "en": "It belongs to 南巨摩郡 district, together with Hayakawa, Nanbu, Fujikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19365-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、市川三郷町、早川町、南部町、富士川町、富士河口湖町 ほか2 です。",
+    "en": "It shares land borders with Kofu, Ichikawamisato, Hayakawa, Nanbu, Fujikawa, Fujikawaguchiko and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19366": [
+  {
+   "id": "19366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約201.33 km²で、山梨県の27市町村中10番目の広さです。",
+    "en": "Nanbu covers about 201.33 km², ranking 10 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南巨摩郡に属しています（同じ郡：早川町、身延町、富士川町）。",
+    "en": "It belongs to 南巨摩郡 district, together with Hayakawa, Minobu, Fujikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 身延町、静岡市葵区、静岡市清水区、富士宮市 です。",
+    "en": "It shares land borders with Minobu, Aoi, Shimizu, Fujinomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19368": [
+  {
+   "id": "19368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.24 km²で、山梨県の27市町村中16番目の広さです。",
+    "en": "Fujikawa covers about 112.24 km², ranking 16 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南巨摩郡に属しています（同じ郡：早川町、身延町、南部町）。",
+    "en": "It belongs to 南巨摩郡 district, together with Hayakawa, Minobu, Nanbu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、市川三郷町、早川町、身延町 です。",
+    "en": "It shares land borders with Minami-Alps, Ichikawamisato, Hayakawa, Minobu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19384": [
+  {
+   "id": "19384-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "山梨県の27市町村の中で最も狭い自治体です（約9.1 km²）。",
+    "en": "Showa is the smallest of the 27 municipalities of Yamanashi Prefecture by area (about 9.1 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中巨摩郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 中巨摩郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、南アルプス市、甲斐市、中央市 です。",
+    "en": "It shares land borders with Kofu, Minami-Alps, Kai, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19422": [
+  {
+   "id": "19422-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.86 km²で、山梨県の27市町村中19番目の広さです。",
+    "en": "Doshi covers about 79.86 km², ranking 19 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：西桂町、忍野村、山中湖村、鳴沢村、富士河口湖町）。",
+    "en": "It belongs to 南都留郡 district, together with Nishikatsura, Oshino, Yamanakako, Narusawa, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 相模原市緑区、山北町、都留市、上野原市、山中湖村 です。",
+    "en": "It shares land borders with Midori, Yamakita, Tsuru, Uenohara, Yamanakako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19423": [
+  {
+   "id": "19423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.26 km²で、山梨県の27市町村中26番目の広さです。",
+    "en": "Nishikatsura covers about 15.26 km², ranking 26 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：道志村、忍野村、山中湖村、鳴沢村、富士河口湖町）。",
+    "en": "It belongs to 南都留郡 district, together with Doshi, Oshino, Yamanakako, Narusawa, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富士吉田市、都留市、富士河口湖町 です。",
+    "en": "It shares land borders with Fujiyoshida, Tsuru, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19424": [
+  {
+   "id": "19424-site-Q11072216",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "忍野八海",
+    "en": "Oshino Hakkai"
+   },
+   "text": {
+    "ja": "忍野八海（名数8）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Oshino Hakkai, an octad, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11072216"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210140"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11072216"
+  },
+  {
+   "id": "19424-site-Q66089896",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "出口池",
+    "en": "Deguchi-ike Pond"
+   },
+   "text": {
+    "ja": "出口池（人工池）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Deguchi-ike Pond, an artificial pond, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66089896"
+   },
+   "verification": "wikidata",
+   "qid": "Q66089896"
+  },
+  {
+   "id": "19424-site-Q66089898",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "御釜池",
+    "en": "Okama-ike Pond"
+   },
+   "text": {
+    "ja": "御釜池（人工池）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Okama-ike Pond, an artificial pond, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66089898"
+   },
+   "verification": "wikidata",
+   "qid": "Q66089898"
+  },
+  {
+   "id": "19424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.11 km²で、山梨県の27市町村中25番目の広さです。",
+    "en": "Oshino covers about 25.11 km², ranking 25 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：道志村、西桂町、山中湖村、鳴沢村、富士河口湖町）。",
+    "en": "It belongs to 南都留郡 district, together with Doshi, Nishikatsura, Yamanakako, Narusawa, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富士吉田市、都留市、山中湖村 です。",
+    "en": "It shares land borders with Fujiyoshida, Tsuru, Yamanakako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19425": [
+  {
+   "id": "19425-site-Q952163",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "富士五湖",
+    "en": "Fuji Five Lakes"
+   },
+   "text": {
+    "ja": "富士五湖（湖群）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Fuji Five Lakes, a group of lakes, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q952163"
+   },
+   "verification": "wikidata",
+   "qid": "Q952163"
+  },
+  {
+   "id": "19425-site-Q1203756",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "山中湖",
+    "en": "Lake Yamanaka"
+   },
+   "text": {
+    "ja": "山中湖（堰止湖）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Lake Yamanaka, a landslide-dammed lake, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1203756"
+   },
+   "verification": "wikidata",
+   "qid": "Q1203756"
+  },
+  {
+   "id": "19425-site-Q11466099",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "山中のハリモミ純林",
+    "en": "Harimomi pure forest in Yamanaka"
+   },
+   "text": {
+    "ja": "山中のハリモミ純林は国の天然記念物に指定されています。",
+    "en": "Harimomi pure forest in Yamanaka is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1129"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11466099"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11466099"
+  },
+  {
+   "id": "19425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.17 km²で、山梨県の27市町村中22番目の広さです。",
+    "en": "Yamanakako covers about 53.17 km², ranking 22 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：道志村、西桂町、忍野村、鳴沢村、富士河口湖町）。",
+    "en": "It belongs to 南都留郡 district, together with Doshi, Nishikatsura, Oshino, Narusawa, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山北町、富士吉田市、都留市、道志村、忍野村、小山町 です。",
+    "en": "It shares land borders with Yamakita, Fujiyoshida, Tsuru, Doshi, Oshino, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19429": [
+  {
+   "id": "19429-site-Q615767",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "青木ヶ原",
+    "en": "Aokigahara"
+   },
+   "text": {
+    "ja": "青木ヶ原（森林）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Aokigahara, a forest, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q615767"
+   },
+   "verification": "wikidata",
+   "qid": "Q615767"
+  },
+  {
+   "id": "19429-site-Q11675344",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳴沢熔岩樹型",
+    "en": "Narusawa Lava Tree Molds"
+   },
+   "text": {
+    "ja": "鳴沢熔岩樹型は国の特別天然記念物です。",
+    "en": "Narusawa Lava Tree Molds is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1111"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11675344"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138284"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11675344"
+  },
+  {
+   "id": "19429-site-Q1965453",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳴沢氷穴",
+    "en": "Narusawa Ice Cave"
+   },
+   "text": {
+    "ja": "鳴沢氷穴は国の天然記念物に指定されています。",
+    "en": "Narusawa Ice Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1110"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1965453"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1965453"
+  },
+  {
+   "id": "19429-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約91.18 km²で、山梨県の27市町村中18番目の広さです。",
+    "en": "Narusawa covers about 91.18 km², ranking 18 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19429-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：道志村、西桂町、忍野村、山中湖村、富士河口湖町）。",
+    "en": "It belongs to 南都留郡 district, together with Doshi, Nishikatsura, Oshino, Yamanakako, Fujikawaguchiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19429-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富士吉田市、富士河口湖町、富士宮市 です。",
+    "en": "It shares land borders with Fujiyoshida, Fujikawaguchiko, Fujinomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19430": [
+  {
+   "id": "19430-site-Q615767",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "青木ヶ原",
+    "en": "Aokigahara"
+   },
+   "text": {
+    "ja": "青木ヶ原（森林）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Aokigahara, a forest, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q615767"
+   },
+   "verification": "wikidata",
+   "qid": "Q615767"
+  },
+  {
+   "id": "19430-site-Q952163",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "富士五湖",
+    "en": "Fuji Five Lakes"
+   },
+   "text": {
+    "ja": "富士五湖（湖群）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Fuji Five Lakes, a group of lakes, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q952163"
+   },
+   "verification": "wikidata",
+   "qid": "Q952163"
+  },
+  {
+   "id": "19430-site-Q577372",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "河口湖",
+    "en": "Lake Kawaguchi"
+   },
+   "text": {
+    "ja": "河口湖（堰止湖）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Lake Kawaguchi, a landslide-dammed lake, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q577372"
+   },
+   "verification": "wikidata",
+   "qid": "Q577372"
+  },
+  {
+   "id": "19430-site-Q11629114",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "西湖蝙蝠穴およびコウモリ",
+    "en": "Lake Sai Bat Cave"
+   },
+   "text": {
+    "ja": "西湖蝙蝠穴およびコウモリは国の天然記念物に指定されています。",
+    "en": "Lake Sai Bat Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11629114"
+   },
+   "verification": "wikidata",
+   "qid": "Q11629114"
+  },
+  {
+   "id": "19430-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約161.5 km²で、山梨県の27市町村中13番目の広さです。",
+    "en": "Fujikawaguchiko covers about 161.5 km², ranking 13 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19430-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南都留郡に属しています（同じ郡：道志村、西桂町、忍野村、山中湖村、鳴沢村）。",
+    "en": "It belongs to 南都留郡 district, together with Doshi, Nishikatsura, Oshino, Yamanakako, Narusawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19430-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲府市、富士吉田市、都留市、大月市、笛吹市、身延町 ほか3 です。",
+    "en": "It shares land borders with Kofu, Fujiyoshida, Tsuru, Otsuki, Fuefuki, Minobu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19442": [
+  {
+   "id": "19442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.89 km²で、山梨県の27市町村中23番目の広さです。",
+    "en": "Kosuge covers about 52.89 km², ranking 23 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北都留郡に属しています（同じ郡：丹波山村）。",
+    "en": "It belongs to 北都留郡 district, together with Tabayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奥多摩町、大月市、上野原市、甲州市、丹波山村 です。",
+    "en": "It shares land borders with Okutama, Otsuki, Uenohara, Koshu, Tabayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "19443": [
+  {
+   "id": "19443-site-Q1781878",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雲取山",
+    "en": "Mount Kumotori"
+   },
+   "text": {
+    "ja": "雲取山（山）があります。",
+    "en": "Home to Mount Kumotori (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1781878"
+   },
+   "verification": "wikidata",
+   "qid": "Q1781878"
+  },
+  {
+   "id": "19443-site-Q11438685",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大菩薩嶺",
+    "en": "Mount Daibosatsu"
+   },
+   "text": {
+    "ja": "大菩薩嶺（山）があります。",
+    "en": "Home to Mount Daibosatsu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11438685"
+   },
+   "verification": "wikidata",
+   "qid": "Q11438685"
+  },
+  {
+   "id": "19443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.52 km²で、山梨県の27市町村中17番目の広さです。",
+    "en": "Tabayama covers about 101.52 km², ranking 17 of 27 in Yamanashi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北都留郡に属しています（同じ郡：小菅村）。",
+    "en": "It belongs to 北都留郡 district, together with Kosuge."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "19443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、奥多摩町、甲州市、小菅村 です。",
+    "en": "It shares land borders with Chichibu, Okutama, Koshu, Kosuge."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

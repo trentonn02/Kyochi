@@ -1,0 +1,5113 @@
+{
+ "28100": [
+  {
+   "id": "28100-site-Q3514065",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "太山寺",
+    "en": "Taisan-ji Temple"
+   },
+   "text": {
+    "ja": "太山寺（仏教寺院）は国宝に指定されています。",
+    "en": "Taisan-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3514065"
+   },
+   "period": {
+    "ja": "716年",
+    "en": "716"
+   },
+   "verification": "wikidata",
+   "qid": "Q3514065"
+  },
+  {
+   "id": "28100-site-Q107045779",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "袈裟襷文銅鐸",
+    "en": null
+   },
+   "text": {
+    "ja": "袈裟襷文銅鐸（銅鐸）は国宝に指定されています。",
+    "en": "袈裟襷文銅鐸, a dōtaku, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/869"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045779"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q107045779"
+  },
+  {
+   "id": "28100-site-Q107045780",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "袈裟襷文銅鐸",
+    "en": null
+   },
+   "text": {
+    "ja": "袈裟襷文銅鐸（銅鐸）は国宝に指定されています。",
+    "en": "袈裟襷文銅鐸, a dōtaku, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/870"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045780"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q107045780"
+  },
+  {
+   "id": "28100-site-Q10855753",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北野町山本通",
+    "en": "Kitano-chō and Yamamoto-dōri"
+   },
+   "text": {
+    "ja": "北野町山本通は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kitano-chō and Yamamoto-dōri is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/21"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10855753"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148028"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10855753"
+  },
+  {
+   "id": "28100-site-Q11589976",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "神戸市立外国人墓地",
+    "en": "Kobe Municipal Foreign Cemetery"
+   },
+   "text": {
+    "ja": "神戸市立外国人墓地は国の名勝に指定されています。",
+    "en": "Kobe Municipal Foreign Cemetery is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11589976"
+   },
+   "verification": "wikidata",
+   "qid": "Q11589976"
+  },
+  {
+   "id": "28100-site-Q11239346",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "明石藩舞子台場跡",
+    "en": "Maiko Battery Site"
+   },
+   "text": {
+    "ja": "明石藩舞子台場跡（遺跡）は国の史跡に指定されています。",
+    "en": "Maiko Battery Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003516"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11239346"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11239346"
+  },
+  {
+   "id": "28100-site-Q1636567",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "神戸ルミナリエ",
+    "en": "Kobe Luminarie"
+   },
+   "text": {
+    "ja": "神戸ルミナリエが行われます。",
+    "en": "Kobe Luminarie is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1636567"
+   },
+   "verification": "wikidata",
+   "qid": "Q1636567"
+  },
+  {
+   "id": "28100-site-Q11395455",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "処女塚古墳",
+    "en": "Otomezuka Kofun"
+   },
+   "text": {
+    "ja": "処女塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Otomezuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1858"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11395455"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11395455"
+  },
+  {
+   "id": "28100-site-Q11394927",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "再度公園",
+    "en": "Futatabi Park"
+   },
+   "text": {
+    "ja": "再度公園は国の名勝に指定されています。",
+    "en": "Futatabi Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11394927"
+   },
+   "verification": "wikidata",
+   "qid": "Q11394927"
+  },
+  {
+   "id": "28100-site-Q11667775",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "香雪美術館",
+    "en": "Kosetsu Museum of Art"
+   },
+   "text": {
+    "ja": "香雪美術館（美術館）は国の重要文化財です。",
+    "en": "Kosetsu Museum of Art, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11667775"
+   },
+   "verification": "wikidata",
+   "qid": "Q11667775"
+  },
+  {
+   "id": "28100-born-Q157210",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野依良治",
+    "en": "Ryōji Noyori"
+   },
+   "text": {
+    "ja": "野依良治（教授・化学者、1938年生まれ）の出生地です。",
+    "en": "Birthplace of Ryōji Noyori (professor, chemist, b. 1938)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q157210"
+   },
+   "verification": "wikidata",
+   "qid": "Q157210"
+  },
+  {
+   "id": "28100-born-Q190141",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "嘉納治五郎",
+    "en": "Kanō Jigorō"
+   },
+   "text": {
+    "ja": "嘉納治五郎（政治家・翻訳家、1860年生まれ）の出生地です。",
+    "en": "Birthplace of Kanō Jigorō (politician, translator, b. 1860)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q190141"
+   },
+   "verification": "wikidata",
+   "qid": "Q190141"
+  },
+  {
+   "id": "28100-born-Q5530861",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "昌子源",
+    "en": "Gen Shōji"
+   },
+   "text": {
+    "ja": "昌子源（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Gen Shōji (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5530861"
+   },
+   "verification": "wikidata",
+   "qid": "Q5530861"
+  },
+  {
+   "id": "28100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約558.99 km²で、兵庫県の41市町村中3番目の広さです。",
+    "en": "Kobe covers about 558.99 km², ranking 3 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 明石市、西宮市、芦屋市、宝塚市、三木市、三田市 ほか1 です。",
+    "en": "It shares land borders with Akashi, Nishinomiya, Ashiya, Takarazuka, Miki, Sanda and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28101": [
+  {
+   "id": "28101-site-Q11667775",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "香雪美術館",
+    "en": "Kosetsu Museum of Art"
+   },
+   "text": {
+    "ja": "香雪美術館（美術館）は国の重要文化財です。",
+    "en": "Kosetsu Museum of Art, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11667775"
+   },
+   "verification": "wikidata",
+   "qid": "Q11667775"
+  },
+  {
+   "id": "28101-site-Q462120",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "六甲山",
+    "en": "Mount Rokkō"
+   },
+   "text": {
+    "ja": "六甲山（山）があります。",
+    "en": "Home to Mount Rokkō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q462120"
+   },
+   "verification": "wikidata",
+   "qid": "Q462120"
+  },
+  {
+   "id": "28101-site-Q579015",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "六甲アイランド",
+    "en": "Rokkō Island"
+   },
+   "text": {
+    "ja": "六甲アイランド（人工島）があります。",
+    "en": "Home to Rokkō Island (artificial island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q579015"
+   },
+   "verification": "wikidata",
+   "qid": "Q579015"
+  },
+  {
+   "id": "28101-site-Q612608",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "白鶴美術館",
+    "en": "Hakutsuru Fine Art Museum"
+   },
+   "text": {
+    "ja": "白鶴美術館（美術館）があります。",
+    "en": "Home to Hakutsuru Fine Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q612608"
+   },
+   "verification": "wikidata",
+   "qid": "Q612608"
+  },
+  {
+   "id": "28101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市灘区、神戸市北区、芦屋市 です。",
+    "en": "It shares land borders with Nada, Kita, Ashiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28102": [
+  {
+   "id": "28102-site-Q11510892",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧ハンター住宅",
+    "en": "Former Hunter House"
+   },
+   "text": {
+    "ja": "旧ハンター住宅（異人館）は国の重要文化財です。",
+    "en": "Former Hunter House, an ijinkan, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11510892"
+   },
+   "verification": "wikidata",
+   "qid": "Q11510892"
+  },
+  {
+   "id": "28102-site-Q6922072",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "摩耶山",
+    "en": "Mount Maya"
+   },
+   "text": {
+    "ja": "摩耶山（山）があります。",
+    "en": "Home to Mount Maya (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922072"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922072"
+  },
+  {
+   "id": "28102-site-Q3518099",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "忉利天上寺",
+    "en": "Tenjō-ji Temple"
+   },
+   "text": {
+    "ja": "忉利天上寺（仏教寺院）があります。",
+    "en": "Home to Tenjō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3518099"
+   },
+   "period": {
+    "ja": "646年",
+    "en": "646"
+   },
+   "verification": "wikidata",
+   "qid": "Q3518099"
+  },
+  {
+   "id": "28102-site-Q3330671",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "神戸文学館",
+    "en": "Kobe City Museum of Literature"
+   },
+   "text": {
+    "ja": "神戸文学館（文学館）があります。",
+    "en": "Home to Kobe City Museum of Literature (literary museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3330671"
+   },
+   "verification": "wikidata",
+   "qid": "Q3330671"
+  },
+  {
+   "id": "28102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市東灘区、神戸市北区、神戸市中央区 です。",
+    "en": "It shares land borders with Higashinada, Kita, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28105": [
+  {
+   "id": "28105-site-Q11612054",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "能福寺",
+    "en": "Nōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "能福寺（仏教寺院）があります。",
+    "en": "Home to Nōfuku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612054"
+   },
+   "period": {
+    "ja": "805年",
+    "en": "805"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612054"
+  },
+  {
+   "id": "28105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市長田区、神戸市北区、神戸市中央区 です。",
+    "en": "It shares land borders with Nagata, Kita, Chuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28106": [
+  {
+   "id": "28106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市兵庫区、神戸市須磨区、神戸市北区 です。",
+    "en": "It shares land borders with Hyogo, Suma, Kita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28107": [
+  {
+   "id": "28107-site-Q11664679",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "須磨寺",
+    "en": "Suma Temple"
+   },
+   "text": {
+    "ja": "須磨寺（仏教寺院）は国の重要文化財です。",
+    "en": "Suma Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11664679"
+   },
+   "period": {
+    "ja": "886年",
+    "en": "886"
+   },
+   "verification": "wikidata",
+   "qid": "Q11664679"
+  },
+  {
+   "id": "28107-site-Q1777875",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "神戸総合運動公園ユニバー記念競技場",
+    "en": "Kobe Universiade Memorial Stadium"
+   },
+   "text": {
+    "ja": "神戸総合運動公園ユニバー記念競技場（スタジアム）があります。",
+    "en": "Home to Kobe Universiade Memorial Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1777875"
+   },
+   "verification": "wikidata",
+   "qid": "Q1777875"
+  },
+  {
+   "id": "28107-site-Q7636914",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "須磨離宮公園",
+    "en": "Suma Rikyu Park"
+   },
+   "text": {
+    "ja": "須磨離宮公園（都市公園）があります。",
+    "en": "Home to Suma Rikyu Park (urban park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7636914"
+   },
+   "verification": "wikidata",
+   "qid": "Q7636914"
+  },
+  {
+   "id": "28107-born-Q38849",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "石原慎太郎",
+    "en": "Shintarō Ishihara"
+   },
+   "text": {
+    "ja": "石原慎太郎（脚本家・俳優、1932年生まれ）の出生地です。",
+    "en": "Birthplace of Shintarō Ishihara (screenwriter, actor, b. 1932)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38849"
+   },
+   "verification": "wikidata",
+   "qid": "Q38849"
+  },
+  {
+   "id": "28107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市長田区、神戸市垂水区、神戸市北区、神戸市西区 です。",
+    "en": "It shares land borders with Nagata, Tarumi, Kita, Nishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28108": [
+  {
+   "id": "28108-site-Q11239346",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "明石藩舞子台場跡",
+    "en": "Maiko Battery Site"
+   },
+   "text": {
+    "ja": "明石藩舞子台場跡（遺跡）は国の史跡に指定されています。",
+    "en": "Maiko Battery Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003516"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11239346"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11239346"
+  },
+  {
+   "id": "28108-site-Q11448952",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "孫文記念館",
+    "en": "Sun Yat-sen Memorial Hall (Japan)"
+   },
+   "text": {
+    "ja": "孫文記念館（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Sun Yat-sen Memorial Hall (Japan), a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11448952"
+   },
+   "verification": "wikidata",
+   "qid": "Q11448952"
+  },
+  {
+   "id": "28108-site-Q1538541",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "五色塚古墳",
+    "en": "Goshikizuka kofun"
+   },
+   "text": {
+    "ja": "五色塚古墳（古墳）があります。",
+    "en": "Home to Goshikizuka kofun (kofun)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1538541"
+   },
+   "verification": "wikidata",
+   "qid": "Q1538541"
+  },
+  {
+   "id": "28108-born-Q154708",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "香川真司",
+    "en": "Shinji Kagawa"
+   },
+   "text": {
+    "ja": "香川真司（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Shinji Kagawa (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q154708"
+   },
+   "verification": "wikidata",
+   "qid": "Q154708"
+  },
+  {
+   "id": "28108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市須磨区、神戸市西区、明石市 です。",
+    "en": "It shares land borders with Suma, Nishi, Akashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28109": [
+  {
+   "id": "28109-site-Q11589976",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "神戸市立外国人墓地",
+    "en": "Kobe Municipal Foreign Cemetery"
+   },
+   "text": {
+    "ja": "神戸市立外国人墓地は国の名勝に指定されています。",
+    "en": "Kobe Municipal Foreign Cemetery is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11589976"
+   },
+   "verification": "wikidata",
+   "qid": "Q11589976"
+  },
+  {
+   "id": "28109-site-Q11394927",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "再度公園",
+    "en": "Futatabi Park"
+   },
+   "text": {
+    "ja": "再度公園は国の名勝に指定されています。",
+    "en": "Futatabi Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11394927"
+   },
+   "verification": "wikidata",
+   "qid": "Q11394927"
+  },
+  {
+   "id": "28109-site-Q11603340",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "箱木家住宅",
+    "en": "Hakogi House"
+   },
+   "text": {
+    "ja": "箱木家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Hakogi House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11603340"
+   },
+   "verification": "wikidata",
+   "qid": "Q11603340"
+  },
+  {
+   "id": "28109-site-Q462120",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "六甲山",
+    "en": "Mount Rokkō"
+   },
+   "text": {
+    "ja": "六甲山（山）があります。",
+    "en": "Home to Mount Rokkō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q462120"
+   },
+   "verification": "wikidata",
+   "qid": "Q462120"
+  },
+  {
+   "id": "28109-site-Q4790673",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "有馬温泉",
+    "en": "Arima Onsen"
+   },
+   "text": {
+    "ja": "有馬温泉（温泉）があります。",
+    "en": "Home to Arima Onsen (onsen)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4790673"
+   },
+   "verification": "wikidata",
+   "qid": "Q4790673"
+  },
+  {
+   "id": "28109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市東灘区、神戸市灘区、神戸市兵庫区、神戸市長田区、神戸市須磨区、神戸市中央区 ほか6 です。",
+    "en": "It shares land borders with Higashinada, Nada, Hyogo, Nagata, Suma, Chuo and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28110": [
+  {
+   "id": "28110-site-Q10855753",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北野町山本通",
+    "en": "Kitano-chō and Yamamoto-dōri"
+   },
+   "text": {
+    "ja": "北野町山本通は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kitano-chō and Yamamoto-dōri is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/21"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10855753"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148028"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10855753"
+  },
+  {
+   "id": "28110-site-Q1636567",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "神戸ルミナリエ",
+    "en": "Kobe Luminarie"
+   },
+   "text": {
+    "ja": "神戸ルミナリエが行われます。",
+    "en": "Kobe Luminarie is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1636567"
+   },
+   "verification": "wikidata",
+   "qid": "Q1636567"
+  },
+  {
+   "id": "28110-site-Q515026",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧シャープ住宅",
+    "en": "Former Sharp's House"
+   },
+   "text": {
+    "ja": "旧シャープ住宅（異人館）は国の重要文化財です。",
+    "en": "Former Sharp's House, an ijinkan, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q515026"
+   },
+   "verification": "wikidata",
+   "qid": "Q515026"
+  },
+  {
+   "id": "28110-site-Q367282",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "布引五本松ダム",
+    "en": "Nunobiki Dam"
+   },
+   "text": {
+    "ja": "布引五本松ダム（ダム）は国の重要文化財です。",
+    "en": "Nunobiki Dam, a dam, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q367282"
+   },
+   "period": {
+    "ja": "1900年",
+    "en": "1900"
+   },
+   "verification": "wikidata",
+   "qid": "Q367282"
+  },
+  {
+   "id": "28110-site-Q11282566",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "神戸市風見鶏の館",
+    "en": "Weathercock House"
+   },
+   "text": {
+    "ja": "神戸市風見鶏の館（異人館）は国の重要文化財です。",
+    "en": "Weathercock House, an ijinkan, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11282566"
+   },
+   "verification": "wikidata",
+   "qid": "Q11282566"
+  },
+  {
+   "id": "28110-site-Q798766",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "神戸ポートタワー",
+    "en": "Kobe Port Tower"
+   },
+   "text": {
+    "ja": "神戸ポートタワー（展望塔）があります。",
+    "en": "Home to Kobe Port Tower (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q798766"
+   },
+   "period": {
+    "ja": "1963年",
+    "en": "1963"
+   },
+   "verification": "wikidata",
+   "qid": "Q798766"
+  },
+  {
+   "id": "28110-site-Q1207766",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "ポートアイランド",
+    "en": "Port Island"
+   },
+   "text": {
+    "ja": "ポートアイランド（人工島）があります。",
+    "en": "Home to Port Island (artificial island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1207766"
+   },
+   "verification": "wikidata",
+   "qid": "Q1207766"
+  },
+  {
+   "id": "28110-site-Q3329607",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "兵庫県立美術館",
+    "en": "Hyōgo Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "兵庫県立美術館（美術館）があります。",
+    "en": "Home to Hyōgo Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3329607"
+   },
+   "verification": "wikidata",
+   "qid": "Q3329607"
+  },
+  {
+   "id": "28110-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市灘区、神戸市兵庫区、神戸市北区 です。",
+    "en": "It shares land borders with Nada, Hyogo, Kita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28111": [
+  {
+   "id": "28111-site-Q2844862",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "安養院",
+    "en": "An'yō-in"
+   },
+   "text": {
+    "ja": "安養院は国の名勝に指定されています。",
+    "en": "An'yō-in is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2844862"
+   },
+   "verification": "wikidata",
+   "qid": "Q2844862"
+  },
+  {
+   "id": "28111-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市須磨区、神戸市垂水区、神戸市北区、明石市、三木市、稲美町 です。",
+    "en": "It shares land borders with Suma, Tarumi, Kita, Akashi, Miki, Inami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28201": [
+  {
+   "id": "28201-site-Q188754",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "姫路城",
+    "en": "Himeji Castle"
+   },
+   "text": {
+    "ja": "姫路城はユネスコの世界遺産に登録されています。",
+    "en": "Himeji Castle is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q188754"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216979"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "wikidata",
+   "qid": "Q188754"
+  },
+  {
+   "id": "28201-site-Q3054354",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "圓教寺",
+    "en": "Engyō-ji Temple"
+   },
+   "text": {
+    "ja": "圓教寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Engyō-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3054354"
+   },
+   "period": {
+    "ja": "966年",
+    "en": "966"
+   },
+   "verification": "wikidata",
+   "qid": "Q3054354"
+  },
+  {
+   "id": "28201-site-Q11608522",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "置塩城",
+    "en": "Okishio Castle"
+   },
+   "text": {
+    "ja": "置塩城（日本の城）は国の史跡に指定されています。",
+    "en": "Okishio Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11608522"
+   },
+   "period": {
+    "ja": "1469年",
+    "en": "1469"
+   },
+   "verification": "wikidata",
+   "qid": "Q11608522"
+  },
+  {
+   "id": "28201-site-Q11410839",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古井家住宅",
+    "en": "Furui Family Residence"
+   },
+   "text": {
+    "ja": "古井家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Furui Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2423"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11410839"
+    }
+   ],
+   "period": {
+    "ja": "1967年指定",
+    "en": "designated 1967"
+   },
+   "verification": "official",
+   "qid": "Q11410839"
+  },
+  {
+   "id": "28201-site-Q11658953",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "随願寺",
+    "en": "Zuigan-ji Temple"
+   },
+   "text": {
+    "ja": "随願寺（仏教寺院）は国の重要文化財です。",
+    "en": "Zuigan-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11658953"
+   },
+   "verification": "wikidata",
+   "qid": "Q11658953"
+  },
+  {
+   "id": "28201-site-Q11487413",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "弥勒寺",
+    "en": "Miroku-ji Temple"
+   },
+   "text": {
+    "ja": "弥勒寺（仏教寺院）は国の重要文化財です。",
+    "en": "Miroku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11487413"
+   },
+   "period": {
+    "ja": "1000年",
+    "en": "1000"
+   },
+   "verification": "wikidata",
+   "qid": "Q11487413"
+  },
+  {
+   "id": "28201-site-Q8525239",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雪彦山",
+    "en": "Mount Seppiko"
+   },
+   "text": {
+    "ja": "雪彦山（山）があります。",
+    "en": "Home to Mount Seppiko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8525239"
+   },
+   "verification": "wikidata",
+   "qid": "Q8525239"
+  },
+  {
+   "id": "28201-born-Q558910",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "播戸竜二",
+    "en": "Ryuji Bando"
+   },
+   "text": {
+    "ja": "播戸竜二（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuji Bando (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558910"
+   },
+   "verification": "wikidata",
+   "qid": "Q558910"
+  },
+  {
+   "id": "28201-born-Q454927",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高田賢三",
+    "en": "Kenzō Takada"
+   },
+   "text": {
+    "ja": "高田賢三（実業家・衣裳デザイナー、1939年生まれ）の出生地です。",
+    "en": "Birthplace of Kenzō Takada (businessperson, costume designer, b. 1939)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q454927"
+   },
+   "verification": "wikidata",
+   "qid": "Q454927"
+  },
+  {
+   "id": "28201-born-Q181844",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松浦亜弥",
+    "en": "Aya Matsuura"
+   },
+   "text": {
+    "ja": "松浦亜弥（俳優・アイドル、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Aya Matsuura (actor, Japanese idol, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q181844"
+   },
+   "verification": "wikidata",
+   "qid": "Q181844"
+  },
+  {
+   "id": "28201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約535.81 km²で、兵庫県の41市町村中4番目の広さです。",
+    "en": "Himeji covers about 535.81 km², ranking 4 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は111もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 111 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加古川市、高砂市、加西市、宍粟市、たつの市、市川町 ほか3 です。",
+    "en": "It shares land borders with Kakogawa, Takasago, Kasai, Shiso, Tatsuno, Ichikawa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28202": [
+  {
+   "id": "28202-site-Q11577246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田能遺跡",
+    "en": "Tano Site"
+   },
+   "text": {
+    "ja": "田能遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Tano Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1888"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11577246"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191312"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11577246"
+  },
+  {
+   "id": "28202-site-Q11520759",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "本興寺",
+    "en": "Honkō-ji Temple"
+   },
+   "text": {
+    "ja": "本興寺（仏教寺院）は国の重要文化財です。",
+    "en": "Honkō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11520759"
+   },
+   "period": {
+    "ja": "1420年",
+    "en": "1420"
+   },
+   "verification": "wikidata",
+   "qid": "Q11520759"
+  },
+  {
+   "id": "28202-site-Q11464946",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "尼崎城",
+    "en": "Amagasaki Castle"
+   },
+   "text": {
+    "ja": "尼崎城（日本の城）があります。",
+    "en": "Home to Amagasaki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11464946"
+   },
+   "period": {
+    "ja": "1617年",
+    "en": "1617"
+   },
+   "verification": "wikidata",
+   "qid": "Q11464946"
+  },
+  {
+   "id": "28202-born-Q20630956",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "堂安律",
+    "en": "Ritsu Dōan"
+   },
+   "text": {
+    "ja": "堂安律（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Ritsu Dōan (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20630956"
+   },
+   "verification": "wikidata",
+   "qid": "Q20630956"
+  },
+  {
+   "id": "28202-born-Q2464424",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "奥大介",
+    "en": "Daisuke Oku"
+   },
+   "text": {
+    "ja": "奥大介（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Daisuke Oku (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2464424"
+   },
+   "verification": "wikidata",
+   "qid": "Q2464424"
+  },
+  {
+   "id": "28202-born-Q82798",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林可夢偉",
+    "en": "Kamui Kobayashi"
+   },
+   "text": {
+    "ja": "小林可夢偉（F1ドライバー・カーレーサー、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Kamui Kobayashi (Formula One driver, racing automobile driver, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q82798"
+   },
+   "verification": "wikidata",
+   "qid": "Q82798"
+  },
+  {
+   "id": "28202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約50.82 km²で、兵庫県の41市町村中33番目の広さです。",
+    "en": "Amagasaki covers about 50.82 km², ranking 33 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大阪市西淀川区、大阪市淀川区、豊中市、西宮市、伊丹市 です。",
+    "en": "It shares land borders with Nishiyodogawa, Yodogawa, Toyonaka, Nishinomiya, Itami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28203": [
+  {
+   "id": "28203-site-Q1151831",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "明石城",
+    "en": "Akashi Castle"
+   },
+   "text": {
+    "ja": "明石城（日本の城）は国の史跡に指定されています。",
+    "en": "Akashi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151831"
+   },
+   "period": {
+    "ja": "1617年",
+    "en": "1617"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151831"
+  },
+  {
+   "id": "28203-born-Q11477579",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川上直子",
+    "en": "Naoko Kawakami"
+   },
+   "text": {
+    "ja": "川上直子（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Naoko Kawakami (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11477579"
+   },
+   "verification": "wikidata",
+   "qid": "Q11477579"
+  },
+  {
+   "id": "28203-born-Q3244999",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山下達也",
+    "en": "Tatsuya Yamashita"
+   },
+   "text": {
+    "ja": "山下達也（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Tatsuya Yamashita (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3244999"
+   },
+   "verification": "wikidata",
+   "qid": "Q3244999"
+  },
+  {
+   "id": "28203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.53 km²で、兵庫県の41市町村中34番目の広さです。",
+    "en": "Akashi covers about 49.53 km², ranking 34 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市垂水区、神戸市西区、加古川市、稲美町、播磨町 です。",
+    "en": "It shares land borders with Tarumi, Nishi, Kakogawa, Inami, Harima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28204": [
+  {
+   "id": "28204-site-Q107045785",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "伏見貞宗",
+    "en": "Fushimi Sadamune"
+   },
+   "text": {
+    "ja": "伏見貞宗（短刀）は国宝に指定されています。",
+    "en": "Fushimi Sadamune, a tantō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/445"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045785"
+    }
+   ],
+   "period": {
+    "ja": "1938年指定",
+    "en": "designated 1938"
+   },
+   "verification": "official",
+   "qid": "Q107045785"
+  },
+  {
+   "id": "28204-site-Q107045786",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "短刀〈銘来国俊／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "短刀〈銘来国俊／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "短刀〈銘来国俊／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/425"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045786"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107045786"
+  },
+  {
+   "id": "28204-site-Q11627664",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "西宮砲台",
+    "en": "Nishinomiya Battery"
+   },
+   "text": {
+    "ja": "西宮砲台は国の史跡に指定されています。",
+    "en": "Nishinomiya Battery is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1859"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11627664"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11627664"
+  },
+  {
+   "id": "28204-site-Q705297",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西宮神社",
+    "en": "Nishinomiya Shrine"
+   },
+   "text": {
+    "ja": "西宮神社（神社）は国の重要文化財です。",
+    "en": "Nishinomiya Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705297"
+   },
+   "verification": "wikidata",
+   "qid": "Q705297"
+  },
+  {
+   "id": "28204-site-Q1466105",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "廣田神社",
+    "en": "Hirota Shrine"
+   },
+   "text": {
+    "ja": "廣田神社（神社）があります。",
+    "en": "Home to Hirota Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1466105"
+   },
+   "period": {
+    "ja": "201年",
+    "en": "201"
+   },
+   "verification": "wikidata",
+   "qid": "Q1466105"
+  },
+  {
+   "id": "28204-site-Q8524598",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲山",
+    "en": "Mount Kabuto"
+   },
+   "text": {
+    "ja": "甲山（山）があります。",
+    "en": "Home to Mount Kabuto (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8524598"
+   },
+   "verification": "wikidata",
+   "qid": "Q8524598"
+  },
+  {
+   "id": "28204-site-Q780111",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "阪急西宮スタジアム",
+    "en": "Hankyu Nishinomiya Stadium"
+   },
+   "text": {
+    "ja": "阪急西宮スタジアム（スタジアム）があります。",
+    "en": "Home to Hankyu Nishinomiya Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q780111"
+   },
+   "period": {
+    "ja": "1937年",
+    "en": "1937"
+   },
+   "verification": "wikidata",
+   "qid": "Q780111"
+  },
+  {
+   "id": "28204-born-Q949957",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "井上健",
+    "en": "Takeshi Inoue"
+   },
+   "text": {
+    "ja": "井上健（サッカー選手、1928年生まれ）の出生地です。",
+    "en": "Birthplace of Takeshi Inoue (association football player, b. 1928)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q949957"
+   },
+   "verification": "wikidata",
+   "qid": "Q949957"
+  },
+  {
+   "id": "28204-born-Q4387781",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "ヒロ松下",
+    "en": "Hiro Matsushita"
+   },
+   "text": {
+    "ja": "ヒロ松下（実業家・レーシングドライバー、1961年生まれ）の出生地です。",
+    "en": "Birthplace of Hiro Matsushita (businessperson, racing driver, b. 1961)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4387781"
+   },
+   "verification": "wikidata",
+   "qid": "Q4387781"
+  },
+  {
+   "id": "28204-born-Q18054603",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "羽座妃粋",
+    "en": "Hisui Haza"
+   },
+   "text": {
+    "ja": "羽座妃粋（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Hisui Haza (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18054603"
+   },
+   "verification": "wikidata",
+   "qid": "Q18054603"
+  },
+  {
+   "id": "28204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.83 km²で、兵庫県の41市町村中27番目の広さです。",
+    "en": "Nishinomiya covers about 99.83 km², ranking 27 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市北区、尼崎市、芦屋市、伊丹市、宝塚市 です。",
+    "en": "It shares land borders with Kita, Amagasaki, Ashiya, Itami, Takarazuka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28205": [
+  {
+   "id": "28205-site-Q5369846",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "洲本城",
+    "en": "Sumoto Castle"
+   },
+   "text": {
+    "ja": "洲本城（日本の城）は国の史跡に指定されています。",
+    "en": "Sumoto Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5369846"
+   },
+   "period": {
+    "ja": "1526年",
+    "en": "1526"
+   },
+   "verification": "wikidata",
+   "qid": "Q5369846"
+  },
+  {
+   "id": "28205-site-Q3045404",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "紀淡海峡",
+    "en": "Kitan Strait"
+   },
+   "text": {
+    "ja": "紀淡海峡（海峡）があります。",
+    "en": "Home to Kitan Strait (strait)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3045404"
+   },
+   "verification": "wikidata",
+   "qid": "Q3045404"
+  },
+  {
+   "id": "28205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約182.83 km²で、兵庫県の41市町村中18番目の広さです。",
+    "en": "Sumoto covers about 182.83 km², ranking 18 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は72もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 72 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南あわじ市、淡路市 です。",
+    "en": "It shares land borders with Minami-Awaji, Awaji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28206": [
+  {
+   "id": "28206-site-Q11511042",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧山邑家住宅",
+    "en": "Yodokō Guest House"
+   },
+   "text": {
+    "ja": "旧山邑家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Yodokō Guest House, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2360"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11511042"
+    }
+   ],
+   "period": {
+    "ja": "1974年指定",
+    "en": "designated 1974"
+   },
+   "verification": "official",
+   "qid": "Q11511042"
+  },
+  {
+   "id": "28206-site-Q2392634",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "芦屋市谷崎潤一郎記念館",
+    "en": "Tanizaki Jun'ichirō Memorial Museum of Literature, Ashiya"
+   },
+   "text": {
+    "ja": "芦屋市谷崎潤一郎記念館（文学館）があります。",
+    "en": "Home to Tanizaki Jun'ichirō Memorial Museum of Literature, Ashiya (literary museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2392634"
+   },
+   "verification": "wikidata",
+   "qid": "Q2392634"
+  },
+  {
+   "id": "28206-born-Q157210",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野依良治",
+    "en": "Ryōji Noyori"
+   },
+   "text": {
+    "ja": "野依良治（教授・化学者、1938年生まれ）の出生地です。",
+    "en": "Birthplace of Ryōji Noyori (professor, chemist, b. 1938)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q157210"
+   },
+   "verification": "wikidata",
+   "qid": "Q157210"
+  },
+  {
+   "id": "28206-born-Q261703",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小池百合子",
+    "en": "Yuriko Koike"
+   },
+   "text": {
+    "ja": "小池百合子（政治家・知事、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Yuriko Koike (politician, governor, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q261703"
+   },
+   "verification": "wikidata",
+   "qid": "Q261703"
+  },
+  {
+   "id": "28206-born-Q1188632",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加茂周",
+    "en": "Shu Kamo"
+   },
+   "text": {
+    "ja": "加茂周（サッカー指導者・サッカー選手、1939年生まれ）の出生地です。",
+    "en": "Birthplace of Shu Kamo (association football coach, association football player, b. 1939)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1188632"
+   },
+   "verification": "wikidata",
+   "qid": "Q1188632"
+  },
+  {
+   "id": "28206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.42 km²で、兵庫県の41市町村中40番目の広さです。",
+    "en": "Ashiya covers about 18.42 km², ranking 40 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市東灘区、神戸市北区、西宮市 です。",
+    "en": "It shares land borders with Higashinada, Kita, Nishinomiya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28207": [
+  {
+   "id": "28207-site-Q2968288",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊丹城",
+    "en": "Itami Castle"
+   },
+   "text": {
+    "ja": "伊丹城（日本の城）は国の史跡に指定されています。",
+    "en": "Itami Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968288"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968288"
+  },
+  {
+   "id": "28207-site-Q11577246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田能遺跡",
+    "en": "Tano Site"
+   },
+   "text": {
+    "ja": "田能遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Tano Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1888"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11577246"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191312"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11577246"
+  },
+  {
+   "id": "28207-site-Q11511041",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧岡田家住宅",
+    "en": "Former Okada Residence"
+   },
+   "text": {
+    "ja": "旧岡田家住宅（町屋）は国の重要文化財です。",
+    "en": "Former Okada Residence, a machiya, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511041"
+   },
+   "period": {
+    "ja": "1674年",
+    "en": "1674"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511041"
+  },
+  {
+   "id": "28207-born-Q130091",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "米本拓司",
+    "en": "Takuji Yonemoto"
+   },
+   "text": {
+    "ja": "米本拓司（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Takuji Yonemoto (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q130091"
+   },
+   "verification": "wikidata",
+   "qid": "Q130091"
+  },
+  {
+   "id": "28207-born-Q1185878",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "木山隆之",
+    "en": "Takashi Kiyama"
+   },
+   "text": {
+    "ja": "木山隆之（サッカー指導者・サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Kiyama (association football coach, association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1185878"
+   },
+   "verification": "wikidata",
+   "qid": "Q1185878"
+  },
+  {
+   "id": "28207-born-Q246679",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "石末龍治",
+    "en": "Ryuji Ishizue"
+   },
+   "text": {
+    "ja": "石末龍治（サッカー選手、1964年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuji Ishizue (association football player, b. 1964)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q246679"
+   },
+   "verification": "wikidata",
+   "qid": "Q246679"
+  },
+  {
+   "id": "28207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.05 km²で、兵庫県の41市町村中38番目の広さです。",
+    "en": "Itami covers about 25.05 km², ranking 38 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊中市、池田市、尼崎市、西宮市、宝塚市、川西市 です。",
+    "en": "It shares land borders with Toyonaka, Ikeda, Amagasaki, Nishinomiya, Takarazuka, Kawanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28208": [
+  {
+   "id": "28208-site-Q11494967",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "感状山城",
+    "en": "Kanjōsan Castle"
+   },
+   "text": {
+    "ja": "感状山城（日本の城）は国の史跡に指定されています。",
+    "en": "Kanjōsan Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11494967"
+   },
+   "verification": "wikidata",
+   "qid": "Q11494967"
+  },
+  {
+   "id": "28208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.61 km²で、兵庫県の41市町村中29番目の広さです。",
+    "en": "Aioi covers about 90.61 km², ranking 29 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 赤穂市、たつの市、上郡町 です。",
+    "en": "It shares land borders with Ako, Tatsuno, Kamigori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28209": [
+  {
+   "id": "28209-site-Q11395756",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "出石",
+    "en": "Izushi"
+   },
+   "text": {
+    "ja": "出石は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Izushi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000083"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11395756"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125397"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11395756"
+  },
+  {
+   "id": "28209-site-Q11545747",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "此隅山城",
+    "en": "Konosumiyama Castle"
+   },
+   "text": {
+    "ja": "此隅山城（日本の城）は国の史跡に指定されています。",
+    "en": "Konosumiyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545747"
+   },
+   "period": {
+    "ja": "1372年",
+    "en": "1372"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545747"
+  },
+  {
+   "id": "28209-site-Q11572293",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "玄武洞",
+    "en": "Genbudō"
+   },
+   "text": {
+    "ja": "玄武洞は国の天然記念物に指定されています。",
+    "en": "Genbudō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1867"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11572293"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11572293"
+  },
+  {
+   "id": "28209-site-Q17217405",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "はさかり岩",
+    "en": "Hasakariiwa"
+   },
+   "text": {
+    "ja": "はさかり岩は国の天然記念物に指定されています。",
+    "en": "Hasakariiwa is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17217405"
+   },
+   "verification": "wikidata",
+   "qid": "Q17217405"
+  },
+  {
+   "id": "28209-site-Q11562944",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "温泉寺",
+    "en": "Onsen-ji Temple"
+   },
+   "text": {
+    "ja": "温泉寺（仏教寺院）は国の重要文化財です。",
+    "en": "Onsen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11562944"
+   },
+   "period": {
+    "ja": "738年",
+    "en": "738"
+   },
+   "verification": "wikidata",
+   "qid": "Q11562944"
+  },
+  {
+   "id": "28209-site-Q2968296",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "出石城",
+    "en": "Izushi Castle"
+   },
+   "text": {
+    "ja": "出石城（日本の城）があります。",
+    "en": "Home to Izushi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968296"
+   },
+   "period": {
+    "ja": "1604年",
+    "en": "1604"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968296"
+  },
+  {
+   "id": "28209-site-Q3156511",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "出石神社",
+    "en": "Izushi Shrine"
+   },
+   "text": {
+    "ja": "出石神社（神社）があります。",
+    "en": "Home to Izushi Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3156511"
+   },
+   "verification": "wikidata",
+   "qid": "Q3156511"
+  },
+  {
+   "id": "28209-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "兵庫県の41市町村の中で最も広い自治体です（約699.08 km²）。",
+    "en": "Toyooka is the largest of the 41 municipalities of Hyogo Prefecture by area (about 699.08 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28209-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は457もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 457 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福知山市、京丹後市、与謝野町、養父市、朝来市、香美町 です。",
+    "en": "It shares land borders with Fukuchiyama, Kyotango, Yosano, Yabu, Asago, Kami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28210": [
+  {
+   "id": "28210-site-Q3192056g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鶴林寺",
+    "en": "Kakurin-ji Temple"
+   },
+   "text": {
+    "ja": "鶴林寺には国宝に指定されたものが2件あります（鶴林寺太子堂、鶴林寺本堂）。",
+    "en": "Kakurin-ji Temple holds 2 designated National Treasures of Japan, including Taishi Hall, Kakurinji, Main Hall, Kakurinji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3192056"
+   },
+   "period": {
+    "ja": "589年",
+    "en": "589"
+   },
+   "verification": "wikidata",
+   "qid": "Q3192056"
+  },
+  {
+   "id": "28210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約138.8 km²で、兵庫県の41市町村中23番目の広さです。",
+    "en": "Kakogawa covers about 138.8 km², ranking 23 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、明石市、三木市、高砂市、小野市、加西市 ほか2 です。",
+    "en": "It shares land borders with Himeji, Akashi, Miki, Takasago, Ono, Kasai and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28212": [
+  {
+   "id": "28212-site-Q601598",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "赤穂城",
+    "en": "Akō Castle"
+   },
+   "text": {
+    "ja": "赤穂城（日本の城）は国の史跡に指定されています。",
+    "en": "Akō Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q601598"
+   },
+   "period": {
+    "ja": "1661年",
+    "en": "1661"
+   },
+   "verification": "wikidata",
+   "qid": "Q601598"
+  },
+  {
+   "id": "28212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約127.15 km²で、兵庫県の41市町村中25番目の広さです。",
+    "en": "Ako covers about 127.15 km², ranking 25 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は121もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 121 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 相生市、上郡町、備前市 です。",
+    "en": "It shares land borders with Aioi, Kamigori, Bizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28213": [
+  {
+   "id": "28213-site-Q8525293",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白山",
+    "en": "Mount Haku (Hyōgo)"
+   },
+   "text": {
+    "ja": "白山（山）があります。",
+    "en": "Home to Mount Haku (Hyōgo) (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8525293"
+   },
+   "verification": "wikidata",
+   "qid": "Q8525293"
+  },
+  {
+   "id": "28213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約132.75 km²で、兵庫県の41市町村中24番目の広さです。",
+    "en": "Nishiwaki covers about 132.75 km², ranking 24 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加西市、丹波篠山市、丹波市、加東市、多可町 です。",
+    "en": "It shares land borders with Kasai, Tamba-Sasayama, Tamba, Kato, Taka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28214": [
+  {
+   "id": "28214-site-Q11364274",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中山荘園古墳",
+    "en": "Nakayamasoen Kofun"
+   },
+   "text": {
+    "ja": "中山荘園古墳（古墳）は国の史跡に指定されています。",
+    "en": "Nakayamasoen Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3219"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11364274"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11364274"
+  },
+  {
+   "id": "28214-site-Q3335345",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "中山寺",
+    "en": "Nakayama-dera Temple"
+   },
+   "text": {
+    "ja": "中山寺（仏教寺院）があります。",
+    "en": "Home to Nakayama-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3335345"
+   },
+   "verification": "wikidata",
+   "qid": "Q3335345"
+  },
+  {
+   "id": "28214-site-Q1082983",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "宝塚大劇場",
+    "en": "Takarazuka Grand Theater"
+   },
+   "text": {
+    "ja": "宝塚大劇場（劇場）があります。",
+    "en": "Home to Takarazuka Grand Theater (theatre building)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1082983"
+   },
+   "period": {
+    "ja": "1924年",
+    "en": "1924"
+   },
+   "verification": "wikidata",
+   "qid": "Q1082983"
+  },
+  {
+   "id": "28214-born-Q310612",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岡崎慎司",
+    "en": "Shinji Okazaki"
+   },
+   "text": {
+    "ja": "岡崎慎司（サッカー指導者・サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Shinji Okazaki (association football coach, association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310612"
+   },
+   "verification": "wikidata",
+   "qid": "Q310612"
+  },
+  {
+   "id": "28214-born-Q6123036",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "内田達也",
+    "en": "Tatsuya Uchida"
+   },
+   "text": {
+    "ja": "内田達也（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Tatsuya Uchida (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6123036"
+   },
+   "verification": "wikidata",
+   "qid": "Q6123036"
+  },
+  {
+   "id": "28214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.75 km²で、兵庫県の41市町村中26番目の広さです。",
+    "en": "Takarazuka covers about 101.75 km², ranking 26 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市北区、西宮市、伊丹市、川西市、三田市、猪名川町 です。",
+    "en": "It shares land borders with Kita, Nishinomiya, Itami, Kawanishi, Sanda, Inagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28215": [
+  {
+   "id": "28215-site-Q11242473",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "三木城",
+    "en": "Miki Castle"
+   },
+   "text": {
+    "ja": "三木城（日本の城）があります。",
+    "en": "Home to Miki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11242473"
+   },
+   "period": {
+    "ja": "1492年",
+    "en": "1492"
+   },
+   "verification": "wikidata",
+   "qid": "Q11242473"
+  },
+  {
+   "id": "28215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約176.92 km²で、兵庫県の41市町村中19番目の広さです。",
+    "en": "Miki covers about 176.92 km², ranking 19 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市北区、神戸市西区、加古川市、小野市、三田市、加東市 ほか1 です。",
+    "en": "It shares land borders with Kita, Nishi, Kakogawa, Ono, Sanda, Kato and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28216": [
+  {
+   "id": "28216-site-Q11584736",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "石の宝殿",
+    "en": "Ishi-no-Hōden"
+   },
+   "text": {
+    "ja": "石の宝殿（遺跡）があります。",
+    "en": "Home to Ishi-no-Hōden (archaeological site)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11584736"
+   },
+   "verification": "wikidata",
+   "qid": "Q11584736"
+  },
+  {
+   "id": "28216-born-Q355147",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "あずまきよひこ",
+    "en": "Kiyohiko Azuma"
+   },
+   "text": {
+    "ja": "あずまきよひこ（日本の漫画家・挿画家、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Kiyohiko Azuma (mangaka, draftsperson, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q355147"
+   },
+   "verification": "wikidata",
+   "qid": "Q355147"
+  },
+  {
+   "id": "28216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.46 km²で、兵庫県の41市町村中37番目の広さです。",
+    "en": "Takasago covers about 34.46 km², ranking 37 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、加古川市 です。",
+    "en": "It shares land borders with Himeji, Kakogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28217": [
+  {
+   "id": "28217-site-Q3513683",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "多田神社",
+    "en": "Tada Shrine"
+   },
+   "text": {
+    "ja": "多田神社（神社）は国の史跡に指定されています。",
+    "en": "Tada Shrine, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3513683"
+   },
+   "verification": "wikidata",
+   "qid": "Q3513683"
+  },
+  {
+   "id": "28217-site-Q18701075",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "加茂遺跡",
+    "en": "Kamo Site"
+   },
+   "text": {
+    "ja": "加茂遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kamo Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3256"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18701075"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203406"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18701075"
+  },
+  {
+   "id": "28217-born-Q304367",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田孝行",
+    "en": "Takayuki Yoshida"
+   },
+   "text": {
+    "ja": "吉田孝行（サッカー指導者・サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Takayuki Yoshida (association football coach, association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q304367"
+   },
+   "verification": "wikidata",
+   "qid": "Q304367"
+  },
+  {
+   "id": "28217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.57 km²で、兵庫県の41市町村中32番目の広さです。",
+    "en": "Kawanishi covers about 53.57 km², ranking 32 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 池田市、箕面市、豊能町、能勢町、伊丹市、宝塚市 ほか1 です。",
+    "en": "It shares land borders with Ikeda, Minoh, Toyono, Nose, Itami, Takarazuka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28218": [
+  {
+   "id": "28218-site-Q3077393",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "浄土寺",
+    "en": "Jōdo-ji Temple"
+   },
+   "text": {
+    "ja": "浄土寺（仏教寺院）は国宝に指定されています。",
+    "en": "Jōdo-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077393"
+   },
+   "period": {
+    "ja": "1190年",
+    "en": "1190"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077393"
+  },
+  {
+   "id": "28218-site-Q107020423",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "浄土寺浄土堂",
+    "en": "Jōdo Hall, Jōdo-ji"
+   },
+   "text": {
+    "ja": "浄土寺浄土堂（阿弥陀堂）は国宝に指定されています。",
+    "en": "Jōdo Hall, Jōdo-ji, an Amida-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2384"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020423"
+    }
+   ],
+   "period": {
+    "ja": "1901年指定",
+    "en": "designated 1901"
+   },
+   "verification": "official",
+   "qid": "Q107020423"
+  },
+  {
+   "id": "28218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約93.18 km²で、兵庫県の41市町村中28番目の広さです。",
+    "en": "Ono covers about 93.18 km², ranking 28 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 加古川市、三木市、加西市、加東市 です。",
+    "en": "It shares land borders with Kakogawa, Miki, Kasai, Kato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28219": [
+  {
+   "id": "28219-site-Q6921081",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "羽束山",
+    "en": "Mount Hatsuka"
+   },
+   "text": {
+    "ja": "羽束山（山）があります。",
+    "en": "Home to Mount Hatsuka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921081"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921081"
+  },
+  {
+   "id": "28219-born-Q1776115",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柳川雅樹",
+    "en": "Masaki Yanagawa"
+   },
+   "text": {
+    "ja": "柳川雅樹（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Masaki Yanagawa (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1776115"
+   },
+   "verification": "wikidata",
+   "qid": "Q1776115"
+  },
+  {
+   "id": "28219-born-Q21211225",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "江坂任",
+    "en": "Ataru Esaka"
+   },
+   "text": {
+    "ja": "江坂任（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Ataru Esaka (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21211225"
+   },
+   "verification": "wikidata",
+   "qid": "Q21211225"
+  },
+  {
+   "id": "28219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約210.8 km²で、兵庫県の41市町村中14番目の広さです。",
+    "en": "Sanda covers about 210.8 km², ranking 14 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市北区、宝塚市、三木市、丹波篠山市、加東市、猪名川町 です。",
+    "en": "It shares land borders with Kita, Takarazuka, Miki, Tamba-Sasayama, Kato, Inagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28220": [
+  {
+   "id": "28220-site-Q3147650",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "一乗寺",
+    "en": "Ichijō-ji Temple"
+   },
+   "text": {
+    "ja": "一乗寺（仏教寺院）は国宝に指定されています。",
+    "en": "Ichijō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3147650"
+   },
+   "period": {
+    "ja": "650年",
+    "en": "650"
+   },
+   "verification": "wikidata",
+   "qid": "Q3147650"
+  },
+  {
+   "id": "28220-site-Q107020420",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "一乗寺三重塔",
+    "en": "Three-storied Pagoda, Ichijoji"
+   },
+   "text": {
+    "ja": "一乗寺三重塔（三重塔）は国宝に指定されています。",
+    "en": "Three-storied Pagoda, Ichijoji, a three-storied pagoda, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2388"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020420"
+    }
+   ],
+   "period": {
+    "ja": "1901年指定",
+    "en": "designated 1901"
+   },
+   "verification": "official",
+   "qid": "Q107020420"
+  },
+  {
+   "id": "28220-site-Q3137229",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "酒見寺",
+    "en": "Sagami-ji Temple"
+   },
+   "text": {
+    "ja": "酒見寺（住吉神社）があります。",
+    "en": "Home to Sagami-ji Temple (Sumiyoshi shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3137229"
+   },
+   "verification": "wikidata",
+   "qid": "Q3137229"
+  },
+  {
+   "id": "28220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約151.3 km²で、兵庫県の41市町村中21番目の広さです。",
+    "en": "Kasai covers about 151.3 km², ranking 21 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、加古川市、西脇市、小野市、加東市、多可町 ほか2 です。",
+    "en": "It shares land borders with Himeji, Kakogawa, Nishiwaki, Ono, Kato, Taka and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28221": [
+  {
+   "id": "28221-site-Q11603694",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "丹波篠山市篠山伝統的建造物群保存地区",
+    "en": "Tambasasayama City Preservation District for Groups of Historic Sasayama Buildings"
+   },
+   "text": {
+    "ja": "丹波篠山市篠山伝統的建造物群保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tambasasayama City Preservation District for Groups of Historic Sasayama Buildings is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000067"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11603694"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177612"
+    }
+   ],
+   "period": {
+    "ja": "2004年",
+    "en": "2004"
+   },
+   "verification": "official",
+   "qid": "Q11603694"
+  },
+  {
+   "id": "28221-site-Q11390477",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "八上城",
+    "en": "Yakami Castle"
+   },
+   "text": {
+    "ja": "八上城（日本の城）は国の史跡に指定されています。",
+    "en": "Yakami Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11390477"
+   },
+   "period": {
+    "ja": "1508年",
+    "en": "1508"
+   },
+   "verification": "wikidata",
+   "qid": "Q11390477"
+  },
+  {
+   "id": "28221-site-Q10855012",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "春日神社",
+    "en": "Kasuga Shrine"
+   },
+   "text": {
+    "ja": "春日神社（神社）は国の重要文化財です。",
+    "en": "Kasuga Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855012"
+   },
+   "period": {
+    "ja": "876年",
+    "en": "876"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855012"
+  },
+  {
+   "id": "28221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約378.46 km²で、兵庫県の41市町村中8番目の広さです。",
+    "en": "Tamba-Sasayama covers about 378.46 km², ranking 8 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福知山市、南丹市、京丹波町、能勢町、西脇市、三田市 ほか3 です。",
+    "en": "It shares land borders with Fukuchiyama, Nantan, Kyotanba, Nose, Nishiwaki, Sanda and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28222": [
+  {
+   "id": "28222-site-Q11603145",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "箕谷古墳群",
+    "en": "Miidani Kofun Cluster"
+   },
+   "text": {
+    "ja": "箕谷古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Miidani Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1903"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11603145"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11603145"
+  },
+  {
+   "id": "28222-site-Q17229499",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "名草神社",
+    "en": "Nagusa Shrine"
+   },
+   "text": {
+    "ja": "名草神社（神社）は国の重要文化財です。",
+    "en": "Nagusa Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17229499"
+   },
+   "verification": "wikidata",
+   "qid": "Q17229499"
+  },
+  {
+   "id": "28222-site-Q6921386",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "氷ノ山",
+    "en": "Mount Hyōno"
+   },
+   "text": {
+    "ja": "氷ノ山（山）があります。",
+    "en": "Home to Mount Hyōno (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921386"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921386"
+  },
+  {
+   "id": "28222-site-Q6922336",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "妙見山",
+    "en": "Mount Myōken"
+   },
+   "text": {
+    "ja": "妙見山（山）があります。",
+    "en": "Home to Mount Myōken (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922336"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922336"
+  },
+  {
+   "id": "28222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約423.85 km²で、兵庫県の41市町村中6番目の広さです。",
+    "en": "Yabu covers about 423.85 km², ranking 6 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊岡市、朝来市、宍粟市、香美町、若桜町 です。",
+    "en": "It shares land borders with Toyooka, Asago, Shiso, Kami, Wakasa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28223": [
+  {
+   "id": "28223-site-Q11533710",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "柏原陣屋",
+    "en": "Kaibara Jin'ya"
+   },
+   "text": {
+    "ja": "柏原陣屋（陣屋）は国の史跡に指定されています。",
+    "en": "Kaibara Jin'ya, a jin'ya, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11533710"
+   },
+   "verification": "wikidata",
+   "qid": "Q11533710"
+  },
+  {
+   "id": "28223-site-Q11533670",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "柏原八幡宮",
+    "en": "Kaibara Hachiman Shrine"
+   },
+   "text": {
+    "ja": "柏原八幡宮（神社）は国の重要文化財です。",
+    "en": "Kaibara Hachiman Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11533670"
+   },
+   "period": {
+    "ja": "1024年",
+    "en": "1024"
+   },
+   "verification": "wikidata",
+   "qid": "Q11533670"
+  },
+  {
+   "id": "28223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約494.33 km²で、兵庫県の41市町村中5番目の広さです。",
+    "en": "Tamba covers about 494.33 km², ranking 5 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福知山市、西脇市、丹波篠山市、朝来市、多可町 です。",
+    "en": "It shares land borders with Fukuchiyama, Nishiwaki, Tamba-Sasayama, Asago, Taka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28224": [
+  {
+   "id": "28224-site-Q545446",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳴門海峡",
+    "en": "Naruto Strait"
+   },
+   "text": {
+    "ja": "鳴門海峡は国の名勝に指定されています。",
+    "en": "Naruto Strait is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q545446"
+   },
+   "verification": "wikidata",
+   "qid": "Q545446"
+  },
+  {
+   "id": "28224-site-Q5366609",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沼島",
+    "en": "Nushima"
+   },
+   "text": {
+    "ja": "沼島（島）があります。",
+    "en": "Home to Nushima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5366609"
+   },
+   "verification": "wikidata",
+   "qid": "Q5366609"
+  },
+  {
+   "id": "28224-born-Q380690",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加地亮",
+    "en": "Akira Kaji"
+   },
+   "text": {
+    "ja": "加地亮（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Kaji (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q380690"
+   },
+   "verification": "wikidata",
+   "qid": "Q380690"
+  },
+  {
+   "id": "28224-born-Q2314068",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "波戸康広",
+    "en": "Yasuhiro Hato"
+   },
+   "text": {
+    "ja": "波戸康広（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuhiro Hato (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2314068"
+   },
+   "verification": "wikidata",
+   "qid": "Q2314068"
+  },
+  {
+   "id": "28224-born-Q209990",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "木場昌雄",
+    "en": "Masao Kiba"
+   },
+   "text": {
+    "ja": "木場昌雄（サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Masao Kiba (association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q209990"
+   },
+   "verification": "wikidata",
+   "qid": "Q209990"
+  },
+  {
+   "id": "28224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約229.58 km²で、兵庫県の41市町村中12番目の広さです。",
+    "en": "Minami-Awaji covers about 229.58 km², ranking 12 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28224-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は196もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 196 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 洲本市 です。",
+    "en": "It shares land borders with Sumoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28225": [
+  {
+   "id": "28225-site-Q8013060",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "竹田城",
+    "en": "Takeda Castle"
+   },
+   "text": {
+    "ja": "竹田城（日本の城）は国の史跡に指定されています。",
+    "en": "Takeda Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8013060"
+   },
+   "period": {
+    "ja": "1443年",
+    "en": "1443"
+   },
+   "verification": "wikidata",
+   "qid": "Q8013060"
+  },
+  {
+   "id": "28225-site-Q103903111",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "茶すり山古墳",
+    "en": "Chasuriyama Kofun"
+   },
+   "text": {
+    "ja": "茶すり山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Chasuriyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q103903111"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3433"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q103903111"
+  },
+  {
+   "id": "28225-site-Q56605236",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "糸井の大カツラ",
+    "en": "Grand Katsura of Itoi"
+   },
+   "text": {
+    "ja": "糸井の大カツラは国の天然記念物に指定されています。",
+    "en": "Grand Katsura of Itoi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1881"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q56605236"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q56605236"
+  },
+  {
+   "id": "28225-site-Q56649163",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "八代の大ケヤキ",
+    "en": "Yashiro-no-Okeyaki"
+   },
+   "text": {
+    "ja": "八代の大ケヤキは国の天然記念物に指定されています。",
+    "en": "Yashiro-no-Okeyaki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1864"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q56649163"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161748"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q56649163"
+  },
+  {
+   "id": "28225-site-Q11589444",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "神子畑鋳鉄橋",
+    "en": "Mikobata Cast Iron Bridge"
+   },
+   "text": {
+    "ja": "神子畑鋳鉄橋（アーチ橋）は国の重要文化財です。",
+    "en": "Mikobata Cast Iron Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2430"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11589444"
+    }
+   ],
+   "period": {
+    "ja": "1977年指定",
+    "en": "designated 1977"
+   },
+   "verification": "official",
+   "qid": "Q11589444"
+  },
+  {
+   "id": "28225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約403.96 km²で、兵庫県の41市町村中7番目の広さです。",
+    "en": "Asago covers about 403.96 km², ranking 7 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福知山市、豊岡市、養父市、丹波市、宍粟市、多可町 ほか1 です。",
+    "en": "It shares land borders with Fukuchiyama, Toyooka, Yabu, Tamba, Shiso, Taka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28226": [
+  {
+   "id": "28226-site-Q1771901",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "野島断層",
+    "en": "Nojima Fault"
+   },
+   "text": {
+    "ja": "野島断層は国の天然記念物に指定されています。",
+    "en": "Nojima Fault is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3198"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1771901"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1771901"
+  },
+  {
+   "id": "28226-site-Q108884632",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "舟木遺跡",
+    "en": null
+   },
+   "text": {
+    "ja": "舟木遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "舟木遺跡, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004115"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q108884632"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q108884632"
+  },
+  {
+   "id": "28226-site-Q11490221",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "徳島藩松帆台場跡",
+    "en": "Matsuho Battery Site"
+   },
+   "text": {
+    "ja": "徳島藩松帆台場跡（遺跡）は国の史跡に指定されています。",
+    "en": "Matsuho Battery Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003504"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11490221"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11490221"
+  },
+  {
+   "id": "28226-site-Q5396696",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "江埼灯台",
+    "en": "Esaki Lighthouse"
+   },
+   "text": {
+    "ja": "江埼灯台（灯台）は国の重要文化財です。",
+    "en": "Esaki Lighthouse, a lighthouse, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5396696"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/547861"
+    }
+   ],
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "wikidata",
+   "qid": "Q5396696"
+  },
+  {
+   "id": "28226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約184.69 km²で、兵庫県の41市町村中17番目の広さです。",
+    "en": "Awaji covers about 184.69 km², ranking 17 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28226-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は67もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 67 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 洲本市 です。",
+    "en": "It shares land borders with Sumoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28227": [
+  {
+   "id": "28227-site-Q6924286",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "後山",
+    "en": "Mount Ushiro"
+   },
+   "text": {
+    "ja": "後山（山）があります。",
+    "en": "Home to Mount Ushiro (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924286"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924286"
+  },
+  {
+   "id": "28227-site-Q65320",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "伊和神社",
+    "en": "Iwa Shrine"
+   },
+   "text": {
+    "ja": "伊和神社（神社）があります。",
+    "en": "Home to Iwa Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65320"
+   },
+   "verification": "wikidata",
+   "qid": "Q65320"
+  },
+  {
+   "id": "28227-site-Q6922199",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三室山 (兵庫県・鳥取県)",
+    "en": "Mount Mimuro"
+   },
+   "text": {
+    "ja": "三室山 (兵庫県・鳥取県)（山）があります。",
+    "en": "Home to Mount Mimuro (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922199"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922199"
+  },
+  {
+   "id": "28227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約660.04 km²で、兵庫県の41市町村中2番目の広さです。",
+    "en": "Shiso covers about 660.04 km², ranking 2 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、養父市、朝来市、たつの市、神河町、佐用町 ほか3 です。",
+    "en": "It shares land borders with Himeji, Yabu, Asago, Tatsuno, Kamikawa, Sayo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28228": [
+  {
+   "id": "28228-site-Q2972137",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "朝光寺",
+    "en": "Chōkō-ji Temple"
+   },
+   "text": {
+    "ja": "朝光寺（仏教寺院）は国宝に指定されています。",
+    "en": "Chōkō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2972137"
+   },
+   "period": {
+    "ja": "651年",
+    "en": "651"
+   },
+   "verification": "wikidata",
+   "qid": "Q2972137"
+  },
+  {
+   "id": "28228-site-Q107020427",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "朝光寺本堂",
+    "en": "Main Hall, Chōkō-ji"
+   },
+   "text": {
+    "ja": "朝光寺本堂（本堂）は国宝に指定されています。",
+    "en": "Main Hall, Chōkō-ji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2400"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020427"
+    }
+   ],
+   "period": {
+    "ja": "1923年指定",
+    "en": "designated 1923"
+   },
+   "verification": "official",
+   "qid": "Q107020427"
+  },
+  {
+   "id": "28228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約157.91 km²で、兵庫県の41市町村中20番目の広さです。",
+    "en": "Kato covers about 157.91 km², ranking 20 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西脇市、三木市、小野市、三田市、加西市、丹波篠山市 です。",
+    "en": "It shares land borders with Nishiwaki, Miki, Ono, Sanda, Kasai, Tamba-Sasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28229": [
+  {
+   "id": "28229-site-Q11549961",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "永富家住宅",
+    "en": "Nagatomi Family Residence"
+   },
+   "text": {
+    "ja": "永富家住宅（家屋）は国の重要文化財です。",
+    "en": "Nagatomi Family Residence, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549961"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549961"
+  },
+  {
+   "id": "28229-site-Q10856352",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "龍野城",
+    "en": "Tatsuno Castle"
+   },
+   "text": {
+    "ja": "龍野城（日本の城）があります。",
+    "en": "Home to Tatsuno Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856352"
+   },
+   "period": {
+    "ja": "1499年",
+    "en": "1499"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856352"
+  },
+  {
+   "id": "28229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.23 km²で、兵庫県の41市町村中13番目の広さです。",
+    "en": "Tatsuno covers about 211.23 km², ranking 13 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28229-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は34もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 34 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、相生市、宍粟市、太子町、上郡町、佐用町 です。",
+    "en": "It shares land borders with Himeji, Aioi, Shiso, Taishi, Kamigori, Sayo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28301": [
+  {
+   "id": "28301-site-Q8528343",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高岳",
+    "en": "Mount Taka"
+   },
+   "text": {
+    "ja": "高岳（山）があります。",
+    "en": "Home to Mount Taka (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8528343"
+   },
+   "verification": "wikidata",
+   "qid": "Q8528343"
+  },
+  {
+   "id": "28301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.54 km²で、兵庫県の41市町村中30番目の広さです。",
+    "en": "Inagawa covers about 90.54 km², ranking 30 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "川辺郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 川辺郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 能勢町、宝塚市、川西市、三田市、丹波篠山市 です。",
+    "en": "It shares land borders with Nose, Takarazuka, Kawanishi, Sanda, Tamba-Sasayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28365": [
+  {
+   "id": "28365-site-Q6921607",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笠形山",
+    "en": "Mount Kasagata"
+   },
+   "text": {
+    "ja": "笠形山（山）があります。",
+    "en": "Home to Mount Kasagata (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921607"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921607"
+  },
+  {
+   "id": "28365-site-Q6923562",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "千ヶ峰",
+    "en": "Sengamine"
+   },
+   "text": {
+    "ja": "千ヶ峰（山）があります。",
+    "en": "Home to Sengamine (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923562"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923562"
+  },
+  {
+   "id": "28365-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約185.62 km²で、兵庫県の41市町村中16番目の広さです。",
+    "en": "Taka covers about 185.62 km², ranking 16 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28365-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多可郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 多可郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28365-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西脇市、加西市、丹波市、朝来市、市川町、神河町 です。",
+    "en": "It shares land borders with Nishiwaki, Kasai, Tamba, Asago, Ichikawa, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28381": [
+  {
+   "id": "28381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.01 km²で、兵庫県の41市町村中36番目の広さです。",
+    "en": "Inami covers about 35.01 km², ranking 36 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加古郡に属しています（同じ郡：播磨町）。",
+    "en": "It belongs to 加古郡 district, together with Harima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神戸市西区、明石市、加古川市、三木市 です。",
+    "en": "It shares land borders with Nishi, Akashi, Kakogawa, Miki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28382": [
+  {
+   "id": "28382-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "兵庫県の41市町村の中で最も狭い自治体です（約9.15 km²）。",
+    "en": "Harima is the smallest of the 41 municipalities of Hyogo Prefecture by area (about 9.15 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "加古郡に属しています（同じ郡：稲美町）。",
+    "en": "It belongs to 加古郡 district, together with Inami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 明石市、加古川市 です。",
+    "en": "It shares land borders with Akashi, Kakogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28442": [
+  {
+   "id": "28442-site-Q6921607",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笠形山",
+    "en": "Mount Kasagata"
+   },
+   "text": {
+    "ja": "笠形山（山）があります。",
+    "en": "Home to Mount Kasagata (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921607"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921607"
+  },
+  {
+   "id": "28442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約82.86 km²で、兵庫県の41市町村中31番目の広さです。",
+    "en": "Ichikawa covers about 82.86 km², ranking 31 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "神崎郡に属しています（同じ郡：福崎町、神河町）。",
+    "en": "It belongs to 神崎郡 district, together with Fukusaki, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、加西市、多可町、福崎町、神河町 です。",
+    "en": "It shares land borders with Himeji, Kasai, Taka, Fukusaki, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28443": [
+  {
+   "id": "28443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.9 km²で、兵庫県の41市町村中35番目の広さです。",
+    "en": "Fukusaki covers about 45.9 km², ranking 35 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "神崎郡に属しています（同じ郡：市川町、神河町）。",
+    "en": "It belongs to 神崎郡 district, together with Ichikawa, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、加西市、市川町 です。",
+    "en": "It shares land borders with Himeji, Kasai, Ichikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28446": [
+  {
+   "id": "28446-site-Q6921607",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笠形山",
+    "en": "Mount Kasagata"
+   },
+   "text": {
+    "ja": "笠形山（山）があります。",
+    "en": "Home to Mount Kasagata (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921607"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921607"
+  },
+  {
+   "id": "28446-site-Q6923562",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "千ヶ峰",
+    "en": "Sengamine"
+   },
+   "text": {
+    "ja": "千ヶ峰（山）があります。",
+    "en": "Home to Sengamine (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923562"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923562"
+  },
+  {
+   "id": "28446-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約202.69 km²で、兵庫県の41市町村中15番目の広さです。",
+    "en": "Kamikawa covers about 202.69 km², ranking 15 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28446-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "神崎郡に属しています（同じ郡：市川町、福崎町）。",
+    "en": "It belongs to 神崎郡 district, together with Ichikawa, Fukusaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28446-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、朝来市、宍粟市、多可町、市川町 です。",
+    "en": "It shares land borders with Himeji, Asago, Shiso, Taka, Ichikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28464": [
+  {
+   "id": "28464-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.79 km²で、兵庫県の41市町村中39番目の広さです。",
+    "en": "Taishi covers about 22.79 km², ranking 39 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28464-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "揖保郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 揖保郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28464-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 姫路市、たつの市 です。",
+    "en": "It shares land borders with Himeji, Tatsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28481": [
+  {
+   "id": "28481-site-Q11579788",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "白旗城",
+    "en": "Shirahata Castle"
+   },
+   "text": {
+    "ja": "白旗城（日本の城）は国の史跡に指定されています。",
+    "en": "Shirahata Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11579788"
+   },
+   "verification": "wikidata",
+   "qid": "Q11579788"
+  },
+  {
+   "id": "28481-site-Q108819111",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山陽道野磨駅家跡",
+    "en": "San'yōdō Yamanoumaya site"
+   },
+   "text": {
+    "ja": "山陽道野磨駅家跡（遺跡）は国の史跡に指定されています。",
+    "en": "San'yōdō Yamanoumaya site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003505"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q108819111"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q108819111"
+  },
+  {
+   "id": "28481-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約150.62 km²で、兵庫県の41市町村中22番目の広さです。",
+    "en": "Kamigori covers about 150.62 km², ranking 22 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28481-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "赤穂郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 赤穂郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28481-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 相生市、赤穂市、たつの市、佐用町、備前市 です。",
+    "en": "It shares land borders with Aioi, Ako, Tatsuno, Sayo, Bizen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28501": [
+  {
+   "id": "28501-site-Q111817882",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "佐用の大イチョウ",
+    "en": "Great Ginkgo of Sayō"
+   },
+   "text": {
+    "ja": "佐用の大イチョウは国の天然記念物に指定されています。",
+    "en": "Great Ginkgo of Sayō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q111817882"
+   },
+   "verification": "wikidata",
+   "qid": "Q111817882"
+  },
+  {
+   "id": "28501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約308.15 km²で、兵庫県の41市町村中10番目の広さです。",
+    "en": "Sayo covers about 308.15 km², ranking 10 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "佐用郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 佐用郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宍粟市、たつの市、上郡町、備前市、美作市 です。",
+    "en": "It shares land borders with Shiso, Tatsuno, Kamigori, Bizen, Mimasaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28585": [
+  {
+   "id": "28585-site-Q11667137",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "香住海岸",
+    "en": "Kasumi Coast"
+   },
+   "text": {
+    "ja": "香住海岸は国の名勝に指定されています。",
+    "en": "Kasumi Coast is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1872"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11667137"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11667137"
+  },
+  {
+   "id": "28585-site-Q11651135",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鎧の袖",
+    "en": "Yoroinosode"
+   },
+   "text": {
+    "ja": "鎧の袖は国の天然記念物に指定されています。",
+    "en": "Yoroinosode is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1873"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11651135"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11651135"
+  },
+  {
+   "id": "28585-site-Q6922336",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "妙見山",
+    "en": "Mount Myōken"
+   },
+   "text": {
+    "ja": "妙見山（山）があります。",
+    "en": "Home to Mount Myōken (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922336"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922336"
+  },
+  {
+   "id": "28585-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約369.58 km²で、兵庫県の41市町村中9番目の広さです。",
+    "en": "Kami covers about 369.58 km², ranking 9 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28585-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は680もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 680 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28585-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "美方郡に属しています（同じ郡：新温泉町）。",
+    "en": "It belongs to 美方郡 district, together with Shin'onsen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28585-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊岡市、養父市、新温泉町、若桜町 です。",
+    "en": "It shares land borders with Toyooka, Yabu, Shin'onsen, Wakasa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "28586": [
+  {
+   "id": "28586-site-Q570624",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "安泰寺",
+    "en": "Antai-ji Temple"
+   },
+   "text": {
+    "ja": "安泰寺（仏教寺院）があります。",
+    "en": "Home to Antai-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q570624"
+   },
+   "period": {
+    "ja": "1924年",
+    "en": "1924"
+   },
+   "verification": "wikidata",
+   "qid": "Q570624"
+  },
+  {
+   "id": "28586-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約241.54 km²で、兵庫県の41市町村中11番目の広さです。",
+    "en": "Shin'onsen covers about 241.54 km², ranking 11 of 41 in Hyogo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28586-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は288もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 288 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28586-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "美方郡に属しています（同じ郡：香美町）。",
+    "en": "It belongs to 美方郡 district, together with Kami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "28586-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 香美町、鳥取市、岩美町、若桜町 です。",
+    "en": "It shares land borders with Kami, Tottori, Iwami, Wakasa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,4099 @@
+{
+ "46201": [
+  {
+   "id": "46201-site-Q11464787",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "尚古集成館",
+    "en": "Shōko Shūseikan"
+   },
+   "text": {
+    "ja": "尚古集成館（歴史博物館）は、世界遺産の構成資産です。",
+    "en": "Shōko Shūseikan, a history museum, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11464787"
+   },
+   "period": {
+    "ja": "1865年",
+    "en": "1865"
+   },
+   "verification": "wikidata",
+   "qid": "Q11464787"
+  },
+  {
+   "id": "46201-site-Q20045209",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "関吉の疎水溝",
+    "en": "Sekiyoshi Sluice Gate of Yoshino Leat"
+   },
+   "text": {
+    "ja": "関吉の疎水溝（疏水）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Sekiyoshi Sluice Gate of Yoshino Leat is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20045209"
+   },
+   "verification": "wikidata",
+   "qid": "Q20045209"
+  },
+  {
+   "id": "46201-site-Q21653676",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "寺山炭窯跡",
+    "en": "Terayama Charcoal Kiln"
+   },
+   "text": {
+    "ja": "寺山炭窯跡（炭焼き窯）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Terayama Charcoal Kiln, a charcoal clamp, is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653676"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653676"
+  },
+  {
+   "id": "46201-site-Q95147117",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "喜入のリュウキュウコウガイ産地",
+    "en": "Kiire no ryukyukogai sanchi"
+   },
+   "text": {
+    "ja": "喜入のリュウキュウコウガイ産地は国の特別天然記念物です。",
+    "en": "Kiire no ryukyukogai sanchi is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2974"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q95147117"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217929"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q95147117"
+  },
+  {
+   "id": "46201-site-Q1066957",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鹿児島城",
+    "en": "Kagoshima Castle"
+   },
+   "text": {
+    "ja": "鹿児島城（日本の城）は国の史跡に指定されています。",
+    "en": "Kagoshima Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004178"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1066957"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/551811"
+    }
+   ],
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "official",
+   "qid": "Q1066957"
+  },
+  {
+   "id": "46201-site-Q3862015",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "城山",
+    "en": "Mount Shiroyama"
+   },
+   "text": {
+    "ja": "城山は国の天然記念物に指定されています。",
+    "en": "Mount Shiroyama is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2984"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3862015"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3862015"
+  },
+  {
+   "id": "46201-site-Q10884282",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "仙巌園",
+    "en": "Sengan-en"
+   },
+   "text": {
+    "ja": "仙巌園は国の名勝に指定されています。",
+    "en": "Sengan-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2998"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10884282"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10884282"
+  },
+  {
+   "id": "46201-site-Q111630799",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "黒神埋没鳥居",
+    "en": "Kurokami Buried Shrine Gate"
+   },
+   "text": {
+    "ja": "黒神埋没鳥居は国の天然記念物に指定されています。",
+    "en": "Kurokami Buried Shrine Gate is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q111630799"
+   },
+   "verification": "wikidata",
+   "qid": "Q111630799"
+  },
+  {
+   "id": "46201-site-Q11580406",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "白銀坂",
+    "en": "Shirakane-zaka"
+   },
+   "text": {
+    "ja": "白銀坂は国の史跡に指定されています。",
+    "en": "Shirakane-zaka is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003507"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11580406"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164681"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11580406"
+  },
+  {
+   "id": "46201-site-Q128841",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "桜島",
+    "en": "Sakurajima"
+   },
+   "text": {
+    "ja": "桜島（成層火山）があります。",
+    "en": "Home to Sakurajima (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q128841"
+   },
+   "verification": "wikidata",
+   "qid": "Q128841"
+  },
+  {
+   "id": "46201-born-Q2573543",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平瀬智行",
+    "en": "Tomoyuki Hirase"
+   },
+   "text": {
+    "ja": "平瀬智行（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoyuki Hirase (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2573543"
+   },
+   "verification": "wikidata",
+   "qid": "Q2573543"
+  },
+  {
+   "id": "46201-born-Q714039",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松方正義",
+    "en": "Matsukata Masayoshi"
+   },
+   "text": {
+    "ja": "松方正義（政治家・政府の長、1835年生まれ）の出生地です。",
+    "en": "Birthplace of Matsukata Masayoshi (politician, head of government, b. 1835)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714039"
+   },
+   "verification": "wikidata",
+   "qid": "Q714039"
+  },
+  {
+   "id": "46201-born-Q248158",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "遠藤彰弘",
+    "en": "Akihiro Endō"
+   },
+   "text": {
+    "ja": "遠藤彰弘（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Akihiro Endō (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q248158"
+   },
+   "verification": "wikidata",
+   "qid": "Q248158"
+  },
+  {
+   "id": "46201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約549.44 km²で、鹿児島県の43市町村中3番目の広さです。",
+    "en": "Kagoshima covers about 549.44 km², ranking 3 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は68もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 68 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 指宿市、垂水市、薩摩川内市、日置市、南さつま市、南九州市 ほか1 です。",
+    "en": "It shares land borders with Ibusuki, Tarumizu, Satsumasendai, Hioki, Minamisatsuma, Minamikyushu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46203": [
+  {
+   "id": "46203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約449.53 km²で、鹿児島県の43市町村中5番目の広さです。",
+    "en": "Kanoya covers about 449.53 km², ranking 5 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は26もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 26 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 垂水市、曽於市、霧島市、大崎町、東串良町、錦江町 ほか1 です。",
+    "en": "It shares land borders with Tarumizu, So, Kirishima, Osaki, Higashikushira, Kinko and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46204": [
+  {
+   "id": "46204-born-Q276233",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "那須大亮",
+    "en": "Daisuke Nasu"
+   },
+   "text": {
+    "ja": "那須大亮（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Daisuke Nasu (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q276233"
+   },
+   "verification": "wikidata",
+   "qid": "Q276233"
+  },
+  {
+   "id": "46204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.98 km²で、鹿児島県の43市町村中36番目の広さです。",
+    "en": "Makurazaki covers about 74.98 km², ranking 36 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は68もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 68 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南さつま市、南九州市 です。",
+    "en": "It shares land borders with Minamisatsuma, Minamikyushu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46206": [
+  {
+   "id": "46206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.67 km²で、鹿児島県の43市町村中25番目の広さです。",
+    "en": "Akune covers about 134.67 km², ranking 25 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は297もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 297 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 出水市、薩摩川内市 です。",
+    "en": "It shares land borders with Izumi, Satsumasendai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46208": [
+  {
+   "id": "46208-site-Q11395670",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "出水ツル渡来地",
+    "en": "Izumi crane migration grounds"
+   },
+   "text": {
+    "ja": "出水ツル渡来地は国の特別天然記念物です。",
+    "en": "Izumi crane migration grounds is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2973"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11395670"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162698"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11395670"
+  },
+  {
+   "id": "46208-site-Q21652447",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "出水麓",
+    "en": "Izumi-Fumoto"
+   },
+   "text": {
+    "ja": "出水麓は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Izumi-Fumoto is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/39"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21652447"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188496"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q21652447"
+  },
+  {
+   "id": "46208-born-Q30925365",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大迫敬介",
+    "en": "Keisuke Osako"
+   },
+   "text": {
+    "ja": "大迫敬介（サッカー選手、1999年生まれ）の出生地です。",
+    "en": "Birthplace of Keisuke Osako (association football player, b. 1999)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30925365"
+   },
+   "verification": "wikidata",
+   "qid": "Q30925365"
+  },
+  {
+   "id": "46208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約330.95 km²で、鹿児島県の43市町村中9番目の広さです。",
+    "en": "Izumi covers about 330.95 km², ranking 9 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水俣市、阿久根市、薩摩川内市、伊佐市、さつま町 です。",
+    "en": "It shares land borders with Minamata, Akune, Satsumasendai, Isa, Satsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46210": [
+  {
+   "id": "46210-site-Q11544114",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "橋牟礼川遺跡",
+    "en": "Hashimuregawa Site"
+   },
+   "text": {
+    "ja": "橋牟礼川遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hashimuregawa Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2981"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11544114"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203156"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11544114"
+  },
+  {
+   "id": "46210-site-Q713847",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "開聞岳",
+    "en": "Mount Kaimon"
+   },
+   "text": {
+    "ja": "開聞岳（火山）があります。",
+    "en": "Home to Mount Kaimon (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713847"
+   },
+   "verification": "wikidata",
+   "qid": "Q713847"
+  },
+  {
+   "id": "46210-site-Q3214941",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "池田湖",
+    "en": "Lake Ikeda"
+   },
+   "text": {
+    "ja": "池田湖（火口湖）があります。",
+    "en": "Home to Lake Ikeda (volcanic crater lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3214941"
+   },
+   "verification": "wikidata",
+   "qid": "Q3214941"
+  },
+  {
+   "id": "46210-site-Q3136198",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "枚聞神社",
+    "en": "Hirasaki Shrine"
+   },
+   "text": {
+    "ja": "枚聞神社（神社）があります。",
+    "en": "Home to Hirasaki Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136198"
+   },
+   "period": {
+    "ja": "708年",
+    "en": "708"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136198"
+  },
+  {
+   "id": "46210-born-Q2706333",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上本大海",
+    "en": "Taikai Uemoto"
+   },
+   "text": {
+    "ja": "上本大海（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Taikai Uemoto (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2706333"
+   },
+   "verification": "wikidata",
+   "qid": "Q2706333"
+  },
+  {
+   "id": "46210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約149.28 km²で、鹿児島県の43市町村中22番目の広さです。",
+    "en": "Ibusuki covers about 149.28 km², ranking 22 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は27もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 27 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、南九州市 です。",
+    "en": "It shares land borders with Kagoshima, Minamikyushu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46213": [
+  {
+   "id": "46213-site-Q11667995",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "馬毛島",
+    "en": "Mageshima"
+   },
+   "text": {
+    "ja": "馬毛島（島）があります。",
+    "en": "Home to Mageshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11667995"
+   },
+   "verification": "wikidata",
+   "qid": "Q11667995"
+  },
+  {
+   "id": "46213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約206.24 km²で、鹿児島県の43市町村中19番目の広さです。",
+    "en": "Nishinoomote covers about 206.24 km², ranking 19 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46213-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は727もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 727 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中種子町 です。",
+    "en": "It shares land borders with Nakatane."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46214": [
+  {
+   "id": "46214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約162.52 km²で、鹿児島県の43市町村中21番目の広さです。",
+    "en": "Tarumizu covers about 162.52 km², ranking 21 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、鹿屋市、霧島市 です。",
+    "en": "It shares land borders with Kagoshima, Kanoya, Kirishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46215": [
+  {
+   "id": "46215-site-Q3149577",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "藺牟田池",
+    "en": "Imuta-ike"
+   },
+   "text": {
+    "ja": "藺牟田池はラムサール条約の登録湿地です。",
+    "en": "Imuta-ike is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3149577"
+   },
+   "verification": "wikidata",
+   "qid": "Q3149577"
+  },
+  {
+   "id": "46215-site-Q11622282",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "薩摩国分寺跡",
+    "en": "Satsuma Kokubun-ji Remains"
+   },
+   "text": {
+    "ja": "薩摩国分寺跡（国分寺）は国の史跡に指定されています。",
+    "en": "Satsuma Kokubun-ji Remains, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2994"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11622282"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217949"
+    }
+   ],
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "official",
+   "qid": "Q11622282"
+  },
+  {
+   "id": "46215-site-Q11561374",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "清色城",
+    "en": "Kiyoshiki Castle"
+   },
+   "text": {
+    "ja": "清色城（日本の城）は国の史跡に指定されています。",
+    "en": "Kiyoshiki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3411"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11561374"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192632"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11561374"
+  },
+  {
+   "id": "46215-site-Q110651471",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "藤川天神の臥龍梅",
+    "en": "Fujikawa shrine Garyubai Tree"
+   },
+   "text": {
+    "ja": "藤川天神の臥龍梅は国の天然記念物に指定されています。",
+    "en": "Fujikawa shrine Garyubai Tree is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2991"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q110651471"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q110651471"
+  },
+  {
+   "id": "46215-site-Q49515",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甑島列島",
+    "en": "Koshikijima Islands"
+   },
+   "text": {
+    "ja": "甑島列島（島嶼群）があります。",
+    "en": "Home to Koshikijima Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49515"
+   },
+   "verification": "wikidata",
+   "qid": "Q49515"
+  },
+  {
+   "id": "46215-born-Q495816",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前園真聖",
+    "en": "Masakiyo Maezono"
+   },
+   "text": {
+    "ja": "前園真聖（サッカー選手・ビーチサッカー選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Masakiyo Maezono (association football player, beach soccer player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q495816"
+   },
+   "verification": "wikidata",
+   "qid": "Q495816"
+  },
+  {
+   "id": "46215-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "鹿児島県の43市町村の中で最も広い自治体です（約684.92 km²）。",
+    "en": "Satsumasendai is the largest of the 43 municipalities of Kagoshima Prefecture by area (about 684.92 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は730もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 730 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、阿久根市、出水市、日置市、いちき串木野市、姶良市 ほか1 です。",
+    "en": "It shares land borders with Kagoshima, Akune, Izumi, Hioki, Ichikikushikino, Aira and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46216": [
+  {
+   "id": "46216-born-Q270652",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中島美嘉",
+    "en": "Mika Nakashima"
+   },
+   "text": {
+    "ja": "中島美嘉（俳優・歌手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Mika Nakashima (actor, singer, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q270652"
+   },
+   "verification": "wikidata",
+   "qid": "Q270652"
+  },
+  {
+   "id": "46216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約253.59 km²で、鹿児島県の43市町村中15番目の広さです。",
+    "en": "Hioki covers about 253.59 km², ranking 15 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、薩摩川内市、いちき串木野市、南さつま市 です。",
+    "en": "It shares land borders with Kagoshima, Satsumasendai, Ichikikushikino, Minamisatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46217": [
+  {
+   "id": "46217-site-Q121589646",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "溝ノ口洞穴",
+    "en": null
+   },
+   "text": {
+    "ja": "溝ノ口洞穴は国の天然記念物に指定されています。",
+    "en": "溝ノ口洞穴 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004126"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q121589646"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q121589646"
+  },
+  {
+   "id": "46217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約391.32 km²で、鹿児島県の43市町村中7番目の広さです。",
+    "en": "So covers about 391.32 km², ranking 7 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、鹿屋市、霧島市、志布志市、大崎町 です。",
+    "en": "It shares land borders with Miyakonojo, Kanoya, Kirishima, Shibushi, Osaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46218": [
+  {
+   "id": "46218-site-Q704622",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "霧島神宮",
+    "en": "Kirishima Jingū"
+   },
+   "text": {
+    "ja": "霧島神宮（神社）は国宝に指定されています。",
+    "en": "Kirishima Jingū, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704622"
+   },
+   "verification": "wikidata",
+   "qid": "Q704622"
+  },
+  {
+   "id": "46218-site-Q704695",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鹿児島神宮",
+    "en": "Kagoshima Jingū"
+   },
+   "text": {
+    "ja": "鹿児島神宮（神社）は国の史跡に指定されています。",
+    "en": "Kagoshima Jingū, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704695"
+   },
+   "verification": "wikidata",
+   "qid": "Q704695"
+  },
+  {
+   "id": "46218-site-Q2687767",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上野原遺跡",
+    "en": "Uenohara"
+   },
+   "text": {
+    "ja": "上野原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Uenohara, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3228"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2687767"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203386"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2687767"
+  },
+  {
+   "id": "46218-site-Q1591823",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "隼人塚",
+    "en": null
+   },
+   "text": {
+    "ja": "隼人塚（仏教遺跡）は国の史跡に指定されています。",
+    "en": "隼人塚, a Buddhist archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2970"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1591823"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173535"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1591823"
+  },
+  {
+   "id": "46218-site-Q514392",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "新燃岳",
+    "en": "Shinmoedake"
+   },
+   "text": {
+    "ja": "新燃岳（活火山）があります。",
+    "en": "Home to Shinmoedake (active volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q514392"
+   },
+   "verification": "wikidata",
+   "qid": "Q514392"
+  },
+  {
+   "id": "46218-site-Q3321904",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "韓国岳",
+    "en": "Mount Karakuni"
+   },
+   "text": {
+    "ja": "韓国岳（火山）があります。",
+    "en": "Home to Mount Karakuni (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321904"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321904"
+  },
+  {
+   "id": "46218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約604.98 km²で、鹿児島県の43市町村中2番目の広さです。",
+    "en": "Kirishima covers about 604.98 km², ranking 2 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、小林市、えびの市、高原町、鹿屋市、垂水市 ほか4 です。",
+    "en": "It shares land borders with Miyakonojo, Kobayashi, Ebino, Takaharu, Kanoya, Tarumizu and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46219": [
+  {
+   "id": "46219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.64 km²で、鹿児島県の43市町村中27番目の広さです。",
+    "en": "Ichikikushikino covers about 112.64 km², ranking 27 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46219-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は306もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 306 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 薩摩川内市、日置市 です。",
+    "en": "It shares land borders with Satsumasendai, Hioki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46220": [
+  {
+   "id": "46220-site-Q10928536",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "坊津",
+    "en": "Bōnotsu"
+   },
+   "text": {
+    "ja": "坊津は国の名勝に指定されています。",
+    "en": "Bōnotsu is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3291"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10928536"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10928536"
+  },
+  {
+   "id": "46220-site-Q105069735",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "栫ノ原遺跡",
+    "en": "Kakoinohara Site"
+   },
+   "text": {
+    "ja": "栫ノ原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kakoinohara Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3006"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105069735"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164231"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105069735"
+  },
+  {
+   "id": "46220-site-Q127869849",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "阿多貝塚",
+    "en": "Ata Shell Mound"
+   },
+   "text": {
+    "ja": "阿多貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Ata Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q127869849"
+   },
+   "verification": "wikidata",
+   "qid": "Q127869849"
+  },
+  {
+   "id": "46220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約284.47 km²で、鹿児島県の43市町村中14番目の広さです。",
+    "en": "Minamisatsuma covers about 284.47 km², ranking 14 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46220-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,169もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,169 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、枕崎市、日置市、南九州市 です。",
+    "en": "It shares land borders with Kagoshima, Makurazaki, Hioki, Minamikyushu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46221": [
+  {
+   "id": "46221-site-Q11490876",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志布志城",
+    "en": "Shibushi Castle"
+   },
+   "text": {
+    "ja": "志布志城（日本の城）は国の史跡に指定されています。",
+    "en": "Shibushi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003460"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11490876"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/212100"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11490876"
+  },
+  {
+   "id": "46221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約291.09 km²で、鹿児島県の43市町村中13番目の広さです。",
+    "en": "Shibushi covers about 291.09 km², ranking 13 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46221-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は110もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 110 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、串間市、曽於市、大崎町 です。",
+    "en": "It shares land borders with Miyakonojo, Kushima, So, Osaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46222": [
+  {
+   "id": "46222-site-Q697278",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "奄美大島",
+    "en": "Amami Ōshima"
+   },
+   "text": {
+    "ja": "奄美大島（島）は、世界遺産「奄美大島、徳之島、沖縄島北部及び西表島」の構成資産です。",
+    "en": "Amami Ōshima, an island, is a component of the UNESCO World Heritage Site “Amami-Ōshima Island, Tokunoshima Island, northern part of Okinawa Island, and Iriomote Island”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q697278"
+   },
+   "verification": "wikidata",
+   "qid": "Q697278"
+  },
+  {
+   "id": "46222-site-Q11635627",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "赤木名城",
+    "en": "Akakina Castle"
+   },
+   "text": {
+    "ja": "赤木名城（日本の城）は国の史跡に指定されています。",
+    "en": "Akakina Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003627"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11635627"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203746"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11635627"
+  },
+  {
+   "id": "46222-site-Q105092549",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇宿貝塚",
+    "en": "Ushuku Shell Mound"
+   },
+   "text": {
+    "ja": "宇宿貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Ushuku Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3004"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105092549"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217959"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105092549"
+  },
+  {
+   "id": "46222-site-Q109363815",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小湊フワガネク遺跡",
+    "en": "Kominato-Fuwaganeku Site"
+   },
+   "text": {
+    "ja": "小湊フワガネク遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kominato-Fuwaganeku Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003686"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109363815"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/170018"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109363815"
+  },
+  {
+   "id": "46222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約309.48 km²で、鹿児島県の43市町村中10番目の広さです。",
+    "en": "Amami covers about 309.48 km², ranking 10 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46222-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は615もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 615 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大和村、宇検村、瀬戸内町、龍郷町 です。",
+    "en": "It shares land borders with Yamato, Uken, Setouchi, Tatsugo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46223": [
+  {
+   "id": "46223-site-Q11545903",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "知覧武家屋敷",
+    "en": "Chiran Samurai Residences"
+   },
+   "text": {
+    "ja": "知覧武家屋敷は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Chiran Samurai Residences is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/40"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11545903"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125357"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11545903"
+  },
+  {
+   "id": "46223-site-Q11584656",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "知覧城",
+    "en": "Chiran Castle"
+   },
+   "text": {
+    "ja": "知覧城（日本の城）は国の史跡に指定されています。",
+    "en": "Chiran Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3005"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11584656"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211690"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11584656"
+  },
+  {
+   "id": "46223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約359.04 km²で、鹿児島県の43市町村中8番目の広さです。",
+    "en": "Minamikyushu covers about 359.04 km², ranking 8 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46223-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は29もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 29 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、枕崎市、指宿市、南さつま市 です。",
+    "en": "It shares land borders with Kagoshima, Makurazaki, Ibusuki, Minamisatsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46224": [
+  {
+   "id": "46224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約393.71 km²で、鹿児島県の43市町村中6番目の広さです。",
+    "en": "Isa covers about 393.71 km², ranking 6 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水俣市、球磨村、えびの市、出水市、さつま町、湧水町 です。",
+    "en": "It shares land borders with Minamata, Kuma, Ebino, Izumi, Satsuma, Yusui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46225": [
+  {
+   "id": "46225-site-Q11621332",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "蒲生のクス",
+    "en": "Kamō no Kusu"
+   },
+   "text": {
+    "ja": "蒲生のクスは国の特別天然記念物です。",
+    "en": "Kamō no Kusu is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11621332"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2978"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206843"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11621332"
+  },
+  {
+   "id": "46225-site-Q11580406",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "白銀坂",
+    "en": "Shirakane-zaka"
+   },
+   "text": {
+    "ja": "白銀坂は国の史跡に指定されています。",
+    "en": "Shirakane-zaka is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11580406"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003507"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164681"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11580406"
+  },
+  {
+   "id": "46225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約231.95 km²で、鹿児島県の43市町村中17番目の広さです。",
+    "en": "Aira covers about 231.95 km², ranking 17 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿児島市、薩摩川内市、霧島市 です。",
+    "en": "It shares land borders with Kagoshima, Satsumasendai, Kirishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46303": [
+  {
+   "id": "46303-site-Q705894",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "硫黄島",
+    "en": "Iōjima"
+   },
+   "text": {
+    "ja": "硫黄島（火山島）があります。",
+    "en": "Home to Iōjima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705894"
+   },
+   "verification": "wikidata",
+   "qid": "Q705894"
+  },
+  {
+   "id": "46303-site-Q4520623",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "竹島",
+    "en": "Takeshima"
+   },
+   "text": {
+    "ja": "竹島（島）があります。",
+    "en": "Home to Takeshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4520623"
+   },
+   "verification": "wikidata",
+   "qid": "Q4520623"
+  },
+  {
+   "id": "46303-site-Q4520676",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "黒島",
+    "en": "Kuroshima"
+   },
+   "text": {
+    "ja": "黒島（島）があります。",
+    "en": "Home to Kuroshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4520676"
+   },
+   "verification": "wikidata",
+   "qid": "Q4520676"
+  },
+  {
+   "id": "46303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.49 km²で、鹿児島県の43市町村中41番目の広さです。",
+    "en": "Mishima covers about 31.49 km², ranking 41 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46303-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Mishima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46303-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は229もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 229 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿児島郡に属しています（同じ郡：十島村）。",
+    "en": "It belongs to 鹿児島郡 district, together with Toshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46304": [
+  {
+   "id": "46304-site-Q129762",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "トカラ列島",
+    "en": "Tokara Islands"
+   },
+   "text": {
+    "ja": "トカラ列島（島嶼群）があります。",
+    "en": "Home to Tokara Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q129762"
+   },
+   "verification": "wikidata",
+   "qid": "Q129762"
+  },
+  {
+   "id": "46304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.49 km²で、鹿児島県の43市町村中31番目の広さです。",
+    "en": "Toshima covers about 101.49 km², ranking 31 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46304-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Toshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46304-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は266もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 266 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿児島郡に属しています（同じ郡：三島村）。",
+    "en": "It belongs to 鹿児島郡 district, together with Mishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46392": [
+  {
+   "id": "46392-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約304.81 km²で、鹿児島県の43市町村中12番目の広さです。",
+    "en": "Satsuma covers about 304.81 km², ranking 12 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46392-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "薩摩郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 薩摩郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46392-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 出水市、薩摩川内市、霧島市、伊佐市、湧水町 です。",
+    "en": "It shares land borders with Izumi, Satsumasendai, Kirishima, Isa, Yusui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46404": [
+  {
+   "id": "46404-site-Q452622",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天草諸島",
+    "en": "Amakusa island group"
+   },
+   "text": {
+    "ja": "天草諸島（島嶼群）があります。",
+    "en": "Home to Amakusa island group (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q452622"
+   },
+   "verification": "wikidata",
+   "qid": "Q452622"
+  },
+  {
+   "id": "46404-site-Q11652207",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "長島",
+    "en": "Nagashima Island"
+   },
+   "text": {
+    "ja": "長島（島）があります。",
+    "en": "Home to Nagashima Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11652207"
+   },
+   "verification": "wikidata",
+   "qid": "Q11652207"
+  },
+  {
+   "id": "46404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約116.53 km²で、鹿児島県の43市町村中26番目の広さです。",
+    "en": "Nagashima covers about 116.53 km², ranking 26 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46404-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Nagashima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46404-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は240もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 240 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "出水郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 出水郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46452": [
+  {
+   "id": "46452-site-Q10855706",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "霧島アートの森",
+    "en": "Kirishima Open-Air Museum"
+   },
+   "text": {
+    "ja": "霧島アートの森（美術館）があります。",
+    "en": "Home to Kirishima Open-Air Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855706"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855706"
+  },
+  {
+   "id": "46452-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144.95 km²で、鹿児島県の43市町村中23番目の広さです。",
+    "en": "Yusui covers about 144.95 km², ranking 23 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46452-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "姶良郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 姶良郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46452-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは えびの市、霧島市、伊佐市、さつま町 です。",
+    "en": "It shares land borders with Ebino, Kirishima, Isa, Satsuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46468": [
+  {
+   "id": "46468-site-Q11543317",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "横瀬古墳",
+    "en": "Yokose Kofun"
+   },
+   "text": {
+    "ja": "横瀬古墳（古墳）は国の史跡に指定されています。",
+    "en": "Yokose Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2993"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11543317"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162718"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11543317"
+  },
+  {
+   "id": "46468-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約100.95 km²で、鹿児島県の43市町村中32番目の広さです。",
+    "en": "Osaki covers about 100.95 km², ranking 32 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46468-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "曽於郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 曽於郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46468-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿屋市、曽於市、志布志市、東串良町 です。",
+    "en": "It shares land borders with Kanoya, So, Shibushi, Higashikushira."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46482": [
+  {
+   "id": "46482-site-Q11418515",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "唐仁古墳群",
+    "en": "Tōjin Kofun Cluster"
+   },
+   "text": {
+    "ja": "唐仁古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tōjin Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2986"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11418515"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11418515"
+  },
+  {
+   "id": "46482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.94 km²で、鹿児島県の43市町村中42番目の広さです。",
+    "en": "Higashikushira covers about 27.94 km², ranking 42 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "肝属郡に属しています（同じ郡：錦江町、南大隅町、肝付町）。",
+    "en": "It belongs to 肝属郡 district, together with Kinko, Minamiosumi, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿屋市、大崎町、肝付町 です。",
+    "en": "It shares land borders with Kanoya, Osaki, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46490": [
+  {
+   "id": "46490-site-Q11596575",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "稲尾岳",
+    "en": "Inao Mount"
+   },
+   "text": {
+    "ja": "稲尾岳は国の天然記念物に指定されています。",
+    "en": "Inao Mount is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3001"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11596575"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11596575"
+  },
+  {
+   "id": "46490-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約163.7 km²で、鹿児島県の43市町村中20番目の広さです。",
+    "en": "Kinko covers about 163.7 km², ranking 20 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46490-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "肝属郡に属しています（同じ郡：東串良町、南大隅町、肝付町）。",
+    "en": "It belongs to 肝属郡 district, together with Higashikushira, Minamiosumi, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46490-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿屋市、南大隅町、肝付町 です。",
+    "en": "It shares land borders with Kanoya, Minamiosumi, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46491": [
+  {
+   "id": "46491-site-Q11383107",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐多旧薬園",
+    "en": "Sata physic gardens"
+   },
+   "text": {
+    "ja": "佐多旧薬園（薬用植物園）は国の史跡に指定されています。",
+    "en": "Sata physic gardens, a physic garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2985"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11383107"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211670"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11383107"
+  },
+  {
+   "id": "46491-site-Q11596575",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "稲尾岳",
+    "en": "Inao Mount"
+   },
+   "text": {
+    "ja": "稲尾岳は国の天然記念物に指定されています。",
+    "en": "Inao Mount is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596575"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3001"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11596575"
+  },
+  {
+   "id": "46491-site-Q431595",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "佐多岬",
+    "en": "Cape Sata"
+   },
+   "text": {
+    "ja": "佐多岬（岬）があります。",
+    "en": "Home to Cape Sata (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q431595"
+   },
+   "verification": "wikidata",
+   "qid": "Q431595"
+  },
+  {
+   "id": "46491-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.26 km²で、鹿児島県の43市町村中18番目の広さです。",
+    "en": "Minamiosumi covers about 214.26 km², ranking 18 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46491-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は272もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 272 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46491-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "肝属郡に属しています（同じ郡：東串良町、錦江町、肝付町）。",
+    "en": "It belongs to 肝属郡 district, together with Higashikushira, Kinko, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46491-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 錦江町、肝付町 です。",
+    "en": "It shares land borders with Kinko, Kimotsuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46492": [
+  {
+   "id": "46492-site-Q126679294",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "火崎のソテツ自生地",
+    "en": "Cycad's own dough in Hisaki"
+   },
+   "text": {
+    "ja": "火崎のソテツ自生地は国の特別天然記念物です。",
+    "en": "Cycad's own dough in Hisaki is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126679294"
+   },
+   "verification": "wikidata",
+   "qid": "Q126679294"
+  },
+  {
+   "id": "46492-site-Q11428440",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "塚崎古墳群",
+    "en": "Tsukazaki Kofun Group"
+   },
+   "text": {
+    "ja": "塚崎古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tsukazaki Kofun Group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11428440"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2996"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11428440"
+  },
+  {
+   "id": "46492-site-Q11596575",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "稲尾岳",
+    "en": "Inao Mount"
+   },
+   "text": {
+    "ja": "稲尾岳は国の天然記念物に指定されています。",
+    "en": "Inao Mount is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596575"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3001"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11596575"
+  },
+  {
+   "id": "46492-site-Q11669344",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高山城",
+    "en": "Kōyama Castle"
+   },
+   "text": {
+    "ja": "高山城（日本の城）は国の史跡に指定されています。",
+    "en": "Kōyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2997"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11669344"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192262"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11669344"
+  },
+  {
+   "id": "46492-site-Q126679295",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "船間のヘゴ自生地",
+    "en": "Hego's own dough in Hunama"
+   },
+   "text": {
+    "ja": "船間のヘゴ自生地は国の天然記念物に指定されています。",
+    "en": "Hego's own dough in Hunama is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126679295"
+   },
+   "verification": "wikidata",
+   "qid": "Q126679295"
+  },
+  {
+   "id": "46492-site-Q11371884",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "二階堂家住宅",
+    "en": "Nikaido Family Residence"
+   },
+   "text": {
+    "ja": "二階堂家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Nikaido Family Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11371884"
+   },
+   "verification": "wikidata",
+   "qid": "Q11371884"
+  },
+  {
+   "id": "46492-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約309 km²で、鹿児島県の43市町村中11番目の広さです。",
+    "en": "Kimotsuki covers about 309 km², ranking 11 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46492-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は158もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 158 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46492-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "肝属郡に属しています（同じ郡：東串良町、錦江町、南大隅町）。",
+    "en": "It belongs to 肝属郡 district, together with Higashikushira, Kinko, Minamiosumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46492-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿屋市、東串良町、錦江町、南大隅町 です。",
+    "en": "It shares land borders with Kanoya, Higashikushira, Kinko, Minamiosumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46501": [
+  {
+   "id": "46501-site-Q128167535",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "立切遺跡",
+    "en": "Tachikiri Site"
+   },
+   "text": {
+    "ja": "立切遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Tachikiri Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004170"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q128167535"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/594443"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q128167535"
+  },
+  {
+   "id": "46501-site-Q11411222",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古市家住宅",
+    "en": "House of the Furuichi Family"
+   },
+   "text": {
+    "ja": "古市家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "House of the Furuichi Family, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3639"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11411222"
+    }
+   ],
+   "period": {
+    "ja": "1994年指定",
+    "en": "designated 1994"
+   },
+   "verification": "official",
+   "qid": "Q11411222"
+  },
+  {
+   "id": "46501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約137.38 km²で、鹿児島県の43市町村中24番目の広さです。",
+    "en": "Nakatane covers about 137.38 km², ranking 24 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46501-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は672もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 672 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "熊毛郡に属しています（同じ郡：南種子町、屋久島町）。",
+    "en": "It belongs to 熊毛郡 district, together with Minamitane, Yakushima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西之表市、南種子町 です。",
+    "en": "It shares land borders with Nishinoomote, Minamitane."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46502": [
+  {
+   "id": "46502-site-Q11485695",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "広田遺跡",
+    "en": "Hirota Site"
+   },
+   "text": {
+    "ja": "広田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hirota Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003581"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11485695"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192792"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11485695"
+  },
+  {
+   "id": "46502-site-Q11542680",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "横峯遺跡",
+    "en": "Yokomine Site"
+   },
+   "text": {
+    "ja": "横峯遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Yokomine Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004170"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11542680"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/594443"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11542680"
+  },
+  {
+   "id": "46502-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.3 km²で、鹿児島県の43市町村中28番目の広さです。",
+    "en": "Minamitane covers about 110.3 km², ranking 28 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46502-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は896もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 896 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46502-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "熊毛郡に属しています（同じ郡：中種子町、屋久島町）。",
+    "en": "It belongs to 熊毛郡 district, together with Nakatane, Yakushima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46502-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中種子町 です。",
+    "en": "It shares land borders with Nakatane."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46505": [
+  {
+   "id": "46505-site-Q242176",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屋久島",
+    "en": "Yakushima"
+   },
+   "text": {
+    "ja": "屋久島はユネスコの世界遺産に登録されています。",
+    "en": "Yakushima is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242176"
+   },
+   "verification": "wikidata",
+   "qid": "Q242176"
+  },
+  {
+   "id": "46505-site-Q107356696",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "永田浜",
+    "en": "Nagata Beach"
+   },
+   "text": {
+    "ja": "永田浜はラムサール条約の登録湿地です。",
+    "en": "Nagata Beach is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107356696"
+   },
+   "verification": "wikidata",
+   "qid": "Q107356696"
+  },
+  {
+   "id": "46505-site-Q718472",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "口永良部島",
+    "en": "Kuchinoerabu Island"
+   },
+   "text": {
+    "ja": "口永良部島（火山島）があります。",
+    "en": "Home to Kuchinoerabu Island (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q718472"
+   },
+   "verification": "wikidata",
+   "qid": "Q718472"
+  },
+  {
+   "id": "46505-site-Q589967",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "縄文杉",
+    "en": "Jōmon Sugi"
+   },
+   "text": {
+    "ja": "縄文杉（著名な木）があります。",
+    "en": "Home to Jōmon Sugi (remarkable tree)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q589967"
+   },
+   "verification": "wikidata",
+   "qid": "Q589967"
+  },
+  {
+   "id": "46505-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約542.23 km²で、鹿児島県の43市町村中4番目の広さです。",
+    "en": "Yakushima covers about 542.23 km², ranking 4 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46505-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Yakushima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46505-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は755もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 755 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46505-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "宮之浦岳",
+    "en": "Mount Miyanoura"
+   },
+   "text": {
+    "ja": "域内の最高地点は宮之浦岳（標高1,936 m）です。",
+    "en": "Its highest point is Mount Miyanoura, at 1,936 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10950373"
+   },
+   "verification": "wikidata",
+   "qid": "Q10950373"
+  },
+  {
+   "id": "46505-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "熊毛郡に属しています（同じ郡：中種子町、南種子町）。",
+    "en": "It belongs to 熊毛郡 district, together with Nakatane, Minamitane."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46523": [
+  {
+   "id": "46523-site-Q31685573",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湯湾岳",
+    "en": "Mount Yuwan"
+   },
+   "text": {
+    "ja": "湯湾岳は国の天然記念物に指定されています。",
+    "en": "Mount Yuwan is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31685573"
+   },
+   "verification": "wikidata",
+   "qid": "Q31685573"
+  },
+  {
+   "id": "46523-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約88.59 km²で、鹿児島県の43市町村中33番目の広さです。",
+    "en": "Yamato covers about 88.59 km², ranking 33 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46523-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は31もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 31 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46523-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：宇検村、瀬戸内町、龍郷町、喜界町、徳之島町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Uken, Setouchi, Tatsugo, Kikai, Tokunoshima and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46523-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奄美市、宇検村 です。",
+    "en": "It shares land borders with Amami, Uken."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46524": [
+  {
+   "id": "46524-site-Q31685573",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湯湾岳",
+    "en": "Mount Yuwan"
+   },
+   "text": {
+    "ja": "湯湾岳は国の天然記念物に指定されています。",
+    "en": "Mount Yuwan is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31685573"
+   },
+   "verification": "wikidata",
+   "qid": "Q31685573"
+  },
+  {
+   "id": "46524-site-Q18002786",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "枝手久島",
+    "en": "Edateku Island"
+   },
+   "text": {
+    "ja": "枝手久島（無人島）があります。",
+    "en": "Home to Edateku Island (uninhabited island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18002786"
+   },
+   "verification": "wikidata",
+   "qid": "Q18002786"
+  },
+  {
+   "id": "46524-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.45 km²で、鹿児島県の43市町村中30番目の広さです。",
+    "en": "Uken covers about 103.45 km², ranking 30 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46524-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は71もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 71 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46524-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、瀬戸内町、龍郷町、喜界町、徳之島町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Setouchi, Tatsugo, Kikai, Tokunoshima and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46524-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奄美市、大和村、瀬戸内町 です。",
+    "en": "It shares land borders with Amami, Yamato, Setouchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46525": [
+  {
+   "id": "46525-site-Q711584",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "加計呂麻島",
+    "en": "Kakeromajima"
+   },
+   "text": {
+    "ja": "加計呂麻島（島）があります。",
+    "en": "Home to Kakeromajima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q711584"
+   },
+   "verification": "wikidata",
+   "qid": "Q711584"
+  },
+  {
+   "id": "46525-site-Q702660",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "与路島",
+    "en": "Yoroshima"
+   },
+   "text": {
+    "ja": "与路島（島）があります。",
+    "en": "Home to Yoroshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q702660"
+   },
+   "verification": "wikidata",
+   "qid": "Q702660"
+  },
+  {
+   "id": "46525-site-Q702676",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "請島",
+    "en": "Uke Island"
+   },
+   "text": {
+    "ja": "請島（島）があります。",
+    "en": "Home to Uke Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q702676"
+   },
+   "verification": "wikidata",
+   "qid": "Q702676"
+  },
+  {
+   "id": "46525-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約240.54 km²で、鹿児島県の43市町村中16番目の広さです。",
+    "en": "Setouchi covers about 240.54 km², ranking 16 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46525-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は738もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 738 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46525-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、龍郷町、喜界町、徳之島町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Tatsugo, Kikai, Tokunoshima and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46525-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奄美市、宇検村 です。",
+    "en": "It shares land borders with Amami, Uken."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46527": [
+  {
+   "id": "46527-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約82.12 km²で、鹿児島県の43市町村中34番目の広さです。",
+    "en": "Tatsugo covers about 82.12 km², ranking 34 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46527-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は159もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 159 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46527-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、喜界町、徳之島町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Kikai, Tokunoshima and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46527-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奄美市 です。",
+    "en": "It shares land borders with Amami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46529": [
+  {
+   "id": "46529-site-Q11425964",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "城久遺跡",
+    "en": "Gusuku Site"
+   },
+   "text": {
+    "ja": "城久遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Gusuku Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003999"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11425964"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11425964"
+  },
+  {
+   "id": "46529-site-Q711507",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "喜界島",
+    "en": "Kikai Island"
+   },
+   "text": {
+    "ja": "喜界島（島）があります。",
+    "en": "Home to Kikai Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q711507"
+   },
+   "verification": "wikidata",
+   "qid": "Q711507"
+  },
+  {
+   "id": "46529-born-Q17686907",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田島ナビ",
+    "en": "Nabi Tajima"
+   },
+   "text": {
+    "ja": "田島ナビ（1900年生まれ）の出生地です。",
+    "en": "Birthplace of Nabi Tajima (b. 1900)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17686907"
+   },
+   "verification": "wikidata",
+   "qid": "Q17686907"
+  },
+  {
+   "id": "46529-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.03 km²で、鹿児島県の43市町村中38番目の広さです。",
+    "en": "Kikai covers about 57.03 km², ranking 38 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46529-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Kikai shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46529-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は99もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 99 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46529-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、徳之島町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Tokunoshima and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46530": [
+  {
+   "id": "46530-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約105.32 km²で、鹿児島県の43市町村中29番目の広さです。",
+    "en": "Tokunoshima covers about 105.32 km², ranking 29 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46530-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は86もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 86 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46530-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46530-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 天城町、伊仙町 です。",
+    "en": "It shares land borders with Amagi, Isen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46531": [
+  {
+   "id": "46531-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約80.7 km²で、鹿児島県の43市町村中35番目の広さです。",
+    "en": "Amagi covers about 80.7 km², ranking 35 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46531-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は23もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 23 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46531-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46531-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳之島町、伊仙町 です。",
+    "en": "It shares land borders with Tokunoshima, Isen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46532": [
+  {
+   "id": "46532-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.95 km²で、鹿児島県の43市町村中37番目の広さです。",
+    "en": "Isen covers about 62.95 km², ranking 37 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46532-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は20もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 20 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46532-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46532-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 徳之島町、天城町 です。",
+    "en": "It shares land borders with Tokunoshima, Amagi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46533": [
+  {
+   "id": "46533-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約40.55 km²で、鹿児島県の43市町村中40番目の広さです。",
+    "en": "Wadomari covers about 40.55 km², ranking 40 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46533-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は35もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 35 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46533-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46533-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 知名町 です。",
+    "en": "It shares land borders with China."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46534": [
+  {
+   "id": "46534-site-Q105092548",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "住吉貝塚",
+    "en": "Sumiyoshi Shell Mound"
+   },
+   "text": {
+    "ja": "住吉貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Sumiyoshi Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003543"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105092548"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140527"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105092548"
+  },
+  {
+   "id": "46534-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.5 km²で、鹿児島県の43市町村中39番目の広さです。",
+    "en": "China covers about 53.5 km², ranking 39 of 43 in Kagoshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46534-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46534-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 和泊町 です。",
+    "en": "It shares land borders with Wadomari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "46535": [
+  {
+   "id": "46535-site-Q85875356",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "与論城",
+    "en": "Yoron Castle"
+   },
+   "text": {
+    "ja": "与論城（日本の城跡）は国の史跡に指定されています。",
+    "en": "Yoron Castle, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004223"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85875356"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/612053"
+    }
+   ],
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "official",
+   "qid": "Q85875356"
+  },
+  {
+   "id": "46535-site-Q94762",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "与論島",
+    "en": "Yoronjima"
+   },
+   "text": {
+    "ja": "与論島（島）があります。",
+    "en": "Home to Yoronjima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q94762"
+   },
+   "verification": "wikidata",
+   "qid": "Q94762"
+  },
+  {
+   "id": "46535-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "鹿児島県の43市町村の中で最も狭い自治体です（約20.67 km²）。",
+    "en": "Yoron is the smallest of the 43 municipalities of Kagoshima Prefecture by area (about 20.67 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46535-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Yoron shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "46535-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大島郡に属しています（同じ郡：大和村、宇検村、瀬戸内町、龍郷町、喜界町 ほか5）。",
+    "en": "It belongs to 大島郡 district, together with Yamato, Uken, Setouchi, Tatsugo, Kikai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

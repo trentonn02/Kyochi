@@ -1,0 +1,4781 @@
+{
+ "22100": [
+  {
+   "id": "22100-site-Q869275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三保の松原",
+    "en": "Miho no Matsubara"
+   },
+   "text": {
+    "ja": "三保の松原（砂嘴）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Miho no Matsubara, a spit, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q869275"
+   },
+   "verification": "wikidata",
+   "qid": "Q869275"
+  },
+  {
+   "id": "22100-site-Q11489249",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "御穂神社",
+    "en": "Miho Jinja"
+   },
+   "text": {
+    "ja": "御穂神社（神社）は、世界遺産の構成資産です。",
+    "en": "Miho Jinja, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11489249"
+   },
+   "verification": "wikidata",
+   "qid": "Q11489249"
+  },
+  {
+   "id": "22100-site-Q712162",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "久能山東照宮",
+    "en": "Kunōzan Tōshō-gū"
+   },
+   "text": {
+    "ja": "久能山東照宮（神社）は国宝に指定されています。",
+    "en": "Kunōzan Tōshō-gū, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q712162"
+   },
+   "period": {
+    "ja": "1617年",
+    "en": "1617"
+   },
+   "verification": "wikidata",
+   "qid": "Q712162"
+  },
+  {
+   "id": "22100-site-Q673607",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "登呂遺跡",
+    "en": "Toro"
+   },
+   "text": {
+    "ja": "登呂遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Toro is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1353"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q673607"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172185"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q673607"
+  },
+  {
+   "id": "22100-site-Q107020354",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "久能山東照宮社殿",
+    "en": "Main Shrine, Ishinoma and Haiden, Kunōzan Tōshō-gū"
+   },
+   "text": {
+    "ja": "久能山東照宮社殿（神社）は国宝に指定されています。",
+    "en": "Main Shrine, Ishinoma and Haiden, Kunōzan Tōshō-gū, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1111"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020354"
+    }
+   ],
+   "period": {
+    "ja": "1908年指定",
+    "en": "designated 1908"
+   },
+   "verification": "official",
+   "qid": "Q107020354"
+  },
+  {
+   "id": "22100-site-Q4026928",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "日本平",
+    "en": "Nihondaira"
+   },
+   "text": {
+    "ja": "日本平は国の名勝に指定されています。",
+    "en": "Nihondaira is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4026928"
+   },
+   "verification": "wikidata",
+   "qid": "Q4026928"
+  },
+  {
+   "id": "22100-site-Q2791117",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "賤機山古墳",
+    "en": "Shizuhatagayama Kofun"
+   },
+   "text": {
+    "ja": "賤機山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Shizuhatagayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1355"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2791117"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2791117"
+  },
+  {
+   "id": "22100-site-Q11561385",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "清見寺",
+    "en": "Seiken-ji Temple"
+   },
+   "text": {
+    "ja": "清見寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Seiken-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11561385"
+   },
+   "verification": "wikidata",
+   "qid": "Q11561385"
+  },
+  {
+   "id": "22100-site-Q11612559",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "臨済寺",
+    "en": "Rinzai-ji Temple"
+   },
+   "text": {
+    "ja": "臨済寺は国の名勝に指定されています。",
+    "en": "Rinzai-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612559"
+   },
+   "period": {
+    "ja": "1536年",
+    "en": "1536"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612559"
+  },
+  {
+   "id": "22100-site-Q500368",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "静岡浅間神社",
+    "en": "Shizuoka Sengen Shrine"
+   },
+   "text": {
+    "ja": "静岡浅間神社（神社）は国の重要文化財です。",
+    "en": "Shizuoka Sengen Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q500368"
+   },
+   "verification": "wikidata",
+   "qid": "Q500368"
+  },
+  {
+   "id": "22100-born-Q331953",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三浦知良",
+    "en": "Kazuyoshi Miura"
+   },
+   "text": {
+    "ja": "三浦知良（サッカー選手・フットサル選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuyoshi Miura (association football player, futsal player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331953"
+   },
+   "verification": "wikidata",
+   "qid": "Q331953"
+  },
+  {
+   "id": "22100-born-Q313304",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本田宗一郎",
+    "en": "Sōichirō Honda"
+   },
+   "text": {
+    "ja": "本田宗一郎（実業家・起業家、1906年生まれ）の出生地です。",
+    "en": "Birthplace of Sōichirō Honda (businessperson, entrepreneur, b. 1906)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q313304"
+   },
+   "verification": "wikidata",
+   "qid": "Q313304"
+  },
+  {
+   "id": "22100-born-Q1867444",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊東輝悦",
+    "en": "Teruyoshi Itō"
+   },
+   "text": {
+    "ja": "伊東輝悦（サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Teruyoshi Itō (association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1867444"
+   },
+   "verification": "wikidata",
+   "qid": "Q1867444"
+  },
+  {
+   "id": "22100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,415.42 km²で、静岡県の35市町村中2番目の広さです。",
+    "en": "Shizuoka covers about 1,415.42 km², ranking 2 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22100-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "間ノ岳",
+    "en": "Ainodake"
+   },
+   "text": {
+    "ja": "域内の最高地点は間ノ岳（標高3,189 m）です。",
+    "en": "Its highest point is Ainodake, at 3,189 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695492"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695492"
+  },
+  {
+   "id": "22100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、早川町、身延町、南部町、飯田市、伊那市 ほか7 です。",
+    "en": "It shares land borders with Minami-Alps, Hayakawa, Minobu, Nanbu, Iida, Ina and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22101": [
+  {
+   "id": "22101-site-Q2791117",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "賤機山古墳",
+    "en": "Shizuhatagayama Kofun"
+   },
+   "text": {
+    "ja": "賤機山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Shizuhatagayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1355"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2791117"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2791117"
+  },
+  {
+   "id": "22101-site-Q11612559",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "臨済寺",
+    "en": "Rinzai-ji Temple"
+   },
+   "text": {
+    "ja": "臨済寺は国の名勝に指定されています。",
+    "en": "Rinzai-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11612559"
+   },
+   "period": {
+    "ja": "1536年",
+    "en": "1536"
+   },
+   "verification": "wikidata",
+   "qid": "Q11612559"
+  },
+  {
+   "id": "22101-site-Q500368",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "静岡浅間神社",
+    "en": "Shizuoka Sengen Shrine"
+   },
+   "text": {
+    "ja": "静岡浅間神社（神社）は国の重要文化財です。",
+    "en": "Shizuoka Sengen Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q500368"
+   },
+   "verification": "wikidata",
+   "qid": "Q500368"
+  },
+  {
+   "id": "22101-site-Q3695492",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "間ノ岳",
+    "en": "Ainodake"
+   },
+   "text": {
+    "ja": "間ノ岳（山）があります。",
+    "en": "Home to Ainodake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695492"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695492"
+  },
+  {
+   "id": "22101-site-Q3595684",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "聖岳",
+    "en": "Mount Hijiri"
+   },
+   "text": {
+    "ja": "聖岳（山）があります。",
+    "en": "Home to Mount Hijiri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3595684"
+   },
+   "verification": "wikidata",
+   "qid": "Q3595684"
+  },
+  {
+   "id": "22101-site-Q3695513",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "赤石岳",
+    "en": "Mount Akaishi"
+   },
+   "text": {
+    "ja": "赤石岳（山）があります。",
+    "en": "Home to Mount Akaishi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695513"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695513"
+  },
+  {
+   "id": "22101-born-Q242578",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森理世",
+    "en": "Riyo Mori"
+   },
+   "text": {
+    "ja": "森理世（バレエダンサー・タレント、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Riyo Mori (ballet dancer, tarento, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242578"
+   },
+   "verification": "wikidata",
+   "qid": "Q242578"
+  },
+  {
+   "id": "22101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、早川町、身延町、南部町、飯田市、伊那市 ほか6 です。",
+    "en": "It shares land borders with Minami-Alps, Hayakawa, Minobu, Nanbu, Iida, Ina and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22102": [
+  {
+   "id": "22102-site-Q712162",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "久能山東照宮",
+    "en": "Kunōzan Tōshō-gū"
+   },
+   "text": {
+    "ja": "久能山東照宮（神社）は国宝に指定されています。",
+    "en": "Kunōzan Tōshō-gū, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q712162"
+   },
+   "period": {
+    "ja": "1617年",
+    "en": "1617"
+   },
+   "verification": "wikidata",
+   "qid": "Q712162"
+  },
+  {
+   "id": "22102-site-Q673607",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "登呂遺跡",
+    "en": "Toro"
+   },
+   "text": {
+    "ja": "登呂遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Toro is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1353"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q673607"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172185"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q673607"
+  },
+  {
+   "id": "22102-site-Q11663204",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "静岡県立美術館",
+    "en": "Shizuoka Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "静岡県立美術館（美術館）があります。",
+    "en": "Home to Shizuoka Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11663204"
+   },
+   "verification": "wikidata",
+   "qid": "Q11663204"
+  },
+  {
+   "id": "22102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 静岡市葵区、静岡市清水区、焼津市、藤枝市 です。",
+    "en": "It shares land borders with Aoi, Shimizu, Yaizu, Fujieda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22103": [
+  {
+   "id": "22103-site-Q869275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三保の松原",
+    "en": "Miho no Matsubara"
+   },
+   "text": {
+    "ja": "三保の松原（砂嘴）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Miho no Matsubara, a spit, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q869275"
+   },
+   "verification": "wikidata",
+   "qid": "Q869275"
+  },
+  {
+   "id": "22103-site-Q11489249",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "御穂神社",
+    "en": "Miho Jinja"
+   },
+   "text": {
+    "ja": "御穂神社（神社）は、世界遺産の構成資産です。",
+    "en": "Miho Jinja, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11489249"
+   },
+   "verification": "wikidata",
+   "qid": "Q11489249"
+  },
+  {
+   "id": "22103-site-Q11561385",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "清見寺",
+    "en": "Seiken-ji Temple"
+   },
+   "text": {
+    "ja": "清見寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Seiken-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11561385"
+   },
+   "verification": "wikidata",
+   "qid": "Q11561385"
+  },
+  {
+   "id": "22103-site-Q1170005",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "日本平観測所",
+    "en": "Nihondaira Observatory"
+   },
+   "text": {
+    "ja": "日本平観測所（天文台）があります。",
+    "en": "Home to Nihondaira Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1170005"
+   },
+   "verification": "wikidata",
+   "qid": "Q1170005"
+  },
+  {
+   "id": "22103-site-Q4439544",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ヤキイモステーション観測所",
+    "en": "JCPM Yakiimo Station"
+   },
+   "text": {
+    "ja": "ヤキイモステーション観測所（天文台）があります。",
+    "en": "Home to JCPM Yakiimo Station (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4439544"
+   },
+   "verification": "wikidata",
+   "qid": "Q4439544"
+  },
+  {
+   "id": "22103-born-Q957989",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "相馬直樹",
+    "en": "Naoki Soma"
+   },
+   "text": {
+    "ja": "相馬直樹（サッカー指導者・サッカー選手、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Soma (association football coach, association football player, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q957989"
+   },
+   "verification": "wikidata",
+   "qid": "Q957989"
+  },
+  {
+   "id": "22103-born-Q733462",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤田俊哉",
+    "en": "Toshiya Fujita"
+   },
+   "text": {
+    "ja": "藤田俊哉（サッカー指導者・サッカー選手、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Toshiya Fujita (association football coach, association football player, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q733462"
+   },
+   "verification": "wikidata",
+   "qid": "Q733462"
+  },
+  {
+   "id": "22103-born-Q558896",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木啓太",
+    "en": "Keita Suzuki"
+   },
+   "text": {
+    "ja": "鈴木啓太（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Keita Suzuki (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558896"
+   },
+   "verification": "wikidata",
+   "qid": "Q558896"
+  },
+  {
+   "id": "22103-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は24もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 24 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南部町、静岡市葵区、静岡市駿河区、富士宮市、富士市 です。",
+    "en": "It shares land borders with Nanbu, Aoi, Suruga, Fujinomiya, Fuji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22130": [
+  {
+   "id": "22130-site-Q60988559",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "中村家住宅",
+    "en": "Nakamura House"
+   },
+   "text": {
+    "ja": "中村家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Nakamura House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1177"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60988559"
+    }
+   ],
+   "period": {
+    "ja": "1973年指定",
+    "en": "designated 1973"
+   },
+   "verification": "official",
+   "qid": "Q60988559"
+  },
+  {
+   "id": "22130-site-Q1150952",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浜名湖",
+    "en": "Lake Hamana"
+   },
+   "text": {
+    "ja": "浜名湖（湖）があります。",
+    "en": "Home to Lake Hamana (lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1150952"
+   },
+   "verification": "wikidata",
+   "qid": "Q1150952"
+  },
+  {
+   "id": "22130-site-Q1141896",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "佐久間ダム",
+    "en": "Sakuma Dam"
+   },
+   "text": {
+    "ja": "佐久間ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Sakuma Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1141896"
+   },
+   "period": {
+    "ja": "1956年",
+    "en": "1956"
+   },
+   "verification": "wikidata",
+   "qid": "Q1141896"
+  },
+  {
+   "id": "22130-site-Q1152352",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "浜松城",
+    "en": "Hamamatsu Castle"
+   },
+   "text": {
+    "ja": "浜松城（日本の城）があります。",
+    "en": "Home to Hamamatsu Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1152352"
+   },
+   "period": {
+    "ja": "1532年",
+    "en": "1532"
+   },
+   "verification": "wikidata",
+   "qid": "Q1152352"
+  },
+  {
+   "id": "22130-born-Q11443689",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "天野浩",
+    "en": "Hiroshi Amano"
+   },
+   "text": {
+    "ja": "天野浩（エンジニア・大学教員、1960年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Amano (engineer, university teacher, b. 1960)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11443689"
+   },
+   "verification": "wikidata",
+   "qid": "Q11443689"
+  },
+  {
+   "id": "22130-born-Q359727",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "矢野貴章",
+    "en": "Kisho Yano"
+   },
+   "text": {
+    "ja": "矢野貴章（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Kisho Yano (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q359727"
+   },
+   "verification": "wikidata",
+   "qid": "Q359727"
+  },
+  {
+   "id": "22130-born-Q652897",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "武田修宏",
+    "en": "Nobuhiro Takeda"
+   },
+   "text": {
+    "ja": "武田修宏（サッカー選手・テレビ司会者、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuhiro Takeda (association football player, television presenter, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q652897"
+   },
+   "verification": "wikidata",
+   "qid": "Q652897"
+  },
+  {
+   "id": "22130-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "静岡県の35市町村の中で最も広い自治体です（約1,562.2 km²）。",
+    "en": "Hamamatsu is the largest of the 35 municipalities of Shizuoka Prefecture by area (about 1,562.2 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22130-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、天龍村、島田市、磐田市、湖西市、川根本町 ほか5 です。",
+    "en": "It shares land borders with Iida, Tenryu, Shimada, Iwata, Kosai, Kawanehon and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22138": [
+  {
+   "id": "22138-site-Q60988559",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "中村家住宅",
+    "en": "Nakamura House"
+   },
+   "text": {
+    "ja": "中村家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Nakamura House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1177"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60988559"
+    }
+   ],
+   "period": {
+    "ja": "1973年指定",
+    "en": "designated 1973"
+   },
+   "verification": "official",
+   "qid": "Q60988559"
+  },
+  {
+   "id": "22138-site-Q1152352",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "浜松城",
+    "en": "Hamamatsu Castle"
+   },
+   "text": {
+    "ja": "浜松城（日本の城）があります。",
+    "en": "Home to Hamamatsu Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1152352"
+   },
+   "period": {
+    "ja": "1532年",
+    "en": "1532"
+   },
+   "verification": "wikidata",
+   "qid": "Q1152352"
+  },
+  {
+   "id": "22138-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市浜名区、磐田市、湖西市 です。",
+    "en": "It shares land borders with Hamana, Iwata, Kosai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22139": [
+  {
+   "id": "22139-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市中央区、浜松市天竜区、磐田市、湖西市、豊橋市、新城市 です。",
+    "en": "It shares land borders with Chuo, Tenryu, Iwata, Kosai, Toyohashi, Shinshiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22140": [
+  {
+   "id": "22140-site-Q1141896",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "佐久間ダム",
+    "en": "Sakuma Dam"
+   },
+   "text": {
+    "ja": "佐久間ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Sakuma Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1141896"
+   },
+   "period": {
+    "ja": "1956年",
+    "en": "1956"
+   },
+   "verification": "wikidata",
+   "qid": "Q1141896"
+  },
+  {
+   "id": "22140-site-Q500413",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "秋葉山本宮秋葉神社",
+    "en": "Akihasan Hongū Akiha Shrine"
+   },
+   "text": {
+    "ja": "秋葉山本宮秋葉神社（神社）があります。",
+    "en": "Home to Akihasan Hongū Akiha Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q500413"
+   },
+   "period": {
+    "ja": "709年",
+    "en": "709"
+   },
+   "verification": "wikidata",
+   "qid": "Q500413"
+  },
+  {
+   "id": "22140-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、天龍村、浜松市浜名区、島田市、磐田市、川根本町 ほか4 です。",
+    "en": "It shares land borders with Iida, Tenryu, Hamana, Shimada, Iwata, Kawanehon and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22203": [
+  {
+   "id": "22203-site-Q10855360",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "興国寺城",
+    "en": "Kōkokuji Castle"
+   },
+   "text": {
+    "ja": "興国寺城（日本の城）は国の史跡に指定されています。",
+    "en": "Kōkokuji Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855360"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855360"
+  },
+  {
+   "id": "22203-site-Q11653286",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "長浜城",
+    "en": "Nagahama Castle"
+   },
+   "text": {
+    "ja": "長浜城（日本の城跡）は国の史跡に指定されています。",
+    "en": "Nagahama Castle, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11653286"
+   },
+   "verification": "wikidata",
+   "qid": "Q11653286"
+  },
+  {
+   "id": "22203-site-Q21402677",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "沼津御用邸記念公園",
+    "en": "Numazu Imperial Villa Memorial Park"
+   },
+   "text": {
+    "ja": "沼津御用邸記念公園は国の名勝に指定されています。",
+    "en": "Numazu Imperial Villa Memorial Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21402677"
+   },
+   "verification": "wikidata",
+   "qid": "Q21402677"
+  },
+  {
+   "id": "22203-site-Q11674114",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鮎壺の滝",
+    "en": "Ayutsubo Falls"
+   },
+   "text": {
+    "ja": "鮎壺の滝は国の天然記念物に指定されています。",
+    "en": "Ayutsubo Falls is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11674114"
+   },
+   "verification": "wikidata",
+   "qid": "Q11674114"
+  },
+  {
+   "id": "22203-site-Q88659642",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "松城家住宅",
+    "en": "Matsushiro Family Residence"
+   },
+   "text": {
+    "ja": "松城家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Matsushiro Family Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q88659642"
+   },
+   "verification": "wikidata",
+   "qid": "Q88659642"
+  },
+  {
+   "id": "22203-born-Q360580",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小野伸二",
+    "en": "Shinji Ono"
+   },
+   "text": {
+    "ja": "小野伸二（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Shinji Ono (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q360580"
+   },
+   "verification": "wikidata",
+   "qid": "Q360580"
+  },
+  {
+   "id": "22203-born-Q1890101",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山本昌邦",
+    "en": "Masakuni Yamamoto"
+   },
+   "text": {
+    "ja": "山本昌邦（サッカー指導者・サッカー選手、1958年生まれ）の出生地です。",
+    "en": "Birthplace of Masakuni Yamamoto (association football coach, association football player, b. 1958)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1890101"
+   },
+   "verification": "wikidata",
+   "qid": "Q1890101"
+  },
+  {
+   "id": "22203-born-Q1784",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "室伏広治",
+    "en": "Koji Murofushi"
+   },
+   "text": {
+    "ja": "室伏広治（大学教員・陸上競技選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Koji Murofushi (university teacher, athletics competitor, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1784"
+   },
+   "verification": "wikidata",
+   "qid": "Q1784"
+  },
+  {
+   "id": "22203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約187.27 km²で、静岡県の35市町村中11番目の広さです。",
+    "en": "Numazu covers about 187.27 km², ranking 11 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22203-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "愛鷹山",
+    "en": "Mount Ashitaka"
+   },
+   "text": {
+    "ja": "域内の最高地点は愛鷹山（標高1,504 m）です。",
+    "en": "Its highest point is Mount Ashitaka, at 1,504 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3247941"
+   },
+   "verification": "wikidata",
+   "qid": "Q3247941"
+  },
+  {
+   "id": "22203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三島市、富士市、伊豆市、伊豆の国市、函南町、清水町 ほか1 です。",
+    "en": "It shares land borders with Mishima, Fuji, Izu, Izunokuni, Kannami, Shimizu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22205": [
+  {
+   "id": "22205-site-Q60403026",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "阿豆佐和気神社の大クス",
+    "en": "Azusawakejinja-no-Okusu"
+   },
+   "text": {
+    "ja": "阿豆佐和気神社の大クス（著名な木）は国宝に指定されています。",
+    "en": "Azusawakejinja-no-Okusu, a remarkable tree, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60403026"
+   },
+   "verification": "wikidata",
+   "qid": "Q60403026"
+  },
+  {
+   "id": "22205-site-Q107045461",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "色絵藤花文茶壺",
+    "en": "Tea-leaf Jar with a design of wisteria"
+   },
+   "text": {
+    "ja": "色絵藤花文茶壺（伝統工芸品）は国宝に指定されています。",
+    "en": "Tea-leaf Jar with a design of wisteria, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/306"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045461"
+    }
+   ],
+   "period": {
+    "ja": "1917年指定",
+    "en": "designated 1917"
+   },
+   "verification": "official",
+   "qid": "Q107045461"
+  },
+  {
+   "id": "22205-site-Q843638",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "MOA美術館",
+    "en": "MOA Museum of Art"
+   },
+   "text": {
+    "ja": "MOA美術館（美術館）があります。",
+    "en": "Home to MOA Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q843638"
+   },
+   "verification": "wikidata",
+   "qid": "Q843638"
+  },
+  {
+   "id": "22205-site-Q689643",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "初島",
+    "en": "Hatsushima"
+   },
+   "text": {
+    "ja": "初島（島）があります。",
+    "en": "Home to Hatsushima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q689643"
+   },
+   "verification": "wikidata",
+   "qid": "Q689643"
+  },
+  {
+   "id": "22205-site-Q611460",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "伊豆山神社",
+    "en": "Izusan Shrine"
+   },
+   "text": {
+    "ja": "伊豆山神社（神社）があります。",
+    "en": "Home to Izusan Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q611460"
+   },
+   "verification": "wikidata",
+   "qid": "Q611460"
+  },
+  {
+   "id": "22205-born-Q238290",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "内田光子",
+    "en": "Mitsuko Uchida"
+   },
+   "text": {
+    "ja": "内田光子（作曲家・ピアニスト、1948年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuko Uchida (composer, pianist, b. 1948)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q238290"
+   },
+   "verification": "wikidata",
+   "qid": "Q238290"
+  },
+  {
+   "id": "22205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.84 km²で、静岡県の35市町村中32番目の広さです。",
+    "en": "Atami covers about 61.84 km², ranking 32 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は78もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 78 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯河原町、伊東市、伊豆の国市、函南町 です。",
+    "en": "It shares land borders with Yugawara, Ito, Izunokuni, Kannami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22206": [
+  {
+   "id": "22206-site-Q107045464",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘一／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘一／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘一／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/368"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045464"
+    }
+   ],
+   "period": {
+    "ja": "1936年指定",
+    "en": "designated 1936"
+   },
+   "verification": "official",
+   "qid": "Q107045464"
+  },
+  {
+   "id": "22206-site-Q107045467",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "薙刀〈銘備前国長船住人長光造／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "薙刀〈銘備前国長船住人長光造／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "薙刀〈銘備前国長船住人長光造／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/505"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045467"
+    }
+   ],
+   "period": {
+    "ja": "1937年指定",
+    "en": "designated 1937"
+   },
+   "verification": "official",
+   "qid": "Q107045467"
+  },
+  {
+   "id": "22206-site-Q8047874",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山中城",
+    "en": "Yamanaka Castle"
+   },
+   "text": {
+    "ja": "山中城（日本の城）は国の史跡に指定されています。",
+    "en": "Yamanaka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8047874"
+   },
+   "period": {
+    "ja": "1469年",
+    "en": "1469"
+   },
+   "verification": "wikidata",
+   "qid": "Q8047874"
+  },
+  {
+   "id": "22206-site-Q11541603",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "楽寿園",
+    "en": "Rakuju-en"
+   },
+   "text": {
+    "ja": "楽寿園は国の天然記念物に指定されています。",
+    "en": "Rakuju-en is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1357"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11541603"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11541603"
+  },
+  {
+   "id": "22206-site-Q11355279",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三島神社のキンモクセイ",
+    "en": "Fragrant Olive at Mishima Taisha"
+   },
+   "text": {
+    "ja": "三島神社のキンモクセイは国の天然記念物に指定されています。",
+    "en": "Fragrant Olive at Mishima Taisha is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1333"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11355279"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11355279"
+  },
+  {
+   "id": "22206-site-Q650772",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "三嶋大社",
+    "en": "Mishima Taisha"
+   },
+   "text": {
+    "ja": "三嶋大社（神社）は国の重要文化財です。",
+    "en": "Mishima Taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q650772"
+   },
+   "verification": "wikidata",
+   "qid": "Q650772"
+  },
+  {
+   "id": "22206-site-Q105159228",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "錦田一里塚",
+    "en": null
+   },
+   "text": {
+    "ja": "錦田一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "錦田一里塚, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q105159228"
+   },
+   "verification": "wikidata",
+   "qid": "Q105159228"
+  },
+  {
+   "id": "22206-site-Q1067417",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根山",
+    "en": "Mount Hakone"
+   },
+   "text": {
+    "ja": "箱根山（火山）があります。",
+    "en": "Home to Mount Hakone (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067417"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067417"
+  },
+  {
+   "id": "22206-born-Q331975",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高原直泰",
+    "en": "Naohiro Takahara"
+   },
+   "text": {
+    "ja": "高原直泰（サッカー指導者・サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Naohiro Takahara (association football coach, association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331975"
+   },
+   "verification": "wikidata",
+   "qid": "Q331975"
+  },
+  {
+   "id": "22206-born-Q11669978",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高木ひかり",
+    "en": "Hikari Takagi"
+   },
+   "text": {
+    "ja": "高木ひかり（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Hikari Takagi (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669978"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669978"
+  },
+  {
+   "id": "22206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.16 km²で、静岡県の35市町村中31番目の広さです。",
+    "en": "Mishima covers about 62.16 km², ranking 31 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 箱根町、沼津市、裾野市、函南町、清水町、長泉町 です。",
+    "en": "It shares land borders with Hakone, Numazu, Susono, Kannami, Shimizu, Nagaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22207": [
+  {
+   "id": "22207-site-Q38411",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白糸の滝",
+    "en": "Shiraito Falls"
+   },
+   "text": {
+    "ja": "白糸の滝（滝）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Shiraito Falls, a waterfall, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38411"
+   },
+   "verification": "wikidata",
+   "qid": "Q38411"
+  },
+  {
+   "id": "22207-site-Q653180",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "富士山本宮浅間大社",
+    "en": "Fujisan Hongū Sengen Taisha"
+   },
+   "text": {
+    "ja": "富士山本宮浅間大社（神社）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Fujisan Hongū Sengen Taisha, a Shinto shrine, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q653180"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q653180"
+  },
+  {
+   "id": "22207-site-Q11467749",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "山宮浅間神社",
+    "en": "Yamamiya Sengen Shrine"
+   },
+   "text": {
+    "ja": "山宮浅間神社（浅間神社）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Yamamiya Sengen Shrine, a Sengen shrine, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11467749"
+   },
+   "period": {
+    "ja": "400年",
+    "en": "400"
+   },
+   "verification": "wikidata",
+   "qid": "Q11467749"
+  },
+  {
+   "id": "22207-site-Q10879191",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "狩宿の下馬ザクラ",
+    "en": "Kariyado no Gebazakura"
+   },
+   "text": {
+    "ja": "狩宿の下馬ザクラは国の特別天然記念物です。",
+    "en": "Kariyado no Gebazakura is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1322"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10879191"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138424"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q10879191"
+  },
+  {
+   "id": "22207-site-Q11563392",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湧玉池",
+    "en": "Wakutamaike"
+   },
+   "text": {
+    "ja": "湧玉池は国の特別天然記念物です。",
+    "en": "Wakutamaike is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1349"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11563392"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162841"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11563392"
+  },
+  {
+   "id": "22207-site-Q11405456",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "千居遺跡",
+    "en": "Sengo ruins"
+   },
+   "text": {
+    "ja": "千居遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Sengo ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11405456"
+   },
+   "verification": "wikidata",
+   "qid": "Q11405456"
+  },
+  {
+   "id": "22207-site-Q11353944",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "万野風穴",
+    "en": "Manno Fūketsu"
+   },
+   "text": {
+    "ja": "万野風穴は国の天然記念物に指定されています。",
+    "en": "Manno Fūketsu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1320"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11353944"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11353944"
+  },
+  {
+   "id": "22207-site-Q11372714",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "五重塔",
+    "en": "Gojū-no-tō"
+   },
+   "text": {
+    "ja": "五重塔（五重塔）は国の重要文化財です。",
+    "en": "Gojū-no-tō, a five-storied pagoda, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1151"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11372714"
+    }
+   ],
+   "period": {
+    "ja": "1966年指定",
+    "en": "designated 1966"
+   },
+   "verification": "official",
+   "qid": "Q11372714"
+  },
+  {
+   "id": "22207-site-Q654134",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大石寺",
+    "en": "Taiseki-ji Temple"
+   },
+   "text": {
+    "ja": "大石寺（仏教寺院）があります。",
+    "en": "Home to Taiseki-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q654134"
+   },
+   "period": {
+    "ja": "1290年",
+    "en": "1290"
+   },
+   "verification": "wikidata",
+   "qid": "Q654134"
+  },
+  {
+   "id": "22207-born-Q2573525",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "澤登正朗",
+    "en": "Masaaki Sawanobori"
+   },
+   "text": {
+    "ja": "澤登正朗（サッカー選手、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Masaaki Sawanobori (association football player, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2573525"
+   },
+   "verification": "wikidata",
+   "qid": "Q2573525"
+  },
+  {
+   "id": "22207-born-Q774884",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田豊",
+    "en": "Yutaka Yoshida"
+   },
+   "text": {
+    "ja": "吉田豊（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Yutaka Yoshida (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q774884"
+   },
+   "verification": "wikidata",
+   "qid": "Q774884"
+  },
+  {
+   "id": "22207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約388.55 km²で、静岡県の35市町村中4番目の広さです。",
+    "en": "Fujinomiya covers about 388.55 km², ranking 4 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22207-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "富士山",
+    "en": "Mount Fuji"
+   },
+   "text": {
+    "ja": "域内の最高地点は富士山（標高3,777 m）です。",
+    "en": "Its highest point is Mount Fuji, at 3,777 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q39231"
+   },
+   "verification": "wikidata",
+   "qid": "Q39231"
+  },
+  {
+   "id": "22207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 身延町、南部町、鳴沢村、富士河口湖町、静岡市清水区、富士市 ほか2 です。",
+    "en": "It shares land borders with Minobu, Nanbu, Narusawa, Fujikawaguchiko, Shimizu, Fuji and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22208": [
+  {
+   "id": "22208-site-Q11434371",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大室山",
+    "en": "Mount Ōmuro"
+   },
+   "text": {
+    "ja": "大室山は国の天然記念物に指定されています。",
+    "en": "Mount Ōmuro is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003689"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11434371"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11434371"
+  },
+  {
+   "id": "22208-site-Q3276672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天城山",
+    "en": "Mount Amagi"
+   },
+   "text": {
+    "ja": "天城山（山）があります。",
+    "en": "Home to Mount Amagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3276672"
+   },
+   "verification": "wikidata",
+   "qid": "Q3276672"
+  },
+  {
+   "id": "22208-site-Q11380531",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "伊豆シャボテン動物公園",
+    "en": "Izu Shaboten Zoo"
+   },
+   "text": {
+    "ja": "伊豆シャボテン動物公園（植物園）があります。",
+    "en": "Home to Izu Shaboten Zoo (botanical garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11380531"
+   },
+   "verification": "wikidata",
+   "qid": "Q11380531"
+  },
+  {
+   "id": "22208-site-Q7082757",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "奥野ダム",
+    "en": "Okuno Dam"
+   },
+   "text": {
+    "ja": "奥野ダム（ロックフィルダム）があります。",
+    "en": "Home to Okuno Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7082757"
+   },
+   "period": {
+    "ja": "1989年",
+    "en": "1989"
+   },
+   "verification": "wikidata",
+   "qid": "Q7082757"
+  },
+  {
+   "id": "22208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約124.31 km²で、静岡県の35市町村中16番目の広さです。",
+    "en": "Ito covers about 124.31 km², ranking 16 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22208-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は92もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 92 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熱海市、伊豆市、伊豆の国市、東伊豆町 です。",
+    "en": "It shares land borders with Atami, Izu, Izunokuni, Higashiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22209": [
+  {
+   "id": "22209-born-Q2473655",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "成岡翔",
+    "en": "Sho Naruoka"
+   },
+   "text": {
+    "ja": "成岡翔（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Sho Naruoka (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2473655"
+   },
+   "verification": "wikidata",
+   "qid": "Q2473655"
+  },
+  {
+   "id": "22209-born-Q523211",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "河村崇大",
+    "en": "Takahiro Kawamura"
+   },
+   "text": {
+    "ja": "河村崇大（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Takahiro Kawamura (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q523211"
+   },
+   "verification": "wikidata",
+   "qid": "Q523211"
+  },
+  {
+   "id": "22209-born-Q275959",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山本真希",
+    "en": "Masaki Yamamoto"
+   },
+   "text": {
+    "ja": "山本真希（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Masaki Yamamoto (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275959"
+   },
+   "verification": "wikidata",
+   "qid": "Q275959"
+  },
+  {
+   "id": "22209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約316.44 km²で、静岡県の35市町村中6番目の広さです。",
+    "en": "Shimada covers about 316.44 km², ranking 6 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 静岡市葵区、浜松市天竜区、焼津市、掛川市、藤枝市、菊川市 ほか4 です。",
+    "en": "It shares land borders with Aoi, Tenryu, Yaizu, Kakegawa, Fujieda, Kikugawa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22210": [
+  {
+   "id": "22210-site-Q85800341",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浅間古墳",
+    "en": "Sengen Kofun"
+   },
+   "text": {
+    "ja": "浅間古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sengen Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1360"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85800341"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85800341"
+  },
+  {
+   "id": "22210-born-Q208550",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川口能活",
+    "en": "Yoshikatsu Kawaguchi"
+   },
+   "text": {
+    "ja": "川口能活（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshikatsu Kawaguchi (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q208550"
+   },
+   "verification": "wikidata",
+   "qid": "Q208550"
+  },
+  {
+   "id": "22210-born-Q558862",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林大悟",
+    "en": "Daigo Kobayashi"
+   },
+   "text": {
+    "ja": "小林大悟（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Daigo Kobayashi (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558862"
+   },
+   "verification": "wikidata",
+   "qid": "Q558862"
+  },
+  {
+   "id": "22210-born-Q248239",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "白井博幸",
+    "en": "Hiroyuki Shirai"
+   },
+   "text": {
+    "ja": "白井博幸（サッカー指導者・サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroyuki Shirai (association football coach, association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q248239"
+   },
+   "verification": "wikidata",
+   "qid": "Q248239"
+  },
+  {
+   "id": "22210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約245.5 km²で、静岡県の35市町村中8番目の広さです。",
+    "en": "Fuji covers about 245.5 km², ranking 8 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22210-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "富士山",
+    "en": "Mount Fuji"
+   },
+   "text": {
+    "ja": "域内の最高地点は富士山（標高3,777 m）です。",
+    "en": "Its highest point is Mount Fuji, at 3,777 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q39231"
+   },
+   "verification": "wikidata",
+   "qid": "Q39231"
+  },
+  {
+   "id": "22210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 静岡市清水区、沼津市、富士宮市、御殿場市、裾野市、長泉町 です。",
+    "en": "It shares land borders with Shimizu, Numazu, Fujinomiya, Gotemba, Susono, Nagaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22211": [
+  {
+   "id": "22211-site-Q28154465",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "遠江国分寺",
+    "en": "Tōtōmi Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "遠江国分寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Tōtōmi Kokubun-ji Temple is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1323"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28154465"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172155"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q28154465"
+  },
+  {
+   "id": "22211-site-Q87769616",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "御厨古墳群",
+    "en": "Mikuriya Kofun Group"
+   },
+   "text": {
+    "ja": "御厨古墳群（遺跡）は国の史跡に指定されています。",
+    "en": "Mikuriya Kofun Group, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3294"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q87769616"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q87769616"
+  },
+  {
+   "id": "22211-site-Q48748988",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧見付学校",
+    "en": "Mitsuke School"
+   },
+   "text": {
+    "ja": "旧見付学校は国の史跡に指定されています。",
+    "en": "Mitsuke School is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1367"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q48748988"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q48748988"
+  },
+  {
+   "id": "22211-site-Q48748984",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "磐田文庫",
+    "en": "Iwata Bunko"
+   },
+   "text": {
+    "ja": "磐田文庫（文庫）は国の史跡に指定されています。",
+    "en": "Iwata Bunko, a bunko, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q48748984"
+   },
+   "verification": "wikidata",
+   "qid": "Q48748984"
+  },
+  {
+   "id": "22211-site-Q1369275",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ヤマハスタジアム",
+    "en": "Yamaha Stadium"
+   },
+   "text": {
+    "ja": "ヤマハスタジアム（スタジアム）があります。",
+    "en": "Home to Yamaha Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1369275"
+   },
+   "verification": "wikidata",
+   "qid": "Q1369275"
+  },
+  {
+   "id": "22211-born-Q1332747",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "水谷隼",
+    "en": "Jun Mizutani"
+   },
+   "text": {
+    "ja": "水谷隼（卓球選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Jun Mizutani (table tennis player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1332747"
+   },
+   "verification": "wikidata",
+   "qid": "Q1332747"
+  },
+  {
+   "id": "22211-born-Q11380376",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊藤美誠",
+    "en": "Mima Ito"
+   },
+   "text": {
+    "ja": "伊藤美誠（卓球選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Mima Ito (table tennis player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11380376"
+   },
+   "verification": "wikidata",
+   "qid": "Q11380376"
+  },
+  {
+   "id": "22211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約163.36 km²で、静岡県の35市町村中12番目の広さです。",
+    "en": "Iwata covers about 163.36 km², ranking 12 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市中央区、浜松市浜名区、浜松市天竜区、袋井市、森町 です。",
+    "en": "It shares land borders with Chuo, Hamana, Tenryu, Fukuroi, Mori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22212": [
+  {
+   "id": "22212-born-Q982127",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松永行",
+    "en": "Akira Matsunaga"
+   },
+   "text": {
+    "ja": "松永行（サッカー選手、1914年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Matsunaga (association football player, b. 1914)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982127"
+   },
+   "verification": "wikidata",
+   "qid": "Q982127"
+  },
+  {
+   "id": "22212-born-Q1925143",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木正治",
+    "en": "Masaharu Suzuki"
+   },
+   "text": {
+    "ja": "鈴木正治（サッカー選手、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Masaharu Suzuki (association football player, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1925143"
+   },
+   "verification": "wikidata",
+   "qid": "Q1925143"
+  },
+  {
+   "id": "22212-born-Q1092324",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村松大輔",
+    "en": "Taisuke Muramatsu"
+   },
+   "text": {
+    "ja": "村松大輔（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Taisuke Muramatsu (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092324"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092324"
+  },
+  {
+   "id": "22212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.47 km²で、静岡県の35市町村中28番目の広さです。",
+    "en": "Yaizu covers about 70.47 km², ranking 28 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は52もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 52 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 静岡市駿河区、島田市、藤枝市、吉田町 です。",
+    "en": "It shares land borders with Suruga, Shimada, Fujieda, Yoshida."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22213": [
+  {
+   "id": "22213-site-Q2969457",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "掛川城",
+    "en": "Kakegawa Castle"
+   },
+   "text": {
+    "ja": "掛川城（日本の城）があります。",
+    "en": "Home to Kakegawa Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969457"
+   },
+   "period": {
+    "ja": "1469年",
+    "en": "1469"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969457"
+  },
+  {
+   "id": "22213-born-Q2428403",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森保一",
+    "en": "Hajime Moriyasu"
+   },
+   "text": {
+    "ja": "森保一（サッカー指導者・サッカー選手、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Hajime Moriyasu (association football coach, association football player, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2428403"
+   },
+   "verification": "wikidata",
+   "qid": "Q2428403"
+  },
+  {
+   "id": "22213-born-Q2092952",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松井謙弥",
+    "en": "Kenya Matsui"
+   },
+   "text": {
+    "ja": "松井謙弥（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Kenya Matsui (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2092952"
+   },
+   "verification": "wikidata",
+   "qid": "Q2092952"
+  },
+  {
+   "id": "22213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約266.32 km²で、静岡県の35市町村中7番目の広さです。",
+    "en": "Kakegawa covers about 266.32 km², ranking 7 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島田市、袋井市、御前崎市、菊川市、森町 です。",
+    "en": "It shares land borders with Shimada, Fukuroi, Omaezaki, Kikugawa, Mori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22214": [
+  {
+   "id": "22214-site-Q2970753",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "田中城",
+    "en": "Tanaka Castle"
+   },
+   "text": {
+    "ja": "田中城（日本の城）があります。",
+    "en": "Home to Tanaka Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2970753"
+   },
+   "period": {
+    "ja": "1537年",
+    "en": "1537"
+   },
+   "verification": "wikidata",
+   "qid": "Q2970753"
+  },
+  {
+   "id": "22214-site-Q11624378",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "藤枝総合運動公園サッカー場",
+    "en": "Fujieda Soccer Stadium"
+   },
+   "text": {
+    "ja": "藤枝総合運動公園サッカー場（スタジアム）があります。",
+    "en": "Home to Fujieda Soccer Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11624378"
+   },
+   "verification": "wikidata",
+   "qid": "Q11624378"
+  },
+  {
+   "id": "22214-born-Q164676",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長谷部誠",
+    "en": "Makoto Hasebe"
+   },
+   "text": {
+    "ja": "長谷部誠（サッカー指導者・サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Makoto Hasebe (association football coach, association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q164676"
+   },
+   "verification": "wikidata",
+   "qid": "Q164676"
+  },
+  {
+   "id": "22214-born-Q360595",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中山雅史",
+    "en": "Masashi Nakayama"
+   },
+   "text": {
+    "ja": "中山雅史（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Masashi Nakayama (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q360595"
+   },
+   "verification": "wikidata",
+   "qid": "Q360595"
+  },
+  {
+   "id": "22214-born-Q1208375",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "名波浩",
+    "en": "Hiroshi Nanami"
+   },
+   "text": {
+    "ja": "名波浩（サッカー指導者・サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Nanami (association football coach, association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1208375"
+   },
+   "verification": "wikidata",
+   "qid": "Q1208375"
+  },
+  {
+   "id": "22214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約194.52 km²で、静岡県の35市町村中10番目の広さです。",
+    "en": "Fujieda covers about 194.52 km², ranking 10 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 静岡市葵区、静岡市駿河区、島田市、焼津市 です。",
+    "en": "It shares land borders with Aoi, Suruga, Shimada, Yaizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22215": [
+  {
+   "id": "22215-site-Q28693436",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "駒門風穴",
+    "en": "Komakado Kazaana Cave"
+   },
+   "text": {
+    "ja": "駒門風穴は国の天然記念物に指定されています。",
+    "en": "Komakado Kazaana Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1321"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28693436"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28693436"
+  },
+  {
+   "id": "22215-site-Q1067417",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根山",
+    "en": "Mount Hakone"
+   },
+   "text": {
+    "ja": "箱根山（火山）があります。",
+    "en": "Home to Mount Hakone (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067417"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067417"
+  },
+  {
+   "id": "22215-site-Q19900675",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "宝永山",
+    "en": "Mount Hōei"
+   },
+   "text": {
+    "ja": "宝永山（側火山）があります。",
+    "en": "Home to Mount Hōei (lateral volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q19900675"
+   },
+   "verification": "wikidata",
+   "qid": "Q19900675"
+  },
+  {
+   "id": "22215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約195.34 km²で、静岡県の35市町村中9番目の広さです。",
+    "en": "Gotemba covers about 195.34 km², ranking 9 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 箱根町、富士宮市、富士市、裾野市、小山町 です。",
+    "en": "It shares land borders with Hakone, Fujinomiya, Fuji, Susono, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22216": [
+  {
+   "id": "22216-site-Q11554346",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "油山寺",
+    "en": "Yusan-ji Temple"
+   },
+   "text": {
+    "ja": "油山寺（仏教寺院）は国の重要文化財です。",
+    "en": "Yusan-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554346"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554346"
+  },
+  {
+   "id": "22216-site-Q482591",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "静岡県小笠山総合運動公園スタジアム",
+    "en": "Shizuoka Stadium"
+   },
+   "text": {
+    "ja": "静岡県小笠山総合運動公園スタジアム（スタジアム）があります。",
+    "en": "Home to Shizuoka Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q482591"
+   },
+   "verification": "wikidata",
+   "qid": "Q482591"
+  },
+  {
+   "id": "22216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約108.59 km²で、静岡県の35市町村中19番目の広さです。",
+    "en": "Fukuroi covers about 108.59 km², ranking 19 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 磐田市、掛川市、森町 です。",
+    "en": "It shares land borders with Iwata, Kakegawa, Mori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22219": [
+  {
+   "id": "22219-site-Q1001826",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "玉泉寺",
+    "en": "Gyokusen-ji Temple"
+   },
+   "text": {
+    "ja": "玉泉寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Gyokusen-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1001826"
+   },
+   "period": {
+    "ja": "1573年",
+    "en": "1573"
+   },
+   "verification": "wikidata",
+   "qid": "Q1001826"
+  },
+  {
+   "id": "22219-site-Q6850076",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "神子元島灯台",
+    "en": "Mikomotoshima Lighthouse"
+   },
+   "text": {
+    "ja": "神子元島灯台（灯台）は国の史跡に指定されています。",
+    "en": "Mikomotoshima Lighthouse, a lighthouse, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1368"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6850076"
+    }
+   ],
+   "period": {
+    "ja": "1871年",
+    "en": "1871"
+   },
+   "verification": "official",
+   "qid": "Q6850076"
+  },
+  {
+   "id": "22219-site-Q3454089",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "了仙寺",
+    "en": "Ryōsen-ji Temple"
+   },
+   "text": {
+    "ja": "了仙寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Ryōsen-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1351"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3454089"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/205483"
+    }
+   ],
+   "period": {
+    "ja": "1635年",
+    "en": "1635"
+   },
+   "verification": "official",
+   "qid": "Q3454089"
+  },
+  {
+   "id": "22219-site-Q124719160",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "八幡神社のイスノキ",
+    "en": "Hachimanjinja no Isunoki"
+   },
+   "text": {
+    "ja": "八幡神社のイスノキは国の天然記念物に指定されています。",
+    "en": "Hachimanjinja no Isunoki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1346"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124719160"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124719160"
+  },
+  {
+   "id": "22219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約104.62 km²で、静岡県の35市町村中21番目の広さです。",
+    "en": "Shimoda covers about 104.62 km², ranking 21 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22219-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は403もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 403 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 河津町、南伊豆町、松崎町 です。",
+    "en": "It shares land borders with Kawazu, Minamiizu, Matsuzaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22220": [
+  {
+   "id": "22220-site-Q11664537",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "須山浅間神社",
+    "en": "Suyama Sengen Shrine"
+   },
+   "text": {
+    "ja": "須山浅間神社（浅間神社）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Suyama Sengen Shrine, a Sengen shrine, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11664537"
+   },
+   "verification": "wikidata",
+   "qid": "Q11664537"
+  },
+  {
+   "id": "22220-site-Q11372592",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "五竜の滝",
+    "en": "Goryū Falls"
+   },
+   "text": {
+    "ja": "五竜の滝は国の天然記念物に指定されています。",
+    "en": "Goryū Falls is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372592"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372592"
+  },
+  {
+   "id": "22220-site-Q1067417",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根山",
+    "en": "Mount Hakone"
+   },
+   "text": {
+    "ja": "箱根山（火山）があります。",
+    "en": "Home to Mount Hakone (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067417"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067417"
+  },
+  {
+   "id": "22220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約138.43 km²で、静岡県の35市町村中13番目の広さです。",
+    "en": "Susono covers about 138.43 km², ranking 13 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 箱根町、三島市、富士市、御殿場市、長泉町 です。",
+    "en": "It shares land borders with Hakone, Mishima, Fuji, Gotemba, Nagaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22221": [
+  {
+   "id": "22221-site-Q4783760",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新居関所",
+    "en": "Arai Barrier"
+   },
+   "text": {
+    "ja": "新居関所は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Arai Barrier is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4783760"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1316"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216539"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q4783760"
+  },
+  {
+   "id": "22221-site-Q1150952",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浜名湖",
+    "en": "Lake Hamana"
+   },
+   "text": {
+    "ja": "浜名湖（湖）があります。",
+    "en": "Home to Lake Hamana (lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1150952"
+   },
+   "verification": "wikidata",
+   "qid": "Q1150952"
+  },
+  {
+   "id": "22221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約86.76 km²で、静岡県の35市町村中25番目の広さです。",
+    "en": "Kosai covers about 86.76 km², ranking 25 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市中央区、浜松市浜名区、豊橋市 です。",
+    "en": "It shares land borders with Chuo, Hamana, Toyohashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22222": [
+  {
+   "id": "22222-site-Q3276672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天城山",
+    "en": "Mount Amagi"
+   },
+   "text": {
+    "ja": "天城山（山）があります。",
+    "en": "Home to Mount Amagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3276672"
+   },
+   "verification": "wikidata",
+   "qid": "Q3276672"
+  },
+  {
+   "id": "22222-site-Q38148",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浄蓮の滝",
+    "en": "Jōren Falls"
+   },
+   "text": {
+    "ja": "浄蓮の滝（滝）があります。",
+    "en": "Home to Jōren Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38148"
+   },
+   "verification": "wikidata",
+   "qid": "Q38148"
+  },
+  {
+   "id": "22222-site-Q3048962",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "土肥金山黄金館",
+    "en": "Toi Gold Museum"
+   },
+   "text": {
+    "ja": "土肥金山黄金館（鉱業博物館）があります。",
+    "en": "Home to Toi Gold Museum (mining museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3048962"
+   },
+   "verification": "wikidata",
+   "qid": "Q3048962"
+  },
+  {
+   "id": "22222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約364.82 km²で、静岡県の35市町村中5番目の広さです。",
+    "en": "Izu covers about 364.82 km², ranking 5 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22222-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は98もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 98 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22222-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "天城山",
+    "en": "Mount Amagi"
+   },
+   "text": {
+    "ja": "域内の最高地点は天城山（標高1,406 m）です。",
+    "en": "Its highest point is Mount Amagi, at 1,406 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3276672"
+   },
+   "verification": "wikidata",
+   "qid": "Q3276672"
+  },
+  {
+   "id": "22222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼津市、伊東市、伊豆の国市、東伊豆町、河津町、西伊豆町 です。",
+    "en": "It shares land borders with Numazu, Ito, Izunokuni, Higashiizu, Kawazu, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22223": [
+  {
+   "id": "22223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.72 km²で、静岡県の35市町村中29番目の広さです。",
+    "en": "Omaezaki covers about 65.72 km², ranking 29 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 掛川市、菊川市、牧之原市 です。",
+    "en": "It shares land borders with Kakegawa, Kikugawa, Makinohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22224": [
+  {
+   "id": "22224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.41 km²で、静岡県の35市町村中24番目の広さです。",
+    "en": "Kikugawa covers about 94.41 km², ranking 24 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島田市、掛川市、御前崎市、牧之原市 です。",
+    "en": "It shares land borders with Shimada, Kakegawa, Omaezaki, Makinohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22225": [
+  {
+   "id": "22225-site-Q20042067",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "韮山反射炉",
+    "en": "Nirayama Reverberatory Furnaces"
+   },
+   "text": {
+    "ja": "韮山反射炉（史跡）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Nirayama Reverberatory Furnaces, a historic site, is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20042067"
+   },
+   "verification": "wikidata",
+   "qid": "Q20042067"
+  },
+  {
+   "id": "22225-site-Q11665155",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "願成就院",
+    "en": "Ganjōju-in Temple"
+   },
+   "text": {
+    "ja": "願成就院（仏教寺院）は国の史跡に指定されています。",
+    "en": "Ganjōju-in Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11665155"
+   },
+   "period": {
+    "ja": "1189年",
+    "en": "1189"
+   },
+   "verification": "wikidata",
+   "qid": "Q11665155"
+  },
+  {
+   "id": "22225-site-Q85774637",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "北江間横穴群",
+    "en": "Kitaema Cave Tombs"
+   },
+   "text": {
+    "ja": "北江間横穴群（遺跡）は国の史跡に指定されています。",
+    "en": "Kitaema Cave Tombs, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1375"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85774637"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85774637"
+  },
+  {
+   "id": "22225-site-Q11381368",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伝堀越御所跡",
+    "en": "Horigoe Gosho"
+   },
+   "text": {
+    "ja": "伝堀越御所跡（遺跡）は国の史跡に指定されています。",
+    "en": "Horigoe Gosho, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1381"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11381368"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11381368"
+  },
+  {
+   "id": "22225-site-Q11424729",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "地震動の擦痕",
+    "en": "Scratch due to the earthquake, Quakes recorded on the torpedo"
+   },
+   "text": {
+    "ja": "地震動の擦痕は国の天然記念物に指定されています。",
+    "en": "Scratch due to the earthquake, Quakes recorded on the torpedo is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1332"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11424729"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11424729"
+  },
+  {
+   "id": "22225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.84 km²で、静岡県の35市町村中23番目の広さです。",
+    "en": "Izunokuni covers about 94.84 km², ranking 23 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼津市、熱海市、伊東市、伊豆市、函南町 です。",
+    "en": "It shares land borders with Numazu, Atami, Ito, Izu, Kannami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22226": [
+  {
+   "id": "22226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約111.95 km²で、静岡県の35市町村中17番目の広さです。",
+    "en": "Makinohara covers about 111.95 km², ranking 17 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島田市、御前崎市、菊川市、吉田町 です。",
+    "en": "It shares land borders with Shimada, Omaezaki, Kikugawa, Yoshida."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22301": [
+  {
+   "id": "22301-site-Q3276672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天城山",
+    "en": "Mount Amagi"
+   },
+   "text": {
+    "ja": "天城山（山）があります。",
+    "en": "Home to Mount Amagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3276672"
+   },
+   "verification": "wikidata",
+   "qid": "Q3276672"
+  },
+  {
+   "id": "22301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78 km²で、静岡県の35市町村中27番目の広さです。",
+    "en": "Higashiizu covers about 78 km², ranking 27 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22301-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は25もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 25 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "賀茂郡に属しています（同じ郡：河津町、南伊豆町、松崎町、西伊豆町）。",
+    "en": "It belongs to 賀茂郡 district, together with Kawazu, Minamiizu, Matsuzaki, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊東市、伊豆市、河津町 です。",
+    "en": "It shares land borders with Ito, Izu, Kawazu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22302": [
+  {
+   "id": "22302-site-Q112061540",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "新町の大ソテツ",
+    "en": "Shinmachi no O Sotetsu"
+   },
+   "text": {
+    "ja": "新町の大ソテツは国の天然記念物に指定されています。",
+    "en": "Shinmachi no O Sotetsu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q112061540"
+   },
+   "verification": "wikidata",
+   "qid": "Q112061540"
+  },
+  {
+   "id": "22302-site-Q60577358",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "杉桙別命神社の大クス",
+    "en": "Giant Camphor Tree at Sugihokowake no Mikoto Shrine"
+   },
+   "text": {
+    "ja": "杉桙別命神社の大クスは国の天然記念物に指定されています。",
+    "en": "Giant Camphor Tree at Sugihokowake no Mikoto Shrine is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1344"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60577358"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60577358"
+  },
+  {
+   "id": "22302-site-Q3276672",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天城山",
+    "en": "Mount Amagi"
+   },
+   "text": {
+    "ja": "天城山（山）があります。",
+    "en": "Home to Mount Amagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3276672"
+   },
+   "verification": "wikidata",
+   "qid": "Q3276672"
+  },
+  {
+   "id": "22302-site-Q3396801",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "河津七滝ループ橋",
+    "en": "Kawazu-Nanadaru Loop Bridge"
+   },
+   "text": {
+    "ja": "河津七滝ループ橋（ループ橋）があります。",
+    "en": "Home to Kawazu-Nanadaru Loop Bridge (spiral bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3396801"
+   },
+   "period": {
+    "ja": "1981年",
+    "en": "1981"
+   },
+   "verification": "wikidata",
+   "qid": "Q3396801"
+  },
+  {
+   "id": "22302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約100.93 km²で、静岡県の35市町村中22番目の広さです。",
+    "en": "Kawazu covers about 100.93 km², ranking 22 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22302-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は108もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 108 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "賀茂郡に属しています（同じ郡：東伊豆町、南伊豆町、松崎町、西伊豆町）。",
+    "en": "It belongs to 賀茂郡 district, together with Higashiizu, Minamiizu, Matsuzaki, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下田市、伊豆市、東伊豆町、松崎町、西伊豆町 です。",
+    "en": "It shares land borders with Shimoda, Izu, Higashiizu, Matsuzaki, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22304": [
+  {
+   "id": "22304-site-Q11586512",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "石廊崎",
+    "en": "Cape Irō"
+   },
+   "text": {
+    "ja": "石廊崎（岬）があります。",
+    "en": "Home to Cape Irō (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11586512"
+   },
+   "verification": "wikidata",
+   "qid": "Q11586512"
+  },
+  {
+   "id": "22304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.21 km²で、静岡県の35市町村中18番目の広さです。",
+    "en": "Minamiizu covers about 110.21 km², ranking 18 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22304-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は646もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 646 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "賀茂郡に属しています（同じ郡：東伊豆町、河津町、松崎町、西伊豆町）。",
+    "en": "It belongs to 賀茂郡 district, together with Higashiizu, Kawazu, Matsuzaki, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22304-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下田市 です。",
+    "en": "It shares land borders with Shimoda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22305": [
+  {
+   "id": "22305-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.31 km²で、静岡県の35市町村中26番目の広さです。",
+    "en": "Matsuzaki covers about 85.31 km², ranking 26 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22305-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は75もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 75 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22305-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "賀茂郡に属しています（同じ郡：東伊豆町、河津町、南伊豆町、西伊豆町）。",
+    "en": "It belongs to 賀茂郡 district, together with Higashiizu, Kawazu, Minamiizu, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22305-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下田市、河津町、西伊豆町 です。",
+    "en": "It shares land borders with Shimoda, Kawazu, Nishiizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22306": [
+  {
+   "id": "22306-site-Q92141457",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "堂ヶ島天窓洞",
+    "en": "Dōgashima Tensōdō"
+   },
+   "text": {
+    "ja": "堂ヶ島天窓洞は国の天然記念物に指定されています。",
+    "en": "Dōgashima Tensōdō is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1337"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q92141457"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q92141457"
+  },
+  {
+   "id": "22306-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約105.65 km²で、静岡県の35市町村中20番目の広さです。",
+    "en": "Nishiizu covers about 105.65 km², ranking 20 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22306-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は148もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 148 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22306-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "賀茂郡に属しています（同じ郡：東伊豆町、河津町、南伊豆町、松崎町）。",
+    "en": "It belongs to 賀茂郡 district, together with Higashiizu, Kawazu, Minamiizu, Matsuzaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22306-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊豆市、河津町、松崎町 です。",
+    "en": "It shares land borders with Izu, Kawazu, Matsuzaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22325": [
+  {
+   "id": "22325-site-Q22118267",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "柏谷横穴群",
+    "en": "Kashiya Cave Tombs"
+   },
+   "text": {
+    "ja": "柏谷横穴群（遺跡）は国の史跡に指定されています。",
+    "en": "Kashiya Cave Tombs, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1374"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22118267"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22118267"
+  },
+  {
+   "id": "22325-site-Q1067417",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根山",
+    "en": "Mount Hakone"
+   },
+   "text": {
+    "ja": "箱根山（火山）があります。",
+    "en": "Home to Mount Hakone (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067417"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067417"
+  },
+  {
+   "id": "22325-site-Q1499172",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "月光天文台",
+    "en": "Gekko Observatory"
+   },
+   "text": {
+    "ja": "月光天文台（天文台）があります。",
+    "en": "Home to Gekko Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1499172"
+   },
+   "verification": "wikidata",
+   "qid": "Q1499172"
+  },
+  {
+   "id": "22325-site-Q11284656",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根峠",
+    "en": "Hakone Pass"
+   },
+   "text": {
+    "ja": "箱根峠（峠）があります。",
+    "en": "Home to Hakone Pass (mountain pass)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11284656"
+   },
+   "verification": "wikidata",
+   "qid": "Q11284656"
+  },
+  {
+   "id": "22325-born-Q310607",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "内田篤人",
+    "en": "Atsuto Uchida"
+   },
+   "text": {
+    "ja": "内田篤人（サッカー指導者・サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Atsuto Uchida (association football coach, association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310607"
+   },
+   "verification": "wikidata",
+   "qid": "Q310607"
+  },
+  {
+   "id": "22325-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.31 km²で、静岡県の35市町村中30番目の広さです。",
+    "en": "Kannami covers about 65.31 km², ranking 30 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22325-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田方郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 田方郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22325-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 箱根町、湯河原町、沼津市、熱海市、三島市、伊豆の国市 です。",
+    "en": "It shares land borders with Hakone, Yugawara, Numazu, Atami, Mishima, Izunokuni."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22341": [
+  {
+   "id": "22341-site-Q6349486",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "柿田川",
+    "en": "Kakita River"
+   },
+   "text": {
+    "ja": "柿田川は国の天然記念物に指定されています。",
+    "en": "Kakita River is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003728"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6349486"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q6349486"
+  },
+  {
+   "id": "22341-site-Q1170005",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "日本平観測所",
+    "en": "Nihondaira Observatory"
+   },
+   "text": {
+    "ja": "日本平観測所（天文台）があります。",
+    "en": "Home to Nihondaira Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1170005"
+   },
+   "verification": "wikidata",
+   "qid": "Q1170005"
+  },
+  {
+   "id": "22341-site-Q4439544",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ヤキイモステーション観測所",
+    "en": "JCPM Yakiimo Station"
+   },
+   "text": {
+    "ja": "ヤキイモステーション観測所（天文台）があります。",
+    "en": "Home to JCPM Yakiimo Station (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4439544"
+   },
+   "verification": "wikidata",
+   "qid": "Q4439544"
+  },
+  {
+   "id": "22341-born-Q2189088",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大榎克己",
+    "en": "Katsumi Oenoki"
+   },
+   "text": {
+    "ja": "大榎克己（サッカー指導者・サッカー選手、1965年生まれ）の出生地です。",
+    "en": "Birthplace of Katsumi Oenoki (association football coach, association football player, b. 1965)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2189088"
+   },
+   "verification": "wikidata",
+   "qid": "Q2189088"
+  },
+  {
+   "id": "22341-born-Q733014",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菊地直哉",
+    "en": "Naoya Kikuchi"
+   },
+   "text": {
+    "ja": "菊地直哉（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Naoya Kikuchi (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q733014"
+   },
+   "verification": "wikidata",
+   "qid": "Q733014"
+  },
+  {
+   "id": "22341-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "静岡県の35市町村の中で最も狭い自治体です（約8.83 km²）。",
+    "en": "Shimizu is the smallest of the 35 municipalities of Shizuoka Prefecture by area (about 8.83 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "駿東郡に属しています（同じ郡：長泉町、小山町）。",
+    "en": "It belongs to 駿東郡 district, together with Nagaizumi, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼津市、三島市、長泉町 です。",
+    "en": "It shares land borders with Numazu, Mishima, Nagaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22342": [
+  {
+   "id": "22342-site-Q11674114",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鮎壺の滝",
+    "en": "Ayutsubo Falls"
+   },
+   "text": {
+    "ja": "鮎壺の滝は国の天然記念物に指定されています。",
+    "en": "Ayutsubo Falls is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11674114"
+   },
+   "verification": "wikidata",
+   "qid": "Q11674114"
+  },
+  {
+   "id": "22342-site-Q85875400",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "世界一小さな公園",
+    "en": "World’s Smallest Park"
+   },
+   "text": {
+    "ja": "世界一小さな公園（公園）があります。",
+    "en": "Home to World’s Smallest Park (park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85875400"
+   },
+   "verification": "wikidata",
+   "qid": "Q85875400"
+  },
+  {
+   "id": "22342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約26.69 km²で、静岡県の35市町村中33番目の広さです。",
+    "en": "Nagaizumi covers about 26.69 km², ranking 33 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "駿東郡に属しています（同じ郡：清水町、小山町）。",
+    "en": "It belongs to 駿東郡 district, together with Shimizu, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沼津市、三島市、富士市、裾野市、清水町 です。",
+    "en": "It shares land borders with Numazu, Mishima, Fuji, Susono, Shimizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22344": [
+  {
+   "id": "22344-site-Q11526304",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "東口本宮冨士浅間神社",
+    "en": "Higashiguchi Hongu Fuji Sengen Shrine"
+   },
+   "text": {
+    "ja": "東口本宮冨士浅間神社（浅間神社）は、世界遺産「富士山-信仰の対象と芸術の源泉」の構成資産です。",
+    "en": "Higashiguchi Hongu Fuji Sengen Shrine, a Sengen shrine, is a component of the UNESCO World Heritage Site “Fujisan, sacred place and source of artistic inspiration”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11526304"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q11526304"
+  },
+  {
+   "id": "22344-site-Q1067417",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "箱根山",
+    "en": "Mount Hakone"
+   },
+   "text": {
+    "ja": "箱根山（火山）があります。",
+    "en": "Home to Mount Hakone (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1067417"
+   },
+   "verification": "wikidata",
+   "qid": "Q1067417"
+  },
+  {
+   "id": "22344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約132.1 km²で、静岡県の35市町村中15番目の広さです。",
+    "en": "Oyama covers about 132.1 km², ranking 15 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "駿東郡に属しています（同じ郡：清水町、長泉町）。",
+    "en": "It belongs to 駿東郡 district, together with Shimizu, Nagaizumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南足柄市、山北町、箱根町、富士吉田市、山中湖村、富士宮市 ほか1 です。",
+    "en": "It shares land borders with Minamiashigara, Yamakita, Hakone, Fujiyoshida, Yamanakako, Fujinomiya and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22424": [
+  {
+   "id": "22424-site-Q11611985",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "能満寺のソテツ",
+    "en": "Nomanji no Sotetsu"
+   },
+   "text": {
+    "ja": "能満寺のソテツは国の天然記念物に指定されています。",
+    "en": "Nomanji no Sotetsu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11611985"
+   },
+   "verification": "wikidata",
+   "qid": "Q11611985"
+  },
+  {
+   "id": "22424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.78 km²で、静岡県の35市町村中34番目の広さです。",
+    "en": "Yoshida covers about 20.78 km², ranking 34 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "榛原郡に属しています（同じ郡：川根本町）。",
+    "en": "It belongs to 榛原郡 district, together with Kawanehon."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島田市、焼津市、牧之原市 です。",
+    "en": "It shares land borders with Shimada, Yaizu, Makinohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22429": [
+  {
+   "id": "22429-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約497.71 km²で、静岡県の35市町村中3番目の広さです。",
+    "en": "Kawanehon covers about 497.71 km², ranking 3 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22429-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "榛原郡に属しています（同じ郡：吉田町）。",
+    "en": "It belongs to 榛原郡 district, together with Yoshida."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22429-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、静岡市葵区、浜松市天竜区、島田市 です。",
+    "en": "It shares land borders with Iida, Aoi, Tenryu, Shimada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "22461": [
+  {
+   "id": "22461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.22 km²で、静岡県の35市町村中14番目の広さです。",
+    "en": "Mori covers about 134.22 km², ranking 14 of 35 in Shizuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "周智郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 周智郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "22461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市天竜区、島田市、磐田市、掛川市、袋井市 です。",
+    "en": "It shares land borders with Tenryu, Shimada, Iwata, Kakegawa, Fukuroi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,2011 @@
+{
+ "31201": [
+  {
+   "id": "31201-site-Q780905",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳥取砂丘",
+    "en": "Tottori Sand Dunes"
+   },
+   "text": {
+    "ja": "鳥取砂丘は国の天然記念物に指定されています。",
+    "en": "Tottori Sand Dunes is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2127"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q780905"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q780905"
+  },
+  {
+   "id": "31201-site-Q1073699",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鳥取城",
+    "en": "Tottori Castle"
+   },
+   "text": {
+    "ja": "鳥取城（日本の城）は国の史跡に指定されています。",
+    "en": "Tottori Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1073699"
+   },
+   "verification": "wikidata",
+   "qid": "Q1073699"
+  },
+  {
+   "id": "31201-site-Q3192708",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "観音院",
+    "en": "Kannon-in Temple"
+   },
+   "text": {
+    "ja": "観音院は国の名勝に指定されています。",
+    "en": "Kannon-in Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3192708"
+   },
+   "period": {
+    "ja": "1632年",
+    "en": "1632"
+   },
+   "verification": "wikidata",
+   "qid": "Q3192708"
+  },
+  {
+   "id": "31201-site-Q11420256",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "因幡国庁跡",
+    "en": "Inaba provincial office"
+   },
+   "text": {
+    "ja": "因幡国庁跡（遺跡）は国の史跡に指定されています。",
+    "en": "Inaba provincial office, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2135"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11420256"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11420256"
+  },
+  {
+   "id": "31201-site-Q11538863",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "梶山古墳",
+    "en": "Kajiyama Kofun"
+   },
+   "text": {
+    "ja": "梶山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kajiyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2136"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11538863"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11538863"
+  },
+  {
+   "id": "31201-site-Q6202742",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "仁風閣",
+    "en": "Jinpūkaku"
+   },
+   "text": {
+    "ja": "仁風閣（西洋館）は国の重要文化財です。",
+    "en": "Jinpūkaku, a Western-style building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6202742"
+   },
+   "period": {
+    "ja": "1907年",
+    "en": "1907"
+   },
+   "verification": "wikidata",
+   "qid": "Q6202742"
+  },
+  {
+   "id": "31201-site-Q245830",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "鳥取東照宮",
+    "en": "Tottori Tōshō-gū"
+   },
+   "text": {
+    "ja": "鳥取東照宮（東照宮）は国の重要文化財です。",
+    "en": "Tottori Tōshō-gū, a Tōshō-gū, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q245830"
+   },
+   "verification": "wikidata",
+   "qid": "Q245830"
+  },
+  {
+   "id": "31201-site-Q1993908",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鳥取市さじアストロパーク",
+    "en": "Saji Observatory"
+   },
+   "text": {
+    "ja": "鳥取市さじアストロパーク（天文台）があります。",
+    "en": "Home to Saji Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1993908"
+   },
+   "verification": "wikidata",
+   "qid": "Q1993908"
+  },
+  {
+   "id": "31201-site-Q4707652",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鳥取県立博物館",
+    "en": "Tottori Prefectural Museum"
+   },
+   "text": {
+    "ja": "鳥取県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Tottori Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4707652"
+   },
+   "verification": "wikidata",
+   "qid": "Q4707652"
+  },
+  {
+   "id": "31201-site-Q7415842",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "砂の美術館",
+    "en": "Sand Museum"
+   },
+   "text": {
+    "ja": "砂の美術館（美術館）があります。",
+    "en": "Home to Sand Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7415842"
+   },
+   "verification": "wikidata",
+   "qid": "Q7415842"
+  },
+  {
+   "id": "31201-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "鳥取県の19市町村の中で最も広い自治体です（約767.01 km²）。",
+    "en": "Tottori is the largest of the 19 municipalities of Tottori Prefecture by area (about 767.01 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は42もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 42 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新温泉町、岩美町、若桜町、智頭町、八頭町、三朝町 ほか3 です。",
+    "en": "It shares land borders with Shin'onsen, Iwami, Wakasa, Chizu, Yazu, Misasa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31202": [
+  {
+   "id": "31202-site-Q1077275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中海",
+    "en": "Nakaumi"
+   },
+   "text": {
+    "ja": "中海はラムサール条約の登録湿地です。",
+    "en": "Nakaumi is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1077275"
+   },
+   "verification": "wikidata",
+   "qid": "Q1077275"
+  },
+  {
+   "id": "31202-site-Q6933533",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "妻木晩田遺跡",
+    "en": "Mukibanda Site"
+   },
+   "text": {
+    "ja": "妻木晩田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mukibanda Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3221"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6933533"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218159"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q6933533"
+  },
+  {
+   "id": "31202-site-Q11465536",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "尾高城",
+    "en": "Odaka Castle"
+   },
+   "text": {
+    "ja": "尾高城（日本の城）は国の史跡に指定されています。",
+    "en": "Odaka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004188"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11465536"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11465536"
+  },
+  {
+   "id": "31202-site-Q11593811",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福市遺跡",
+    "en": "Fukuichi Site"
+   },
+   "text": {
+    "ja": "福市遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Fukuichi Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2131"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11593811"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206123"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11593811"
+  },
+  {
+   "id": "31202-site-Q251160",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大神山神社",
+    "en": "Ōgamiyama Shrine"
+   },
+   "text": {
+    "ja": "大神山神社（神社）は国の重要文化財です。",
+    "en": "Ōgamiyama Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251160"
+   },
+   "verification": "wikidata",
+   "qid": "Q251160"
+  },
+  {
+   "id": "31202-site-Q11604077",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "米子城",
+    "en": "Yonago Castle"
+   },
+   "text": {
+    "ja": "米子城（日本の城）があります。",
+    "en": "Home to Yonago Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11604077"
+   },
+   "verification": "wikidata",
+   "qid": "Q11604077"
+  },
+  {
+   "id": "31202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約132.72 km²で、鳥取県の19市町村中12番目の広さです。",
+    "en": "Yonago covers about 132.72 km², ranking 12 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 境港市、日吉津村、大山町、南部町、伯耆町、安来市 です。",
+    "en": "It shares land borders with Sakaiminato, Hiezu, Daisen, Nanbu, Hoki, Yasugi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31203": [
+  {
+   "id": "31203-site-Q11497222",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "打吹玉川",
+    "en": "Utsubuki-tamagawa"
+   },
+   "text": {
+    "ja": "打吹玉川は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Utsubuki-tamagawa is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/51"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11497222"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125367"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11497222"
+  },
+  {
+   "id": "31203-site-Q63253503",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三明寺古墳",
+    "en": "Sanmyōji Kofun"
+   },
+   "text": {
+    "ja": "三明寺古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sanmyōji Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2106"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q63253503"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q63253503"
+  },
+  {
+   "id": "31203-site-Q116776991",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "阿弥大寺古墳群",
+    "en": "Amidaji Kofun Cluster"
+   },
+   "text": {
+    "ja": "阿弥大寺古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Amidaji Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2138"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q116776991"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q116776991"
+  },
+  {
+   "id": "31203-site-Q116783841",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大原廃寺塔跡",
+    "en": "Ōhara temple ruins"
+   },
+   "text": {
+    "ja": "大原廃寺塔跡（廃寺）は国の史跡に指定されています。",
+    "en": "Ōhara temple ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2117"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q116783841"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q116783841"
+  },
+  {
+   "id": "31203-site-Q7828506",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鳥取二十世紀梨記念館",
+    "en": "Tottori Nijisseiki Pear Museum"
+   },
+   "text": {
+    "ja": "鳥取二十世紀梨記念館（都道府県立博物館）があります。",
+    "en": "Home to Tottori Nijisseiki Pear Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7828506"
+   },
+   "verification": "wikidata",
+   "qid": "Q7828506"
+  },
+  {
+   "id": "31203-born-Q6782704",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福井理人",
+    "en": "Masato Fukui"
+   },
+   "text": {
+    "ja": "福井理人（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Masato Fukui (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6782704"
+   },
+   "verification": "wikidata",
+   "qid": "Q6782704"
+  },
+  {
+   "id": "31203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約272.67 km²で、鳥取県の19市町村中3番目の広さです。",
+    "en": "Kurayoshi covers about 272.67 km², ranking 3 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三朝町、湯梨浜町、琴浦町、北栄町、江府町、真庭市 です。",
+    "en": "It shares land borders with Misasa, Yurihama, Kotoura, Hokuei, Kofu, Maniwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31204": [
+  {
+   "id": "31204-site-Q1077275",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中海",
+    "en": "Nakaumi"
+   },
+   "text": {
+    "ja": "中海はラムサール条約の登録湿地です。",
+    "en": "Nakaumi is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1077275"
+   },
+   "verification": "wikidata",
+   "qid": "Q1077275"
+  },
+  {
+   "id": "31204-born-Q3246919",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大部由美",
+    "en": "Yumi Obe"
+   },
+   "text": {
+    "ja": "大部由美（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Yumi Obe (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3246919"
+   },
+   "verification": "wikidata",
+   "qid": "Q3246919"
+  },
+  {
+   "id": "31204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.17 km²で、鳥取県の19市町村中18番目の広さです。",
+    "en": "Sakaiminato covers about 29.17 km², ranking 18 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市、松江市、安来市 です。",
+    "en": "It shares land borders with Yonago, Matsue, Yasugi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31302": [
+  {
+   "id": "31302-site-Q116413203",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩井廃寺",
+    "en": "Iwai Haiji"
+   },
+   "text": {
+    "ja": "岩井廃寺（廃寺）は国の史跡に指定されています。",
+    "en": "Iwai Haiji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2107"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q116413203"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217189"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q116413203"
+  },
+  {
+   "id": "31302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約122.58 km²で、鳥取県の19市町村中14番目の広さです。",
+    "en": "Iwami covers about 122.58 km², ranking 14 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31302-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は524もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 524 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩美郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 岩美郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新温泉町、鳥取市 です。",
+    "en": "It shares land borders with Shin'onsen, Tottori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31325": [
+  {
+   "id": "31325-site-Q11616547",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "若桜宿",
+    "en": "Wakasa-juku"
+   },
+   "text": {
+    "ja": "若桜宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Wakasa-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000130"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11616547"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/518154"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11616547"
+  },
+  {
+   "id": "31325-site-Q11616557",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "若桜鬼ヶ城",
+    "en": "Wakasa Oniga Castle"
+   },
+   "text": {
+    "ja": "若桜鬼ヶ城（日本の城）は国の史跡に指定されています。",
+    "en": "Wakasa Oniga Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11616557"
+   },
+   "period": {
+    "ja": "1200年",
+    "en": "1200"
+   },
+   "verification": "wikidata",
+   "qid": "Q11616557"
+  },
+  {
+   "id": "31325-site-Q11361658",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "不動院岩屋堂",
+    "en": "Fudō-in Iwaya-dō Temple"
+   },
+   "text": {
+    "ja": "不動院岩屋堂（仏教寺院）は国の重要文化財です。",
+    "en": "Fudō-in Iwaya-dō Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361658"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361658"
+  },
+  {
+   "id": "31325-site-Q6921386",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "氷ノ山",
+    "en": "Mount Hyōno"
+   },
+   "text": {
+    "ja": "氷ノ山（山）があります。",
+    "en": "Home to Mount Hyōno (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921386"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921386"
+  },
+  {
+   "id": "31325-site-Q6922199",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三室山 (兵庫県・鳥取県)",
+    "en": "Mount Mimuro"
+   },
+   "text": {
+    "ja": "三室山 (兵庫県・鳥取県)（山）があります。",
+    "en": "Home to Mount Mimuro (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922199"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922199"
+  },
+  {
+   "id": "31325-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約199.62 km²で、鳥取県の19市町村中7番目の広さです。",
+    "en": "Wakasa covers about 199.62 km², ranking 7 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31325-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八頭郡に属しています（同じ郡：智頭町、八頭町）。",
+    "en": "It belongs to 八頭郡 district, together with Chizu, Yazu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31325-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 養父市、宍粟市、香美町、新温泉町、鳥取市、智頭町 ほか2 です。",
+    "en": "It shares land borders with Yabu, Shiso, Kami, Shin'onsen, Tottori, Chizu and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31328": [
+  {
+   "id": "31328-site-Q6080401",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "石谷家住宅",
+    "en": "Ishitani Residence"
+   },
+   "text": {
+    "ja": "石谷家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Ishitani Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6080401"
+   },
+   "verification": "wikidata",
+   "qid": "Q6080401"
+  },
+  {
+   "id": "31328-site-Q6922351",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "那岐山",
+    "en": "Mount Nagi"
+   },
+   "text": {
+    "ja": "那岐山（山）があります。",
+    "en": "Home to Mount Nagi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922351"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922351"
+  },
+  {
+   "id": "31328-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約225.2 km²で、鳥取県の19市町村中5番目の広さです。",
+    "en": "Chizu covers about 225.2 km², ranking 5 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31328-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八頭郡に属しています（同じ郡：若桜町、八頭町）。",
+    "en": "It belongs to 八頭郡 district, together with Wakasa, Yazu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31328-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、若桜町、八頭町、津山市、美作市、奈義町 ほか1 です。",
+    "en": "It shares land borders with Tottori, Wakasa, Yazu, Tsuyama, Mimasaka, Nagi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31329": [
+  {
+   "id": "31329-site-Q116233928",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "土師百井廃寺跡",
+    "en": "Hajimomoi temple ruins"
+   },
+   "text": {
+    "ja": "土師百井廃寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Hajimomoi temple ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2108"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q116233928"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q116233928"
+  },
+  {
+   "id": "31329-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約207.17 km²で、鳥取県の19市町村中6番目の広さです。",
+    "en": "Yazu covers about 207.17 km², ranking 6 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31329-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八頭郡に属しています（同じ郡：若桜町、智頭町）。",
+    "en": "It belongs to 八頭郡 district, together with Wakasa, Chizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31329-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、若桜町、智頭町 です。",
+    "en": "It shares land borders with Tottori, Wakasa, Chizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31364": [
+  {
+   "id": "31364-site-Q3471689",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "三仏寺",
+    "en": "Sanbutsu-ji Temple"
+   },
+   "text": {
+    "ja": "三仏寺（仏教寺院）は国宝に指定されています。",
+    "en": "Sanbutsu-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3471689"
+   },
+   "period": {
+    "ja": "706年",
+    "en": "706"
+   },
+   "verification": "wikidata",
+   "qid": "Q3471689"
+  },
+  {
+   "id": "31364-site-Q19826408",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "投入堂",
+    "en": "Nageire-dō"
+   },
+   "text": {
+    "ja": "投入堂（仏堂）は国宝に指定されています。",
+    "en": "Nageire-dō, a dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2940"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q19826408"
+    }
+   ],
+   "period": {
+    "ja": "1904年指定",
+    "en": "designated 1904"
+   },
+   "verification": "official",
+   "qid": "Q19826408"
+  },
+  {
+   "id": "31364-site-Q6922220",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三徳山",
+    "en": "Mount Mitoku"
+   },
+   "text": {
+    "ja": "三徳山は国の名勝に指定されています。",
+    "en": "Mount Mitoku is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2114"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6922220"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q6922220"
+  },
+  {
+   "id": "31364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約234.04 km²で、鳥取県の19市町村中4番目の広さです。",
+    "en": "Misasa covers about 234.04 km², ranking 4 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東伯郡に属しています（同じ郡：湯梨浜町、琴浦町、北栄町）。",
+    "en": "It belongs to 東伯郡 district, together with Yurihama, Kotoura, Hokuei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、倉吉市、湯梨浜町、真庭市、鏡野町 です。",
+    "en": "It shares land borders with Tottori, Kurayoshi, Yurihama, Maniwa, Kagamino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31370": [
+  {
+   "id": "31370-site-Q22118520",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "北山古墳",
+    "en": "Kitayama Kofun"
+   },
+   "text": {
+    "ja": "北山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kitayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2137"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22118520"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22118520"
+  },
+  {
+   "id": "31370-site-Q109359259",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "橋津古墳群",
+    "en": "Hashizu Kofun Cluster"
+   },
+   "text": {
+    "ja": "橋津古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Hashizu Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2128"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109359259"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109359259"
+  },
+  {
+   "id": "31370-site-Q245734",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "倭文神社",
+    "en": "Shitori Shrine"
+   },
+   "text": {
+    "ja": "倭文神社（神社）があります。",
+    "en": "Home to Shitori Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q245734"
+   },
+   "verification": "wikidata",
+   "qid": "Q245734"
+  },
+  {
+   "id": "31370-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.1 km²で、鳥取県の19市町村中16番目の広さです。",
+    "en": "Yurihama covers about 78.1 km², ranking 16 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31370-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は127もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 127 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31370-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東伯郡に属しています（同じ郡：三朝町、琴浦町、北栄町）。",
+    "en": "It belongs to 東伯郡 district, together with Misasa, Kotoura, Hokuei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31370-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥取市、倉吉市、三朝町、北栄町 です。",
+    "en": "It shares land borders with Tottori, Kurayoshi, Misasa, Hokuei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31371": [
+  {
+   "id": "31371-site-Q11500407",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "斎尾廃寺跡",
+    "en": "Sainoo Haiji Ruins"
+   },
+   "text": {
+    "ja": "斎尾廃寺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Sainoo Haiji Ruins is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2118"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11500407"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11500407"
+  },
+  {
+   "id": "31371-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約140.28 km²で、鳥取県の19市町村中9番目の広さです。",
+    "en": "Kotoura covers about 140.28 km², ranking 9 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31371-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東伯郡に属しています（同じ郡：三朝町、湯梨浜町、北栄町）。",
+    "en": "It belongs to 東伯郡 district, together with Misasa, Yurihama, Hokuei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31371-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉吉市、北栄町、大山町、江府町 です。",
+    "en": "It shares land borders with Kurayoshi, Hokuei, Daisen, Kofu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31372": [
+  {
+   "id": "31372-site-Q11661221",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "青山剛昌ふるさと館",
+    "en": "Gōshō Aoyama Manga Factory"
+   },
+   "text": {
+    "ja": "青山剛昌ふるさと館（博物館）があります。",
+    "en": "Home to Gōshō Aoyama Manga Factory (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11661221"
+   },
+   "verification": "wikidata",
+   "qid": "Q11661221"
+  },
+  {
+   "id": "31372-born-Q313945",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青山剛昌",
+    "en": "Gosho Aoyama"
+   },
+   "text": {
+    "ja": "青山剛昌（日本の漫画家・アニメーター、1963年生まれ）の出生地です。",
+    "en": "Birthplace of Gosho Aoyama (mangaka, animator, b. 1963)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q313945"
+   },
+   "verification": "wikidata",
+   "qid": "Q313945"
+  },
+  {
+   "id": "31372-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.06 km²で、鳥取県の19市町村中17番目の広さです。",
+    "en": "Hokuei covers about 57.06 km², ranking 17 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31372-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東伯郡に属しています（同じ郡：三朝町、湯梨浜町、琴浦町）。",
+    "en": "It belongs to 東伯郡 district, together with Misasa, Yurihama, Kotoura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31372-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉吉市、湯梨浜町、琴浦町 です。",
+    "en": "It shares land borders with Kurayoshi, Yurihama, Kotoura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31384": [
+  {
+   "id": "31384-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "鳥取県の19市町村の中で最も狭い自治体です（約4.21 km²）。",
+    "en": "Hiezu is the smallest of the 19 municipalities of Tottori Prefecture by area (about 4.21 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西伯郡に属しています（同じ郡：大山町、南部町、伯耆町）。",
+    "en": "It belongs to 西伯郡 district, together with Daisen, Nanbu, Hoki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市 です。",
+    "en": "It shares land borders with Yonago."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31386": [
+  {
+   "id": "31386-site-Q97199225",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大山町所子",
+    "en": "Tokorogo"
+   },
+   "text": {
+    "ja": "大山町所子は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tokorogo is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000110"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97199225"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/271036"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q97199225"
+  },
+  {
+   "id": "31386-site-Q6933533",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "妻木晩田遺跡",
+    "en": "Mukibanda Site"
+   },
+   "text": {
+    "ja": "妻木晩田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mukibanda Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3221"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6933533"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218159"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q6933533"
+  },
+  {
+   "id": "31386-site-Q251160",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大神山神社",
+    "en": "Ōgamiyama Shrine"
+   },
+   "text": {
+    "ja": "大神山神社（神社）は国の重要文化財です。",
+    "en": "Ōgamiyama Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251160"
+   },
+   "verification": "wikidata",
+   "qid": "Q251160"
+  },
+  {
+   "id": "31386-site-Q3012163",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大山寺",
+    "en": "Daisen-ji Temple"
+   },
+   "text": {
+    "ja": "大山寺（仏教寺院）は国の重要文化財です。",
+    "en": "Daisen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3012163"
+   },
+   "period": {
+    "ja": "718年",
+    "en": "718"
+   },
+   "verification": "wikidata",
+   "qid": "Q3012163"
+  },
+  {
+   "id": "31386-site-Q11655087",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "門脇家住宅",
+    "en": "Kadowaki Residence"
+   },
+   "text": {
+    "ja": "門脇家住宅（日本の民家）は国の重要文化財です。",
+    "en": "Kadowaki Residence, a minka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11655087"
+   },
+   "verification": "wikidata",
+   "qid": "Q11655087"
+  },
+  {
+   "id": "31386-site-Q715498",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大山",
+    "en": "Daisen"
+   },
+   "text": {
+    "ja": "大山（成層火山）があります。",
+    "en": "Home to Daisen (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q715498"
+   },
+   "verification": "wikidata",
+   "qid": "Q715498"
+  },
+  {
+   "id": "31386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約190.17 km²で、鳥取県の19市町村中8番目の広さです。",
+    "en": "Daisen covers about 190.17 km², ranking 8 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西伯郡に属しています（同じ郡：日吉津村、南部町、伯耆町）。",
+    "en": "It belongs to 西伯郡 district, together with Hiezu, Nanbu, Hoki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市、琴浦町、伯耆町、江府町 です。",
+    "en": "It shares land borders with Yonago, Kotoura, Hoki, Kofu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31389": [
+  {
+   "id": "31389-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約114.29 km²で、鳥取県の19市町村中15番目の広さです。",
+    "en": "Nanbu covers about 114.29 km², ranking 15 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31389-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西伯郡に属しています（同じ郡：日吉津村、大山町、伯耆町）。",
+    "en": "It belongs to 西伯郡 district, together with Hiezu, Daisen, Hoki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31389-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市、伯耆町、日南町、日野町、安来市 です。",
+    "en": "It shares land borders with Yonago, Hoki, Nichinan, Hino, Yasugi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31390": [
+  {
+   "id": "31390-site-Q9047014",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "植田正治写真美術館",
+    "en": "Shoji Ueda Museum of Photography"
+   },
+   "text": {
+    "ja": "植田正治写真美術館（美術館）があります。",
+    "en": "Home to Shoji Ueda Museum of Photography (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q9047014"
+   },
+   "verification": "wikidata",
+   "qid": "Q9047014"
+  },
+  {
+   "id": "31390-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約139.75 km²で、鳥取県の19市町村中10番目の広さです。",
+    "en": "Hoki covers about 139.75 km², ranking 10 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31390-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西伯郡に属しています（同じ郡：日吉津村、大山町、南部町）。",
+    "en": "It belongs to 西伯郡 district, together with Hiezu, Daisen, Nanbu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31390-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 米子市、大山町、南部町、日野町、江府町 です。",
+    "en": "It shares land borders with Yonago, Daisen, Nanbu, Hino, Kofu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31401": [
+  {
+   "id": "31401-site-Q8536381",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "道後山",
+    "en": "Mount Dōgo"
+   },
+   "text": {
+    "ja": "道後山（山）があります。",
+    "en": "Home to Mount Dōgo (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8536381"
+   },
+   "verification": "wikidata",
+   "qid": "Q8536381"
+  },
+  {
+   "id": "31401-site-Q6923566",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "船通山",
+    "en": "Mount Sentsū"
+   },
+   "text": {
+    "ja": "船通山（山）があります。",
+    "en": "Home to Mount Sentsū (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923566"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923566"
+  },
+  {
+   "id": "31401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約341.74 km²で、鳥取県の19市町村中2番目の広さです。",
+    "en": "Nichinan covers about 341.74 km², ranking 2 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日野郡に属しています（同じ郡：日野町、江府町）。",
+    "en": "It belongs to 日野郡 district, together with Hino, Kofu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南部町、日野町、安来市、奥出雲町、新見市、庄原市 です。",
+    "en": "It shares land borders with Nanbu, Hino, Yasugi, Okuizumo, Niimi, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31402": [
+  {
+   "id": "31402-site-Q6921385",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "宝仏山",
+    "en": "Mount Hobutsu"
+   },
+   "text": {
+    "ja": "宝仏山（山）があります。",
+    "en": "Home to Mount Hobutsu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921385"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921385"
+  },
+  {
+   "id": "31402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.29 km²で、鳥取県の19市町村中11番目の広さです。",
+    "en": "Hino covers about 134.29 km², ranking 11 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日野郡に属しています（同じ郡：日南町、江府町）。",
+    "en": "It belongs to 日野郡 district, together with Nichinan, Kofu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南部町、伯耆町、日南町、江府町、新見市、新庄村 です。",
+    "en": "It shares land borders with Nanbu, Hoki, Nichinan, Kofu, Niimi, Shinjo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "31403": [
+  {
+   "id": "31403-site-Q6921385",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "宝仏山",
+    "en": "Mount Hobutsu"
+   },
+   "text": {
+    "ja": "宝仏山（山）があります。",
+    "en": "Home to Mount Hobutsu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921385"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921385"
+  },
+  {
+   "id": "31403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約124.8 km²で、鳥取県の19市町村中13番目の広さです。",
+    "en": "Kofu covers about 124.8 km², ranking 13 of 19 in Tottori Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日野郡に属しています（同じ郡：日南町、日野町）。",
+    "en": "It belongs to 日野郡 district, together with Nichinan, Hino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "31403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 倉吉市、琴浦町、大山町、伯耆町、日野町、真庭市 ほか1 です。",
+    "en": "It shares land borders with Kurayoshi, Kotoura, Daisen, Hoki, Hino, Maniwa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

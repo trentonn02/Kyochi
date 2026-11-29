@@ -1,0 +1,3113 @@
+{
+ "30201": [
+  {
+   "id": "30201-site-Q11475228",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岩橋千塚古墳群",
+    "en": "Iwase Senzuka Kofun Group"
+   },
+   "text": {
+    "ja": "岩橋千塚古墳群は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Iwase Senzuka Kofun Group is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2070"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11475228"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202376"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11475228"
+  },
+  {
+   "id": "30201-site-Q11417713",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "和歌浦",
+    "en": "Wakaura"
+   },
+   "text": {
+    "ja": "和歌浦は国の名勝に指定されています。",
+    "en": "Wakaura is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003687"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11417713"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11417713"
+  },
+  {
+   "id": "30201-site-Q1151269",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "和歌山城",
+    "en": "Wakayama Castle"
+   },
+   "text": {
+    "ja": "和歌山城（日本の城）は国の史跡に指定されています。",
+    "en": "Wakayama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151269"
+   },
+   "period": {
+    "ja": "1585年",
+    "en": "1585"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151269"
+  },
+  {
+   "id": "30201-site-Q11666865",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "養翠園",
+    "en": "Yōsui-en"
+   },
+   "text": {
+    "ja": "養翠園は国の名勝に指定されています。",
+    "en": "Yōsui-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2098"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11666865"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11666865"
+  },
+  {
+   "id": "30201-site-Q11417320",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "和歌山城西之丸庭園",
+    "en": "Wakayama Castle Nishinomaru Garden"
+   },
+   "text": {
+    "ja": "和歌山城西之丸庭園は国の名勝に指定されています。",
+    "en": "Wakayama Castle Nishinomaru Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2097"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11417320"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11417320"
+  },
+  {
+   "id": "30201-site-Q11153117",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "紀三井寺",
+    "en": "Kimii-dera Temple"
+   },
+   "text": {
+    "ja": "紀三井寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kimii-dera Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11153117"
+   },
+   "period": {
+    "ja": "770年",
+    "en": "770"
+   },
+   "verification": "wikidata",
+   "qid": "Q11153117"
+  },
+  {
+   "id": "30201-site-Q11605047",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "紀州東照宮",
+    "en": "Kishū Tōshō-gū"
+   },
+   "text": {
+    "ja": "紀州東照宮（東照宮）は国の重要文化財です。",
+    "en": "Kishū Tōshō-gū, a Tōshō-gū, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11605047"
+   },
+   "verification": "wikidata",
+   "qid": "Q11605047"
+  },
+  {
+   "id": "30201-site-Q11417714",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "和歌浦天満宮",
+    "en": "Wakaura Tenmangū"
+   },
+   "text": {
+    "ja": "和歌浦天満宮（天満宮）は国の重要文化財です。",
+    "en": "Wakaura Tenmangū, a Tenmangū (worship), is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417714"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417714"
+  },
+  {
+   "id": "30201-site-Q3045404",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "紀淡海峡",
+    "en": "Kitan Strait"
+   },
+   "text": {
+    "ja": "紀淡海峡（海峡）があります。",
+    "en": "Home to Kitan Strait (strait)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3045404"
+   },
+   "verification": "wikidata",
+   "qid": "Q3045404"
+  },
+  {
+   "id": "30201-site-Q7820112",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "友ヶ島",
+    "en": "Tomogashima"
+   },
+   "text": {
+    "ja": "友ヶ島（島嶼群）があります。",
+    "en": "Home to Tomogashima (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7820112"
+   },
+   "verification": "wikidata",
+   "qid": "Q7820112"
+  },
+  {
+   "id": "30201-born-Q252785",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松下幸之助",
+    "en": "Kōnosuke Matsushita"
+   },
+   "text": {
+    "ja": "松下幸之助（起業家・実業家、1894年生まれ）の出生地です。",
+    "en": "Birthplace of Kōnosuke Matsushita (entrepreneur, businessperson, b. 1894)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q252785"
+   },
+   "verification": "wikidata",
+   "qid": "Q252785"
+  },
+  {
+   "id": "30201-born-Q319664",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "徳川吉宗",
+    "en": "Tokugawa Yoshimune"
+   },
+   "text": {
+    "ja": "徳川吉宗（侍・政治家、1684年生まれ）の出生地です。",
+    "en": "Birthplace of Tokugawa Yoshimune (samurai, politician, b. 1684)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q319664"
+   },
+   "verification": "wikidata",
+   "qid": "Q319664"
+  },
+  {
+   "id": "30201-born-Q306122",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "hyde",
+    "en": "Hyde"
+   },
+   "text": {
+    "ja": "hyde（俳優・作曲家、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Hyde (actor, composer, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q306122"
+   },
+   "verification": "wikidata",
+   "qid": "Q306122"
+  },
+  {
+   "id": "30201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約209.36 km²で、和歌山県の30市町村中7番目の広さです。",
+    "en": "Wakayama covers about 209.36 km², ranking 7 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は460もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 460 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阪南市、岬町、海南市、紀の川市、岩出市 です。",
+    "en": "It shares land borders with Hannan, Misaki, Kainan, Kinokawa, Iwade."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30202": [
+  {
+   "id": "30202-site-Q2972129g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長保寺",
+    "en": "Chōhō-ji Temple"
+   },
+   "text": {
+    "ja": "長保寺には国宝に指定されたものが3件あります（長保寺本堂、長保寺大門、長保寺多宝塔）。",
+    "en": "Chōhō-ji Temple holds 3 designated National Treasures of Japan, including 長保寺本堂, 長保寺大門, 長保寺多宝塔."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2972129"
+   },
+   "period": {
+    "ja": "1000年",
+    "en": "1000"
+   },
+   "verification": "wikidata",
+   "qid": "Q2972129"
+  },
+  {
+   "id": "30202-site-Q11418976",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "善福院",
+    "en": "Zenpuku-in Temple"
+   },
+   "text": {
+    "ja": "善福院（仏教寺院）は国宝に指定されています。",
+    "en": "Zenpuku-in Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11418976"
+   },
+   "period": {
+    "ja": "1215年",
+    "en": "1215"
+   },
+   "verification": "wikidata",
+   "qid": "Q11418976"
+  },
+  {
+   "id": "30202-site-Q107020548",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "善福院釈迦堂",
+    "en": null
+   },
+   "text": {
+    "ja": "善福院釈迦堂（釈迦堂）は国宝に指定されています。",
+    "en": "善福院釈迦堂, a Shaka-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2840"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020548"
+    }
+   ],
+   "period": {
+    "ja": "1904年指定",
+    "en": "designated 1904"
+   },
+   "verification": "official",
+   "qid": "Q107020548"
+  },
+  {
+   "id": "30202-site-Q11562906",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "温山荘園",
+    "en": "Onzansō-en"
+   },
+   "text": {
+    "ja": "温山荘園は国の名勝に指定されています。",
+    "en": "Onzansō-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003667"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11562906"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11562906"
+  },
+  {
+   "id": "30202-born-Q295162",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小野田寛郎",
+    "en": "Hiroo Onoda"
+   },
+   "text": {
+    "ja": "小野田寛郎（教員・士官、1922年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroo Onoda (teacher, military officer, b. 1922)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q295162"
+   },
+   "verification": "wikidata",
+   "qid": "Q295162"
+  },
+  {
+   "id": "30202-born-Q310596",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "駒野友一",
+    "en": "Yūichi Komano"
+   },
+   "text": {
+    "ja": "駒野友一（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Yūichi Komano (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310596"
+   },
+   "verification": "wikidata",
+   "qid": "Q310596"
+  },
+  {
+   "id": "30202-born-Q1390150",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森下仁志",
+    "en": "Hitoshi Morishita"
+   },
+   "text": {
+    "ja": "森下仁志（サッカー指導者・サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Hitoshi Morishita (association football coach, association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1390150"
+   },
+   "verification": "wikidata",
+   "qid": "Q1390150"
+  },
+  {
+   "id": "30202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.31 km²で、和歌山県の30市町村中18番目の広さです。",
+    "en": "Kainan covers about 101.31 km², ranking 18 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 和歌山市、有田市、紀の川市、紀美野町、有田川町 です。",
+    "en": "It shares land borders with Wakayama, Arida, Kinokawa, Kimino, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30203": [
+  {
+   "id": "30203-site-Q11408389",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "南葛城山",
+    "en": "Mount Minami Katsuragi"
+   },
+   "text": {
+    "ja": "南葛城山（山）があります。",
+    "en": "Home to Mount Minami Katsuragi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408389"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408389"
+  },
+  {
+   "id": "30203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約130.87 km²で、和歌山県の30市町村中14番目の広さです。",
+    "en": "Hashimoto covers about 130.87 km², ranking 14 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 河内長野市、五條市、かつらぎ町、九度山町、高野町 です。",
+    "en": "It shares land borders with Kawachinagano, Gojo, Katsuragi, Kudoyama, Koya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30204": [
+  {
+   "id": "30204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.92 km²で、和歌山県の30市町村中26番目の広さです。",
+    "en": "Arida covers about 36.92 km², ranking 26 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は313もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 313 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海南市、湯浅町、有田川町 です。",
+    "en": "It shares land borders with Kainan, Yuasa, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30205": [
+  {
+   "id": "30205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.02 km²で、和歌山県の30市町村中24番目の広さです。",
+    "en": "Gobo covers about 44.02 km², ranking 24 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は57もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 57 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美浜町、日高町、印南町、日高川町 です。",
+    "en": "It shares land borders with Mihama, Hidaka, Inami, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30206": [
+  {
+   "id": "30206-site-Q705035",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "熊野本宮大社",
+    "en": "Kumano Hongū Taisha"
+   },
+   "text": {
+    "ja": "熊野本宮大社（熊野神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kumano Hongū Taisha, a Kumano shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705035"
+   },
+   "period": {
+    "ja": "1891年",
+    "en": "1891"
+   },
+   "verification": "wikidata",
+   "qid": "Q705035"
+  },
+  {
+   "id": "30206-site-Q11563414",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湯の峰温泉",
+    "en": "Yunomine Onsen"
+   },
+   "text": {
+    "ja": "湯の峰温泉（温泉）は、世界遺産の構成資産です。",
+    "en": "Yunomine Onsen, an onsen, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11563414"
+   },
+   "verification": "wikidata",
+   "qid": "Q11563414"
+  },
+  {
+   "id": "30206-site-Q11656593",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鬪雞神社",
+    "en": "Tōkei Shrine"
+   },
+   "text": {
+    "ja": "鬪雞神社（神社）は、世界遺産の構成資産です。",
+    "en": "Tōkei Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11656593"
+   },
+   "verification": "wikidata",
+   "qid": "Q11656593"
+  },
+  {
+   "id": "30206-site-Q11589594",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "神島",
+    "en": "Kashima"
+   },
+   "text": {
+    "ja": "神島は国の天然記念物に指定されています。",
+    "en": "Kashima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2072"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11589594"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11589594"
+  },
+  {
+   "id": "30206-site-Q77700884",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三栖廃寺跡",
+    "en": "Misuji temple ruins"
+   },
+   "text": {
+    "ja": "三栖廃寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Misuji temple ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q77700884"
+   },
+   "verification": "wikidata",
+   "qid": "Q77700884"
+  },
+  {
+   "id": "30206-site-Q11588121",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "磯間岩陰遺跡",
+    "en": "Isoma Rock Shelter Site"
+   },
+   "text": {
+    "ja": "磯間岩陰遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Isoma Rock Shelter Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2095"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11588121"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11588121"
+  },
+  {
+   "id": "30206-site-Q67123895",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳥巣半島の泥岩岩脈",
+    "en": "Mud Dykes of Torinosu Peninsula"
+   },
+   "text": {
+    "ja": "鳥巣半島の泥岩岩脈は国の天然記念物に指定されています。",
+    "en": "Mud Dykes of Torinosu Peninsula is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2075"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q67123895"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q67123895"
+  },
+  {
+   "id": "30206-born-Q182130",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "植芝盛平",
+    "en": "Morihei Ueshiba"
+   },
+   "text": {
+    "ja": "植芝盛平（軍人・合気道家、1883年生まれ）の出生地です。",
+    "en": "Birthplace of Morihei Ueshiba (military personnel, aikidoka, b. 1883)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q182130"
+   },
+   "verification": "wikidata",
+   "qid": "Q182130"
+  },
+  {
+   "id": "30206-born-Q335194",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "片山哲",
+    "en": "Tetsu Katayama"
+   },
+   "text": {
+    "ja": "片山哲（弁護士・政府の長、1887年生まれ）の出生地です。",
+    "en": "Birthplace of Tetsu Katayama (lawyer, head of government, b. 1887)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335194"
+   },
+   "verification": "wikidata",
+   "qid": "Q335194"
+  },
+  {
+   "id": "30206-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "和歌山県の30市町村の中で最も広い自治体です（約1,029.52 km²）。",
+    "en": "Tanabe is the largest of the 30 municipalities of Wakayama Prefecture by area (about 1,029.52 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は35もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 35 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 野迫川村、十津川村、新宮市、有田川町、印南町、みなべ町 ほか4 です。",
+    "en": "It shares land borders with Nosegawa, Totsukawa, Shingu, Aridagawa, Inami, Minabe and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30207": [
+  {
+   "id": "30207-site-Q335618",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "熊野速玉大社",
+    "en": "Kumano Hayatama Taisha"
+   },
+   "text": {
+    "ja": "熊野速玉大社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kumano Hayatama Taisha, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335618"
+   },
+   "verification": "wikidata",
+   "qid": "Q335618"
+  },
+  {
+   "id": "30207-site-Q11566281",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "瀞八丁",
+    "en": "Doro-Hatchō"
+   },
+   "text": {
+    "ja": "瀞八丁は国の特別名勝に指定されています。",
+    "en": "Doro-Hatchō is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11566281"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3080"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203246"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11566281"
+  },
+  {
+   "id": "30207-site-Q11501731",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新宮城",
+    "en": "Shingū Castle"
+   },
+   "text": {
+    "ja": "新宮城（日本の城）は国の史跡に指定されています。",
+    "en": "Shingū Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11501731"
+   },
+   "period": {
+    "ja": "1618年",
+    "en": "1618"
+   },
+   "verification": "wikidata",
+   "qid": "Q11501731"
+  },
+  {
+   "id": "30207-site-Q11558509",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "浮島の森",
+    "en": "Ukijima no Mori"
+   },
+   "text": {
+    "ja": "浮島の森は国の天然記念物に指定されています。",
+    "en": "Ukijima no Mori is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11558509"
+   },
+   "verification": "wikidata",
+   "qid": "Q11558509"
+  },
+  {
+   "id": "30207-site-Q11628672",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西村伊作記念館",
+    "en": "Nishimura Memorial Museum"
+   },
+   "text": {
+    "ja": "西村伊作記念館（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Nishimura Memorial Museum, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11628672"
+   },
+   "verification": "wikidata",
+   "qid": "Q11628672"
+  },
+  {
+   "id": "30207-born-Q6425948",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加藤恒平",
+    "en": "Kohei Kato"
+   },
+   "text": {
+    "ja": "加藤恒平（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kohei Kato (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6425948"
+   },
+   "verification": "wikidata",
+   "qid": "Q6425948"
+  },
+  {
+   "id": "30207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約257.08 km²で、和歌山県の30市町村中5番目の広さです。",
+    "en": "Shingu covers about 257.08 km², ranking 5 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は61もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 61 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、紀宝町、十津川村、田辺市、那智勝浦町、古座川町 です。",
+    "en": "It shares land borders with Kumano, Kiho, Totsukawa, Tanabe, Nachikatsuura, Kozagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30208": [
+  {
+   "id": "30208-site-Q11417836",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "和泉葛城山",
+    "en": "Mount Izumi Katsuragi"
+   },
+   "text": {
+    "ja": "和泉葛城山は国の天然記念物に指定されています。",
+    "en": "Mount Izumi Katsuragi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11417836"
+   },
+   "verification": "wikidata",
+   "qid": "Q11417836"
+  },
+  {
+   "id": "30208-site-Q5358314",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "粉河寺",
+    "en": "Kokawa-dera Temple"
+   },
+   "text": {
+    "ja": "粉河寺は国の名勝に指定されています。",
+    "en": "Kokawa-dera Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5358314"
+   },
+   "period": {
+    "ja": "770年",
+    "en": "770"
+   },
+   "verification": "wikidata",
+   "qid": "Q5358314"
+  },
+  {
+   "id": "30208-site-Q11511003",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧名手宿本陣",
+    "en": "Former Nate-juku Honjin"
+   },
+   "text": {
+    "ja": "旧名手宿本陣（本陣）は国の史跡に指定されています。",
+    "en": "Former Nate-juku Honjin, a honjin, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2085"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11511003"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11511003"
+  },
+  {
+   "id": "30208-site-Q11604949",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "紀伊国分寺",
+    "en": "Kii Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "紀伊国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Kii Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11604949"
+   },
+   "verification": "wikidata",
+   "qid": "Q11604949"
+  },
+  {
+   "id": "30208-site-Q17222949",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鞆淵八幡神社",
+    "en": "Tomobuchi Hachiman Shrine"
+   },
+   "text": {
+    "ja": "鞆淵八幡神社（八幡宮）は国の重要文化財です。",
+    "en": "Tomobuchi Hachiman Shrine, a Hachiman shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17222949"
+   },
+   "verification": "wikidata",
+   "qid": "Q17222949"
+  },
+  {
+   "id": "30208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約228.78 km²で、和歌山県の30市町村中6番目の広さです。",
+    "en": "Kinokawa covers about 228.78 km², ranking 6 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岸和田市、貝塚市、泉佐野市、泉南市、和歌山市、海南市 ほか3 です。",
+    "en": "It shares land borders with Kishiwada, Kaizuka, Izumisano, Sennan, Wakayama, Kainan and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30209": [
+  {
+   "id": "30209-site-Q1552446",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "根来寺",
+    "en": "Negoro-ji Temple"
+   },
+   "text": {
+    "ja": "根来寺（仏教寺院）は国宝に指定されています。",
+    "en": "Negoro-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1552446"
+   },
+   "period": {
+    "ja": "1130年",
+    "en": "1130"
+   },
+   "verification": "wikidata",
+   "qid": "Q1552446"
+  },
+  {
+   "id": "30209-site-Q107020552",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "根来寺大塔",
+    "en": "Tahōtō, Negoroji"
+   },
+   "text": {
+    "ja": "根来寺大塔（多宝塔）は国宝に指定されています。",
+    "en": "Tahōtō, Negoroji, a tahōtō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2865"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020552"
+    }
+   ],
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "official",
+   "qid": "Q107020552"
+  },
+  {
+   "id": "30209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.6 km²で、和歌山県の30市町村中25番目の広さです。",
+    "en": "Iwade covers about 38.6 km², ranking 25 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 泉南市、阪南市、和歌山市、紀の川市 です。",
+    "en": "It shares land borders with Sennan, Hannan, Wakayama, Kinokawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30304": [
+  {
+   "id": "30304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約128.66 km²で、和歌山県の30市町村中15番目の広さです。",
+    "en": "Kimino covers about 128.66 km², ranking 15 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海草郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 海草郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30304-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海南市、紀の川市、かつらぎ町、有田川町 です。",
+    "en": "It shares land borders with Kainan, Kinokawa, Katsuragi, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30341": [
+  {
+   "id": "30341-site-Q705154",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "丹生都比売神社",
+    "en": "Niutsuhime Shrine"
+   },
+   "text": {
+    "ja": "丹生都比売神社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Niutsuhime Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705154"
+   },
+   "verification": "wikidata",
+   "qid": "Q705154"
+  },
+  {
+   "id": "30341-site-Q79590006",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "丹生酒殿神社",
+    "en": "Niusakadono Shrine"
+   },
+   "text": {
+    "ja": "丹生酒殿神社（神社）は、世界遺産の構成資産です。",
+    "en": "Niusakadono Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q79590006"
+   },
+   "verification": "wikidata",
+   "qid": "Q79590006"
+  },
+  {
+   "id": "30341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約152.07 km²で、和歌山県の30市町村中11番目の広さです。",
+    "en": "Katsuragi covers about 152.07 km², ranking 11 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊都郡に属しています（同じ郡：九度山町、高野町）。",
+    "en": "It belongs to 伊都郡 district, together with Kudoyama, Koya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岸和田市、河内長野市、和泉市、野迫川村、橋本市、紀の川市 ほか4 です。",
+    "en": "It shares land borders with Kishiwada, Kawachinagano, Izumi, Nosegawa, Hashimoto, Kinokawa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30343": [
+  {
+   "id": "30343-site-Q3342246",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "丹生官省符神社",
+    "en": "Niukanshōfu Shrine"
+   },
+   "text": {
+    "ja": "丹生官省符神社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Niukanshōfu Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3342246"
+   },
+   "period": {
+    "ja": "816年",
+    "en": "816"
+   },
+   "verification": "wikidata",
+   "qid": "Q3342246"
+  },
+  {
+   "id": "30343-site-Q3179279",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "慈尊院",
+    "en": "Jison-in Temple"
+   },
+   "text": {
+    "ja": "慈尊院（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Jison-in Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3179279"
+   },
+   "period": {
+    "ja": "816年",
+    "en": "816"
+   },
+   "verification": "wikidata",
+   "qid": "Q3179279"
+  },
+  {
+   "id": "30343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.26 km²で、和歌山県の30市町村中23番目の広さです。",
+    "en": "Kudoyama covers about 44.26 km², ranking 23 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊都郡に属しています（同じ郡：かつらぎ町、高野町）。",
+    "en": "It belongs to 伊都郡 district, together with Katsuragi, Koya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 橋本市、かつらぎ町、高野町 です。",
+    "en": "It shares land borders with Hashimoto, Katsuragi, Koya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30344": [
+  {
+   "id": "30344-site-Q535065",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高野山",
+    "en": "Mount Kōya"
+   },
+   "text": {
+    "ja": "高野山（山脈）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Mount Kōya, a mountain range, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q535065"
+   },
+   "verification": "wikidata",
+   "qid": "Q535065"
+  },
+  {
+   "id": "30344-site-Q1203429",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金剛峯寺",
+    "en": "Kongōbu-ji Temple"
+   },
+   "text": {
+    "ja": "金剛峯寺（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kongōbu-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1203429"
+   },
+   "period": {
+    "ja": "816年",
+    "en": "816"
+   },
+   "verification": "wikidata",
+   "qid": "Q1203429"
+  },
+  {
+   "id": "30344-site-Q3198664",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金剛三昧院",
+    "en": "Kongō Sanmai-in Temple"
+   },
+   "text": {
+    "ja": "金剛三昧院（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kongō Sanmai-in Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3198664"
+   },
+   "period": {
+    "ja": "1211年",
+    "en": "1211"
+   },
+   "verification": "wikidata",
+   "qid": "Q3198664"
+  },
+  {
+   "id": "30344-site-Q107020546",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "金剛三昧院多宝塔",
+    "en": "Kongō Sanmai-in Tahōtō"
+   },
+   "text": {
+    "ja": "金剛三昧院多宝塔（多宝塔）は国宝に指定されています。",
+    "en": "Kongō Sanmai-in Tahōtō, a tahōtō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2890"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020546"
+    }
+   ],
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "official",
+   "qid": "Q107020546"
+  },
+  {
+   "id": "30344-site-Q107020547",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "金剛峯寺不動堂",
+    "en": "Kongōbu-ji Fudōdō"
+   },
+   "text": {
+    "ja": "金剛峯寺不動堂（仏堂）は国宝に指定されています。",
+    "en": "Kongōbu-ji Fudōdō, a dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/2882"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020547"
+    }
+   ],
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "official",
+   "qid": "Q107020547"
+  },
+  {
+   "id": "30344-site-Q11442594",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "天徳院",
+    "en": "Tentoku-in Temple"
+   },
+   "text": {
+    "ja": "天徳院は国の名勝に指定されています。",
+    "en": "Tentoku-in Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11442594"
+   },
+   "period": {
+    "ja": "1622年",
+    "en": "1622"
+   },
+   "verification": "wikidata",
+   "qid": "Q11442594"
+  },
+  {
+   "id": "30344-site-Q130802903",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "根本大塔",
+    "en": "Konpon Daitō"
+   },
+   "text": {
+    "ja": "根本大塔（多宝塔）は国の重要文化財です。",
+    "en": "Konpon Daitō, a tahōtō, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005634"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q130802903"
+    }
+   ],
+   "period": {
+    "ja": "2024年指定",
+    "en": "designated 2024"
+   },
+   "verification": "official",
+   "qid": "Q130802903"
+  },
+  {
+   "id": "30344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約137.37 km²で、和歌山県の30市町村中12番目の広さです。",
+    "en": "Koya covers about 137.37 km², ranking 12 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30344-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "陣ヶ峰",
+    "en": "Jingamine"
+   },
+   "text": {
+    "ja": "域内の最高地点は陣ヶ峰（標高1,106 m）です。",
+    "en": "Its highest point is Jingamine, at 1,106 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31509797"
+   },
+   "verification": "wikidata",
+   "qid": "Q31509797"
+  },
+  {
+   "id": "30344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "伊都郡に属しています（同じ郡：かつらぎ町、九度山町）。",
+    "en": "It belongs to 伊都郡 district, together with Katsuragi, Kudoyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五條市、野迫川村、橋本市、かつらぎ町、九度山町 です。",
+    "en": "It shares land borders with Gojo, Nosegawa, Hashimoto, Katsuragi, Kudoyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30361": [
+  {
+   "id": "30361-site-Q11563674",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "湯浅町湯浅",
+    "en": "Yuasa-cho Yuasa"
+   },
+   "text": {
+    "ja": "湯浅町湯浅は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Yuasa-cho Yuasa is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000082"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11563674"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188536"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11563674"
+  },
+  {
+   "id": "30361-site-Q11563693",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "湯浅城",
+    "en": "Yuasa Castle"
+   },
+   "text": {
+    "ja": "湯浅城（日本の城）は国の史跡に指定されています。",
+    "en": "Yuasa Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11563693"
+   },
+   "period": {
+    "ja": "1143年",
+    "en": "1143"
+   },
+   "verification": "wikidata",
+   "qid": "Q11563693"
+  },
+  {
+   "id": "30361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.85 km²で、和歌山県の30市町村中28番目の広さです。",
+    "en": "Yuasa covers about 20.85 km², ranking 28 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30361-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は47もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 47 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "有田郡に属しています（同じ郡：広川町、有田川町）。",
+    "en": "It belongs to 有田郡 district, together with Hirogawa, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 有田市、広川町、有田川町 です。",
+    "en": "It shares land borders with Arida, Hirogawa, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30362": [
+  {
+   "id": "30362-site-Q11485447",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "広村堤防",
+    "en": "Hiromura Seawall"
+   },
+   "text": {
+    "ja": "広村堤防（堤防）は国の史跡に指定されています。",
+    "en": "Hiromura Seawall, a levee, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11485447"
+   },
+   "verification": "wikidata",
+   "qid": "Q11485447"
+  },
+  {
+   "id": "30362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.52 km²で、和歌山県の30市町村中19番目の広さです。",
+    "en": "Hirogawa covers about 65.52 km², ranking 19 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "有田郡に属しています（同じ郡：湯浅町、有田川町）。",
+    "en": "It belongs to 有田郡 district, together with Yuasa, Aridagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 湯浅町、有田川町、日高町、由良町、日高川町 です。",
+    "en": "It shares land borders with Yuasa, Aridagawa, Hidaka, Yura, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30366": [
+  {
+   "id": "30366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約352.72 km²で、和歌山県の30市町村中2番目の広さです。",
+    "en": "Aridagawa covers about 352.72 km², ranking 2 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "有田郡に属しています（同じ郡：湯浅町、広川町）。",
+    "en": "It belongs to 有田郡 district, together with Yuasa, Hirogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 野迫川村、海南市、有田市、田辺市、紀美野町、かつらぎ町 ほか3 です。",
+    "en": "It shares land borders with Nosegawa, Kainan, Arida, Tanabe, Kimino, Katsuragi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30381": [
+  {
+   "id": "30381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.8 km²で、和歌山県の30市町村中29番目の広さです。",
+    "en": "Mihama covers about 12.8 km², ranking 29 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30381-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は37もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 37 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：日高町、由良町、印南町、みなべ町、日高川町）。",
+    "en": "It belongs to 日高郡 district, together with Hidaka, Yura, Inami, Minabe, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 御坊市、日高町 です。",
+    "en": "It shares land borders with Gobo, Hidaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30382": [
+  {
+   "id": "30382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.33 km²で、和歌山県の30市町村中22番目の広さです。",
+    "en": "Hidaka covers about 46.33 km², ranking 22 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30382-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は144もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 144 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：美浜町、由良町、印南町、みなべ町、日高川町）。",
+    "en": "It belongs to 日高郡 district, together with Mihama, Yura, Inami, Minabe, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 御坊市、広川町、美浜町、由良町、日高川町 です。",
+    "en": "It shares land borders with Gobo, Hirogawa, Mihama, Yura, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30383": [
+  {
+   "id": "30383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.01 km²で、和歌山県の30市町村中27番目の広さです。",
+    "en": "Yura covers about 31.01 km², ranking 27 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30383-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は191もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 191 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：美浜町、日高町、印南町、みなべ町、日高川町）。",
+    "en": "It belongs to 日高郡 district, together with Mihama, Hidaka, Inami, Minabe, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広川町、日高町 です。",
+    "en": "It shares land borders with Hirogawa, Hidaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30390": [
+  {
+   "id": "30390-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約113.92 km²で、和歌山県の30市町村中17番目の広さです。",
+    "en": "Inami covers about 113.92 km², ranking 17 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30390-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：美浜町、日高町、由良町、みなべ町、日高川町）。",
+    "en": "It belongs to 日高郡 district, together with Mihama, Hidaka, Yura, Minabe, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30390-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 御坊市、田辺市、みなべ町、日高川町 です。",
+    "en": "It shares land borders with Gobo, Tanabe, Minabe, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30391": [
+  {
+   "id": "30391-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約120.59 km²で、和歌山県の30市町村中16番目の広さです。",
+    "en": "Minabe covers about 120.59 km², ranking 16 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30391-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は34もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 34 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30391-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：美浜町、日高町、由良町、印南町、日高川町）。",
+    "en": "It belongs to 日高郡 district, together with Mihama, Hidaka, Yura, Inami, Hidakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30391-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田辺市、印南町 です。",
+    "en": "It shares land borders with Tanabe, Inami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30392": [
+  {
+   "id": "30392-site-Q1272708",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "道成寺",
+    "en": "Dōjō-ji Temple"
+   },
+   "text": {
+    "ja": "道成寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Dōjō-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1272708"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q1272708"
+  },
+  {
+   "id": "30392-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約332.43 km²で、和歌山県の30市町村中3番目の広さです。",
+    "en": "Hidakagawa covers about 332.43 km², ranking 3 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30392-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "日高郡に属しています（同じ郡：美浜町、日高町、由良町、印南町、みなべ町）。",
+    "en": "It belongs to 日高郡 district, together with Mihama, Hidaka, Yura, Inami, Minabe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30392-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 御坊市、田辺市、広川町、有田川町、日高町、印南町 です。",
+    "en": "It shares land borders with Gobo, Tanabe, Hirogawa, Aridagawa, Hidaka, Inami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30401": [
+  {
+   "id": "30401-site-Q5377606",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "円月島",
+    "en": "Engetsu Island"
+   },
+   "text": {
+    "ja": "円月島は国の名勝に指定されています。",
+    "en": "Engetsu Island is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5377606"
+   },
+   "verification": "wikidata",
+   "qid": "Q5377606"
+  },
+  {
+   "id": "30401-site-Q11356066",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三段壁",
+    "en": "Sandanbeki"
+   },
+   "text": {
+    "ja": "三段壁は国の名勝に指定されています。",
+    "en": "Sandanbeki is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11356066"
+   },
+   "verification": "wikidata",
+   "qid": "Q11356066"
+  },
+  {
+   "id": "30401-site-Q74533157",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "富田川のオオウナギ生息地",
+    "en": "Habitat of Tonda river giant mottle eel"
+   },
+   "text": {
+    "ja": "富田川のオオウナギ生息地は国の天然記念物に指定されています。",
+    "en": "Habitat of Tonda river giant mottle eel is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2058"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q74533157"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139024"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q74533157"
+  },
+  {
+   "id": "30401-site-Q2587322",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "アドベンチャーワールド",
+    "en": "Adventure World"
+   },
+   "text": {
+    "ja": "アドベンチャーワールド（テーマ・パーク）があります。",
+    "en": "Home to Adventure World (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2587322"
+   },
+   "verification": "wikidata",
+   "qid": "Q2587322"
+  },
+  {
+   "id": "30401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約201.52 km²で、和歌山県の30市町村中8番目の広さです。",
+    "en": "Shirahama covers about 201.52 km², ranking 8 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30401-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は174もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 174 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西牟婁郡に属しています（同じ郡：上富田町、すさみ町）。",
+    "en": "It belongs to 西牟婁郡 district, together with Kamitonda, Susami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田辺市、上富田町、すさみ町、古座川町 です。",
+    "en": "It shares land borders with Tanabe, Kamitonda, Susami, Kozagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30404": [
+  {
+   "id": "30404-site-Q74533157",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "富田川のオオウナギ生息地",
+    "en": "Habitat of Tonda river giant mottle eel"
+   },
+   "text": {
+    "ja": "富田川のオオウナギ生息地は国の天然記念物に指定されています。",
+    "en": "Habitat of Tonda river giant mottle eel is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2058"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q74533157"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139024"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q74533157"
+  },
+  {
+   "id": "30404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.52 km²で、和歌山県の30市町村中20番目の広さです。",
+    "en": "Kamitonda covers about 57.52 km², ranking 20 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西牟婁郡に属しています（同じ郡：白浜町、すさみ町）。",
+    "en": "It belongs to 西牟婁郡 district, together with Shirahama, Susami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田辺市、白浜町 です。",
+    "en": "It shares land borders with Tanabe, Shirahama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30406": [
+  {
+   "id": "30406-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約174.9 km²で、和歌山県の30市町村中10番目の広さです。",
+    "en": "Susami covers about 174.9 km², ranking 10 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30406-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は458もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 458 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30406-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西牟婁郡に属しています（同じ郡：白浜町、上富田町）。",
+    "en": "It belongs to 西牟婁郡 district, together with Shirahama, Kamitonda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30406-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白浜町、古座川町、串本町 です。",
+    "en": "It shares land borders with Shirahama, Kozagawa, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30421": [
+  {
+   "id": "30421-site-Q1365882",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "那智滝",
+    "en": "Nachi Falls"
+   },
+   "text": {
+    "ja": "那智滝（滝）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Nachi Falls, a waterfall, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1365882"
+   },
+   "verification": "wikidata",
+   "qid": "Q1365882"
+  },
+  {
+   "id": "30421-site-Q710359",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "熊野那智大社",
+    "en": "Kumano Nachi Taisha"
+   },
+   "text": {
+    "ja": "熊野那智大社（神社）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Kumano Nachi Taisha, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q710359"
+   },
+   "period": {
+    "ja": "500年",
+    "en": "500"
+   },
+   "verification": "wikidata",
+   "qid": "Q710359"
+  },
+  {
+   "id": "30421-site-Q1476235",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "青岸渡寺",
+    "en": "Seiganto-ji Temple"
+   },
+   "text": {
+    "ja": "青岸渡寺（仏教寺院）は、世界遺産「紀伊山地の霊場と参詣道」の構成資産です。",
+    "en": "Seiganto-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Sacred Sites and Pilgrimage Routes in the Kii Mountain Range”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1476235"
+   },
+   "verification": "wikidata",
+   "qid": "Q1476235"
+  },
+  {
+   "id": "30421-site-Q11361369",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下里古墳",
+    "en": "Shimosato Kofun"
+   },
+   "text": {
+    "ja": "下里古墳（古墳）は国の史跡に指定されています。",
+    "en": "Shimosato Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2091"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11361369"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11361369"
+  },
+  {
+   "id": "30421-site-Q122594",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "那智勝浦観測所",
+    "en": "Nachi-Katsuura Observatory"
+   },
+   "text": {
+    "ja": "那智勝浦観測所（天文台）があります。",
+    "en": "Home to Nachi-Katsuura Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q122594"
+   },
+   "verification": "wikidata",
+   "qid": "Q122594"
+  },
+  {
+   "id": "30421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約182.59 km²で、和歌山県の30市町村中9番目の広さです。",
+    "en": "Nachikatsuura covers about 182.59 km², ranking 9 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30421-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は980もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 980 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東牟婁郡に属しています（同じ郡：太地町、古座川町、北山村、串本町）。",
+    "en": "It belongs to 東牟婁郡 district, together with Taiji, Kozagawa, Kitayama, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新宮市、太地町、古座川町、串本町 です。",
+    "en": "It shares land borders with Shingu, Taiji, Kozagawa, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30422": [
+  {
+   "id": "30422-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "和歌山県の30市町村の中で最も狭い自治体です（約5.83 km²）。",
+    "en": "Taiji is the smallest of the 30 municipalities of Wakayama Prefecture by area (about 5.83 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30422-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は140もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 140 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東牟婁郡に属しています（同じ郡：那智勝浦町、古座川町、北山村、串本町）。",
+    "en": "It belongs to 東牟婁郡 district, together with Nachikatsuura, Kozagawa, Kitayama, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那智勝浦町 です。",
+    "en": "It shares land borders with Nachikatsuura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30424": [
+  {
+   "id": "30424-site-Q11411253",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "古座川の一枚岩",
+    "en": "Ichimai-iwa"
+   },
+   "text": {
+    "ja": "古座川の一枚岩は国の天然記念物に指定されています。",
+    "en": "Ichimai-iwa is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2081"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11411253"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11411253"
+  },
+  {
+   "id": "30424-site-Q22124816",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高池の虫喰岩",
+    "en": "Mushikui-iwa"
+   },
+   "text": {
+    "ja": "高池の虫喰岩は国の天然記念物に指定されています。",
+    "en": "Mushikui-iwa is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2074"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22124816"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22124816"
+  },
+  {
+   "id": "30424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約295.92 km²で、和歌山県の30市町村中4番目の広さです。",
+    "en": "Kozagawa covers about 295.92 km², ranking 4 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東牟婁郡に属しています（同じ郡：那智勝浦町、太地町、北山村、串本町）。",
+    "en": "It belongs to 東牟婁郡 district, together with Nachikatsuura, Taiji, Kitayama, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田辺市、新宮市、白浜町、すさみ町、那智勝浦町、串本町 です。",
+    "en": "It shares land borders with Tanabe, Shingu, Shirahama, Susami, Nachikatsuura, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30427": [
+  {
+   "id": "30427-site-Q11353682",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "七色ダム",
+    "en": "Nanairo Dam"
+   },
+   "text": {
+    "ja": "七色ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Nanairo Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11353682"
+   },
+   "verification": "wikidata",
+   "qid": "Q11353682"
+  },
+  {
+   "id": "30427-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.32 km²で、和歌山県の30市町村中21番目の広さです。",
+    "en": "Kitayama covers about 48.32 km², ranking 21 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30427-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東牟婁郡に属しています（同じ郡：那智勝浦町、太地町、古座川町、串本町）。",
+    "en": "It belongs to 東牟婁郡 district, together with Nachikatsuura, Taiji, Kozagawa, Kushimoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30427-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、十津川村、下北山村 です。",
+    "en": "It shares land borders with Kumano, Totsukawa, Shimokitayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "30428": [
+  {
+   "id": "30428-site-Q6374339",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "樫野埼灯台",
+    "en": "Kashinosaki Lighthouse"
+   },
+   "text": {
+    "ja": "樫野埼灯台（灯台）は国の史跡に指定されています。",
+    "en": "Kashinosaki Lighthouse, a lighthouse, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6374339"
+   },
+   "period": {
+    "ja": "1870年",
+    "en": "1870"
+   },
+   "verification": "wikidata",
+   "qid": "Q6374339"
+  },
+  {
+   "id": "30428-site-Q11121906",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "橋杭岩",
+    "en": "Hashigui-iwa"
+   },
+   "text": {
+    "ja": "橋杭岩は国の名勝に指定されています。",
+    "en": "Hashigui-iwa is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2059"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11121906"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11121906"
+  },
+  {
+   "id": "30428-site-Q6406056",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "紀伊大島",
+    "en": "Kii Ōshima"
+   },
+   "text": {
+    "ja": "紀伊大島（島）があります。",
+    "en": "Home to Kii Ōshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6406056"
+   },
+   "verification": "wikidata",
+   "qid": "Q6406056"
+  },
+  {
+   "id": "30428-site-Q11322055",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "トルコ記念館",
+    "en": "Kushimoto Turkish Memorial and Museum"
+   },
+   "text": {
+    "ja": "トルコ記念館（博物館）があります。",
+    "en": "Home to Kushimoto Turkish Memorial and Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11322055"
+   },
+   "verification": "wikidata",
+   "qid": "Q11322055"
+  },
+  {
+   "id": "30428-site-Q11565690",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "潮岬",
+    "en": "Cape Shionomisaki"
+   },
+   "text": {
+    "ja": "潮岬（岬）があります。",
+    "en": "Home to Cape Shionomisaki (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11565690"
+   },
+   "verification": "wikidata",
+   "qid": "Q11565690"
+  },
+  {
+   "id": "30428-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約135.11 km²で、和歌山県の30市町村中13番目の広さです。",
+    "en": "Kushimoto covers about 135.11 km², ranking 13 of 30 in Wakayama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30428-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は934もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 934 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30428-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東牟婁郡に属しています（同じ郡：那智勝浦町、太地町、古座川町、北山村）。",
+    "en": "It belongs to 東牟婁郡 district, together with Nachikatsuura, Taiji, Kozagawa, Kitayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "30428-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは すさみ町、那智勝浦町、古座川町 です。",
+    "en": "It shares land borders with Susami, Nachikatsuura, Kozagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

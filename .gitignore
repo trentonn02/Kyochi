@@ -24,3 +24,7 @@ Thumbs.db
 desktop.ini
 .DS_Store
 *.log
+
+# archived raw/work data of the old fact pipeline (large, regenerable)
+data/archive/*/raw/
+data/archive/*/work/

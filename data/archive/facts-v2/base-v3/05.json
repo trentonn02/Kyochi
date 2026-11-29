@@ -1,0 +1,1983 @@
+{
+ "05201": [
+  {
+   "id": "05201-site-Q11595283",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "秋田城",
+    "en": "Akita Castle"
+   },
+   "text": {
+    "ja": "秋田城（城柵）は国の史跡に指定されています。",
+    "en": "Akita Castle, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11595283"
+   },
+   "period": {
+    "ja": "733年",
+    "en": "733"
+   },
+   "verification": "wikidata",
+   "qid": "Q11595283"
+  },
+  {
+   "id": "05201-site-Q11424682",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "地蔵田遺跡",
+    "en": "Jizouden Site"
+   },
+   "text": {
+    "ja": "地蔵田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Jizouden Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/276"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11424682"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190152"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11424682"
+  },
+  {
+   "id": "05201-site-Q11511114",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧秋田藩主佐竹氏別邸",
+    "en": "Joshitei"
+   },
+   "text": {
+    "ja": "旧秋田藩主佐竹氏別邸は国の名勝に指定されています。",
+    "en": "Joshitei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511114"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511114"
+  },
+  {
+   "id": "05201-site-Q4701224",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "竿燈",
+    "en": "Akita Kantō"
+   },
+   "text": {
+    "ja": "竿燈が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Akita Kantō is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4701224"
+   },
+   "verification": "wikidata",
+   "qid": "Q4701224"
+  },
+  {
+   "id": "05201-site-Q11595345",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "秋田市立赤れんが郷土館",
+    "en": "Akita Akarenga Museum"
+   },
+   "text": {
+    "ja": "秋田市立赤れんが郷土館（美術館）は国の重要文化財です。",
+    "en": "Akita Akarenga Museum, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11595345"
+   },
+   "period": {
+    "ja": "1985年",
+    "en": "1985"
+   },
+   "verification": "wikidata",
+   "qid": "Q11595345"
+  },
+  {
+   "id": "05201-site-Q6133648",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "久保田城",
+    "en": "Kubota Castle"
+   },
+   "text": {
+    "ja": "久保田城（日本の城）があります。",
+    "en": "Home to Kubota Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6133648"
+   },
+   "period": {
+    "ja": "1604年",
+    "en": "1604"
+   },
+   "verification": "wikidata",
+   "qid": "Q6133648"
+  },
+  {
+   "id": "05201-site-Q4701236",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "秋田市八橋運動公園陸上競技場",
+    "en": "Soyu Stadium"
+   },
+   "text": {
+    "ja": "秋田市八橋運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Soyu Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4701236"
+   },
+   "verification": "wikidata",
+   "qid": "Q4701236"
+  },
+  {
+   "id": "05201-site-Q11483668",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "秋田県立美術館 平野政吉コレクション",
+    "en": "Akita Museum of Art"
+   },
+   "text": {
+    "ja": "秋田県立美術館 平野政吉コレクション（美術館）があります。",
+    "en": "Home to Akita Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11483668"
+   },
+   "verification": "wikidata",
+   "qid": "Q11483668"
+  },
+  {
+   "id": "05201-born-Q2180858",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田口光久",
+    "en": "Mitsuhisa Taguchi"
+   },
+   "text": {
+    "ja": "田口光久（サッカー選手、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuhisa Taguchi (association football player, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2180858"
+   },
+   "verification": "wikidata",
+   "qid": "Q2180858"
+  },
+  {
+   "id": "05201-born-Q2535836",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤島信雄",
+    "en": "Nobuo Fujishima"
+   },
+   "text": {
+    "ja": "藤島信雄（サッカー選手・サッカー指導者、1950年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuo Fujishima (association football player, association football coach, b. 1950)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2535836"
+   },
+   "verification": "wikidata",
+   "qid": "Q2535836"
+  },
+  {
+   "id": "05201-born-Q276237",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加賀健一",
+    "en": "Kenichi Kaga"
+   },
+   "text": {
+    "ja": "加賀健一（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Kenichi Kaga (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q276237"
+   },
+   "verification": "wikidata",
+   "qid": "Q276237"
+  },
+  {
+   "id": "05201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約907.2 km²で、秋田県の25市町村中5番目の広さです。",
+    "en": "Akita covers about 907.2 km², ranking 5 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 由利本荘市、潟上市、大仙市、北秋田市、仙北市、上小阿仁村 ほか2 です。",
+    "en": "It shares land borders with Yurihonjo, Katagami, Daisen, Kitaakita, Semboku, Kamikoani and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05202": [
+  {
+   "id": "05202-site-Q11122386",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "檜山安東氏城館跡",
+    "en": "Hiyama Andō Clan Fortified Residence ruins"
+   },
+   "text": {
+    "ja": "檜山安東氏城館跡（日本の城）は国の史跡に指定されています。",
+    "en": "Hiyama Andō Clan Fortified Residence ruins, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/273"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11122386"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11122386"
+  },
+  {
+   "id": "05202-born-Q372171",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小野喬",
+    "en": "Takashi Ono"
+   },
+   "text": {
+    "ja": "小野喬（器械体操選手、1931年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Ono (artistic gymnast, b. 1931)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q372171"
+   },
+   "verification": "wikidata",
+   "qid": "Q372171"
+  },
+  {
+   "id": "05202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約427.66 km²で、秋田県の25市町村中10番目の広さです。",
+    "en": "Noshiro covers about 427.66 km², ranking 10 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北秋田市、上小阿仁村、藤里町、三種町、八峰町 です。",
+    "en": "It shares land borders with Kitaakita, Kamikoani, Fujisato, Mitane, Happo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05203": [
+  {
+   "id": "05203-site-Q17209623",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "横手市増田伝統的建造物群保存地区",
+    "en": null
+   },
+   "text": {
+    "ja": "横手市増田伝統的建造物群保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "横手市増田伝統的建造物群保存地区 is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000109"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17209623"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/241425"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17209623"
+  },
+  {
+   "id": "05203-site-Q11441984",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大鳥井山遺跡",
+    "en": "Ōtoriiyama ruins"
+   },
+   "text": {
+    "ja": "大鳥井山遺跡（日本の城跡）は国の史跡に指定されています。",
+    "en": "Ōtoriiyama ruins, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003656"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11441984"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11441984"
+  },
+  {
+   "id": "05203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約693.73 km²で、秋田県の25市町村中9番目の広さです。",
+    "en": "Yokote covers about 693.73 km², ranking 9 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西和賀町、湯沢市、由利本荘市、大仙市、美郷町、羽後町 ほか1 です。",
+    "en": "It shares land borders with Nishiwaga, Yuzawa, Yurihonjo, Daisen, Misato, Ugo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05204": [
+  {
+   "id": "05204-born-Q405234",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林多喜二",
+    "en": "Takiji Kobayashi"
+   },
+   "text": {
+    "ja": "小林多喜二（著作家・小説家、1903年生まれ）の出生地です。",
+    "en": "Birthplace of Takiji Kobayashi (writer, novelist, b. 1903)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q405234"
+   },
+   "verification": "wikidata",
+   "qid": "Q405234"
+  },
+  {
+   "id": "05204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約914.23 km²で、秋田県の25市町村中4番目の広さです。",
+    "en": "Odate covers about 914.23 km², ranking 4 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 弘前市、平川市、西目屋村、大鰐町、鹿角市、北秋田市 ほか2 です。",
+    "en": "It shares land borders with Hirosaki, Hirakawa, Nishimeya, Owani, Kazuno, Kitaakita and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05206": [
+  {
+   "id": "05206-site-Q1133889",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "なまはげ",
+    "en": "Namahage"
+   },
+   "text": {
+    "ja": "なまはげが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Namahage is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1133889"
+   },
+   "verification": "wikidata",
+   "qid": "Q1133889"
+  },
+  {
+   "id": "05206-site-Q138659909",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "男鹿目潟火山群一ノ目潟",
+    "en": null
+   },
+   "text": {
+    "ja": "男鹿目潟火山群一ノ目潟は国の天然記念物に指定されています。",
+    "en": "男鹿目潟火山群一ノ目潟 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003547"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q138659909"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q138659909"
+  },
+  {
+   "id": "05206-site-Q1132109",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "男鹿半島",
+    "en": "Oga Peninsula"
+   },
+   "text": {
+    "ja": "男鹿半島（陸繋島）があります。",
+    "en": "Home to Oga Peninsula (tied island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1132109"
+   },
+   "verification": "wikidata",
+   "qid": "Q1132109"
+  },
+  {
+   "id": "05206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約244.73 km²で、秋田県の25市町村中14番目の広さです。",
+    "en": "Oga covers about 244.73 km², ranking 14 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は2,024もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 2,024 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 潟上市、三種町、大潟村 です。",
+    "en": "It shares land borders with Katagami, Mitane, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05207": [
+  {
+   "id": "05207-site-Q11536102",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "栗駒山",
+    "en": "Mount Kurikoma"
+   },
+   "text": {
+    "ja": "栗駒山（火山）があります。",
+    "en": "Home to Mount Kurikoma (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536102"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536102"
+  },
+  {
+   "id": "05207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約792.02 km²で、秋田県の25市町村中7番目の広さです。",
+    "en": "Yuzawa covers about 792.02 km², ranking 7 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 栗原市、大崎市、横手市、由利本荘市、羽後町、東成瀬村 ほか4 です。",
+    "en": "It shares land borders with Kurihara, Osaki, Yokote, Yurihonjo, Ugo, Higashinaruse and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05209": [
+  {
+   "id": "05209-site-Q11437550",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大湯環状列石",
+    "en": "Ōyu Stone Circles"
+   },
+   "text": {
+    "ja": "大湯環状列石（遺跡）は、世界遺産「北海道・北東北の縄文遺跡群」の構成資産です。",
+    "en": "Ōyu Stone Circles, an archaeological site, is a component of the UNESCO World Heritage Site “Jōmon Prehistoric Sites in Northern Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11437550"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137714"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "wikidata",
+   "qid": "Q11437550"
+  },
+  {
+   "id": "05209-site-Q11435617",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "大日堂舞楽",
+    "en": "Dainichido Bugaku"
+   },
+   "text": {
+    "ja": "大日堂舞楽が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Dainichido Bugaku is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11435617"
+   },
+   "verification": "wikidata",
+   "qid": "Q11435617"
+  },
+  {
+   "id": "05209-site-Q3075593",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八幡平",
+    "en": "Hachimantai"
+   },
+   "text": {
+    "ja": "八幡平（山）があります。",
+    "en": "Home to Hachimantai (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3075593"
+   },
+   "verification": "wikidata",
+   "qid": "Q3075593"
+  },
+  {
+   "id": "05209-site-Q419255",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋田焼山",
+    "en": "Akita-Yakeyama"
+   },
+   "text": {
+    "ja": "秋田焼山（山）があります。",
+    "en": "Home to Akita-Yakeyama (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q419255"
+   },
+   "verification": "wikidata",
+   "qid": "Q419255"
+  },
+  {
+   "id": "05209-site-Q11618041",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "茶釜の滝",
+    "en": "Chagama Falls"
+   },
+   "text": {
+    "ja": "茶釜の滝（滝）があります。",
+    "en": "Home to Chagama Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11618041"
+   },
+   "verification": "wikidata",
+   "qid": "Q11618041"
+  },
+  {
+   "id": "05209-born-Q558944",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "奥寺康彦",
+    "en": "Yasuhiko Okudera"
+   },
+   "text": {
+    "ja": "奥寺康彦（サッカー選手・サッカー指導者、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuhiko Okudera (association football player, association football coach, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558944"
+   },
+   "verification": "wikidata",
+   "qid": "Q558944"
+  },
+  {
+   "id": "05209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約708.32 km²で、秋田県の25市町村中8番目の広さです。",
+    "en": "Kazuno covers about 708.32 km², ranking 8 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 十和田市、三戸町、田子町、新郷村、八幡平市、大館市 ほか3 です。",
+    "en": "It shares land borders with Towada, Sannohe, Takko, Shingo, Hachimantai, Odate and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05210": [
+  {
+   "id": "05210-site-Q713826",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鳥海山",
+    "en": "Mount Chōkai"
+   },
+   "text": {
+    "ja": "鳥海山（火山）があります。",
+    "en": "Home to Mount Chōkai (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713826"
+   },
+   "verification": "wikidata",
+   "qid": "Q713826"
+  },
+  {
+   "id": "05210-site-Q11555021",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "法体の滝",
+    "en": "Hottai Falls"
+   },
+   "text": {
+    "ja": "法体の滝（滝）があります。",
+    "en": "Home to Hottai Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11555021"
+   },
+   "verification": "wikidata",
+   "qid": "Q11555021"
+  },
+  {
+   "id": "05210-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "秋田県の25市町村の中で最も広い自治体です（約1,211.21 km²）。",
+    "en": "Yurihonjo is the largest of the 25 municipalities of Akita Prefecture by area (about 1,211.21 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、横手市、湯沢市、大仙市、にかほ市、羽後町 ほか3 です。",
+    "en": "It shares land borders with Akita, Yokote, Yuzawa, Daisen, Nikaho, Ugo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05211": [
+  {
+   "id": "05211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.02 km²で、秋田県の25市町村中23番目の広さです。",
+    "en": "Katagami covers about 109.02 km², ranking 23 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、男鹿市、井川町、大潟村 です。",
+    "en": "It shares land borders with Akita, Oga, Ikawa, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05212": [
+  {
+   "id": "05212-site-Q11497278",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "払田柵跡",
+    "en": "Hotta-no-saku"
+   },
+   "text": {
+    "ja": "払田柵跡（城柵）は国の史跡に指定されています。",
+    "en": "Hotta-no-saku, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/260"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11497278"
+    }
+   ],
+   "period": {
+    "ja": "900年",
+    "en": "900"
+   },
+   "verification": "official",
+   "qid": "Q11497278"
+  },
+  {
+   "id": "05212-site-Q11511086",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧池田氏庭園",
+    "en": "Former Ikeda Family Gardens"
+   },
+   "text": {
+    "ja": "旧池田氏庭園は国の名勝に指定されています。",
+    "en": "Former Ikeda Family Gardens is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3439"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11511086"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/218349"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11511086"
+  },
+  {
+   "id": "05212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約867.89 km²で、秋田県の25市町村中6番目の広さです。",
+    "en": "Daisen covers about 867.89 km², ranking 6 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西和賀町、秋田市、横手市、由利本荘市、仙北市、美郷町 です。",
+    "en": "It shares land borders with Nishiwaga, Akita, Yokote, Yurihonjo, Semboku, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05213": [
+  {
+   "id": "05213-site-Q11378977",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊勢堂岱遺跡",
+    "en": "Isedōtai Site"
+   },
+   "text": {
+    "ja": "伊勢堂岱遺跡（遺跡）は、世界遺産「北海道・北東北の縄文遺跡群」の構成資産です。",
+    "en": "Isedōtai Site, an archaeological site, is a component of the UNESCO World Heritage Site “Jōmon Prehistoric Sites in Northern Japan”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11378977"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203426"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11378977"
+  },
+  {
+   "id": "05213-site-Q11450153",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "安の滝",
+    "en": "Yasu Falls"
+   },
+   "text": {
+    "ja": "安の滝（滝）があります。",
+    "en": "Home to Yasu Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11450153"
+   },
+   "verification": "wikidata",
+   "qid": "Q11450153"
+  },
+  {
+   "id": "05213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,154.1 km²で、秋田県の25市町村中2番目の広さです。",
+    "en": "Kitaakita covers about 1,154.1 km², ranking 2 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、能代市、大館市、鹿角市、仙北市、上小阿仁村 ほか1 です。",
+    "en": "It shares land borders with Akita, Noshiro, Odate, Kazuno, Semboku, Kamikoani and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05214": [
+  {
+   "id": "05214-site-Q11634363",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "象潟",
+    "en": "Kisakata"
+   },
+   "text": {
+    "ja": "象潟は国の天然記念物に指定されています。",
+    "en": "Kisakata is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/263"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11634363"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11634363"
+  },
+  {
+   "id": "05214-site-Q34845138",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大師崎",
+    "en": "Cape Daishi"
+   },
+   "text": {
+    "ja": "大師崎は国の名勝に指定されています。",
+    "en": "Cape Daishi is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q34845138"
+   },
+   "verification": "wikidata",
+   "qid": "Q34845138"
+  },
+  {
+   "id": "05214-site-Q713826",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鳥海山",
+    "en": "Mount Chōkai"
+   },
+   "text": {
+    "ja": "鳥海山（火山）があります。",
+    "en": "Home to Mount Chōkai (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713826"
+   },
+   "verification": "wikidata",
+   "qid": "Q713826"
+  },
+  {
+   "id": "05214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約241.43 km²で、秋田県の25市町村中15番目の広さです。",
+    "en": "Nikaho covers about 241.43 km², ranking 15 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は40もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 40 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 由利本荘市、遊佐町 です。",
+    "en": "It shares land borders with Yurihonjo, Yuza."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05215": [
+  {
+   "id": "05215-site-Q11630890",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "角館",
+    "en": "Kakunodate"
+   },
+   "text": {
+    "ja": "角館は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kakunodate is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/3"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11630890"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/196970"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11630890"
+  },
+  {
+   "id": "05215-site-Q6349714",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "角館のお祭り",
+    "en": "Kakunodate Festival"
+   },
+   "text": {
+    "ja": "角館のお祭りが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Kakunodate Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6349714"
+   },
+   "verification": "wikidata",
+   "qid": "Q6349714"
+  },
+  {
+   "id": "05215-site-Q111721103",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "角館のシダレザクラ",
+    "en": "weeping cherry trees of Kakunodate"
+   },
+   "text": {
+    "ja": "角館のシダレザクラは国の天然記念物に指定されています。",
+    "en": "Weeping cherry trees of Kakunodate is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/269"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q111721103"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q111721103"
+  },
+  {
+   "id": "05215-site-Q174309",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "田沢湖",
+    "en": "Lake Tazawa"
+   },
+   "text": {
+    "ja": "田沢湖（火口湖）があります。",
+    "en": "Home to Lake Tazawa (volcanic crater lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q174309"
+   },
+   "verification": "wikidata",
+   "qid": "Q174309"
+  },
+  {
+   "id": "05215-site-Q419247",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋田駒ヶ岳",
+    "en": "Akita-Komagatake"
+   },
+   "text": {
+    "ja": "秋田駒ヶ岳（火山）があります。",
+    "en": "Home to Akita-Komagatake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q419247"
+   },
+   "verification": "wikidata",
+   "qid": "Q419247"
+  },
+  {
+   "id": "05215-site-Q3075593",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八幡平",
+    "en": "Hachimantai"
+   },
+   "text": {
+    "ja": "八幡平（山）があります。",
+    "en": "Home to Hachimantai (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3075593"
+   },
+   "verification": "wikidata",
+   "qid": "Q3075593"
+  },
+  {
+   "id": "05215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約1,094.9 km²で、秋田県の25市町村中3番目の広さです。",
+    "en": "Semboku covers about 1,094.9 km², ranking 3 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八幡平市、雫石町、西和賀町、秋田市、鹿角市、大仙市 ほか1 です。",
+    "en": "It shares land borders with Hachimantai, Shizukuishi, Nishiwaga, Akita, Kazuno, Daisen and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05303": [
+  {
+   "id": "05303-site-Q1196132",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "十和田湖",
+    "en": "Lake Towada"
+   },
+   "text": {
+    "ja": "十和田湖は国の特別名勝に指定されています。",
+    "en": "Lake Towada is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1196132"
+   },
+   "verification": "wikidata",
+   "qid": "Q1196132"
+  },
+  {
+   "id": "05303-site-Q11486261",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "康楽館",
+    "en": "Kōrakukan"
+   },
+   "text": {
+    "ja": "康楽館（劇場）は国の重要文化財です。",
+    "en": "Kōrakukan, a theatre building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3719"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11486261"
+    }
+   ],
+   "period": {
+    "ja": "2002年指定",
+    "en": "designated 2002"
+   },
+   "verification": "official",
+   "qid": "Q11486261"
+  },
+  {
+   "id": "05303-site-Q10864690",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "七滝",
+    "en": "Nanataki Falls"
+   },
+   "text": {
+    "ja": "七滝（滝）があります。",
+    "en": "Home to Nanataki Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10864690"
+   },
+   "verification": "wikidata",
+   "qid": "Q10864690"
+  },
+  {
+   "id": "05303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約201.91 km²で、秋田県の25市町村中20番目の広さです。",
+    "en": "Kosaka covers about 201.91 km², ranking 20 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鹿角郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 鹿角郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 十和田市、平川市、大館市、鹿角市 です。",
+    "en": "It shares land borders with Towada, Hirakawa, Odate, Kazuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05327": [
+  {
+   "id": "05327-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約257.02 km²で、秋田県の25市町村中12番目の広さです。",
+    "en": "Kamikoani covers about 257.02 km², ranking 12 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05327-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北秋田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北秋田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05327-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、能代市、北秋田市、三種町、五城目町 です。",
+    "en": "It shares land borders with Akita, Noshiro, Kitaakita, Mitane, Gojome."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05346": [
+  {
+   "id": "05346-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約282.44 km²で、秋田県の25市町村中11番目の広さです。",
+    "en": "Fujisato covers about 282.44 km², ranking 11 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05346-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山本郡に属しています（同じ郡：三種町、八峰町）。",
+    "en": "It belongs to 山本郡 district, together with Mitane, Happo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05346-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鰺ヶ沢町、西目屋村、能代市、大館市、北秋田市、八峰町 です。",
+    "en": "It shares land borders with Ajigasawa, Nishimeya, Noshiro, Odate, Kitaakita, Happo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05348": [
+  {
+   "id": "05348-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約248.27 km²で、秋田県の25市町村中13番目の広さです。",
+    "en": "Mitane covers about 248.27 km², ranking 13 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05348-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山本郡に属しています（同じ郡：藤里町、八峰町）。",
+    "en": "It belongs to 山本郡 district, together with Fujisato, Happo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05348-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 能代市、男鹿市、上小阿仁村、五城目町、八郎潟町、大潟村 です。",
+    "en": "It shares land borders with Noshiro, Oga, Kamikoani, Gojome, Hachirogata, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05349": [
+  {
+   "id": "05349-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約234.4 km²で、秋田県の25市町村中16番目の広さです。",
+    "en": "Happo covers about 234.4 km², ranking 16 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05349-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は357もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 357 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05349-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山本郡に属しています（同じ郡：藤里町、三種町）。",
+    "en": "It belongs to 山本郡 district, together with Fujisato, Mitane."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05349-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鰺ヶ沢町、深浦町、能代市、藤里町 です。",
+    "en": "It shares land borders with Ajigasawa, Fukaura, Noshiro, Fujisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05361": [
+  {
+   "id": "05361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約215.83 km²で、秋田県の25市町村中18番目の広さです。",
+    "en": "Gojome covers about 215.83 km², ranking 18 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南秋田郡に属しています（同じ郡：八郎潟町、井川町、大潟村）。",
+    "en": "It belongs to 南秋田郡 district, together with Hachirogata, Ikawa, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、上小阿仁村、三種町、八郎潟町、井川町、大潟村 です。",
+    "en": "It shares land borders with Akita, Kamikoani, Mitane, Hachirogata, Ikawa, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05363": [
+  {
+   "id": "05363-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "秋田県の25市町村の中で最も狭い自治体です（約18.37 km²）。",
+    "en": "Hachirogata is the smallest of the 25 municipalities of Akita Prefecture by area (about 18.37 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南秋田郡に属しています（同じ郡：五城目町、井川町、大潟村）。",
+    "en": "It belongs to 南秋田郡 district, together with Gojome, Ikawa, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三種町、五城目町、井川町、大潟村 です。",
+    "en": "It shares land borders with Mitane, Gojome, Ikawa, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05366": [
+  {
+   "id": "05366-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.44 km²で、秋田県の25市町村中24番目の広さです。",
+    "en": "Ikawa covers about 53.44 km², ranking 24 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05366-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南秋田郡に属しています（同じ郡：五城目町、八郎潟町、大潟村）。",
+    "en": "It belongs to 南秋田郡 district, together with Gojome, Hachirogata, Ogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05366-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秋田市、潟上市、五城目町、八郎潟町 です。",
+    "en": "It shares land borders with Akita, Katagami, Gojome, Hachirogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05368": [
+  {
+   "id": "05368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約170.31 km²で、秋田県の25市町村中21番目の広さです。",
+    "en": "Ogata covers about 170.31 km², ranking 21 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南秋田郡に属しています（同じ郡：五城目町、八郎潟町、井川町）。",
+    "en": "It belongs to 南秋田郡 district, together with Gojome, Hachirogata, Ikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 男鹿市、潟上市、三種町、五城目町、八郎潟町 です。",
+    "en": "It shares land borders with Oga, Katagami, Mitane, Gojome, Hachirogata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05434": [
+  {
+   "id": "05434-site-Q11497278",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "払田柵跡",
+    "en": "Hotta-no-saku"
+   },
+   "text": {
+    "ja": "払田柵跡（城柵）は国の史跡に指定されています。",
+    "en": "Hotta-no-saku, a Jōsaku castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/260"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11497278"
+    }
+   ],
+   "period": {
+    "ja": "900年",
+    "en": "900"
+   },
+   "verification": "official",
+   "qid": "Q11497278"
+  },
+  {
+   "id": "05434-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約168.56 km²で、秋田県の25市町村中22番目の広さです。",
+    "en": "Misato covers about 168.56 km², ranking 22 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05434-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "仙北郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 仙北郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05434-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西和賀町、横手市、大仙市 です。",
+    "en": "It shares land borders with Nishiwaga, Yokote, Daisen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05463": [
+  {
+   "id": "05463-site-Q141212280",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "三輪神社",
+    "en": "Miwa Shrine"
+   },
+   "text": {
+    "ja": "三輪神社（神社）は国の重要文化財です。",
+    "en": "Miwa Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q141212280"
+   },
+   "verification": "wikidata",
+   "qid": "Q141212280"
+  },
+  {
+   "id": "05463-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約231.09 km²で、秋田県の25市町村中17番目の広さです。",
+    "en": "Ugo covers about 231.09 km², ranking 17 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05463-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "雄勝郡に属しています（同じ郡：東成瀬村）。",
+    "en": "It belongs to 雄勝郡 district, together with Higashinaruse."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05463-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 横手市、湯沢市、由利本荘市 です。",
+    "en": "It shares land borders with Yokote, Yuzawa, Yurihonjo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "05464": [
+  {
+   "id": "05464-site-Q11536102",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "栗駒山",
+    "en": "Mount Kurikoma"
+   },
+   "text": {
+    "ja": "栗駒山（火山）があります。",
+    "en": "Home to Mount Kurikoma (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536102"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536102"
+  },
+  {
+   "id": "05464-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約203.97 km²で、秋田県の25市町村中19番目の広さです。",
+    "en": "Higashinaruse covers about 203.97 km², ranking 19 of 25 in Akita Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05464-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "雄勝郡に属しています（同じ郡：羽後町）。",
+    "en": "It belongs to 雄勝郡 district, together with Ugo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "05464-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 一関市、奥州市、西和賀町、栗原市、横手市、湯沢市 です。",
+    "en": "It shares land borders with Ichinoseki, Oshu, Nishiwaga, Kurihara, Yokote, Yuzawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

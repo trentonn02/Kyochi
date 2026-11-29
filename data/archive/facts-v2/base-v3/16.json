@@ -1,0 +1,1530 @@
+{
+ "16201": [
+  {
+   "id": "16201-site-Q60745080",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "北代遺跡",
+    "en": "Kitadai Site"
+   },
+   "text": {
+    "ja": "北代遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kitadai Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/971"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60745080"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161078"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60745080"
+  },
+  {
+   "id": "16201-site-Q2071242",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "おわら風の盆",
+    "en": "Kaze no bon"
+   },
+   "text": {
+    "ja": "おわら風の盆が行われます。",
+    "en": "Kaze no bon is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2071242"
+   },
+   "verification": "wikidata",
+   "qid": "Q2071242"
+  },
+  {
+   "id": "16201-site-Q911975",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "富山城",
+    "en": "Toyama Castle"
+   },
+   "text": {
+    "ja": "富山城（日本の城）があります。",
+    "en": "Home to Toyama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q911975"
+   },
+   "period": {
+    "ja": "1543年",
+    "en": "1543"
+   },
+   "verification": "wikidata",
+   "qid": "Q911975"
+  },
+  {
+   "id": "16201-site-Q11129955",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "水晶岳",
+    "en": "Mount Suishō"
+   },
+   "text": {
+    "ja": "水晶岳（山）があります。",
+    "en": "Home to Mount Suishō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11129955"
+   },
+   "verification": "wikidata",
+   "qid": "Q11129955"
+  },
+  {
+   "id": "16201-site-Q11676291",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鷲羽岳",
+    "en": "Mount Washiba"
+   },
+   "text": {
+    "ja": "鷲羽岳（山）があります。",
+    "en": "Home to Mount Washiba (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11676291"
+   },
+   "verification": "wikidata",
+   "qid": "Q11676291"
+  },
+  {
+   "id": "16201-born-Q110963",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田中耕一",
+    "en": "Koichi Tanaka"
+   },
+   "text": {
+    "ja": "田中耕一（化学者・エンジニア、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Koichi Tanaka (chemist, engineer, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q110963"
+   },
+   "verification": "wikidata",
+   "qid": "Q110963"
+  },
+  {
+   "id": "16201-born-Q22959347",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "八村塁",
+    "en": "Rui Hachimura"
+   },
+   "text": {
+    "ja": "八村塁（バスケットボール選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Rui Hachimura (basketball player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22959347"
+   },
+   "verification": "wikidata",
+   "qid": "Q22959347"
+  },
+  {
+   "id": "16201-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "富山県の15市町村の中で最も広い自治体です（約1,244.22 km²）。",
+    "en": "Toyama is the largest of the 15 municipalities of Toyama Prefecture by area (about 1,244.22 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "水晶岳",
+    "en": "Mount Suishō"
+   },
+   "text": {
+    "ja": "域内の最高地点は水晶岳（標高2,986 m）です。",
+    "en": "Its highest point is Mount Suishō, at 2,986 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11129955"
+   },
+   "verification": "wikidata",
+   "qid": "Q11129955"
+  },
+  {
+   "id": "16201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 滑川市、砺波市、南砺市、射水市、舟橋村、上市町 ほか4 です。",
+    "en": "It shares land borders with Namerikawa, Tonami, Nanto, Imizu, Funahashi, Kamiichi and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16202": [
+  {
+   "id": "16202-site-Q11573977g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "瑞龍寺",
+    "en": "Zuiryū-ji Temple"
+   },
+   "text": {
+    "ja": "瑞龍寺には国宝に指定されたものが3件あります（瑞龍寺山門、瑞龍寺仏殿、瑞龍寺法堂）。",
+    "en": "Zuiryū-ji Temple holds 3 designated National Treasures of Japan, including Sanmon, Zuiryu-ji, Buddha Hall, Zuiryu-ji, Lecture Hall, Zuiryu-ji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11573977"
+   },
+   "period": {
+    "ja": "1613年",
+    "en": "1613"
+   },
+   "verification": "wikidata",
+   "qid": "Q11573977"
+  },
+  {
+   "id": "16202-site-Q11400475",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "勝興寺",
+    "en": "Shōkō-ji Temple"
+   },
+   "text": {
+    "ja": "勝興寺（仏教寺院）は国宝に指定されています。",
+    "en": "Shōkō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11400475"
+   },
+   "period": {
+    "ja": "1471年",
+    "en": "1471"
+   },
+   "verification": "wikidata",
+   "qid": "Q11400475"
+  },
+  {
+   "id": "16202-site-Q17223919",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "山町筋",
+    "en": "Yamachōsuji"
+   },
+   "text": {
+    "ja": "山町筋は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Yamachōsuji is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/57"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17223919"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192203"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17223919"
+  },
+  {
+   "id": "16202-site-Q8011764",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高岡城",
+    "en": "Takaoka Castle"
+   },
+   "text": {
+    "ja": "高岡城（日本の城）は国の史跡に指定されています。",
+    "en": "Takaoka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8011764"
+   },
+   "period": {
+    "ja": "1609年",
+    "en": "1609"
+   },
+   "verification": "wikidata",
+   "qid": "Q8011764"
+  },
+  {
+   "id": "16202-site-Q11659737",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雨晴海岸",
+    "en": "Amaharashi Coast"
+   },
+   "text": {
+    "ja": "雨晴海岸は国の名勝に指定されています。",
+    "en": "Amaharashi Coast is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11659737"
+   },
+   "verification": "wikidata",
+   "qid": "Q11659737"
+  },
+  {
+   "id": "16202-site-Q6663970",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "高岡御車山祭",
+    "en": "Takaoka Mikurumayama Festival"
+   },
+   "text": {
+    "ja": "高岡御車山祭が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Takaoka Mikurumayama Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6663970"
+   },
+   "verification": "wikidata",
+   "qid": "Q6663970"
+  },
+  {
+   "id": "16202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約209.99 km²で、富山県の15市町村中8番目の広さです。",
+    "en": "Takaoka covers about 209.99 km², ranking 8 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 氷見市、砺波市、小矢部市、射水市、津幡町、宝達志水町 です。",
+    "en": "It shares land borders with Himi, Tonami, Oyabe, Imizu, Tsubata, Hodatsu-shimizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16204": [
+  {
+   "id": "16204-site-Q11674013",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "魚津埋没林",
+    "en": "Uozu Buried Forest"
+   },
+   "text": {
+    "ja": "魚津埋没林は国の特別天然記念物です。",
+    "en": "Uozu Buried Forest is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/954"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11674013"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162561"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q11674013"
+  },
+  {
+   "id": "16204-site-Q846739",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "松倉城",
+    "en": "Matsukura Castle"
+   },
+   "text": {
+    "ja": "松倉城（日本の城）があります。",
+    "en": "Home to Matsukura Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q846739"
+   },
+   "period": {
+    "ja": "1335年",
+    "en": "1335"
+   },
+   "verification": "wikidata",
+   "qid": "Q846739"
+  },
+  {
+   "id": "16204-born-Q210058",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "楽山孝志",
+    "en": "Takashi Rakuyama"
+   },
+   "text": {
+    "ja": "楽山孝志（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Rakuyama (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q210058"
+   },
+   "verification": "wikidata",
+   "qid": "Q210058"
+  },
+  {
+   "id": "16204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約200.99 km²で、富山県の15市町村中9番目の広さです。",
+    "en": "Uozu covers about 200.99 km², ranking 9 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 滑川市、黒部市、上市町 です。",
+    "en": "It shares land borders with Namerikawa, Kurobe, Kamiichi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16205": [
+  {
+   "id": "16205-site-Q11534564",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "柳田布尾山古墳",
+    "en": "Yanaidanu-no-Oyama Kofun"
+   },
+   "text": {
+    "ja": "柳田布尾山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Yanaidanu-no-Oyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3278"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11534564"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11534564"
+  },
+  {
+   "id": "16205-site-Q11625473",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "虻ガ島",
+    "en": "Abugashima"
+   },
+   "text": {
+    "ja": "虻ガ島は国の天然記念物に指定されています。",
+    "en": "Abugashima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11625473"
+   },
+   "verification": "wikidata",
+   "qid": "Q11625473"
+  },
+  {
+   "id": "16205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約230.97 km²で、富山県の15市町村中6番目の広さです。",
+    "en": "Himi covers about 230.97 km², ranking 6 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高岡市、七尾市、羽咋市、宝達志水町、中能登町 です。",
+    "en": "It shares land borders with Takaoka, Nanao, Hakui, Hodatsu-shimizu, Nakanoto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16206": [
+  {
+   "id": "16206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約54.77 km²で、富山県の15市町村中14番目の広さです。",
+    "en": "Namerikawa covers about 54.77 km², ranking 14 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、魚津市、上市町 です。",
+    "en": "It shares land borders with Toyama, Uozu, Kamiichi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16207": [
+  {
+   "id": "16207-site-Q6922495",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "奥鐘山",
+    "en": "Mount Okukane"
+   },
+   "text": {
+    "ja": "奥鐘山は国の特別名勝に指定されています。",
+    "en": "Mount Okukane is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922495"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922495"
+  },
+  {
+   "id": "16207-site-Q3695423",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白馬岳",
+    "en": "Mount Shirouma"
+   },
+   "text": {
+    "ja": "白馬岳（山）があります。",
+    "en": "Home to Mount Shirouma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695423"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695423"
+  },
+  {
+   "id": "16207-site-Q11372594",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "五竜岳",
+    "en": "Mount Goryu"
+   },
+   "text": {
+    "ja": "五竜岳（山）があります。",
+    "en": "Home to Mount Goryu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372594"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372594"
+  },
+  {
+   "id": "16207-site-Q11677135",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鹿島槍ヶ岳",
+    "en": "Mount Kashimayari"
+   },
+   "text": {
+    "ja": "鹿島槍ヶ岳（山）があります。",
+    "en": "Home to Mount Kashimayari (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11677135"
+   },
+   "verification": "wikidata",
+   "qid": "Q11677135"
+  },
+  {
+   "id": "16207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約434.9 km²で、富山県の15市町村中3番目の広さです。",
+    "en": "Kurobe covers about 434.9 km², ranking 3 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 魚津市、上市町、立山町、入善町、朝日町、大町市 ほか1 です。",
+    "en": "It shares land borders with Uozu, Kamiichi, Tateyama, Nyuzen, Asahi, Omachi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16208": [
+  {
+   "id": "16208-site-Q11462781",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "小牧ダム",
+    "en": "Komaki Dam"
+   },
+   "text": {
+    "ja": "小牧ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Komaki Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11462781"
+   },
+   "period": {
+    "ja": "1925年",
+    "en": "1925"
+   },
+   "verification": "wikidata",
+   "qid": "Q11462781"
+  },
+  {
+   "id": "16208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約127.28 km²で、富山県の15市町村中11番目の広さです。",
+    "en": "Tonami covers about 127.28 km², ranking 11 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、高岡市、小矢部市、南砺市、射水市 です。",
+    "en": "It shares land borders with Toyama, Takaoka, Oyabe, Nanto, Imizu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16209": [
+  {
+   "id": "16209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.33 km²で、富山県の15市町村中10番目の広さです。",
+    "en": "Oyabe covers about 134.33 km², ranking 10 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高岡市、砺波市、南砺市、金沢市、津幡町 です。",
+    "en": "It shares land borders with Takaoka, Tonami, Nanto, Kanazawa, Tsubata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16210": [
+  {
+   "id": "16210-site-Q877626",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "白川郷・五箇山の合掌造り集落",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama"
+   },
+   "text": {
+    "ja": "白川郷・五箇山の合掌造り集落はユネスコの世界遺産に登録されています。",
+    "en": "Historic Villages of Shirakawa-gō and Gokayama is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q877626"
+   },
+   "verification": "wikidata",
+   "qid": "Q877626"
+  },
+  {
+   "id": "16210-site-Q66087933",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "越中五箇山相倉集落",
+    "en": "Ainokura Village"
+   },
+   "text": {
+    "ja": "越中五箇山相倉集落は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Ainokura Village is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66087933"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192153"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q66087933"
+  },
+  {
+   "id": "16210-site-Q66087934",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "越中五箇山菅沼集落",
+    "en": "Suganuma Village"
+   },
+   "text": {
+    "ja": "越中五箇山菅沼集落は、世界遺産「白川郷・五箇山の合掌造り集落」の構成資産です。",
+    "en": "Suganuma Village is a component of the UNESCO World Heritage Site “Historic Villages of Shirakawa-gō and Gokayama”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66087934"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125124"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q66087934"
+  },
+  {
+   "id": "16210-site-Q60745083",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高瀬遺跡",
+    "en": "Takase Site"
+   },
+   "text": {
+    "ja": "高瀬遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Takase Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/963"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60745083"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210030"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60745083"
+  },
+  {
+   "id": "16210-site-Q130328789",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "羽馬家住宅",
+    "en": "Habake Residence"
+   },
+   "text": {
+    "ja": "羽馬家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Habake Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/745"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q130328789"
+    }
+   ],
+   "period": {
+    "ja": "1958年指定",
+    "en": "designated 1958"
+   },
+   "verification": "official",
+   "qid": "Q130328789"
+  },
+  {
+   "id": "16210-site-Q127454568",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "上梨白山宮",
+    "en": "Kaminashi Hakusan-gū"
+   },
+   "text": {
+    "ja": "上梨白山宮（神社）は国の重要文化財です。",
+    "en": "Kaminashi Hakusan-gū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q127454568"
+   },
+   "verification": "wikidata",
+   "qid": "Q127454568"
+  },
+  {
+   "id": "16210-site-Q6922490",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "笈ヶ岳",
+    "en": "Mount Oizuru"
+   },
+   "text": {
+    "ja": "笈ヶ岳（山）があります。",
+    "en": "Home to Mount Oizuru (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922490"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922490"
+  },
+  {
+   "id": "16210-site-Q7402778",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "境川ダム",
+    "en": "Sakaigawa Dam"
+   },
+   "text": {
+    "ja": "境川ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Sakaigawa Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7402778"
+   },
+   "period": {
+    "ja": "1973年",
+    "en": "1973"
+   },
+   "verification": "wikidata",
+   "qid": "Q7402778"
+  },
+  {
+   "id": "16210-site-Q11459203",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "小原ダム",
+    "en": "Ohara Dam"
+   },
+   "text": {
+    "ja": "小原ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Ohara Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11459203"
+   },
+   "period": {
+    "ja": "1942年",
+    "en": "1942"
+   },
+   "verification": "wikidata",
+   "qid": "Q11459203"
+  },
+  {
+   "id": "16210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約669.97 km²で、富山県の15市町村中2番目の広さです。",
+    "en": "Nanto covers about 669.97 km², ranking 2 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、砺波市、小矢部市、金沢市、白山市、飛騨市 ほか1 です。",
+    "en": "It shares land borders with Toyama, Tonami, Oyabe, Kanazawa, Hakusan, Hida and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16211": [
+  {
+   "id": "16211-site-Q60745044",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小杉丸山遺跡",
+    "en": "Kosugimaruyama Site"
+   },
+   "text": {
+    "ja": "小杉丸山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kosugimaruyama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60745044"
+   },
+   "verification": "wikidata",
+   "qid": "Q60745044"
+  },
+  {
+   "id": "16211-site-Q60745045",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "串田新遺跡",
+    "en": "Kushidashin Site"
+   },
+   "text": {
+    "ja": "串田新遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kushidashin Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/967"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60745045"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138184"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60745045"
+  },
+  {
+   "id": "16211-born-Q360588",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柳沢敦",
+    "en": "Atsushi Yanagisawa"
+   },
+   "text": {
+    "ja": "柳沢敦（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Atsushi Yanagisawa (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q360588"
+   },
+   "verification": "wikidata",
+   "qid": "Q360588"
+  },
+  {
+   "id": "16211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.65 km²で、富山県の15市町村中12番目の広さです。",
+    "en": "Imizu covers about 109.65 km², ranking 12 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、高岡市、砺波市 です。",
+    "en": "It shares land borders with Toyama, Takaoka, Tonami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16321": [
+  {
+   "id": "16321-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "富山県の15市町村の中で最も狭い自治体です（約3.47 km²）。",
+    "en": "Funahashi is the smallest of the 15 municipalities of Toyama Prefecture by area (about 3.47 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中新川郡に属しています（同じ郡：上市町、立山町）。",
+    "en": "It belongs to 中新川郡 district, together with Kamiichi, Tateyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、上市町、立山町 です。",
+    "en": "It shares land borders with Toyama, Kamiichi, Tateyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16322": [
+  {
+   "id": "16322-born-Q720771",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "細田守",
+    "en": "Mamoru Hosoda"
+   },
+   "text": {
+    "ja": "細田守（アニメーター・イラストレーター、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Mamoru Hosoda (animator, illustrator, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q720771"
+   },
+   "verification": "wikidata",
+   "qid": "Q720771"
+  },
+  {
+   "id": "16322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約237.17 km²で、富山県の15市町村中5番目の広さです。",
+    "en": "Kamiichi covers about 237.17 km², ranking 5 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中新川郡に属しています（同じ郡：舟橋村、立山町）。",
+    "en": "It belongs to 中新川郡 district, together with Funahashi, Tateyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、魚津市、滑川市、黒部市、舟橋村、立山町 です。",
+    "en": "It shares land borders with Toyama, Uozu, Namerikawa, Kurobe, Funahashi, Tateyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16323": [
+  {
+   "id": "16323-site-Q11487481",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "弥陀ヶ原",
+    "en": "Midagahara"
+   },
+   "text": {
+    "ja": "弥陀ヶ原はラムサール条約の登録湿地です。",
+    "en": "Midagahara is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11487481"
+   },
+   "verification": "wikidata",
+   "qid": "Q11487481"
+  },
+  {
+   "id": "16323-site-Q731954",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "称名滝",
+    "en": "Shōmyō Falls"
+   },
+   "text": {
+    "ja": "称名滝は国の名勝に指定されています。",
+    "en": "Shōmyō Falls is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/964"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q731954"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q731954"
+  },
+  {
+   "id": "16323-site-Q11452988",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "室堂小屋",
+    "en": "Tateyama Murodō"
+   },
+   "text": {
+    "ja": "室堂小屋（山小屋）は国の重要文化財です。",
+    "en": "Tateyama Murodō, a mountain hut, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11452988"
+   },
+   "verification": "wikidata",
+   "qid": "Q11452988"
+  },
+  {
+   "id": "16323-site-Q2977103",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "立山",
+    "en": "Mount Tate"
+   },
+   "text": {
+    "ja": "立山（山）があります。",
+    "en": "Home to Mount Tate (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2977103"
+   },
+   "verification": "wikidata",
+   "qid": "Q2977103"
+  },
+  {
+   "id": "16323-site-Q1208749",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "黒部ダム",
+    "en": "Kurobe Dam"
+   },
+   "text": {
+    "ja": "黒部ダム（アーチ式コンクリートダム）があります。",
+    "en": "Home to Kurobe Dam (arch dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1208749"
+   },
+   "period": {
+    "ja": "1963年",
+    "en": "1963"
+   },
+   "verification": "wikidata",
+   "qid": "Q1208749"
+  },
+  {
+   "id": "16323-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約311.71 km²で、富山県の15市町村中4番目の広さです。",
+    "en": "Tateyama covers about 311.71 km², ranking 4 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16323-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中新川郡に属しています（同じ郡：舟橋村、上市町）。",
+    "en": "It belongs to 中新川郡 district, together with Funahashi, Kamiichi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16323-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、黒部市、舟橋村、上市町、大町市 です。",
+    "en": "It shares land borders with Toyama, Kurobe, Funahashi, Kamiichi, Omachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16342": [
+  {
+   "id": "16342-site-Q11269480",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "じょうべのま遺跡",
+    "en": "Jōbenoma Site"
+   },
+   "text": {
+    "ja": "じょうべのま遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Jōbenoma Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/968"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11269480"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171915"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11269480"
+  },
+  {
+   "id": "16342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71.38 km²で、富山県の15市町村中13番目の広さです。",
+    "en": "Nyuzen covers about 71.38 km², ranking 13 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下新川郡に属しています（同じ郡：朝日町）。",
+    "en": "It belongs to 下新川郡 district, together with Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 黒部市、朝日町 です。",
+    "en": "It shares land borders with Kurobe, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "16343": [
+  {
+   "id": "16343-site-Q60745033",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "不動堂遺跡",
+    "en": "Fudōdō Site"
+   },
+   "text": {
+    "ja": "不動堂遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Fudōdō Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60745033"
+   },
+   "verification": "wikidata",
+   "qid": "Q60745033"
+  },
+  {
+   "id": "16343-site-Q140884262",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "境A遺跡",
+    "en": null
+   },
+   "text": {
+    "ja": "境A遺跡（複合遺跡）は国の重要文化財です。",
+    "en": "境A遺跡, a multi-period archaeological site, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q140884262"
+   },
+   "verification": "wikidata",
+   "qid": "Q140884262"
+  },
+  {
+   "id": "16343-site-Q3695423",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白馬岳",
+    "en": "Mount Shirouma"
+   },
+   "text": {
+    "ja": "白馬岳（山）があります。",
+    "en": "Home to Mount Shirouma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695423"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695423"
+  },
+  {
+   "id": "16343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約222.02 km²で、富山県の15市町村中7番目の広さです。",
+    "en": "Asahi covers about 222.02 km², ranking 7 of 15 in Toyama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下新川郡に属しています（同じ郡：入善町）。",
+    "en": "It belongs to 下新川郡 district, together with Nyuzen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "16343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸魚川市、黒部市、入善町、白馬村 です。",
+    "en": "It shares land borders with Itoigawa, Kurobe, Nyuzen, Hakuba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

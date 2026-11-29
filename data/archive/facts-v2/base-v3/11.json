@@ -1,0 +1,4659 @@
+{
+ "11100": [
+  {
+   "id": "11100-site-Q11576604",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "田島ヶ原",
+    "en": "Tajimagahara"
+   },
+   "text": {
+    "ja": "田島ヶ原は国の特別天然記念物です。",
+    "en": "Tajimagahara is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/591"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11576604"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204973"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11576604"
+  },
+  {
+   "id": "11100-site-Q107044845",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘備前国長船住左兵衛尉景光、作者進士三郎景政、嘉暦二二年已巳七月日／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/5263"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044845"
+    }
+   ],
+   "period": {
+    "ja": "1937年指定",
+    "en": "designated 1937"
+   },
+   "verification": "official",
+   "qid": "Q107044845"
+  },
+  {
+   "id": "11100-site-Q6869773",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "見沼通船堀",
+    "en": "Minuma Tsūsen-bori"
+   },
+   "text": {
+    "ja": "見沼通船堀（運河）は国の史跡に指定されています。",
+    "en": "Minuma Tsūsen-bori, a canal, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6869773"
+   },
+   "verification": "wikidata",
+   "qid": "Q6869773"
+  },
+  {
+   "id": "11100-site-Q703633",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "氷川神社",
+    "en": "Hikawa Shrine"
+   },
+   "text": {
+    "ja": "氷川神社（神社）があります。",
+    "en": "Home to Hikawa Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q703633"
+   },
+   "verification": "wikidata",
+   "qid": "Q703633"
+  },
+  {
+   "id": "11100-site-Q1058730",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ジョン・レノン・ミュージアム",
+    "en": "John Lennon Museum"
+   },
+   "text": {
+    "ja": "ジョン・レノン・ミュージアム（廃止された博物館）があります。",
+    "en": "Home to John Lennon Museum (defunct museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1058730"
+   },
+   "verification": "wikidata",
+   "qid": "Q1058730"
+  },
+  {
+   "id": "11100-site-Q11475219",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "岩槻城",
+    "en": "Iwatsuki Castle"
+   },
+   "text": {
+    "ja": "岩槻城（日本の城）があります。",
+    "en": "Home to Iwatsuki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11475219"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q11475219"
+  },
+  {
+   "id": "11100-born-Q310610",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川島永嗣",
+    "en": "Eiji Kawashima"
+   },
+   "text": {
+    "ja": "川島永嗣（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Eiji Kawashima (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310610"
+   },
+   "verification": "wikidata",
+   "qid": "Q310610"
+  },
+  {
+   "id": "11100-born-Q2522294",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高林隆",
+    "en": "Takashi Takabayashi"
+   },
+   "text": {
+    "ja": "高林隆（サッカー選手、1931年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Takabayashi (association football player, b. 1931)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2522294"
+   },
+   "verification": "wikidata",
+   "qid": "Q2522294"
+  },
+  {
+   "id": "11100-born-Q2488587",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "反町康治",
+    "en": "Yasuharu Sorimachi"
+   },
+   "text": {
+    "ja": "反町康治（サッカー指導者・サッカー選手、1964年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuharu Sorimachi (association football coach, association football player, b. 1964)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2488587"
+   },
+   "verification": "wikidata",
+   "qid": "Q2488587"
+  },
+  {
+   "id": "11100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約217.9 km²で、埼玉県の63市町村中2番目の広さです。",
+    "en": "Saitama covers about 217.9 km², ranking 2 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、川口市、春日部市、上尾市、越谷市、蕨市 ほか6 です。",
+    "en": "It shares land borders with Kawagoe, Kawaguchi, Kasukabe, Ageo, Koshigaya, Warabi and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11101": [
+  {
+   "id": "11101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市北区、さいたま市大宮区、さいたま市桜区、川越市、上尾市、富士見市 です。",
+    "en": "It shares land borders with Kita, Omiya, Sakura, Kawagoe, Ageo, Fujimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11102": [
+  {
+   "id": "11102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、さいたま市大宮区、さいたま市見沼区、上尾市 です。",
+    "en": "It shares land borders with Nishi, Omiya, Minuma, Ageo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11103": [
+  {
+   "id": "11103-site-Q703633",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "氷川神社",
+    "en": "Hikawa Shrine"
+   },
+   "text": {
+    "ja": "氷川神社（神社）があります。",
+    "en": "Home to Hikawa Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q703633"
+   },
+   "verification": "wikidata",
+   "qid": "Q703633"
+  },
+  {
+   "id": "11103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、さいたま市北区、さいたま市見沼区、さいたま市中央区、さいたま市桜区、さいたま市浦和区 です。",
+    "en": "It shares land borders with Nishi, Kita, Minuma, Chuo, Sakura, Urawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11104": [
+  {
+   "id": "11104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市北区、さいたま市大宮区、さいたま市浦和区、さいたま市緑区、さいたま市岩槻区、上尾市 ほか1 です。",
+    "en": "It shares land borders with Kita, Omiya, Urawa, Midori, Iwatsuki, Ageo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11105": [
+  {
+   "id": "11105-site-Q1058730",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ジョン・レノン・ミュージアム",
+    "en": "John Lennon Museum"
+   },
+   "text": {
+    "ja": "ジョン・レノン・ミュージアム（廃止された博物館）があります。",
+    "en": "Home to John Lennon Museum (defunct museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1058730"
+   },
+   "verification": "wikidata",
+   "qid": "Q1058730"
+  },
+  {
+   "id": "11105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市大宮区、さいたま市桜区、さいたま市浦和区、さいたま市南区 です。",
+    "en": "It shares land borders with Omiya, Sakura, Urawa, Minami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11106": [
+  {
+   "id": "11106-site-Q11576604",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "田島ヶ原",
+    "en": "Tajimagahara"
+   },
+   "text": {
+    "ja": "田島ヶ原は国の特別天然記念物です。",
+    "en": "Tajimagahara is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/591"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11576604"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204973"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11576604"
+  },
+  {
+   "id": "11106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、さいたま市大宮区、さいたま市中央区、さいたま市南区、朝霞市、志木市 ほか1 です。",
+    "en": "It shares land borders with Nishi, Omiya, Chuo, Minami, Asaka, Shiki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11107": [
+  {
+   "id": "11107-site-Q914357",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "さいたま市駒場スタジアム",
+    "en": "Urawa Komaba Stadium"
+   },
+   "text": {
+    "ja": "さいたま市駒場スタジアム（多目的スタジアム）があります。",
+    "en": "Home to Urawa Komaba Stadium (multi-purpose stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q914357"
+   },
+   "verification": "wikidata",
+   "qid": "Q914357"
+  },
+  {
+   "id": "11107-site-Q11426772",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "埼玉県立近代美術館",
+    "en": "Museum of Modern Art, Saitama"
+   },
+   "text": {
+    "ja": "埼玉県立近代美術館（美術館）があります。",
+    "en": "Home to Museum of Modern Art, Saitama (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11426772"
+   },
+   "verification": "wikidata",
+   "qid": "Q11426772"
+  },
+  {
+   "id": "11107-born-Q251506",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前田直輝",
+    "en": "Naoki Maeda"
+   },
+   "text": {
+    "ja": "前田直輝（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Maeda (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251506"
+   },
+   "verification": "wikidata",
+   "qid": "Q251506"
+  },
+  {
+   "id": "11107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市大宮区、さいたま市見沼区、さいたま市中央区、さいたま市南区、さいたま市緑区 です。",
+    "en": "It shares land borders with Omiya, Minuma, Chuo, Minami, Midori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11108": [
+  {
+   "id": "11108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市中央区、さいたま市桜区、さいたま市浦和区、さいたま市緑区、川口市、蕨市 ほか2 です。",
+    "en": "It shares land borders with Chuo, Sakura, Urawa, Midori, Kawaguchi, Warabi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11109": [
+  {
+   "id": "11109-site-Q6869773",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "見沼通船堀",
+    "en": "Minuma Tsūsen-bori"
+   },
+   "text": {
+    "ja": "見沼通船堀（運河）は国の史跡に指定されています。",
+    "en": "Minuma Tsūsen-bori, a canal, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6869773"
+   },
+   "verification": "wikidata",
+   "qid": "Q6869773"
+  },
+  {
+   "id": "11109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市見沼区、さいたま市浦和区、さいたま市南区、さいたま市岩槻区、川口市 です。",
+    "en": "It shares land borders with Minuma, Urawa, Minami, Iwatsuki, Kawaguchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11110": [
+  {
+   "id": "11110-site-Q11583455",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "真福寺貝塚",
+    "en": "Shinpukuji Shell Mound"
+   },
+   "text": {
+    "ja": "真福寺貝塚（遺跡）は国の史跡に指定されています。",
+    "en": "Shinpukuji Shell Mound, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11583455"
+   },
+   "verification": "wikidata",
+   "qid": "Q11583455"
+  },
+  {
+   "id": "11110-site-Q11475219",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "岩槻城",
+    "en": "Iwatsuki Castle"
+   },
+   "text": {
+    "ja": "岩槻城（日本の城）があります。",
+    "en": "Home to Iwatsuki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11475219"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q11475219"
+  },
+  {
+   "id": "11110-born-Q1092120",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菅沼実",
+    "en": "Minoru Suganuma"
+   },
+   "text": {
+    "ja": "菅沼実（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Minoru Suganuma (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092120"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092120"
+  },
+  {
+   "id": "11110-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市見沼区、さいたま市緑区、川口市、春日部市、越谷市、蓮田市 ほか1 です。",
+    "en": "It shares land borders with Minuma, Midori, Kawaguchi, Kasukabe, Koshigaya, Hasuda and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11201": [
+  {
+   "id": "11201-site-Q11554114",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "河越館",
+    "en": "Kawagoekan"
+   },
+   "text": {
+    "ja": "河越館（日本の城）は国の史跡に指定されています。",
+    "en": "Kawagoekan, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554114"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554114"
+  },
+  {
+   "id": "11201-site-Q11019445",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "川越氷川祭",
+    "en": "Kawagoe Hikawa Festival"
+   },
+   "text": {
+    "ja": "川越氷川祭が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Kawagoe Hikawa Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11019445"
+   },
+   "verification": "wikidata",
+   "qid": "Q11019445"
+  },
+  {
+   "id": "11201-site-Q3080561",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "喜多院",
+    "en": "Kita-in Temple"
+   },
+   "text": {
+    "ja": "喜多院（仏教寺院）は国の重要文化財です。",
+    "en": "Kita-in Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3080561"
+   },
+   "period": {
+    "ja": "830年",
+    "en": "830"
+   },
+   "verification": "wikidata",
+   "qid": "Q3080561"
+  },
+  {
+   "id": "11201-site-Q11378135",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "仙波東照宮",
+    "en": "Senba Tōshō-gū"
+   },
+   "text": {
+    "ja": "仙波東照宮（東照宮）は国の重要文化財です。",
+    "en": "Senba Tōshō-gū, a Tōshō-gū, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11378135"
+   },
+   "verification": "wikidata",
+   "qid": "Q11378135"
+  },
+  {
+   "id": "11201-site-Q11509531",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日枝神社",
+    "en": "Hie Shrine"
+   },
+   "text": {
+    "ja": "日枝神社（神社）は国の重要文化財です。",
+    "en": "Hie Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11509531"
+   },
+   "period": {
+    "ja": "860年",
+    "en": "860"
+   },
+   "verification": "wikidata",
+   "qid": "Q11509531"
+  },
+  {
+   "id": "11201-site-Q1073688",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "川越城",
+    "en": "Kawagoe Castle"
+   },
+   "text": {
+    "ja": "川越城（日本の城）があります。",
+    "en": "Home to Kawagoe Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1073688"
+   },
+   "period": {
+    "ja": "1457年",
+    "en": "1457"
+   },
+   "verification": "wikidata",
+   "qid": "Q1073688"
+  },
+  {
+   "id": "11201-site-Q3915459",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入間川",
+    "en": "Iruma River"
+   },
+   "text": {
+    "ja": "入間川（川）があります。",
+    "en": "Home to Iruma River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915459"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915459"
+  },
+  {
+   "id": "11201-site-Q17221309",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "時の鐘",
+    "en": "Time Bell Tower"
+   },
+   "text": {
+    "ja": "時の鐘（時計台）があります。",
+    "en": "Home to Time Bell Tower (clock tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17221309"
+   },
+   "verification": "wikidata",
+   "qid": "Q17221309"
+  },
+  {
+   "id": "11201-born-Q272045",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "喜多川歌麿",
+    "en": "Kitagawa Utamaro"
+   },
+   "text": {
+    "ja": "喜多川歌麿（グラフィック・アーティスト・木版画家、1754年生まれ）の出生地です。",
+    "en": "Birthplace of Kitagawa Utamaro (graphic artist, xylographer, b. 1754)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q272045"
+   },
+   "verification": "wikidata",
+   "qid": "Q272045"
+  },
+  {
+   "id": "11201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.36 km²で、埼玉県の63市町村中8番目の広さです。",
+    "en": "Kawagoe covers about 109.36 km², ranking 8 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、所沢市、狭山市、上尾市、富士見市、坂戸市 ほか5 です。",
+    "en": "It shares land borders with Nishi, Tokorozawa, Sayama, Ageo, Fujimi, Sakado and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11202": [
+  {
+   "id": "11202-site-Q11545320",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "歓喜院",
+    "en": "Kangi-in Temple"
+   },
+   "text": {
+    "ja": "歓喜院（仏教寺院）は国宝に指定されています。",
+    "en": "Kangi-in Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11545320"
+   },
+   "period": {
+    "ja": "1179年",
+    "en": "1179"
+   },
+   "verification": "wikidata",
+   "qid": "Q11545320"
+  },
+  {
+   "id": "11202-site-Q107020328",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "歓喜院聖天堂",
+    "en": null
+   },
+   "text": {
+    "ja": "歓喜院聖天堂（本殿）は国宝に指定されています。",
+    "en": "歓喜院聖天堂, a honden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/463"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020328"
+    }
+   ],
+   "period": {
+    "ja": "1984年指定",
+    "en": "designated 1984"
+   },
+   "verification": "official",
+   "qid": "Q107020328"
+  },
+  {
+   "id": "11202-born-Q982163",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "原口元気",
+    "en": "Genki Haraguchi"
+   },
+   "text": {
+    "ja": "原口元気（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Genki Haraguchi (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982163"
+   },
+   "verification": "wikidata",
+   "qid": "Q982163"
+  },
+  {
+   "id": "11202-born-Q275859",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山岸範宏",
+    "en": "Norihiro Yamagishi"
+   },
+   "text": {
+    "ja": "山岸範宏（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Norihiro Yamagishi (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275859"
+   },
+   "verification": "wikidata",
+   "qid": "Q275859"
+  },
+  {
+   "id": "11202-born-Q1524442",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "掛川誠",
+    "en": "Makoto Kakegawa"
+   },
+   "text": {
+    "ja": "掛川誠（サッカー選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Makoto Kakegawa (association football player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1524442"
+   },
+   "verification": "wikidata",
+   "qid": "Q1524442"
+  },
+  {
+   "id": "11202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約160.15 km²で、埼玉県の63市町村中5番目の広さです。",
+    "en": "Kumagaya covers about 160.15 km², ranking 5 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 太田市、千代田町、大泉町、行田市、東松山市、鴻巣市 ほか4 です。",
+    "en": "It shares land borders with Ota, Chiyoda, Oizumi, Gyoda, Higashimatsuyama, Konosu and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11203": [
+  {
+   "id": "11203-site-Q6869773",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "見沼通船堀",
+    "en": "Minuma Tsūsen-bori"
+   },
+   "text": {
+    "ja": "見沼通船堀（運河）は国の史跡に指定されています。",
+    "en": "Minuma Tsūsen-bori, a canal, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6869773"
+   },
+   "verification": "wikidata",
+   "qid": "Q6869773"
+  },
+  {
+   "id": "11203-site-Q48972910",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧田中家住宅",
+    "en": "Former Tanaka Family Residence"
+   },
+   "text": {
+    "ja": "旧田中家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "Former Tanaka Family Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q48972910"
+   },
+   "verification": "wikidata",
+   "qid": "Q48972910"
+  },
+  {
+   "id": "11203-born-Q57887947",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋はな",
+    "en": "Hana Takahashi"
+   },
+   "text": {
+    "ja": "高橋はな（サッカー選手・ショートトラックスピードスケーター、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Hana Takahashi (association football player, short-track speed skater, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q57887947"
+   },
+   "verification": "wikidata",
+   "qid": "Q57887947"
+  },
+  {
+   "id": "11203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.08 km²で、埼玉県の63市町村中18番目の広さです。",
+    "en": "Kawaguchi covers about 62.08 km², ranking 18 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市南区、さいたま市緑区、さいたま市岩槻区、草加市、越谷市、蕨市 ほか3 です。",
+    "en": "It shares land borders with Minami, Midori, Iwatsuki, Soka, Koshigaya, Warabi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11206": [
+  {
+   "id": "11206-site-Q2213580",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "埼玉古墳群",
+    "en": "Sakitama Kofun Cluster"
+   },
+   "text": {
+    "ja": "埼玉古墳群は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Sakitama Kofun Cluster is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/603"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2213580"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/402391"
+    }
+   ],
+   "period": {
+    "ja": "2020年指定",
+    "en": "designated 2020"
+   },
+   "verification": "official",
+   "qid": "Q2213580"
+  },
+  {
+   "id": "11206-site-Q107044854",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "武蔵埼玉稲荷山古墳出土品",
+    "en": null
+   },
+   "text": {
+    "ja": "武蔵埼玉稲荷山古墳出土品（考古資料）は国宝に指定されています。",
+    "en": "武蔵埼玉稲荷山古墳出土品, an archaeological record, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/872"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044854"
+    }
+   ],
+   "period": {
+    "ja": "1981年指定",
+    "en": "designated 1981"
+   },
+   "verification": "official",
+   "qid": "Q107044854"
+  },
+  {
+   "id": "11206-site-Q11463662",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小見真観寺古墳",
+    "en": "Omishinkanji Kofun"
+   },
+   "text": {
+    "ja": "小見真観寺古墳（古墳）は国の史跡に指定されています。",
+    "en": "Omishinkanji Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/599"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11463662"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11463662"
+  },
+  {
+   "id": "11206-site-Q1074393",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "忍城",
+    "en": "Oshi Castle"
+   },
+   "text": {
+    "ja": "忍城（日本の城）があります。",
+    "en": "Home to Oshi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1074393"
+   },
+   "period": {
+    "ja": "1479年",
+    "en": "1479"
+   },
+   "verification": "wikidata",
+   "qid": "Q1074393"
+  },
+  {
+   "id": "11206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.63 km²で、埼玉県の63市町村中12番目の広さです。",
+    "en": "Gyoda covers about 67.63 km², ranking 12 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 明和町、千代田町、熊谷市、加須市、羽生市、鴻巣市 です。",
+    "en": "It shares land borders with Meiwa, Chiyoda, Kumagaya, Kazo, Hanyu, Konosu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11207": [
+  {
+   "id": "11207-site-Q21653753",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "栃本関所",
+    "en": "Tochimoto Barrier"
+   },
+   "text": {
+    "ja": "栃本関所（関所）は国の史跡に指定されています。",
+    "en": "Tochimoto Barrier, a sekisho, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/613"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21653753"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171695"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q21653753"
+  },
+  {
+   "id": "11207-site-Q11596116",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "秩父夜祭",
+    "en": "Chichibu Night Festival"
+   },
+   "text": {
+    "ja": "秩父夜祭が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Chichibu Night Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11596116"
+   },
+   "verification": "wikidata",
+   "qid": "Q11596116"
+  },
+  {
+   "id": "11207-site-Q1781878",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雲取山",
+    "en": "Mount Kumotori"
+   },
+   "text": {
+    "ja": "雲取山（山）があります。",
+    "en": "Home to Mount Kumotori (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1781878"
+   },
+   "verification": "wikidata",
+   "qid": "Q1781878"
+  },
+  {
+   "id": "11207-site-Q11577943",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲武信ヶ岳",
+    "en": "Mount Kobushi"
+   },
+   "text": {
+    "ja": "甲武信ヶ岳（山）があります。",
+    "en": "Home to Mount Kobushi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11577943"
+   },
+   "verification": "wikidata",
+   "qid": "Q11577943"
+  },
+  {
+   "id": "11207-site-Q11362665",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "両神山",
+    "en": "Mount Ryōkami"
+   },
+   "text": {
+    "ja": "両神山（山）があります。",
+    "en": "Home to Mount Ryōkami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11362665"
+   },
+   "verification": "wikidata",
+   "qid": "Q11362665"
+  },
+  {
+   "id": "11207-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "埼玉県の63市町村の中で最も広い自治体です（約579.1 km²）。",
+    "en": "Chichibu is the largest of the 63 municipalities of Saitama Prefecture by area (about 579.1 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 藤岡市、上野村、神流町、飯能市、ときがわ町、横瀬町 ほか9 です。",
+    "en": "It shares land borders with Fujioka, Ueno, Kanna, Hanno, Tokigawa, Yokoze and 9 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11208": [
+  {
+   "id": "11208-site-Q11534493",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "柳瀬荘",
+    "en": "Yanase-sō"
+   },
+   "text": {
+    "ja": "柳瀬荘（歴史的家屋）は国の重要文化財です。",
+    "en": "Yanase-sō, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11534493"
+   },
+   "verification": "wikidata",
+   "qid": "Q11534493"
+  },
+  {
+   "id": "11208-site-Q1194822",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "西武ドーム",
+    "en": "Seibu Dome"
+   },
+   "text": {
+    "ja": "西武ドーム（ドーム球場）があります。",
+    "en": "Home to Seibu Dome (domed stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1194822"
+   },
+   "verification": "wikidata",
+   "qid": "Q1194822"
+  },
+  {
+   "id": "11208-site-Q1041232",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "所沢航空発祥記念館",
+    "en": "Tokorozawa Aviation Museum"
+   },
+   "text": {
+    "ja": "所沢航空発祥記念館（航空博物館）があります。",
+    "en": "Home to Tokorozawa Aviation Museum (aviation museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1041232"
+   },
+   "period": {
+    "ja": "1993年",
+    "en": "1993"
+   },
+   "verification": "wikidata",
+   "qid": "Q1041232"
+  },
+  {
+   "id": "11208-site-Q288248",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "所澤神明社",
+    "en": "Tokorozawa Shinmei Shrine"
+   },
+   "text": {
+    "ja": "所澤神明社（神社）があります。",
+    "en": "Home to Tokorozawa Shinmei Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q288248"
+   },
+   "verification": "wikidata",
+   "qid": "Q288248"
+  },
+  {
+   "id": "11208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.26 km²で、埼玉県の63市町村中11番目の広さです。",
+    "en": "Tokorozawa covers about 72.26 km², ranking 11 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、狭山市、入間市、新座市、三芳町、東村山市 ほか4 です。",
+    "en": "It shares land borders with Kawagoe, Sayama, Iruma, Niiza, Miyoshi, Higashimurayama and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11209": [
+  {
+   "id": "11209-site-Q3915459",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入間川",
+    "en": "Iruma River"
+   },
+   "text": {
+    "ja": "入間川（川）があります。",
+    "en": "Home to Iruma River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915459"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915459"
+  },
+  {
+   "id": "11209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約193.46 km²で、埼玉県の63市町村中3番目の広さです。",
+    "en": "Hanno covers about 193.46 km², ranking 3 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、狭山市、入間市、日高市、毛呂山町、越生町 ほか4 です。",
+    "en": "It shares land borders with Chichibu, Sayama, Iruma, Hidaka, Moroyama, Ogose and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11210": [
+  {
+   "id": "11210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約133.57 km²で、埼玉県の63市町村中7番目の広さです。",
+    "en": "Kazo covers about 133.57 km², ranking 7 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、栃木市、板倉町、行田市、羽生市、鴻巣市 ほか1 です。",
+    "en": "It shares land borders with Koga, Tochigi, Itakura, Gyoda, Hanyu, Konosu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11211": [
+  {
+   "id": "11211-born-Q3247184",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "池田浩美",
+    "en": "Hiromi Ikeda"
+   },
+   "text": {
+    "ja": "池田浩美（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Hiromi Ikeda (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3247184"
+   },
+   "verification": "wikidata",
+   "qid": "Q3247184"
+  },
+  {
+   "id": "11211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約89.87 km²で、埼玉県の63市町村中9番目の広さです。",
+    "en": "Honjo covers about 89.87 km², ranking 9 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢崎市、玉村町、深谷市、皆野町、長瀞町、美里町 ほか2 です。",
+    "en": "It shares land borders with Isesaki, Tamamura, Fukaya, Minano, Nagatoro, Misato and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11212": [
+  {
+   "id": "11212-site-Q11408032",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "南比企窯跡群",
+    "en": "Minimamihiki Kiln Site"
+   },
+   "text": {
+    "ja": "南比企窯跡群（遺跡）は国の史跡に指定されています。",
+    "en": "Minimamihiki Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408032"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408032"
+  },
+  {
+   "id": "11212-site-Q104804971",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大谷瓦窯跡",
+    "en": "Ōya Tile Kiln Site"
+   },
+   "text": {
+    "ja": "大谷瓦窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Ōya Tile Kiln Site, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104804971"
+   },
+   "verification": "wikidata",
+   "qid": "Q104804971"
+  },
+  {
+   "id": "11212-born-Q11538917",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "梶田隆章",
+    "en": "Takaaki Kajita"
+   },
+   "text": {
+    "ja": "梶田隆章（物理学者・大学教員、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Takaaki Kajita (physicist, university teacher, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11538917"
+   },
+   "verification": "wikidata",
+   "qid": "Q11538917"
+  },
+  {
+   "id": "11212-born-Q28685225",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松本泰志",
+    "en": "Taishi Matsumoto"
+   },
+   "text": {
+    "ja": "松本泰志（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Taishi Matsumoto (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q28685225"
+   },
+   "verification": "wikidata",
+   "qid": "Q28685225"
+  },
+  {
+   "id": "11212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.48 km²で、埼玉県の63市町村中15番目の広さです。",
+    "en": "Higashimatsuyama covers about 65.48 km², ranking 15 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊谷市、坂戸市、滑川町、嵐山町、川島町、吉見町 ほか1 です。",
+    "en": "It shares land borders with Kumagaya, Sakado, Namegawa, Ranzan, Kawajima, Yoshimi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11214": [
+  {
+   "id": "11214-site-Q11570113",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "牛島のフジ",
+    "en": "Wisteria in Ushijima"
+   },
+   "text": {
+    "ja": "牛島のフジは国の特別天然記念物です。",
+    "en": "Wisteria in Ushijima is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/595"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11570113"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138147"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q11570113"
+  },
+  {
+   "id": "11214-born-Q467214",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐藤寿人",
+    "en": "Hisato Sato"
+   },
+   "text": {
+    "ja": "佐藤寿人（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Hisato Sato (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q467214"
+   },
+   "verification": "wikidata",
+   "qid": "Q467214"
+  },
+  {
+   "id": "11214-born-Q283914",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐藤勇人",
+    "en": "Yūto Satō"
+   },
+   "text": {
+    "ja": "佐藤勇人（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Yūto Satō (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q283914"
+   },
+   "verification": "wikidata",
+   "qid": "Q283914"
+  },
+  {
+   "id": "11214-born-Q762807",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "杉山新",
+    "en": "Arata Sugiyama"
+   },
+   "text": {
+    "ja": "杉山新（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Arata Sugiyama (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q762807"
+   },
+   "verification": "wikidata",
+   "qid": "Q762807"
+  },
+  {
+   "id": "11214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.13 km²で、埼玉県の63市町村中14番目の広さです。",
+    "en": "Kasukabe covers about 66.13 km², ranking 14 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市岩槻区、越谷市、白岡市、宮代町、杉戸町、松伏町 ほか1 です。",
+    "en": "It shares land borders with Iwatsuki, Koshigaya, Shiraoka, Miyashiro, Sugito, Matsubushi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11215": [
+  {
+   "id": "11215-site-Q3915459",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入間川",
+    "en": "Iruma River"
+   },
+   "text": {
+    "ja": "入間川（川）があります。",
+    "en": "Home to Iruma River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915459"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915459"
+  },
+  {
+   "id": "11215-born-Q78770991",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "栗島朱里",
+    "en": "Akari Kurishima"
+   },
+   "text": {
+    "ja": "栗島朱里（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Akari Kurishima (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q78770991"
+   },
+   "verification": "wikidata",
+   "qid": "Q78770991"
+  },
+  {
+   "id": "11215-born-Q1185572",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長田道泰",
+    "en": "Michiyasu Osada"
+   },
+   "text": {
+    "ja": "長田道泰（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Michiyasu Osada (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1185572"
+   },
+   "verification": "wikidata",
+   "qid": "Q1185572"
+  },
+  {
+   "id": "11215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.1 km²で、埼玉県の63市町村中24番目の広さです。",
+    "en": "Sayama covers about 49.1 km², ranking 24 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、所沢市、飯能市、入間市、日高市 です。",
+    "en": "It shares land borders with Kawagoe, Tokorozawa, Hanno, Iruma, Hidaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11216": [
+  {
+   "id": "11216-site-Q21654572",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "宝蔵寺沼",
+    "en": "Hōzōji Marsh"
+   },
+   "text": {
+    "ja": "宝蔵寺沼は国の天然記念物に指定されています。",
+    "en": "Hōzōji Marsh is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21654572"
+   },
+   "verification": "wikidata",
+   "qid": "Q21654572"
+  },
+  {
+   "id": "11216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.76 km²で、埼玉県の63市町村中21番目の広さです。",
+    "en": "Hanyu covers about 58.76 km², ranking 21 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 板倉町、明和町、行田市、加須市 です。",
+    "en": "It shares land borders with Itakura, Meiwa, Gyoda, Kazo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11217": [
+  {
+   "id": "11217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.58 km²で、埼玉県の63市町村中13番目の広さです。",
+    "en": "Konosu covers about 67.58 km², ranking 13 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊谷市、行田市、加須市、桶川市、久喜市、北本市 ほか1 です。",
+    "en": "It shares land borders with Kumagaya, Gyoda, Kazo, Okegawa, Kuki, Kitamoto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11218": [
+  {
+   "id": "11218-site-Q28686228",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "誠之堂",
+    "en": "Seishidō"
+   },
+   "text": {
+    "ja": "誠之堂（歴史的建造物）は国の重要文化財です。",
+    "en": "Seishidō, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q28686228"
+   },
+   "period": {
+    "ja": "1916年",
+    "en": "1916"
+   },
+   "verification": "wikidata",
+   "qid": "Q28686228"
+  },
+  {
+   "id": "11218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約138.65 km²で、埼玉県の63市町村中6番目の広さです。",
+    "en": "Fukaya covers about 138.65 km², ranking 6 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢崎市、太田市、熊谷市、本庄市、嵐山町、美里町 ほか1 です。",
+    "en": "It shares land borders with Isesaki, Ota, Kumagaya, Honjo, Ranzan, Misato and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11219": [
+  {
+   "id": "11219-born-Q17229723",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "乗松瑠華",
+    "en": "Ruka Norimatsu"
+   },
+   "text": {
+    "ja": "乗松瑠華（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Ruka Norimatsu (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17229723"
+   },
+   "verification": "wikidata",
+   "qid": "Q17229723"
+  },
+  {
+   "id": "11219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.61 km²で、埼玉県の63市町村中27番目の広さです。",
+    "en": "Ageo covers about 45.61 km², ranking 27 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、さいたま市北区、さいたま市見沼区、川越市、桶川市、蓮田市 ほか2 です。",
+    "en": "It shares land borders with Nishi, Kita, Minuma, Kawagoe, Okegawa, Hasuda and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11221": [
+  {
+   "id": "11221-site-Q21653394",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "草加松原",
+    "en": "Sōka Matsubara"
+   },
+   "text": {
+    "ja": "草加松原は国の名勝に指定されています。",
+    "en": "Sōka Matsubara is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653394"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653394"
+  },
+  {
+   "id": "11221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.52 km²で、埼玉県の63市町村中44番目の広さです。",
+    "en": "Soka covers about 27.52 km², ranking 44 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川口市、越谷市、八潮市、三郷市、吉川市、足立区 です。",
+    "en": "It shares land borders with Kawaguchi, Koshigaya, Yashio, Misato, Yoshikawa, Adachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11222": [
+  {
+   "id": "11222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.37 km²で、埼玉県の63市町村中20番目の広さです。",
+    "en": "Koshigaya covers about 60.37 km², ranking 20 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市岩槻区、川口市、春日部市、草加市、吉川市、松伏町 です。",
+    "en": "It shares land borders with Iwatsuki, Kawaguchi, Kasukabe, Soka, Yoshikawa, Matsubushi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11223": [
+  {
+   "id": "11223-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "埼玉県の63市町村の中で最も狭い自治体です（約5.12 km²）。",
+    "en": "Warabi is the smallest of the 63 municipalities of Saitama Prefecture by area (about 5.12 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市南区、川口市、戸田市 です。",
+    "en": "It shares land borders with Minami, Kawaguchi, Toda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11224": [
+  {
+   "id": "11224-born-Q2093231",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宇賀神友弥",
+    "en": "Tomoya Ugajin"
+   },
+   "text": {
+    "ja": "宇賀神友弥（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoya Ugajin (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2093231"
+   },
+   "verification": "wikidata",
+   "qid": "Q2093231"
+  },
+  {
+   "id": "11224-born-Q11423098",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "土光真代",
+    "en": "Mayo Doko"
+   },
+   "text": {
+    "ja": "土光真代（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Mayo Doko (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11423098"
+   },
+   "verification": "wikidata",
+   "qid": "Q11423098"
+  },
+  {
+   "id": "11224-born-Q18735",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三石琴乃",
+    "en": "Kotono Mitsuishi"
+   },
+   "text": {
+    "ja": "三石琴乃（俳優・歌手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Kotono Mitsuishi (actor, singer, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18735"
+   },
+   "verification": "wikidata",
+   "qid": "Q18735"
+  },
+  {
+   "id": "11224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.22 km²で、埼玉県の63市町村中53番目の広さです。",
+    "en": "Toda covers about 18.22 km², ranking 53 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市南区、川口市、蕨市、朝霞市、和光市、北区 ほか1 です。",
+    "en": "It shares land borders with Minami, Kawaguchi, Warabi, Asaka, Wako, Kita and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11225": [
+  {
+   "id": "11225-site-Q3915459",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入間川",
+    "en": "Iruma River"
+   },
+   "text": {
+    "ja": "入間川（川）があります。",
+    "en": "Home to Iruma River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915459"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915459"
+  },
+  {
+   "id": "11225-born-Q641224",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "金沢浄",
+    "en": "Jo Kanazawa"
+   },
+   "text": {
+    "ja": "金沢浄（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Jo Kanazawa (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q641224"
+   },
+   "verification": "wikidata",
+   "qid": "Q641224"
+  },
+  {
+   "id": "11225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.79 km²で、埼玉県の63市町村中28番目の広さです。",
+    "en": "Iruma covers about 44.79 km², ranking 28 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、飯能市、狭山市、青梅市、瑞穂町 です。",
+    "en": "It shares land borders with Tokorozawa, Hanno, Sayama, Ome, Mizuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11227": [
+  {
+   "id": "11227-born-Q1092341",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋峻希",
+    "en": "Shunki Takahashi"
+   },
+   "text": {
+    "ja": "高橋峻希（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Shunki Takahashi (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092341"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092341"
+  },
+  {
+   "id": "11227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.37 km²で、埼玉県の63市町村中52番目の広さです。",
+    "en": "Asaka covers about 18.37 km², ranking 52 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市桜区、さいたま市南区、戸田市、志木市、和光市、新座市 ほか1 です。",
+    "en": "It shares land borders with Sakura, Minami, Toda, Shiki, Wako, Niiza and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11228": [
+  {
+   "id": "11228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約9.07 km²で、埼玉県の63市町村中62番目の広さです。",
+    "en": "Shiki covers about 9.07 km², ranking 62 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市桜区、朝霞市、新座市、富士見市、三芳町 です。",
+    "en": "It shares land borders with Sakura, Asaka, Niiza, Fujimi, Miyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11229": [
+  {
+   "id": "11229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.06 km²で、埼玉県の63市町村中61番目の広さです。",
+    "en": "Wako covers about 11.06 km², ranking 61 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 戸田市、朝霞市、板橋区、練馬区 です。",
+    "en": "It shares land borders with Toda, Asaka, Itabashi, Nerima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11230": [
+  {
+   "id": "11230-born-Q1254855",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黄川田賢司",
+    "en": "Kenji Kikawada"
+   },
+   "text": {
+    "ja": "黄川田賢司（サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Kenji Kikawada (association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1254855"
+   },
+   "verification": "wikidata",
+   "qid": "Q1254855"
+  },
+  {
+   "id": "11230-born-Q965527",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "堤俊輔",
+    "en": "Shunsuke Tsutsumi"
+   },
+   "text": {
+    "ja": "堤俊輔（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Shunsuke Tsutsumi (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q965527"
+   },
+   "verification": "wikidata",
+   "qid": "Q965527"
+  },
+  {
+   "id": "11230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.83 km²で、埼玉県の63市町村中49番目の広さです。",
+    "en": "Niiza covers about 22.83 km², ranking 49 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、朝霞市、志木市、三芳町、練馬区、清瀬市 ほか2 です。",
+    "en": "It shares land borders with Tokorozawa, Asaka, Shiki, Miyoshi, Nerima, Kiyose and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11231": [
+  {
+   "id": "11231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.4 km²で、埼玉県の63市町村中47番目の広さです。",
+    "en": "Okegawa covers about 25.4 km², ranking 47 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11231-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鴻巣市、上尾市、久喜市、北本市、蓮田市、伊奈町 ほか1 です。",
+    "en": "It shares land borders with Konosu, Ageo, Kuki, Kitamoto, Hasuda, Ina and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11232": [
+  {
+   "id": "11232-site-Q611108",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "鷲宮神社",
+    "en": "Washinomiya Shrine"
+   },
+   "text": {
+    "ja": "鷲宮神社（神社）があります。",
+    "en": "Home to Washinomiya Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q611108"
+   },
+   "verification": "wikidata",
+   "qid": "Q611108"
+  },
+  {
+   "id": "11232-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約82.58 km²で、埼玉県の63市町村中10番目の広さです。",
+    "en": "Kuki covers about 82.58 km², ranking 10 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11232-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、五霞町、加須市、鴻巣市、桶川市、蓮田市 ほか4 です。",
+    "en": "It shares land borders with Koga, Goka, Kazo, Konosu, Okegawa, Hasuda and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11233": [
+  {
+   "id": "11233-site-Q10859798",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "石戸蒲ザクラ",
+    "en": "Ishido Kabazakura"
+   },
+   "text": {
+    "ja": "石戸蒲ザクラは国の天然記念物に指定されています。",
+    "en": "Ishido Kabazakura is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/592"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10859798"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10859798"
+  },
+  {
+   "id": "11233-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.86 km²で、埼玉県の63市町村中50番目の広さです。",
+    "en": "Kitamoto covers about 19.86 km², ranking 50 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11233-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鴻巣市、桶川市、川島町、吉見町 です。",
+    "en": "It shares land borders with Konosu, Okegawa, Kawajima, Yoshimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11234": [
+  {
+   "id": "11234-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.05 km²で、埼玉県の63市町村中54番目の広さです。",
+    "en": "Yashio covers about 18.05 km², ranking 54 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11234-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 草加市、三郷市、足立区、葛飾区 です。",
+    "en": "It shares land borders with Soka, Misato, Adachi, Katsushika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11235": [
+  {
+   "id": "11235-site-Q21654779",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水子貝塚",
+    "en": "Mizuko Shell Mound"
+   },
+   "text": {
+    "ja": "水子貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Mizuko Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/612"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21654779"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/137964"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q21654779"
+  },
+  {
+   "id": "11235-born-Q1832961",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菅野孝憲",
+    "en": "Takanori Sugeno"
+   },
+   "text": {
+    "ja": "菅野孝憲（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Takanori Sugeno (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1832961"
+   },
+   "verification": "wikidata",
+   "qid": "Q1832961"
+  },
+  {
+   "id": "11235-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.81 km²で、埼玉県の63市町村中51番目の広さです。",
+    "en": "Fujimi covers about 19.81 km², ranking 51 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11235-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市西区、さいたま市桜区、川越市、志木市、ふじみ野市、三芳町 です。",
+    "en": "It shares land borders with Nishi, Sakura, Kawagoe, Shiki, Fujimino, Miyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11237": [
+  {
+   "id": "11237-site-Q104816404",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水殿瓦窯跡",
+    "en": "Suedono Tile Kiln Site"
+   },
+   "text": {
+    "ja": "水殿瓦窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Suedono Tile Kiln Site, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104816404"
+   },
+   "verification": "wikidata",
+   "qid": "Q104816404"
+  },
+  {
+   "id": "11237-born-Q2314092",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "酒井友之",
+    "en": "Tomoyuki Sakai"
+   },
+   "text": {
+    "ja": "酒井友之（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoyuki Sakai (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2314092"
+   },
+   "verification": "wikidata",
+   "qid": "Q2314092"
+  },
+  {
+   "id": "11237-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.11 km²で、埼玉県の63市町村中39番目の広さです。",
+    "en": "Misato covers about 30.11 km², ranking 39 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11237-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 草加市、八潮市、吉川市、松戸市、流山市、葛飾区 です。",
+    "en": "It shares land borders with Soka, Yashio, Yoshikawa, Matsudo, Nagareyama, Katsushika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11238": [
+  {
+   "id": "11238-site-Q11678458",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "黒浜貝塚",
+    "en": "Kurohama Shell Mound"
+   },
+   "text": {
+    "ja": "黒浜貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Kurohama Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003499"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11678458"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11678458"
+  },
+  {
+   "id": "11238-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.34 km²で、埼玉県の63市町村中45番目の広さです。",
+    "en": "Hasuda covers about 27.34 km², ranking 45 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11238-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市見沼区、さいたま市岩槻区、上尾市、桶川市、久喜市、白岡市 ほか1 です。",
+    "en": "It shares land borders with Minuma, Iwatsuki, Ageo, Okegawa, Kuki, Shiraoka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11239": [
+  {
+   "id": "11239-site-Q3477945",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "聖天宮",
+    "en": "Seitenkyū"
+   },
+   "text": {
+    "ja": "聖天宮（道観）があります。",
+    "en": "Home to Seitenkyū (Taoist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3477945"
+   },
+   "period": {
+    "ja": "1981年",
+    "en": "1981"
+   },
+   "verification": "wikidata",
+   "qid": "Q3477945"
+  },
+  {
+   "id": "11239-born-Q1982546",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安藤正裕",
+    "en": "Masahiro Ando"
+   },
+   "text": {
+    "ja": "安藤正裕（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Masahiro Ando (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1982546"
+   },
+   "verification": "wikidata",
+   "qid": "Q1982546"
+  },
+  {
+   "id": "11239-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.11 km²で、埼玉県の63市町村中30番目の広さです。",
+    "en": "Sakado covers about 41.11 km², ranking 30 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11239-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、東松山市、鶴ヶ島市、日高市、毛呂山町、川島町 ほか1 です。",
+    "en": "It shares land borders with Kawagoe, Higashimatsuyama, Tsurugashima, Hidaka, Moroyama, Kawajima and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11240": [
+  {
+   "id": "11240-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34 km²で、埼玉県の63市町村中35番目の広さです。",
+    "en": "Satte covers about 34 km², ranking 35 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11240-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 五霞町、久喜市、杉戸町、野田市 です。",
+    "en": "It shares land borders with Goka, Kuki, Sugito, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11241": [
+  {
+   "id": "11241-born-Q17160280",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "関根貴大",
+    "en": "Takahiro Sekine"
+   },
+   "text": {
+    "ja": "関根貴大（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Takahiro Sekine (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17160280"
+   },
+   "verification": "wikidata",
+   "qid": "Q17160280"
+  },
+  {
+   "id": "11241-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約17.69 km²で、埼玉県の63市町村中55番目の広さです。",
+    "en": "Tsurugashima covers about 17.69 km², ranking 55 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11241-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、坂戸市、日高市 です。",
+    "en": "It shares land borders with Kawagoe, Sakado, Hidaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11242": [
+  {
+   "id": "11242-site-Q22126142",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高麗村石器時代住居跡",
+    "en": "Koma Village Stone Age Dwelling Site"
+   },
+   "text": {
+    "ja": "高麗村石器時代住居跡（遺跡）は国の史跡に指定されています。",
+    "en": "Koma Village Stone Age Dwelling Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22126142"
+   },
+   "verification": "wikidata",
+   "qid": "Q22126142"
+  },
+  {
+   "id": "11242-site-Q28068539",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "高麗家住宅",
+    "en": "Koma Family Residence"
+   },
+   "text": {
+    "ja": "高麗家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Koma Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q28068539"
+   },
+   "verification": "wikidata",
+   "qid": "Q28068539"
+  },
+  {
+   "id": "11242-site-Q10855289",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "高麗神社",
+    "en": "Koma Shrine"
+   },
+   "text": {
+    "ja": "高麗神社（神社）があります。",
+    "en": "Home to Koma Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855289"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855289"
+  },
+  {
+   "id": "11242-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.58 km²で、埼玉県の63市町村中25番目の広さです。",
+    "en": "Hidaka covers about 47.58 km², ranking 25 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11242-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、飯能市、狭山市、坂戸市、鶴ヶ島市、毛呂山町 です。",
+    "en": "It shares land borders with Kawagoe, Hanno, Sayama, Sakado, Tsurugashima, Moroyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11243": [
+  {
+   "id": "11243-born-Q331968",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中澤佑二",
+    "en": "Yuji Nakazawa"
+   },
+   "text": {
+    "ja": "中澤佑二（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Yuji Nakazawa (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331968"
+   },
+   "verification": "wikidata",
+   "qid": "Q331968"
+  },
+  {
+   "id": "11243-born-Q56702946",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "南萌華",
+    "en": "Moeka Minami"
+   },
+   "text": {
+    "ja": "南萌華（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Moeka Minami (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56702946"
+   },
+   "verification": "wikidata",
+   "qid": "Q56702946"
+  },
+  {
+   "id": "11243-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.73 km²で、埼玉県の63市町村中37番目の広さです。",
+    "en": "Yoshikawa covers about 31.73 km², ranking 37 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11243-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 草加市、越谷市、三郷市、松伏町、野田市、流山市 です。",
+    "en": "It shares land borders with Soka, Koshigaya, Misato, Matsubushi, Noda, Nagareyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11245": [
+  {
+   "id": "11245-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.67 km²で、埼玉県の63市町村中60番目の広さです。",
+    "en": "Fujimino covers about 14.67 km², ranking 60 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11245-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、富士見市、三芳町 です。",
+    "en": "It shares land borders with Kawagoe, Fujimi, Miyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11246": [
+  {
+   "id": "11246-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.98 km²で、埼玉県の63市町村中48番目の広さです。",
+    "en": "Shiraoka covers about 24.98 km², ranking 48 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11246-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは さいたま市岩槻区、春日部市、久喜市、蓮田市、宮代町 です。",
+    "en": "It shares land borders with Iwatsuki, Kasukabe, Kuki, Hasuda, Miyashiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11301": [
+  {
+   "id": "11301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.82 km²で、埼玉県の63市町村中59番目の広さです。",
+    "en": "Ina covers about 14.82 km², ranking 59 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北足立郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北足立郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上尾市、桶川市、蓮田市 です。",
+    "en": "It shares land borders with Ageo, Okegawa, Hasuda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11324": [
+  {
+   "id": "11324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.36 km²で、埼玉県の63市町村中58番目の広さです。",
+    "en": "Miyoshi covers about 15.36 km², ranking 58 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "入間郡に属しています（同じ郡：毛呂山町、越生町）。",
+    "en": "It belongs to 入間郡 district, together with Moroyama, Ogose."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、所沢市、志木市、新座市、富士見市、ふじみ野市 です。",
+    "en": "It shares land borders with Kawagoe, Tokorozawa, Shiki, Niiza, Fujimi, Fujimino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11326": [
+  {
+   "id": "11326-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.14 km²で、埼玉県の63市町村中34番目の広さです。",
+    "en": "Moroyama covers about 34.14 km², ranking 34 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11326-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "入間郡に属しています（同じ郡：三芳町、越生町）。",
+    "en": "It belongs to 入間郡 district, together with Miyoshi, Ogose."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11326-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯能市、坂戸市、日高市、越生町、鳩山町 です。",
+    "en": "It shares land borders with Hanno, Sakado, Hidaka, Ogose, Hatoyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11327": [
+  {
+   "id": "11327-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約40.48 km²で、埼玉県の63市町村中31番目の広さです。",
+    "en": "Ogose covers about 40.48 km², ranking 31 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11327-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "入間郡に属しています（同じ郡：三芳町、毛呂山町）。",
+    "en": "It belongs to 入間郡 district, together with Miyoshi, Moroyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11327-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯能市、毛呂山町、鳩山町、ときがわ町 です。",
+    "en": "It shares land borders with Hanno, Moroyama, Hatoyama, Tokigawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11341": [
+  {
+   "id": "11341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.74 km²で、埼玉県の63市町村中42番目の広さです。",
+    "en": "Namegawa covers about 29.74 km², ranking 42 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：嵐山町、小川町、川島町、吉見町、鳩山町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Ranzan, Ogawa, Kawajima, Yoshimi, Hatoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊谷市、東松山市、嵐山町 です。",
+    "en": "It shares land borders with Kumagaya, Higashimatsuyama, Ranzan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11342": [
+  {
+   "id": "11342-site-Q11619403",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "菅谷館",
+    "en": "Sugaya Yakata"
+   },
+   "text": {
+    "ja": "菅谷館（日本の城）は国の史跡に指定されています。",
+    "en": "Sugaya Yakata, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11619403"
+   },
+   "verification": "wikidata",
+   "qid": "Q11619403"
+  },
+  {
+   "id": "11342-site-Q11521871",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "杉山城",
+    "en": "Sugiyama Castle"
+   },
+   "text": {
+    "ja": "杉山城（日本の城）は国の史跡に指定されています。",
+    "en": "Sugiyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11521871"
+   },
+   "verification": "wikidata",
+   "qid": "Q11521871"
+  },
+  {
+   "id": "11342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.98 km²で、埼玉県の63市町村中41番目の広さです。",
+    "en": "Ranzan covers about 29.98 km², ranking 41 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、小川町、川島町、吉見町、鳩山町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ogawa, Kawajima, Yoshimi, Hatoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊谷市、東松山市、深谷市、滑川町、小川町、鳩山町 ほか2 です。",
+    "en": "It shares land borders with Kumagaya, Higashimatsuyama, Fukaya, Namegawa, Ogawa, Hatoyama and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11343": [
+  {
+   "id": "11343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約60.48 km²で、埼玉県の63市町村中19番目の広さです。",
+    "en": "Ogawa covers about 60.48 km², ranking 19 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、嵐山町、川島町、吉見町、鳩山町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ranzan, Kawajima, Yoshimi, Hatoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嵐山町、ときがわ町、東秩父村、寄居町 です。",
+    "en": "It shares land borders with Ranzan, Tokigawa, Higashichichibu, Yorii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11346": [
+  {
+   "id": "11346-site-Q21653719",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "遠山記念館",
+    "en": "Tōyama Memorial Museum"
+   },
+   "text": {
+    "ja": "遠山記念館（美術館）は国の重要文化財です。",
+    "en": "Tōyama Memorial Museum, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653719"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653719"
+  },
+  {
+   "id": "11346-site-Q3915459",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入間川",
+    "en": "Iruma River"
+   },
+   "text": {
+    "ja": "入間川（川）があります。",
+    "en": "Home to Iruma River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3915459"
+   },
+   "verification": "wikidata",
+   "qid": "Q3915459"
+  },
+  {
+   "id": "11346-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.71 km²で、埼玉県の63市町村中29番目の広さです。",
+    "en": "Kawajima covers about 41.71 km², ranking 29 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11346-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、嵐山町、小川町、吉見町、鳩山町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ranzan, Ogawa, Yoshimi, Hatoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11346-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川越市、東松山市、上尾市、桶川市、北本市、坂戸市 ほか1 です。",
+    "en": "It shares land borders with Kawagoe, Higashimatsuyama, Ageo, Okegawa, Kitamoto, Sakado and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11347": [
+  {
+   "id": "11347-site-Q11414302",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吉見百穴",
+    "en": "Yoshimi Hundred Caves"
+   },
+   "text": {
+    "ja": "吉見百穴（古墳群）は国の史跡に指定されています。",
+    "en": "Yoshimi Hundred Caves, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11414302"
+   },
+   "verification": "wikidata",
+   "qid": "Q11414302"
+  },
+  {
+   "id": "11347-site-Q11529790",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松山城 (武蔵国)",
+    "en": "Matsuyama Castle"
+   },
+   "text": {
+    "ja": "松山城 (武蔵国)（日本の城）は国の史跡に指定されています。",
+    "en": "Matsuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11529790"
+   },
+   "verification": "wikidata",
+   "qid": "Q11529790"
+  },
+  {
+   "id": "11347-site-Q112668245",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "吉見百穴ヒカリゴケ発生地",
+    "en": "Yoshimi Hyakuana Hikarigoke Hasseichi"
+   },
+   "text": {
+    "ja": "吉見百穴ヒカリゴケ発生地は国の天然記念物に指定されています。",
+    "en": "Yoshimi Hyakuana Hikarigoke Hasseichi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q112668245"
+   },
+   "verification": "wikidata",
+   "qid": "Q112668245"
+  },
+  {
+   "id": "11347-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.72 km²で、埼玉県の63市町村中32番目の広さです。",
+    "en": "Yoshimi covers about 38.72 km², ranking 32 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11347-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、嵐山町、小川町、川島町、鳩山町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ranzan, Ogawa, Kawajima, Hatoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11347-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊谷市、東松山市、鴻巣市、北本市、川島町 です。",
+    "en": "It shares land borders with Kumagaya, Higashimatsuyama, Konosu, Kitamoto, Kawajima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11348": [
+  {
+   "id": "11348-site-Q11408032",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "南比企窯跡群",
+    "en": "Minimamihiki Kiln Site"
+   },
+   "text": {
+    "ja": "南比企窯跡群（遺跡）は国の史跡に指定されています。",
+    "en": "Minimamihiki Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408032"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408032"
+  },
+  {
+   "id": "11348-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.79 km²で、埼玉県の63市町村中46番目の広さです。",
+    "en": "Hatoyama covers about 25.79 km², ranking 46 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11348-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、嵐山町、小川町、川島町、吉見町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ranzan, Ogawa, Kawajima, Yoshimi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11348-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 東松山市、坂戸市、毛呂山町、越生町、嵐山町、ときがわ町 です。",
+    "en": "It shares land borders with Higashimatsuyama, Sakado, Moroyama, Ogose, Ranzan, Tokigawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11349": [
+  {
+   "id": "11349-site-Q11408032",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "南比企窯跡群",
+    "en": "Minimamihiki Kiln Site"
+   },
+   "text": {
+    "ja": "南比企窯跡群（遺跡）は国の史跡に指定されています。",
+    "en": "Minimamihiki Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408032"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408032"
+  },
+  {
+   "id": "11349-site-Q17224710",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小倉城",
+    "en": "Ogura Castle"
+   },
+   "text": {
+    "ja": "小倉城（日本の城）は国の史跡に指定されています。",
+    "en": "Ogura Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17224710"
+   },
+   "verification": "wikidata",
+   "qid": "Q17224710"
+  },
+  {
+   "id": "11349-site-Q11494982",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "慈光寺",
+    "en": "Jikō-ji Temple"
+   },
+   "text": {
+    "ja": "慈光寺（仏教寺院）は国の重要文化財です。",
+    "en": "Jikō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11494982"
+   },
+   "period": {
+    "ja": "673年",
+    "en": "673"
+   },
+   "verification": "wikidata",
+   "qid": "Q11494982"
+  },
+  {
+   "id": "11349-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.02 km²で、埼玉県の63市町村中22番目の広さです。",
+    "en": "Tokigawa covers about 56.02 km², ranking 22 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11349-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "比企郡に属しています（同じ郡：滑川町、嵐山町、小川町、川島町、吉見町 ほか1）。",
+    "en": "It belongs to 比企郡 district, together with Namegawa, Ranzan, Ogawa, Kawajima, Yoshimi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11349-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、飯能市、越生町、嵐山町、小川町、鳩山町 ほか2 です。",
+    "en": "It shares land borders with Chichibu, Hanno, Ogose, Ranzan, Ogawa, Hatoyama and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11361": [
+  {
+   "id": "11361-site-Q6352347",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "武甲山",
+    "en": "Mount Bukō"
+   },
+   "text": {
+    "ja": "武甲山（山）があります。",
+    "en": "Home to Mount Bukō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6352347"
+   },
+   "verification": "wikidata",
+   "qid": "Q6352347"
+  },
+  {
+   "id": "11361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.4 km²で、埼玉県の63市町村中23番目の広さです。",
+    "en": "Yokoze covers about 49.4 km², ranking 23 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "秩父郡に属しています（同じ郡：皆野町、長瀞町、小鹿野町、東秩父村）。",
+    "en": "It belongs to 秩父郡 district, together with Minano, Nagatoro, Ogano, Higashichichibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、飯能市、ときがわ町 です。",
+    "en": "It shares land borders with Chichibu, Hanno, Tokigawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11362": [
+  {
+   "id": "11362-site-Q11653371",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "長瀞渓谷",
+    "en": "Nagatoro Valley"
+   },
+   "text": {
+    "ja": "長瀞渓谷は国の名勝に指定されています。",
+    "en": "Nagatoro Valley is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/594"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11653371"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11653371"
+  },
+  {
+   "id": "11362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約63.87 km²で、埼玉県の63市町村中17番目の広さです。",
+    "en": "Minano covers about 63.87 km², ranking 17 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "秩父郡に属しています（同じ郡：横瀬町、長瀞町、小鹿野町、東秩父村）。",
+    "en": "It belongs to 秩父郡 district, together with Yokoze, Nagatoro, Ogano, Higashichichibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、本庄市、長瀞町、東秩父村、神川町、寄居町 です。",
+    "en": "It shares land borders with Chichibu, Honjo, Nagatoro, Higashichichibu, Kamikawa, Yorii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11363": [
+  {
+   "id": "11363-site-Q11653371",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "長瀞渓谷",
+    "en": "Nagatoro Valley"
+   },
+   "text": {
+    "ja": "長瀞渓谷は国の名勝に指定されています。",
+    "en": "Nagatoro Valley is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/594"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11653371"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11653371"
+  },
+  {
+   "id": "11363-site-Q11644949",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野上下郷石塔婆",
+    "en": "Nogamishimogō Stele"
+   },
+   "text": {
+    "ja": "野上下郷石塔婆（板碑）は国の史跡に指定されています。",
+    "en": "Nogamishimogō Stele, an itabi, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/597"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11644949"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11644949"
+  },
+  {
+   "id": "11363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.49 km²で、埼玉県の63市町村中38番目の広さです。",
+    "en": "Nagatoro covers about 30.49 km², ranking 38 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "秩父郡に属しています（同じ郡：横瀬町、皆野町、小鹿野町、東秩父村）。",
+    "en": "It belongs to 秩父郡 district, together with Yokoze, Minano, Ogano, Higashichichibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 本庄市、皆野町、美里町、寄居町 です。",
+    "en": "It shares land borders with Honjo, Minano, Misato, Yorii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11365": [
+  {
+   "id": "11365-site-Q11362665",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "両神山",
+    "en": "Mount Ryōkami"
+   },
+   "text": {
+    "ja": "両神山（山）があります。",
+    "en": "Home to Mount Ryōkami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11362665"
+   },
+   "verification": "wikidata",
+   "qid": "Q11362665"
+  },
+  {
+   "id": "11365-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約171.61 km²で、埼玉県の63市町村中4番目の広さです。",
+    "en": "Ogano covers about 171.61 km², ranking 4 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11365-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "秩父郡に属しています（同じ郡：横瀬町、皆野町、長瀞町、東秩父村）。",
+    "en": "It belongs to 秩父郡 district, together with Yokoze, Minano, Nagatoro, Higashichichibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11365-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神流町、秩父市 です。",
+    "en": "It shares land borders with Kanna, Chichibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11369": [
+  {
+   "id": "11369-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.13 km²で、埼玉県の63市町村中33番目の広さです。",
+    "en": "Higashichichibu covers about 37.13 km², ranking 33 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11369-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "秩父郡に属しています（同じ郡：横瀬町、皆野町、長瀞町、小鹿野町）。",
+    "en": "It belongs to 秩父郡 district, together with Yokoze, Minano, Nagatoro, Ogano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11369-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、小川町、ときがわ町、皆野町、寄居町 です。",
+    "en": "It shares land borders with Chichibu, Ogawa, Tokigawa, Minano, Yorii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11381": [
+  {
+   "id": "11381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.48 km²で、埼玉県の63市町村中36番目の広さです。",
+    "en": "Misato covers about 33.48 km², ranking 36 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児玉郡に属しています（同じ郡：神川町、上里町）。",
+    "en": "It belongs to 児玉郡 district, together with Kamikawa, Kamisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 本庄市、深谷市、長瀞町、寄居町 です。",
+    "en": "It shares land borders with Honjo, Fukaya, Nagatoro, Yorii."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11383": [
+  {
+   "id": "11383-site-Q117103824",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "御岳の鏡岩",
+    "en": "Kagami-iwa rock at Mount Mitake"
+   },
+   "text": {
+    "ja": "御岳の鏡岩は国の特別天然記念物です。",
+    "en": "Kagami-iwa rock at Mount Mitake is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/604"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q117103824"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201296"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "official",
+   "qid": "Q117103824"
+  },
+  {
+   "id": "11383-site-Q11356265",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三波石峡",
+    "en": "Sanbaseki Gorge"
+   },
+   "text": {
+    "ja": "三波石峡は国の名勝に指定されています。",
+    "en": "Sanbaseki Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11356265"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3090"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11356265"
+  },
+  {
+   "id": "11383-site-Q7496975",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "下久保ダム",
+    "en": "Shimokubo Dam"
+   },
+   "text": {
+    "ja": "下久保ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Shimokubo Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7496975"
+   },
+   "period": {
+    "ja": "1968年",
+    "en": "1968"
+   },
+   "verification": "wikidata",
+   "qid": "Q7496975"
+  },
+  {
+   "id": "11383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.5 km²で、埼玉県の63市町村中26番目の広さです。",
+    "en": "Kamikawa covers about 47.5 km², ranking 26 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児玉郡に属しています（同じ郡：美里町、上里町）。",
+    "en": "It belongs to 児玉郡 district, together with Misato, Kamisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 藤岡市、秩父市、本庄市、皆野町、上里町 です。",
+    "en": "It shares land borders with Fujioka, Chichibu, Honjo, Minano, Kamisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11385": [
+  {
+   "id": "11385-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.24 km²で、埼玉県の63市町村中43番目の広さです。",
+    "en": "Kamisato covers about 29.24 km², ranking 43 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11385-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児玉郡に属しています（同じ郡：美里町、神川町）。",
+    "en": "It belongs to 児玉郡 district, together with Misato, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11385-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、藤岡市、玉村町、本庄市、神川町 です。",
+    "en": "It shares land borders with Takasaki, Fujioka, Tamamura, Honjo, Kamikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11408": [
+  {
+   "id": "11408-site-Q2969388",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鉢形城",
+    "en": "Hachigata Castle"
+   },
+   "text": {
+    "ja": "鉢形城（日本の城）は国の史跡に指定されています。",
+    "en": "Hachigata Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969388"
+   },
+   "period": {
+    "ja": "1476年",
+    "en": "1476"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969388"
+  },
+  {
+   "id": "11408-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.38 km²で、埼玉県の63市町村中16番目の広さです。",
+    "en": "Yorii covers about 64.38 km², ranking 16 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11408-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "大里郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 大里郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11408-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 深谷市、嵐山町、小川町、皆野町、長瀞町、東秩父村 ほか1 です。",
+    "en": "It shares land borders with Fukaya, Ranzan, Ogawa, Minano, Nagatoro, Higashichichibu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11442": [
+  {
+   "id": "11442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.98 km²で、埼玉県の63市町村中57番目の広さです。",
+    "en": "Miyashiro covers about 15.98 km², ranking 57 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南埼玉郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南埼玉郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 春日部市、久喜市、白岡市、杉戸町 です。",
+    "en": "It shares land borders with Kasukabe, Kuki, Shiraoka, Sugito."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11464": [
+  {
+   "id": "11464-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.09 km²で、埼玉県の63市町村中40番目の広さです。",
+    "en": "Sugito covers about 30.09 km², ranking 40 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11464-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛飾郡に属しています（同じ郡：松伏町）。",
+    "en": "It belongs to 北葛飾郡 district, together with Matsubushi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11464-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 春日部市、久喜市、幸手市、宮代町、野田市 です。",
+    "en": "It shares land borders with Kasukabe, Kuki, Satte, Miyashiro, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "11465": [
+  {
+   "id": "11465-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.23 km²で、埼玉県の63市町村中56番目の広さです。",
+    "en": "Matsubushi covers about 16.23 km², ranking 56 of 63 in Saitama Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11465-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北葛飾郡に属しています（同じ郡：杉戸町）。",
+    "en": "It belongs to 北葛飾郡 district, together with Sugito."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "11465-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 春日部市、越谷市、吉川市、野田市 です。",
+    "en": "It shares land borders with Kasukabe, Koshigaya, Yoshikawa, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

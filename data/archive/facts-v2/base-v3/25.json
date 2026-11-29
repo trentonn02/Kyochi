@@ -1,0 +1,2512 @@
+{
+ "25201": [
+  {
+   "id": "25201-site-Q874027",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "古都京都の文化財",
+    "en": "Historic Monuments of Ancient Kyoto"
+   },
+   "text": {
+    "ja": "古都京都の文化財はユネスコの世界遺産に登録されています。",
+    "en": "Historic Monuments of Ancient Kyoto is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q874027"
+   },
+   "verification": "wikidata",
+   "qid": "Q874027"
+  },
+  {
+   "id": "25201-site-Q917195",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "延暦寺",
+    "en": "Enryaku-ji Temple"
+   },
+   "text": {
+    "ja": "延暦寺（仏教寺院）は、世界遺産「古都京都の文化財」の構成資産です。",
+    "en": "Enryaku-ji Temple, a Buddhist temple, is a component of the UNESCO World Heritage Site “Historic Monuments of Ancient Kyoto”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q917195"
+   },
+   "period": {
+    "ja": "788年",
+    "en": "788"
+   },
+   "verification": "wikidata",
+   "qid": "Q917195"
+  },
+  {
+   "id": "25201-site-Q1756307g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "園城寺",
+    "en": "Mii-dera Temple"
+   },
+   "text": {
+    "ja": "園城寺には国宝に指定されたものが4件あります（園城寺金堂、園城寺新羅善神堂、勧学院客殿など）。",
+    "en": "Mii-dera Temple holds 4 designated National Treasures of Japan, including Golden Hall, Mii-dera, Shinra Zenjin Hall, Mii-dera, Kangaku-in Kyakuden."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1756307"
+   },
+   "period": {
+    "ja": "686年",
+    "en": "686"
+   },
+   "verification": "wikidata",
+   "qid": "Q1756307"
+  },
+  {
+   "id": "25201-site-Q15717263",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "延暦寺根本中堂",
+    "en": "Konpon Chūdō"
+   },
+   "text": {
+    "ja": "延暦寺根本中堂（薬師堂）は、世界遺産の構成資産です。",
+    "en": "Konpon Chūdō, a Yakushidō, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15717263"
+   },
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "wikidata",
+   "qid": "Q15717263"
+  },
+  {
+   "id": "25201-site-Q656451g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日吉大社",
+    "en": "Hiyoshi Taisha"
+   },
+   "text": {
+    "ja": "日吉大社には国宝に指定されたものが2件あります（日吉大社東本宮本殿、日吉大社西本宮本殿）。",
+    "en": "Hiyoshi Taisha holds 2 designated National Treasures of Japan, including Main Shrine, Higashi-hongū, Hiyoshi Taisha, Main Shrine, Nishi-hongū, Hiyoshi Taisha."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q656451"
+   },
+   "verification": "wikidata",
+   "qid": "Q656451"
+  },
+  {
+   "id": "25201-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25201-site-Q2753954",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖疏水",
+    "en": "Lake Biwa Canal"
+   },
+   "text": {
+    "ja": "琵琶湖疏水は文化庁の日本遺産に認定されています。",
+    "en": "Lake Biwa Canal is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2753954"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139924"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2753954"
+  },
+  {
+   "id": "25201-site-Q11609925",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "義仲寺",
+    "en": "Gichū-ji Temple"
+   },
+   "text": {
+    "ja": "義仲寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Gichū-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11609925"
+   },
+   "verification": "wikidata",
+   "qid": "Q11609925"
+  },
+  {
+   "id": "25201-site-Q11477101",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "崇福寺跡",
+    "en": "Sūfuku-ji Temple Ruins"
+   },
+   "text": {
+    "ja": "崇福寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Sūfuku-ji Temple Ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1578"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11477101"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11477101"
+  },
+  {
+   "id": "25201-born-Q2006146",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "望月聡",
+    "en": "Satoru Mochizuki"
+   },
+   "text": {
+    "ja": "望月聡（サッカー指導者・サッカー選手、1964年生まれ）の出生地です。",
+    "en": "Birthplace of Satoru Mochizuki (association football coach, association football player, b. 1964)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2006146"
+   },
+   "verification": "wikidata",
+   "qid": "Q2006146"
+  },
+  {
+   "id": "25201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約465.58 km²で、滋賀県の19市町村中4番目の広さです。",
+    "en": "Otsu covers about 465.58 km², ranking 4 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 近江八幡市、草津市、守山市、栗東市、甲賀市、野洲市 ほか6 です。",
+    "en": "It shares land borders with Omihachiman, Kusatsu, Moriyama, Ritto, Koka, Yasu and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25202": [
+  {
+   "id": "25202-site-Q1012374g",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "彦根城",
+    "en": "Hikone Castle"
+   },
+   "text": {
+    "ja": "彦根城には国宝に指定されたものが2件あります（彦根城天守、彦根城附櫓及び多聞櫓）。",
+    "en": "Hikone Castle holds 2 designated National Treasures of Japan, including Hikone Castle Keep Tower, Tsukeyagura and Tamon'yagura."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1591"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1012374"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138837"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "official",
+   "qid": "Q1012374"
+  },
+  {
+   "id": "25202-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25202-site-Q85883343",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "花しょうぶ通り商店街",
+    "en": "Hanashobu Street"
+   },
+   "text": {
+    "ja": "花しょうぶ通り商店街は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Hanashobu Street is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000116"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85883343"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/221867"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85883343"
+  },
+  {
+   "id": "25202-site-Q11572274",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "玄宮園",
+    "en": "Genkyū-en"
+   },
+   "text": {
+    "ja": "玄宮園は国の名勝に指定されています。",
+    "en": "Genkyū-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11572274"
+   },
+   "verification": "wikidata",
+   "qid": "Q11572274"
+  },
+  {
+   "id": "25202-site-Q28608900",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "荒神山古墳",
+    "en": "Kōjin-yama Kofun"
+   },
+   "text": {
+    "ja": "荒神山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kōjin-yama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003703"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28608900"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28608900"
+  },
+  {
+   "id": "25202-site-Q11541539",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "楽々園",
+    "en": "Rakuraku-en"
+   },
+   "text": {
+    "ja": "楽々園は国の名勝に指定されています。",
+    "en": "Rakuraku-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11541539"
+   },
+   "verification": "wikidata",
+   "qid": "Q11541539"
+  },
+  {
+   "id": "25202-site-Q5969695",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ダイニックアストロパーク天究館",
+    "en": "Dainik Astronomical Observatory"
+   },
+   "text": {
+    "ja": "ダイニックアストロパーク天究館（天文台）があります。",
+    "en": "Home to Dainik Astronomical Observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5969695"
+   },
+   "verification": "wikidata",
+   "qid": "Q5969695"
+  },
+  {
+   "id": "25202-born-Q29789513",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大橋悠依",
+    "en": "Yui Ohashi"
+   },
+   "text": {
+    "ja": "大橋悠依（競泳選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Yui Ohashi (swimmer, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29789513"
+   },
+   "verification": "wikidata",
+   "qid": "Q29789513"
+  },
+  {
+   "id": "25202-born-Q29016890",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岩崎悠人",
+    "en": "Yuto Iwasaki"
+   },
+   "text": {
+    "ja": "岩崎悠人（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Yuto Iwasaki (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29016890"
+   },
+   "verification": "wikidata",
+   "qid": "Q29016890"
+  },
+  {
+   "id": "25202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.31 km²で、滋賀県の19市町村中7番目の広さです。",
+    "en": "Hikone covers about 197.31 km², ranking 7 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長浜市、近江八幡市、高島市、東近江市、米原市、愛荘町 ほか3 です。",
+    "en": "It shares land borders with Nagahama, Omihachiman, Takashima, Higashiomi, Maibara, Aisho and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25203": [
+  {
+   "id": "25203-site-Q3080736",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宝厳寺",
+    "en": "Hōgon-ji Temple"
+   },
+   "text": {
+    "ja": "宝厳寺（仏教寺院）は国宝に指定されています。",
+    "en": "Hōgon-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3080736"
+   },
+   "period": {
+    "ja": "724年",
+    "en": "724"
+   },
+   "verification": "wikidata",
+   "qid": "Q3080736"
+  },
+  {
+   "id": "25203-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25203-site-Q11643470",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "都久夫須麻神社",
+    "en": "Tsukubusuma Shrine"
+   },
+   "text": {
+    "ja": "都久夫須麻神社（神社）は国宝に指定されています。",
+    "en": "Tsukubusuma Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11643470"
+   },
+   "verification": "wikidata",
+   "qid": "Q11643470"
+  },
+  {
+   "id": "25203-site-Q107020408",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "宝厳寺唐門",
+    "en": "Kara-mon, Hogonji"
+   },
+   "text": {
+    "ja": "宝厳寺唐門（唐門）は国宝に指定されています。",
+    "en": "Kara-mon, Hogonji, a karamon, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1521"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020408"
+    }
+   ],
+   "period": {
+    "ja": "1901年指定",
+    "en": "designated 1901"
+   },
+   "verification": "official",
+   "qid": "Q107020408"
+  },
+  {
+   "id": "25203-site-Q22128138",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "菅浦の湖岸集落",
+    "en": "Lakefront Village of Sugaura"
+   },
+   "text": {
+    "ja": "菅浦の湖岸集落は国の重要文化的景観に選定されています。",
+    "en": "Lakefront Village of Sugaura is designated an Important Cultural Landscape of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/412/00003876"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22128138"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/283856"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22128138"
+  },
+  {
+   "id": "25203-site-Q2975401",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "竹生島",
+    "en": "Chikubu Island"
+   },
+   "text": {
+    "ja": "竹生島は国の名勝に指定されています。",
+    "en": "Chikubu Island is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1564"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2975401"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2975401"
+  },
+  {
+   "id": "25203-site-Q2436937",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小谷城",
+    "en": "Odani Castle"
+   },
+   "text": {
+    "ja": "小谷城（日本の城）は国の史跡に指定されています。",
+    "en": "Odani Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2436937"
+   },
+   "period": {
+    "ja": "1520年",
+    "en": "1520"
+   },
+   "verification": "wikidata",
+   "qid": "Q2436937"
+  },
+  {
+   "id": "25203-site-Q11495203",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "慶雲館",
+    "en": "Keiunkan"
+   },
+   "text": {
+    "ja": "慶雲館は国の名勝に指定されています。",
+    "en": "Keiunkan is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11495203"
+   },
+   "verification": "wikidata",
+   "qid": "Q11495203"
+  },
+  {
+   "id": "25203-site-Q11583061",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "真宗大谷派長浜別院大通寺",
+    "en": "Daitsū-ji Temple"
+   },
+   "text": {
+    "ja": "真宗大谷派長浜別院大通寺は国の名勝に指定されています。",
+    "en": "Daitsū-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11583061"
+   },
+   "period": {
+    "ja": "1602年",
+    "en": "1602"
+   },
+   "verification": "wikidata",
+   "qid": "Q11583061"
+  },
+  {
+   "id": "25203-site-Q1013195",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "長浜城",
+    "en": "Nagahama Castle"
+   },
+   "text": {
+    "ja": "長浜城（日本の城）があります。",
+    "en": "Home to Nagahama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1013195"
+   },
+   "period": {
+    "ja": "1575年",
+    "en": "1575"
+   },
+   "verification": "wikidata",
+   "qid": "Q1013195"
+  },
+  {
+   "id": "25203-born-Q17502433",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "坂口志文",
+    "en": "Shimon Sakaguchi"
+   },
+   "text": {
+    "ja": "坂口志文（医師・生物学者、1951年生まれ）の出生地です。",
+    "en": "Birthplace of Shimon Sakaguchi (physician, biologist, b. 1951)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17502433"
+   },
+   "verification": "wikidata",
+   "qid": "Q17502433"
+  },
+  {
+   "id": "25203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約682.52 km²で、滋賀県の19市町村中2番目の広さです。",
+    "en": "Nagahama covers about 682.52 km², ranking 2 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 敦賀市、南越前町、揖斐川町、彦根市、高島市、米原市 です。",
+    "en": "It shares land borders with Tsuruga, Minami-Echizen, Ibigawa, Hikone, Takashima, Maibara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25204": [
+  {
+   "id": "25204-site-Q786888",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安土城",
+    "en": "Azuchi Castle"
+   },
+   "text": {
+    "ja": "安土城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Azuchi Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q786888"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1562"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161498"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q786888"
+  },
+  {
+   "id": "25204-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25204-site-Q11509681",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日牟禮八幡宮",
+    "en": "Himure Hachimangū"
+   },
+   "text": {
+    "ja": "日牟禮八幡宮は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Himure Hachimangū is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11509681"
+   },
+   "verification": "wikidata",
+   "qid": "Q11509681"
+  },
+  {
+   "id": "25204-site-Q11638463",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "近江八幡市八幡伝統的建造物群保存地区",
+    "en": "Hachiman"
+   },
+   "text": {
+    "ja": "近江八幡市八幡伝統的建造物群保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Hachiman is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/15"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11638463"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177562"
+    }
+   ],
+   "period": {
+    "ja": "1991年",
+    "en": "1991"
+   },
+   "verification": "official",
+   "qid": "Q11638463"
+  },
+  {
+   "id": "25204-site-Q11450459",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安土瓢箪山古墳",
+    "en": "Azuchi-Hyōtanyama Kofun"
+   },
+   "text": {
+    "ja": "安土瓢箪山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Azuchi-Hyōtanyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11450459"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1594"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11450459"
+  },
+  {
+   "id": "25204-site-Q104002571",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大中の湖南遺跡",
+    "en": "Dainaka Lake Minami Site"
+   },
+   "text": {
+    "ja": "大中の湖南遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Dainaka Lake Minami Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104002571"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1598"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q104002571"
+  },
+  {
+   "id": "25204-site-Q3511694",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "摠見寺",
+    "en": "Sōken-ji"
+   },
+   "text": {
+    "ja": "摠見寺（仏教寺院）は国の重要文化財です。",
+    "en": "Sōken-ji, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3511694"
+   },
+   "verification": "wikidata",
+   "qid": "Q3511694"
+  },
+  {
+   "id": "25204-site-Q11651580",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長命寺",
+    "en": "Chōmei-ji Temple"
+   },
+   "text": {
+    "ja": "長命寺（仏教寺院）は国の重要文化財です。",
+    "en": "Chōmei-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11651580"
+   },
+   "verification": "wikidata",
+   "qid": "Q11651580"
+  },
+  {
+   "id": "25204-site-Q11511125",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧西川家住宅",
+    "en": "Former Nishikawa Residence"
+   },
+   "text": {
+    "ja": "旧西川家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Former Nishikawa Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511125"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511125"
+  },
+  {
+   "id": "25204-site-Q2017235",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖島",
+    "en": "Okishima"
+   },
+   "text": {
+    "ja": "沖島（湖島）があります。",
+    "en": "Home to Okishima (lake island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2017235"
+   },
+   "verification": "wikidata",
+   "qid": "Q2017235"
+  },
+  {
+   "id": "25204-born-Q61886",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "乾貴士",
+    "en": "Takashi Inui"
+   },
+   "text": {
+    "ja": "乾貴士（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Inui (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q61886"
+   },
+   "verification": "wikidata",
+   "qid": "Q61886"
+  },
+  {
+   "id": "25204-born-Q1092150",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青木孝太",
+    "en": "Kota Aoki"
+   },
+   "text": {
+    "ja": "青木孝太（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Kota Aoki (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092150"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092150"
+  },
+  {
+   "id": "25204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約177.86 km²で、滋賀県の19市町村中8番目の広さです。",
+    "en": "Omihachiman covers about 177.86 km², ranking 8 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津市、彦根市、野洲市、高島市、東近江市、竜王町 です。",
+    "en": "It shares land borders with Otsu, Hikone, Yasu, Takashima, Higashiomi, Ryuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25206": [
+  {
+   "id": "25206-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25206-site-Q77824459",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "草津宿本陣",
+    "en": "Kusatsu-Juku Honjin"
+   },
+   "text": {
+    "ja": "草津宿本陣（博物館）は国の史跡に指定されています。",
+    "en": "Kusatsu-Juku Honjin, a museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1589"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q77824459"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q77824459"
+  },
+  {
+   "id": "25206-site-Q11564667",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "滋賀県立琵琶湖博物館",
+    "en": "Lake Biwa Museum"
+   },
+   "text": {
+    "ja": "滋賀県立琵琶湖博物館（都道府県立博物館）があります。",
+    "en": "Home to Lake Biwa Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11564667"
+   },
+   "verification": "wikidata",
+   "qid": "Q11564667"
+  },
+  {
+   "id": "25206-born-Q47464988",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "若原智哉",
+    "en": "Tomoya Wakahara"
+   },
+   "text": {
+    "ja": "若原智哉（サッカー選手、1999年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoya Wakahara (association football player, b. 1999)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q47464988"
+   },
+   "verification": "wikidata",
+   "qid": "Q47464988"
+  },
+  {
+   "id": "25206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.97 km²で、滋賀県の19市町村中13番目の広さです。",
+    "en": "Kusatsu covers about 67.97 km², ranking 13 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津市、守山市、栗東市 です。",
+    "en": "It shares land borders with Otsu, Moriyama, Ritto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25207": [
+  {
+   "id": "25207-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25207-site-Q107045573",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "梵鐘 佐川美術館",
+    "en": null
+   },
+   "text": {
+    "ja": "梵鐘 佐川美術館（伝統工芸品）は国宝に指定されています。",
+    "en": "梵鐘 佐川美術館, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/421"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045573"
+    }
+   ],
+   "period": {
+    "ja": "1906年指定",
+    "en": "designated 1906"
+   },
+   "verification": "official",
+   "qid": "Q107045573"
+  },
+  {
+   "id": "25207-site-Q93346924",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊勢遺跡",
+    "en": "Ise Site"
+   },
+   "text": {
+    "ja": "伊勢遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ise Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003748"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q93346924"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/246280"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q93346924"
+  },
+  {
+   "id": "25207-born-Q315591",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宇野宗佑",
+    "en": "Sōsuke Uno"
+   },
+   "text": {
+    "ja": "宇野宗佑（外交官・政治家、1922年生まれ）の出生地です。",
+    "en": "Birthplace of Sōsuke Uno (diplomat, politician, b. 1922)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q315591"
+   },
+   "verification": "wikidata",
+   "qid": "Q315591"
+  },
+  {
+   "id": "25207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約55.86 km²で、滋賀県の19市町村中14番目の広さです。",
+    "en": "Moriyama covers about 55.86 km², ranking 14 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津市、草津市、栗東市、野洲市 です。",
+    "en": "It shares land borders with Otsu, Kusatsu, Ritto, Yasu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25208": [
+  {
+   "id": "25208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.81 km²で、滋賀県の19市町村中15番目の広さです。",
+    "en": "Ritto covers about 52.81 km², ranking 15 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津市、草津市、守山市、甲賀市、野洲市、湖南市 です。",
+    "en": "It shares land borders with Otsu, Kusatsu, Moriyama, Koka, Yasu, Konan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25209": [
+  {
+   "id": "25209-site-Q262438",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "紫香楽宮",
+    "en": "Shigaraki Palace"
+   },
+   "text": {
+    "ja": "紫香楽宮（宮殿）は国の史跡に指定されています。",
+    "en": "Shigaraki Palace, a palace, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q262438"
+   },
+   "verification": "wikidata",
+   "qid": "Q262438"
+  },
+  {
+   "id": "25209-site-Q11605780",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "紫香楽宮跡",
+    "en": "Shigaraki Palace Sites"
+   },
+   "text": {
+    "ja": "紫香楽宮跡（遺跡）は国の史跡に指定されています。",
+    "en": "Shigaraki Palace Sites, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1560"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11605780"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11605780"
+  },
+  {
+   "id": "25209-site-Q126123407",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "飯道神社",
+    "en": "Handō Shrine"
+   },
+   "text": {
+    "ja": "飯道神社（神社）は国の重要文化財です。",
+    "en": "Handō Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126123407"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q126123407"
+  },
+  {
+   "id": "25209-site-Q1268542",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "MIHO MUSEUM",
+    "en": "Miho Museum"
+   },
+   "text": {
+    "ja": "MIHO MUSEUM（美術館）があります。",
+    "en": "Home to Miho Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1268542"
+   },
+   "verification": "wikidata",
+   "qid": "Q1268542"
+  },
+  {
+   "id": "25209-born-Q380700",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "井原正巳",
+    "en": "Masami Ihara"
+   },
+   "text": {
+    "ja": "井原正巳（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Masami Ihara (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q380700"
+   },
+   "verification": "wikidata",
+   "qid": "Q380700"
+  },
+  {
+   "id": "25209-born-Q11439102",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大谷未央",
+    "en": "Mio Otani"
+   },
+   "text": {
+    "ja": "大谷未央（サッカー指導者・サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Mio Otani (association football coach, association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11439102"
+   },
+   "verification": "wikidata",
+   "qid": "Q11439102"
+  },
+  {
+   "id": "25209-born-Q4284290",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上野展裕",
+    "en": "Nobuhiro Ueno"
+   },
+   "text": {
+    "ja": "上野展裕（サッカー指導者・サッカー選手、1965年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuhiro Ueno (association football coach, association football player, b. 1965)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4284290"
+   },
+   "verification": "wikidata",
+   "qid": "Q4284290"
+  },
+  {
+   "id": "25209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約482.74 km²で、滋賀県の19市町村中3番目の広さです。",
+    "en": "Koka covers about 482.74 km², ranking 3 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四日市市、鈴鹿市、亀山市、伊賀市、菰野町、大津市 ほか8 です。",
+    "en": "It shares land borders with Yokkaichi, Suzuka, Kameyama, Iga, Komono, Otsu and 8 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25210": [
+  {
+   "id": "25210-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25210-site-Q11488762",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "御上神社",
+    "en": "Mikami Shrine"
+   },
+   "text": {
+    "ja": "御上神社（神社）は国宝に指定されています。",
+    "en": "Mikami Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11488762"
+   },
+   "verification": "wikidata",
+   "qid": "Q11488762"
+  },
+  {
+   "id": "25210-site-Q11438451",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大笹原神社",
+    "en": "Ōsasahara Shrine"
+   },
+   "text": {
+    "ja": "大笹原神社（神社）は国宝に指定されています。",
+    "en": "Ōsasahara Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11438451"
+   },
+   "verification": "wikidata",
+   "qid": "Q11438451"
+  },
+  {
+   "id": "25210-site-Q107020409",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "御上神社本殿",
+    "en": "Mikami Shrine Honden"
+   },
+   "text": {
+    "ja": "御上神社本殿（本殿）は国宝に指定されています。",
+    "en": "Mikami Shrine Honden, a honden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1440"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020409"
+    }
+   ],
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "official",
+   "qid": "Q107020409"
+  },
+  {
+   "id": "25210-site-Q10865239",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三上山",
+    "en": "Mount Mikami"
+   },
+   "text": {
+    "ja": "三上山（山）があります。",
+    "en": "Home to Mount Mikami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10865239"
+   },
+   "verification": "wikidata",
+   "qid": "Q10865239"
+  },
+  {
+   "id": "25210-born-Q982151",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高木和道",
+    "en": "Kazumichi Takagi"
+   },
+   "text": {
+    "ja": "高木和道（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Kazumichi Takagi (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982151"
+   },
+   "verification": "wikidata",
+   "qid": "Q982151"
+  },
+  {
+   "id": "25210-born-Q11364399",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中島依美",
+    "en": "Emi Nakajima"
+   },
+   "text": {
+    "ja": "中島依美（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Emi Nakajima (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11364399"
+   },
+   "verification": "wikidata",
+   "qid": "Q11364399"
+  },
+  {
+   "id": "25210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約80.33 km²で、滋賀県の19市町村中11番目の広さです。",
+    "en": "Yasu covers about 80.33 km², ranking 11 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大津市、近江八幡市、守山市、栗東市、湖南市、竜王町 です。",
+    "en": "It shares land borders with Otsu, Omihachiman, Moriyama, Ritto, Konan, Ryuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25211": [
+  {
+   "id": "25211-site-Q11481425g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "常楽寺",
+    "en": "Jōraku-ji Temple"
+   },
+   "text": {
+    "ja": "常楽寺には国宝に指定されたものが2件あります（常楽寺三重塔、常楽寺本堂）。",
+    "en": "Jōraku-ji Temple holds 2 designated National Treasures of Japan, including Three-storied Pagoda, Jorakuji, Main Hall, Jorakuji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11481425"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q11481425"
+  },
+  {
+   "id": "25211-site-Q17214594",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "長寿寺",
+    "en": "Chōju-ji Temple"
+   },
+   "text": {
+    "ja": "長寿寺（仏教寺院）は国宝に指定されています。",
+    "en": "Chōju-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17214594"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q17214594"
+  },
+  {
+   "id": "25211-site-Q11418946",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "善水寺",
+    "en": "Zensui-ji Temple"
+   },
+   "text": {
+    "ja": "善水寺（仏教寺院）は国宝に指定されています。",
+    "en": "Zensui-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11418946"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q11418946"
+  },
+  {
+   "id": "25211-site-Q74534097",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平松のウツクシマツ自生地",
+    "en": "Pinus densiflora form. Umbraculifera. habitat of Hiramatsu district"
+   },
+   "text": {
+    "ja": "平松のウツクシマツ自生地は国の天然記念物に指定されています。",
+    "en": "Pinus densiflora form. Umbraculifera. habitat of Hiramatsu district is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1554"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q74534097"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210450"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q74534097"
+  },
+  {
+   "id": "25211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.56 km²で、滋賀県の19市町村中12番目の広さです。",
+    "en": "Konan covers about 70.56 km², ranking 12 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 栗東市、甲賀市、野洲市、竜王町 です。",
+    "en": "It shares land borders with Ritto, Koka, Yasu, Ryuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25212": [
+  {
+   "id": "25212-site-Q11559016",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "海津大崎",
+    "en": "Kaizu Osaki"
+   },
+   "text": {
+    "ja": "海津大崎は文化庁の日本遺産に認定されています。",
+    "en": "Kaizu Osaki is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11559016"
+   },
+   "verification": "wikidata",
+   "qid": "Q11559016"
+  },
+  {
+   "id": "25212-site-Q11624443",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "藤樹書院",
+    "en": "Tōju Shoin"
+   },
+   "text": {
+    "ja": "藤樹書院は国の史跡に指定されています。",
+    "en": "Tōju Shoin is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11624443"
+   },
+   "verification": "wikidata",
+   "qid": "Q11624443"
+  },
+  {
+   "id": "25212-site-Q705303",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "白鬚神社",
+    "en": "Shirahige Shrine"
+   },
+   "text": {
+    "ja": "白鬚神社（神社）は国の重要文化財です。",
+    "en": "Shirahige Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705303"
+   },
+   "period": {
+    "ja": "1603年",
+    "en": "1603"
+   },
+   "verification": "wikidata",
+   "qid": "Q705303"
+  },
+  {
+   "id": "25212-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "滋賀県の19市町村の中で最も広い自治体です（約694.59 km²）。",
+    "en": "Takashima is the largest of the 19 municipalities of Shiga Prefecture by area (about 694.59 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 敦賀市、小浜市、美浜町、おおい町、若狭町、大津市 ほか5 です。",
+    "en": "It shares land borders with Tsuruga, Obama, Mihama, Oi, Wakasa, Otsu and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25213": [
+  {
+   "id": "25213-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25213-site-Q11372025",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "五個荘金堂町",
+    "en": "Gokasho-kondo-cho, Higashiomi"
+   },
+   "text": {
+    "ja": "五個荘金堂町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Gokasho-kondo-cho, Higashiomi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/49"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11372025"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158895"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11372025"
+  },
+  {
+   "id": "25213-site-Q11580781",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "百済寺",
+    "en": "Hyakusai-ji Temple"
+   },
+   "text": {
+    "ja": "百済寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Hyakusai-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11580781"
+   },
+   "period": {
+    "ja": "606年",
+    "en": "606"
+   },
+   "verification": "wikidata",
+   "qid": "Q11580781"
+  },
+  {
+   "id": "25213-site-Q1303021",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "永源寺",
+    "en": "Eigen-ji Temple"
+   },
+   "text": {
+    "ja": "永源寺（仏教寺院）があります。",
+    "en": "Home to Eigen-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1303021"
+   },
+   "period": {
+    "ja": "1361年",
+    "en": "1361"
+   },
+   "verification": "wikidata",
+   "qid": "Q1303021"
+  },
+  {
+   "id": "25213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約389.26 km²で、滋賀県の19市町村中5番目の広さです。",
+    "en": "Higashiomi covers about 389.26 km², ranking 5 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いなべ市、菰野町、彦根市、近江八幡市、甲賀市、日野町 ほか3 です。",
+    "en": "It shares land borders with Inabe, Komono, Hikone, Omihachiman, Koka, Hino and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25214": [
+  {
+   "id": "25214-site-Q200239",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琵琶湖",
+    "en": "Lake Biwa"
+   },
+   "text": {
+    "ja": "琵琶湖はラムサール条約の登録湿地です。",
+    "en": "Lake Biwa is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200239"
+   },
+   "verification": "wikidata",
+   "qid": "Q200239"
+  },
+  {
+   "id": "25214-site-Q2624360",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊吹山",
+    "en": "Mount Ibuki"
+   },
+   "text": {
+    "ja": "伊吹山（山）があります。",
+    "en": "Home to Mount Ibuki (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2624360"
+   },
+   "verification": "wikidata",
+   "qid": "Q2624360"
+  },
+  {
+   "id": "25214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約250.48 km²で、滋賀県の19市町村中6番目の広さです。",
+    "en": "Maibara covers about 250.48 km², ranking 6 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、関ケ原町、揖斐川町、彦根市、長浜市、多賀町 です。",
+    "en": "It shares land borders with Ogaki, Sekigahara, Ibigawa, Hikone, Nagahama, Taga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25383": [
+  {
+   "id": "25383-site-Q124313526",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鎌掛谷のホンシャクナゲ群落",
+    "en": "A colony of Japanese rhododendrons in kamagakedani"
+   },
+   "text": {
+    "ja": "鎌掛谷のホンシャクナゲ群落は国の天然記念物に指定されています。",
+    "en": "A colony of Japanese rhododendrons in kamagakedani is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1566"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124313526"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191042"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124313526"
+  },
+  {
+   "id": "25383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約117.87 km²で、滋賀県の19市町村中10番目の広さです。",
+    "en": "Hino covers about 117.87 km², ranking 10 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "蒲生郡に属しています（同じ郡：竜王町）。",
+    "en": "It belongs to 蒲生郡 district, together with Ryuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 甲賀市、東近江市 です。",
+    "en": "It shares land borders with Koka, Higashiomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25384": [
+  {
+   "id": "25384-site-Q11616123",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "苗村神社",
+    "en": "Namura Shrine"
+   },
+   "text": {
+    "ja": "苗村神社（神社）は国宝に指定されています。",
+    "en": "Namura Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11616123"
+   },
+   "verification": "wikidata",
+   "qid": "Q11616123"
+  },
+  {
+   "id": "25384-site-Q107020402",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "苗村神社西本殿",
+    "en": "Nishi Honden, Namura Shrine"
+   },
+   "text": {
+    "ja": "苗村神社西本殿（神社）は国宝に指定されています。",
+    "en": "Nishi Honden, Namura Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1493"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020402"
+    }
+   ],
+   "period": {
+    "ja": "1902年指定",
+    "en": "designated 1902"
+   },
+   "verification": "official",
+   "qid": "Q107020402"
+  },
+  {
+   "id": "25384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.65 km²で、滋賀県の19市町村中16番目の広さです。",
+    "en": "Ryuo covers about 44.65 km², ranking 16 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "蒲生郡に属しています（同じ郡：日野町）。",
+    "en": "It belongs to 蒲生郡 district, together with Hino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 近江八幡市、甲賀市、野洲市、湖南市、東近江市 です。",
+    "en": "It shares land borders with Omihachiman, Koka, Yasu, Konan, Higashiomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25425": [
+  {
+   "id": "25425-site-Q11646547",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金剛輪寺",
+    "en": "Kongōrin-ji Temple"
+   },
+   "text": {
+    "ja": "金剛輪寺（仏教寺院）は国宝に指定されています。",
+    "en": "Kongōrin-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11646547"
+   },
+   "period": {
+    "ja": "741年",
+    "en": "741"
+   },
+   "verification": "wikidata",
+   "qid": "Q11646547"
+  },
+  {
+   "id": "25425-site-Q107020394",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "金剛輪寺本堂",
+    "en": "Kongōrin-ji Main Hall"
+   },
+   "text": {
+    "ja": "金剛輪寺本堂（本堂）は国宝に指定されています。",
+    "en": "Kongōrin-ji Main Hall, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1505"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020394"
+    }
+   ],
+   "period": {
+    "ja": "1898年指定",
+    "en": "designated 1898"
+   },
+   "verification": "official",
+   "qid": "Q107020394"
+  },
+  {
+   "id": "25425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.06 km²で、滋賀県の19市町村中17番目の広さです。",
+    "en": "Aisho covers about 38.06 km², ranking 17 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "愛知郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 愛知郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 彦根市、東近江市、豊郷町、甲良町、多賀町 です。",
+    "en": "It shares land borders with Hikone, Higashiomi, Toyosato, Kora, Taga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25441": [
+  {
+   "id": "25441-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "滋賀県の19市町村の中で最も狭い自治体です（約7.82 km²）。",
+    "en": "Toyosato is the smallest of the 19 municipalities of Shiga Prefecture by area (about 7.82 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "犬上郡に属しています（同じ郡：甲良町、多賀町）。",
+    "en": "It belongs to 犬上郡 district, together with Kora, Taga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 彦根市、愛荘町、甲良町 です。",
+    "en": "It shares land borders with Hikone, Aisho, Kora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25442": [
+  {
+   "id": "25442-site-Q11628433g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西明寺",
+    "en": "Saimyō-ji Temple"
+   },
+   "text": {
+    "ja": "西明寺には国宝に指定されたものが2件あります（西明寺三重塔、西明寺本堂）。",
+    "en": "Saimyō-ji Temple holds 2 designated National Treasures of Japan, including Three-storied Pagoda, Saimyoji, Main Hall, Saimyoji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11628433"
+   },
+   "period": {
+    "ja": "836年",
+    "en": "836"
+   },
+   "verification": "wikidata",
+   "qid": "Q11628433"
+  },
+  {
+   "id": "25442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.66 km²で、滋賀県の19市町村中18番目の広さです。",
+    "en": "Kora covers about 13.66 km², ranking 18 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "犬上郡に属しています（同じ郡：豊郷町、多賀町）。",
+    "en": "It belongs to 犬上郡 district, together with Toyosato, Taga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 彦根市、愛荘町、豊郷町、多賀町 です。",
+    "en": "It shares land borders with Hikone, Aisho, Toyosato, Taga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "25443": [
+  {
+   "id": "25443-site-Q402091",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "多賀大社",
+    "en": "Taga Taisha"
+   },
+   "text": {
+    "ja": "多賀大社は国の名勝に指定されています。",
+    "en": "Taga Taisha is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q402091"
+   },
+   "verification": "wikidata",
+   "qid": "Q402091"
+  },
+  {
+   "id": "25443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約136.08 km²で、滋賀県の19市町村中9番目の広さです。",
+    "en": "Taga covers about 136.08 km², ranking 9 of 19 in Shiga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "犬上郡に属しています（同じ郡：豊郷町、甲良町）。",
+    "en": "It belongs to 犬上郡 district, together with Toyosato, Kora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "25443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、いなべ市、彦根市、東近江市、米原市、愛荘町 ほか1 です。",
+    "en": "It shares land borders with Ogaki, Inabe, Hikone, Higashiomi, Maibara, Aisho and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

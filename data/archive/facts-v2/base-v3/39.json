@@ -1,0 +1,2323 @@
+{
+ "39201": [
+  {
+   "id": "39201-site-Q107046992",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "高野切巻二十",
+    "en": null
+   },
+   "text": {
+    "ja": "高野切巻二十（古典籍）は国宝に指定されています。",
+    "en": "高野切巻二十, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/569"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046992"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107046992"
+  },
+  {
+   "id": "39201-site-Q1012815",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高知城",
+    "en": "Kōchi Castle"
+   },
+   "text": {
+    "ja": "高知城（日本の城）は国の史跡に指定されています。",
+    "en": "Kōchi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1012815"
+   },
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "wikidata",
+   "qid": "Q1012815"
+  },
+  {
+   "id": "39201-site-Q2845893",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧山内家下屋敷長屋",
+    "en": "Former Yamauchi Residence"
+   },
+   "text": {
+    "ja": "旧山内家下屋敷長屋（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Former Yamauchi Residence, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3439"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2845893"
+    }
+   ],
+   "period": {
+    "ja": "1979年指定",
+    "en": "designated 1979"
+   },
+   "verification": "official",
+   "qid": "Q2845893"
+  },
+  {
+   "id": "39201-site-Q5965394",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "高知県立坂本龍馬記念館",
+    "en": "Sakamoto Ryōma Memorial Museum"
+   },
+   "text": {
+    "ja": "高知県立坂本龍馬記念館（人物記念館）があります。",
+    "en": "Home to Sakamoto Ryōma Memorial Museum (biographical museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5965394"
+   },
+   "verification": "wikidata",
+   "qid": "Q5965394"
+  },
+  {
+   "id": "39201-site-Q426742",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "竹林寺",
+    "en": "Chikurin-ji Temple"
+   },
+   "text": {
+    "ja": "竹林寺（仏教寺院）があります。",
+    "en": "Home to Chikurin-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q426742"
+   },
+   "period": {
+    "ja": "724年",
+    "en": "724"
+   },
+   "verification": "wikidata",
+   "qid": "Q426742"
+  },
+  {
+   "id": "39201-site-Q704890",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "土佐神社",
+    "en": "Tosa Shrine"
+   },
+   "text": {
+    "ja": "土佐神社（神社）があります。",
+    "en": "Home to Tosa Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704890"
+   },
+   "verification": "wikidata",
+   "qid": "Q704890"
+  },
+  {
+   "id": "39201-born-Q312327",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "植松伸夫",
+    "en": "Nobuo Uematsu"
+   },
+   "text": {
+    "ja": "植松伸夫（作曲家、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuo Uematsu (composer, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q312327"
+   },
+   "verification": "wikidata",
+   "qid": "Q312327"
+  },
+  {
+   "id": "39201-born-Q234574",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "広末涼子",
+    "en": "Ryōko Hirosue"
+   },
+   "text": {
+    "ja": "広末涼子（俳優・歌手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Ryōko Hirosue (actor, singer, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q234574"
+   },
+   "verification": "wikidata",
+   "qid": "Q234574"
+  },
+  {
+   "id": "39201-born-Q456380",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "板垣退助",
+    "en": "Itagaki Taisuke"
+   },
+   "text": {
+    "ja": "板垣退助（政治家、1837年生まれ）の出生地です。",
+    "en": "Birthplace of Itagaki Taisuke (politician, b. 1837)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q456380"
+   },
+   "verification": "wikidata",
+   "qid": "Q456380"
+  },
+  {
+   "id": "39201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約309.81 km²で、高知県の34市町村中8番目の広さです。",
+    "en": "Kochi covers about 309.81 km², ranking 8 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は31もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 31 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南国市、土佐市、土佐町、いの町 です。",
+    "en": "It shares land borders with Nankoku, Tosa, Tosa, Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39202": [
+  {
+   "id": "39202-site-Q11453014",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "室戸岬",
+    "en": "Cape Muroto"
+   },
+   "text": {
+    "ja": "室戸岬は国の名勝に指定されています。",
+    "en": "Cape Muroto is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2576"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11453014"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11453014"
+  },
+  {
+   "id": "39202-site-Q119719951",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "室戸岬亜熱帯性樹林及び海岸植物群落",
+    "en": null
+   },
+   "text": {
+    "ja": "室戸岬亜熱帯性樹林及び海岸植物群落は国の天然記念物に指定されています。",
+    "en": "室戸岬亜熱帯性樹林及び海岸植物群落 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q119719951"
+   },
+   "verification": "wikidata",
+   "qid": "Q119719951"
+  },
+  {
+   "id": "39202-site-Q11515607",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "最御崎寺",
+    "en": "Hotsumisaki-ji Temple"
+   },
+   "text": {
+    "ja": "最御崎寺（仏教寺院）があります。",
+    "en": "Home to Hotsumisaki-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11515607"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q11515607"
+  },
+  {
+   "id": "39202-site-Q11556229",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "津照寺",
+    "en": "Shinshou-ji Temple"
+   },
+   "text": {
+    "ja": "津照寺（仏教寺院）があります。",
+    "en": "Home to Shinshou-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11556229"
+   },
+   "verification": "wikidata",
+   "qid": "Q11556229"
+  },
+  {
+   "id": "39202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約248.88 km²で、高知県の34市町村中11番目の広さです。",
+    "en": "Muroto covers about 248.88 km², ranking 11 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は564もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 564 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 東洋町、奈半利町、北川村 です。",
+    "en": "It shares land borders with Toyo, Nahari, Kitagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39203": [
+  {
+   "id": "39203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約317.99 km²で、高知県の34市町村中6番目の広さです。",
+    "en": "Aki covers about 317.99 km², ranking 6 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は81もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 81 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那賀町、香南市、香美市、安田町、馬路村、芸西村 です。",
+    "en": "It shares land borders with Naka, Konan, Kami, Yasuda, Umaji, Geisei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39204": [
+  {
+   "id": "39204-site-Q11048926",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "岡豊城",
+    "en": "Okō Castle"
+   },
+   "text": {
+    "ja": "岡豊城（日本の城）は国の史跡に指定されています。",
+    "en": "Okō Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11048926"
+   },
+   "verification": "wikidata",
+   "qid": "Q11048926"
+  },
+  {
+   "id": "39204-site-Q11591177",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "禅師峰寺",
+    "en": "Zenjibu-ji Temple"
+   },
+   "text": {
+    "ja": "禅師峰寺（仏教寺院）があります。",
+    "en": "Home to Zenjibu-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11591177"
+   },
+   "verification": "wikidata",
+   "qid": "Q11591177"
+  },
+  {
+   "id": "39204-site-Q10927608",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "国分寺",
+    "en": "Tosa Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "国分寺（国分寺）があります。",
+    "en": "Home to Tosa Kokubun-ji Temple (provincial temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10927608"
+   },
+   "verification": "wikidata",
+   "qid": "Q10927608"
+  },
+  {
+   "id": "39204-site-Q11672466",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "高知県立歴史民俗資料館",
+    "en": "Kōchi Prefectural Museum of History"
+   },
+   "text": {
+    "ja": "高知県立歴史民俗資料館（都道府県立博物館）があります。",
+    "en": "Home to Kōchi Prefectural Museum of History (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11672466"
+   },
+   "verification": "wikidata",
+   "qid": "Q11672466"
+  },
+  {
+   "id": "39204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約125.63 km²で、高知県の34市町村中22番目の広さです。",
+    "en": "Nankoku covers about 125.63 km², ranking 22 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高知市、香南市、香美市、本山町、土佐町 です。",
+    "en": "It shares land borders with Kochi, Konan, Kami, Motoyama, Tosa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39205": [
+  {
+   "id": "39205-site-Q11561323",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "清瀧寺",
+    "en": "Kiyotaki-ji Temple"
+   },
+   "text": {
+    "ja": "清瀧寺（仏教寺院）があります。",
+    "en": "Home to Kiyotaki-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11561323"
+   },
+   "verification": "wikidata",
+   "qid": "Q11561323"
+  },
+  {
+   "id": "39205-site-Q11662839",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "青龍寺",
+    "en": "Shouryū-ji Temple"
+   },
+   "text": {
+    "ja": "青龍寺（仏教寺院）があります。",
+    "en": "Home to Shouryū-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11662839"
+   },
+   "verification": "wikidata",
+   "qid": "Q11662839"
+  },
+  {
+   "id": "39205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約91.74 km²で、高知県の34市町村中27番目の広さです。",
+    "en": "Tosa covers about 91.74 km², ranking 27 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は27もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 27 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高知市、須崎市、いの町、佐川町、日高村 です。",
+    "en": "It shares land borders with Kochi, Susaki, Ino, Sakawa, Hidaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39206": [
+  {
+   "id": "39206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約135.56 km²で、高知県の34市町村中19番目の広さです。",
+    "en": "Susaki covers about 135.56 km², ranking 19 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は767もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 767 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土佐市、中土佐町、佐川町、津野町 です。",
+    "en": "It shares land borders with Tosa, Nakatosa, Sakawa, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39208": [
+  {
+   "id": "39208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約286.92 km²で、高知県の34市町村中9番目の広さです。",
+    "en": "Sukumo covers about 286.92 km², ranking 9 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39208-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は217もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 217 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、愛南町、土佐清水市、四万十市、大月町、三原村 です。",
+    "en": "It shares land borders with Uwajima, Ainan, Tosashimizu, Shimanto, Otsuki, Mihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39209": [
+  {
+   "id": "39209-site-Q11579581",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白山洞門",
+    "en": "Hakusan Dōmon"
+   },
+   "text": {
+    "ja": "白山洞門は国の天然記念物に指定されています。",
+    "en": "Hakusan Dōmon is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11579581"
+   },
+   "verification": "wikidata",
+   "qid": "Q11579581"
+  },
+  {
+   "id": "39209-site-Q11636890",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "足摺岬",
+    "en": "Cape Ashizuri"
+   },
+   "text": {
+    "ja": "足摺岬（岬）があります。",
+    "en": "Home to Cape Ashizuri (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11636890"
+   },
+   "verification": "wikidata",
+   "qid": "Q11636890"
+  },
+  {
+   "id": "39209-site-Q11646540",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "金剛福寺",
+    "en": "Kongōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "金剛福寺（仏教寺院）があります。",
+    "en": "Home to Kongōfuku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11646540"
+   },
+   "period": {
+    "ja": "822年",
+    "en": "822"
+   },
+   "verification": "wikidata",
+   "qid": "Q11646540"
+  },
+  {
+   "id": "39209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約266.15 km²で、高知県の34市町村中10番目の広さです。",
+    "en": "Tosashimizu covers about 266.15 km², ranking 10 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39209-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は727もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 727 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宿毛市、四万十市、三原村 です。",
+    "en": "It shares land borders with Sukumo, Shimanto, Mihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39210": [
+  {
+   "id": "39210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約634.04 km²で、高知県の34市町村中2番目の広さです。",
+    "en": "Shimanto covers about 634.04 km², ranking 2 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は108もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 108 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇和島市、松野町、宿毛市、土佐清水市、四万十町、三原村 ほか1 です。",
+    "en": "It shares land borders with Uwajima, Matsuno, Sukumo, Tosashimizu, Shimanto, Mihara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39211": [
+  {
+   "id": "39211-site-Q11435623",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大日寺",
+    "en": "Dainichi-ji Temple"
+   },
+   "text": {
+    "ja": "大日寺（仏教寺院）があります。",
+    "en": "Home to Dainichi-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11435623"
+   },
+   "verification": "wikidata",
+   "qid": "Q11435623"
+  },
+  {
+   "id": "39211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約126.79 km²で、高知県の34市町村中21番目の広さです。",
+    "en": "Konan covers about 126.79 km², ranking 21 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は38もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 38 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 安芸市、南国市、香美市、芸西村 です。",
+    "en": "It shares land borders with Aki, Nankoku, Kami, Geisei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39212": [
+  {
+   "id": "39212-site-Q11180557",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "龍河洞",
+    "en": "Ryūga Cave"
+   },
+   "text": {
+    "ja": "龍河洞は国の天然記念物に指定されています。",
+    "en": "Ryūga Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2578"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11180557"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217579"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11180557"
+  },
+  {
+   "id": "39212-site-Q2496737",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "香美市立やなせたかし記念館",
+    "en": "Yanase Takashi Memorial Hall"
+   },
+   "text": {
+    "ja": "香美市立やなせたかし記念館（美術館）があります。",
+    "en": "Home to Yanase Takashi Memorial Hall (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2496737"
+   },
+   "verification": "wikidata",
+   "qid": "Q2496737"
+  },
+  {
+   "id": "39212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約539.25 km²で、高知県の34市町村中3番目の広さです。",
+    "en": "Kami covers about 539.25 km², ranking 3 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、那賀町、安芸市、南国市、香南市、本山町 ほか1 です。",
+    "en": "It shares land borders with Miyoshi, Naka, Aki, Nankoku, Konan, Motoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39301": [
+  {
+   "id": "39301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.21 km²で、高知県の34市町村中29番目の広さです。",
+    "en": "Toyo covers about 74.21 km², ranking 29 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39301-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は248もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 248 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：奈半利町、田野町、安田町、北川村、馬路村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Nahari, Tano, Yasuda, Kitagawa, Umaji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海陽町、室戸市、北川村 です。",
+    "en": "It shares land borders with Kaiyo, Muroto, Kitagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39302": [
+  {
+   "id": "39302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.45 km²で、高知県の34市町村中33番目の広さです。",
+    "en": "Nahari covers about 28.45 km², ranking 33 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39302-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は25もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 25 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、田野町、安田町、北川村、馬路村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Tano, Yasuda, Kitagawa, Umaji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 室戸市、田野町、北川村 です。",
+    "en": "It shares land borders with Muroto, Tano, Kitagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39303": [
+  {
+   "id": "39303-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "高知県の34市町村の中で最も狭い自治体です（約6.55 km²）。",
+    "en": "Tano is the smallest of the 34 municipalities of Kochi Prefecture by area (about 6.55 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、奈半利町、安田町、北川村、馬路村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Nahari, Yasuda, Kitagawa, Umaji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 奈半利町、安田町、北川村 です。",
+    "en": "It shares land borders with Nahari, Yasuda, Kitagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39304": [
+  {
+   "id": "39304-site-Q11589588",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "神峯寺",
+    "en": "Kounomine-ji Temple"
+   },
+   "text": {
+    "ja": "神峯寺（仏教寺院）があります。",
+    "en": "Home to Kounomine-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11589588"
+   },
+   "verification": "wikidata",
+   "qid": "Q11589588"
+  },
+  {
+   "id": "39304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.5 km²で、高知県の34市町村中30番目の広さです。",
+    "en": "Yasuda covers about 52.5 km², ranking 30 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39304-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は28もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 28 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、奈半利町、田野町、北川村、馬路村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Nahari, Tano, Kitagawa, Umaji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39304-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 安芸市、田野町、北川村、馬路村 です。",
+    "en": "It shares land borders with Aki, Tano, Kitagawa, Umaji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39305": [
+  {
+   "id": "39305-site-Q8048264",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "魚梁瀬ダム",
+    "en": "Yanase Dam"
+   },
+   "text": {
+    "ja": "魚梁瀬ダム（ダム）があります。",
+    "en": "Home to Yanase Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8048264"
+   },
+   "period": {
+    "ja": "1962年",
+    "en": "1962"
+   },
+   "verification": "wikidata",
+   "qid": "Q8048264"
+  },
+  {
+   "id": "39305-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約197.24 km²で、高知県の34市町村中15番目の広さです。",
+    "en": "Kitagawa covers about 197.24 km², ranking 15 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39305-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、奈半利町、田野町、安田町、馬路村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Nahari, Tano, Yasuda, Umaji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39305-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海陽町、室戸市、東洋町、奈半利町、田野町、安田町 ほか1 です。",
+    "en": "It shares land borders with Kaiyo, Muroto, Toyo, Nahari, Tano, Yasuda and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39306": [
+  {
+   "id": "39306-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約165.91 km²で、高知県の34市町村中18番目の広さです。",
+    "en": "Umaji covers about 165.91 km², ranking 18 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39306-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、奈半利町、田野町、安田町、北川村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Nahari, Tano, Yasuda, Kitagawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39306-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那賀町、海陽町、安芸市、安田町、北川村 です。",
+    "en": "It shares land borders with Naka, Kaiyo, Aki, Yasuda, Kitagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39307": [
+  {
+   "id": "39307-site-Q1498846",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "芸西天文学習館",
+    "en": "Geisei observatory"
+   },
+   "text": {
+    "ja": "芸西天文学習館（天文台）があります。",
+    "en": "Home to Geisei observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1498846"
+   },
+   "verification": "wikidata",
+   "qid": "Q1498846"
+  },
+  {
+   "id": "39307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約39.71 km²で、高知県の34市町村中32番目の広さです。",
+    "en": "Geisei covers about 39.71 km², ranking 32 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：東洋町、奈半利町、田野町、安田町、北川村 ほか1）。",
+    "en": "It belongs to 安芸郡 district, together with Toyo, Nahari, Tano, Yasuda, Kitagawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 安芸市、香南市 です。",
+    "en": "It shares land borders with Aki, Konan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39341": [
+  {
+   "id": "39341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約134.56 km²で、高知県の34市町村中20番目の広さです。",
+    "en": "Motoyama covers about 134.56 km², ranking 20 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長岡郡に属しています（同じ郡：大豊町）。",
+    "en": "It belongs to 長岡郡 district, together with Otoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四国中央市、南国市、香美市、大豊町、土佐町 です。",
+    "en": "It shares land borders with Shikokuchuo, Nankoku, Kami, Otoyo, Tosa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39344": [
+  {
+   "id": "39344-site-Q11633773",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "豊楽寺",
+    "en": "Buraku-ji Temple"
+   },
+   "text": {
+    "ja": "豊楽寺（仏教寺院）は国宝に指定されています。",
+    "en": "Buraku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11633773"
+   },
+   "period": {
+    "ja": "724年",
+    "en": "724"
+   },
+   "verification": "wikidata",
+   "qid": "Q11633773"
+  },
+  {
+   "id": "39344-site-Q107020659",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "豊楽寺薬師堂",
+    "en": "Yakushi hall, Burakuji"
+   },
+   "text": {
+    "ja": "豊楽寺薬師堂（薬師堂）は国宝に指定されています。",
+    "en": "Yakushi hall, Burakuji, a Yakushidō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3448"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020659"
+    }
+   ],
+   "period": {
+    "ja": "1904年指定",
+    "en": "designated 1904"
+   },
+   "verification": "official",
+   "qid": "Q107020659"
+  },
+  {
+   "id": "39344-site-Q11521661",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "杉の大スギ",
+    "en": "Sugi no Osugi"
+   },
+   "text": {
+    "ja": "杉の大スギは国の特別天然記念物です。",
+    "en": "Sugi no Osugi is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2570"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11521661"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163841"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11521661"
+  },
+  {
+   "id": "39344-site-Q14227805",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大歩危・小歩危",
+    "en": "Ōboke and Koboke"
+   },
+   "text": {
+    "ja": "大歩危・小歩危は国の名勝に指定されています。",
+    "en": "Ōboke and Koboke is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q14227805"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003844"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q14227805"
+  },
+  {
+   "id": "39344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約315.87 km²で、高知県の34市町村中7番目の広さです。",
+    "en": "Otoyo covers about 315.87 km², ranking 7 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長岡郡に属しています（同じ郡：本山町）。",
+    "en": "It belongs to 長岡郡 district, together with Motoyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、四国中央市、香美市、本山町 です。",
+    "en": "It shares land borders with Miyoshi, Shikokuchuo, Kami, Motoyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39363": [
+  {
+   "id": "39363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約212.68 km²で、高知県の34市町村中13番目の広さです。",
+    "en": "Tosa covers about 212.68 km², ranking 13 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "土佐郡に属しています（同じ郡：大川村）。",
+    "en": "It belongs to 土佐郡 district, together with Okawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四国中央市、高知市、南国市、本山町、大川村、いの町 です。",
+    "en": "It shares land borders with Shikokuchuo, Kochi, Nankoku, Motoyama, Okawa, Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39364": [
+  {
+   "id": "39364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約95.52 km²で、高知県の34市町村中26番目の広さです。",
+    "en": "Okawa covers about 95.52 km², ranking 26 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "土佐郡に属しています（同じ郡：土佐町）。",
+    "en": "It belongs to 土佐郡 district, together with Tosa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新居浜市、四国中央市、土佐町、いの町 です。",
+    "en": "It shares land borders with Niihama, Shikokuchuo, Tosa, Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39386": [
+  {
+   "id": "39386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約472.2 km²で、高知県の34市町村中4番目の広さです。",
+    "en": "Ino covers about 472.2 km², ranking 4 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾川郡に属しています（同じ郡：仁淀川町）。",
+    "en": "It belongs to 吾川郡 district, together with Niyodogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新居浜市、西条市、久万高原町、高知市、土佐市、土佐町 ほか4 です。",
+    "en": "It shares land borders with Niihama, Saijo, Kumakogen, Kochi, Tosa, Tosa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39387": [
+  {
+   "id": "39387-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約333.87 km²で、高知県の34市町村中5番目の広さです。",
+    "en": "Niyodogawa covers about 333.87 km², ranking 5 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39387-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "吾川郡に属しています（同じ郡：いの町）。",
+    "en": "It belongs to 吾川郡 district, together with Ino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39387-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久万高原町、いの町、越知町、津野町 です。",
+    "en": "It shares land borders with Kumakogen, Ino, Ochi, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39401": [
+  {
+   "id": "39401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約193.73 km²で、高知県の34市町村中16番目の広さです。",
+    "en": "Nakatosa covers about 193.73 km², ranking 16 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39401-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は390もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 390 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：佐川町、越知町、檮原町、日高村、津野町 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Sakawa, Ochi, Yusuhara, Hidaka, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 須崎市、津野町、四万十町 です。",
+    "en": "It shares land borders with Susaki, Tsuno, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39402": [
+  {
+   "id": "39402-born-Q732991",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山口智",
+    "en": "Satoshi Yamaguchi"
+   },
+   "text": {
+    "ja": "山口智（サッカー指導者・サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Satoshi Yamaguchi (association football coach, association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q732991"
+   },
+   "verification": "wikidata",
+   "qid": "Q732991"
+  },
+  {
+   "id": "39402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.06 km²で、高知県の34市町村中25番目の広さです。",
+    "en": "Sakawa covers about 101.06 km², ranking 25 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、越知町、檮原町、日高村、津野町 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Ochi, Yusuhara, Hidaka, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土佐市、須崎市、越知町、日高村、津野町 です。",
+    "en": "It shares land borders with Tosa, Susaki, Ochi, Hidaka, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39403": [
+  {
+   "id": "39403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.25 km²で、高知県の34市町村中23番目の広さです。",
+    "en": "Ochi covers about 112.25 km², ranking 23 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、佐川町、檮原町、日高村、津野町 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Sakawa, Yusuhara, Hidaka, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いの町、仁淀川町、佐川町、日高村、津野町 です。",
+    "en": "It shares land borders with Ino, Niyodogawa, Sakawa, Hidaka, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39405": [
+  {
+   "id": "39405-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約237.08 km²で、高知県の34市町村中12番目の広さです。",
+    "en": "Yusuhara covers about 237.08 km², ranking 12 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39405-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、佐川町、越知町、日高村、津野町 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Sakawa, Ochi, Hidaka, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39405-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西予市、久万高原町、鬼北町、津野町、四万十町 です。",
+    "en": "It shares land borders with Seiyo, Kumakogen, Kihoku, Tsuno, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39410": [
+  {
+   "id": "39410-site-Q63471",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "小村神社",
+    "en": "Omura Shrine"
+   },
+   "text": {
+    "ja": "小村神社（神社）があります。",
+    "en": "Home to Omura Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63471"
+   },
+   "period": {
+    "ja": "587年",
+    "en": "587"
+   },
+   "verification": "wikidata",
+   "qid": "Q63471"
+  },
+  {
+   "id": "39410-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.97 km²で、高知県の34市町村中31番目の広さです。",
+    "en": "Hidaka covers about 44.97 km², ranking 31 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39410-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、佐川町、越知町、檮原町、津野町 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Sakawa, Ochi, Yusuhara, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39410-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土佐市、いの町、佐川町、越知町 です。",
+    "en": "It shares land borders with Tosa, Ino, Sakawa, Ochi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39411": [
+  {
+   "id": "39411-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約198.38 km²で、高知県の34市町村中14番目の広さです。",
+    "en": "Tsuno covers about 198.38 km², ranking 14 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39411-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、佐川町、越知町、檮原町、日高村 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Sakawa, Ochi, Yusuhara, Hidaka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39411-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久万高原町、須崎市、仁淀川町、中土佐町、佐川町、越知町 ほか2 です。",
+    "en": "It shares land borders with Kumakogen, Susaki, Niyodogawa, Nakatosa, Sakawa, Ochi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39412": [
+  {
+   "id": "39412-site-Q11475095",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "岩本寺",
+    "en": "Iwamoto-ji Temple"
+   },
+   "text": {
+    "ja": "岩本寺（仏教寺院）があります。",
+    "en": "Home to Iwamoto-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11475095"
+   },
+   "verification": "wikidata",
+   "qid": "Q11475095"
+  },
+  {
+   "id": "39412-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "高知県の34市町村の中で最も広い自治体です（約644.01 km²）。",
+    "en": "Shimanto is the largest of the 34 municipalities of Kochi Prefecture by area (about 644.01 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39412-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は270もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 270 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39412-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "高岡郡に属しています（同じ郡：中土佐町、佐川町、越知町、檮原町、日高村 ほか1）。",
+    "en": "It belongs to 高岡郡 district, together with Nakatosa, Sakawa, Ochi, Yusuhara, Hidaka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39412-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松野町、鬼北町、四万十市、中土佐町、檮原町、津野町 ほか1 です。",
+    "en": "It shares land borders with Matsuno, Kihoku, Shimanto, Nakatosa, Yusuhara, Tsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39424": [
+  {
+   "id": "39424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.02 km²で、高知県の34市町村中24番目の広さです。",
+    "en": "Otsuki covers about 103.02 km², ranking 24 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39424-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は464もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 464 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "幡多郡に属しています（同じ郡：三原村、黒潮町）。",
+    "en": "It belongs to 幡多郡 district, together with Mihara, Kuroshio."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宿毛市 です。",
+    "en": "It shares land borders with Sukumo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39427": [
+  {
+   "id": "39427-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.61 km²で、高知県の34市町村中28番目の広さです。",
+    "en": "Mihara covers about 85.61 km², ranking 28 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39427-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "幡多郡に属しています（同じ郡：大月町、黒潮町）。",
+    "en": "It belongs to 幡多郡 district, together with Otsuki, Kuroshio."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39427-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宿毛市、土佐清水市、四万十市 です。",
+    "en": "It shares land borders with Sukumo, Tosashimizu, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "39428": [
+  {
+   "id": "39428-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約188.98 km²で、高知県の34市町村中17番目の広さです。",
+    "en": "Kuroshio covers about 188.98 km², ranking 17 of 34 in Kochi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39428-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は430もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 430 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39428-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "幡多郡に属しています（同じ郡：大月町、三原村）。",
+    "en": "It belongs to 幡多郡 district, together with Otsuki, Mihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "39428-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四万十市、四万十町 です。",
+    "en": "It shares land borders with Shimanto, Shimanto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

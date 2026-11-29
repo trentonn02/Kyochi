@@ -1,0 +1,2094 @@
+{
+ "09201": [
+  {
+   "id": "09201-site-Q11439140",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大谷磨崖仏",
+    "en": "Ōya-dera"
+   },
+   "text": {
+    "ja": "大谷磨崖仏は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Ōya-dera is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11439140"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/4785"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201196"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11439140"
+  },
+  {
+   "id": "09201-site-Q11536246",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "根古谷台遺跡",
+    "en": "Negoyadai Site"
+   },
+   "text": {
+    "ja": "根古谷台遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Negoyadai Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/495"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11536246"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162271"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11536246"
+  },
+  {
+   "id": "09201-site-Q124251210",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "岡本家住宅（栃木県河内郡河内町） 表門",
+    "en": "Okamoto's house (Kawachi-machi, Kawachi-gun, Tochigi) Front gate"
+   },
+   "text": {
+    "ja": "岡本家住宅（栃木県河内郡河内町） 表門（門）は国の重要文化財です。",
+    "en": "Okamoto's house (Kawachi-machi, Kawachi-gun, Tochigi) Front gate, a gate, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/384"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124251210"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/121194"
+    }
+   ],
+   "period": {
+    "ja": "1968年指定",
+    "en": "designated 1968"
+   },
+   "verification": "official",
+   "qid": "Q124251210"
+  },
+  {
+   "id": "09201-site-Q124251346",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "岡本家住宅（栃木県河内郡河内町） 主屋",
+    "en": "Okamoto's house(Kawachi-machi, Kawachi-gun, Tochigi) Main building"
+   },
+   "text": {
+    "ja": "岡本家住宅（栃木県河内郡河内町） 主屋（母屋（おもや））は国の重要文化財です。",
+    "en": "Okamoto's house(Kawachi-machi, Kawachi-gun, Tochigi) Main building, an omoya, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/383"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124251346"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188223"
+    }
+   ],
+   "period": {
+    "ja": "1968年指定",
+    "en": "designated 1968"
+   },
+   "verification": "official",
+   "qid": "Q124251346"
+  },
+  {
+   "id": "09201-site-Q8010544",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "宇都宮城",
+    "en": "Utsunomiya Castle"
+   },
+   "text": {
+    "ja": "宇都宮城（日本の城）があります。",
+    "en": "Home to Utsunomiya Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8010544"
+   },
+   "verification": "wikidata",
+   "qid": "Q8010544"
+  },
+  {
+   "id": "09201-site-Q7811987",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "栃木県グリーンスタジアム",
+    "en": "Tochigi Green Stadium"
+   },
+   "text": {
+    "ja": "栃木県グリーンスタジアム（スタジアム）があります。",
+    "en": "Home to Tochigi Green Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7811987"
+   },
+   "verification": "wikidata",
+   "qid": "Q7811987"
+  },
+  {
+   "id": "09201-site-Q11535226",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "栃木県立博物館",
+    "en": "Tochigi Prefectural Museum"
+   },
+   "text": {
+    "ja": "栃木県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Tochigi Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11535226"
+   },
+   "verification": "wikidata",
+   "qid": "Q11535226"
+  },
+  {
+   "id": "09201-born-Q945683",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松本育夫",
+    "en": "Ikuo Matsumoto"
+   },
+   "text": {
+    "ja": "松本育夫（サッカー指導者・サッカー選手、1941年生まれ）の出生地です。",
+    "en": "Birthplace of Ikuo Matsumoto (association football coach, association football player, b. 1941)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q945683"
+   },
+   "verification": "wikidata",
+   "qid": "Q945683"
+  },
+  {
+   "id": "09201-born-Q2186051",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小沢通宏",
+    "en": "Michihiro Ozawa"
+   },
+   "text": {
+    "ja": "小沢通宏（サッカー選手、1932年生まれ）の出生地です。",
+    "en": "Birthplace of Michihiro Ozawa (association football player, b. 1932)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2186051"
+   },
+   "verification": "wikidata",
+   "qid": "Q2186051"
+  },
+  {
+   "id": "09201-born-Q2479991",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "米山篤志",
+    "en": "Atsushi Yoneyama"
+   },
+   "text": {
+    "ja": "米山篤志（サッカー指導者・サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Atsushi Yoneyama (association football coach, association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2479991"
+   },
+   "verification": "wikidata",
+   "qid": "Q2479991"
+  },
+  {
+   "id": "09201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約417.66 km²で、栃木県の25市町村中4番目の広さです。",
+    "en": "Utsunomiya covers about 417.66 km², ranking 4 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿沼市、日光市、真岡市、さくら市、下野市、上三川町 ほか4 です。",
+    "en": "It shares land borders with Kanuma, Nikko, Mooka, Sakura, Shimotsuke, Kaminokawa and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09202": [
+  {
+   "id": "09202-site-Q2882839",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鑁阿寺",
+    "en": "Banna-ji Temple"
+   },
+   "text": {
+    "ja": "鑁阿寺（仏教寺院）は国宝に指定されています。",
+    "en": "Banna-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2882839"
+   },
+   "period": {
+    "ja": "1196年",
+    "en": "1196"
+   },
+   "verification": "wikidata",
+   "qid": "Q2882839"
+  },
+  {
+   "id": "09202-site-Q107020323",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "鑁阿寺本堂",
+    "en": "main hall of Banna-ji"
+   },
+   "text": {
+    "ja": "鑁阿寺本堂（本堂）は国宝に指定されています。",
+    "en": "Main hall of Banna-ji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/266"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020323"
+    }
+   ],
+   "period": {
+    "ja": "1908年指定",
+    "en": "designated 1908"
+   },
+   "verification": "official",
+   "qid": "Q107020323"
+  },
+  {
+   "id": "09202-site-Q1053852",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "足利学校",
+    "en": "Ashikaga Gakkō"
+   },
+   "text": {
+    "ja": "足利学校（学術機関）は国の史跡に指定されています。",
+    "en": "Ashikaga Gakkō, an academic institution, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1053852"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q1053852"
+  },
+  {
+   "id": "09202-site-Q11624242",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "藤本観音山古墳",
+    "en": "Fujimoto Kannonyama Kofun"
+   },
+   "text": {
+    "ja": "藤本観音山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Fujimoto Kannonyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003498"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11624242"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11624242"
+  },
+  {
+   "id": "09202-born-Q457312",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林隆男",
+    "en": "Takao Kobayashi"
+   },
+   "text": {
+    "ja": "小林隆男（天文学者、1961年生まれ）の出生地です。",
+    "en": "Birthplace of Takao Kobayashi (astronomer, b. 1961)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q457312"
+   },
+   "verification": "wikidata",
+   "qid": "Q457312"
+  },
+  {
+   "id": "09202-born-Q1655453",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "茂木敏充",
+    "en": "Toshimitsu Motegi"
+   },
+   "text": {
+    "ja": "茂木敏充（政治家・ジャーナリスト、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Toshimitsu Motegi (politician, journalist, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1655453"
+   },
+   "verification": "wikidata",
+   "qid": "Q1655453"
+  },
+  {
+   "id": "09202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約178.12 km²で、栃木県の25市町村中10番目の広さです。",
+    "en": "Ashikaga covers about 178.12 km², ranking 10 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐野市、桐生市、太田市、館林市、邑楽町 です。",
+    "en": "It shares land borders with Sano, Kiryu, Ota, Tatebayashi, Ora."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09203": [
+  {
+   "id": "09203-site-Q11419375",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "嘉右衛門町",
+    "en": "Kauemonchō"
+   },
+   "text": {
+    "ja": "嘉右衛門町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kauemonchō is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000098"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11419375"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/260329"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11419375"
+  },
+  {
+   "id": "09203-born-Q2717727",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "萩野公介",
+    "en": "Kosuke Hagino"
+   },
+   "text": {
+    "ja": "萩野公介（競泳選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Kosuke Hagino (swimmer, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2717727"
+   },
+   "verification": "wikidata",
+   "qid": "Q2717727"
+  },
+  {
+   "id": "09203-born-Q2626502",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "富田晋伍",
+    "en": "Shingo Tomita"
+   },
+   "text": {
+    "ja": "富田晋伍（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Shingo Tomita (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2626502"
+   },
+   "verification": "wikidata",
+   "qid": "Q2626502"
+  },
+  {
+   "id": "09203-born-Q511457",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "藤田義明",
+    "en": "Yoshiaki Fujita"
+   },
+   "text": {
+    "ja": "藤田義明（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshiaki Fujita (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q511457"
+   },
+   "verification": "wikidata",
+   "qid": "Q511457"
+  },
+  {
+   "id": "09203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約332.16 km²で、栃木県の25市町村中8番目の広さです。",
+    "en": "Tochigi covers about 332.16 km², ranking 8 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、佐野市、鹿沼市、小山市、下野市、壬生町 ほか3 です。",
+    "en": "It shares land borders with Koga, Sano, Kanuma, Oyama, Shimotsuke, Mibu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09204": [
+  {
+   "id": "09204-site-Q11418602",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "唐澤城",
+    "en": "Karasawa Castle"
+   },
+   "text": {
+    "ja": "唐澤城（日本の城）は国の史跡に指定されています。",
+    "en": "Karasawa Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11418602"
+   },
+   "period": {
+    "ja": "927年",
+    "en": "927"
+   },
+   "verification": "wikidata",
+   "qid": "Q11418602"
+  },
+  {
+   "id": "09204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約356.75 km²で、栃木県の25市町村中6番目の広さです。",
+    "en": "Sano covers about 356.75 km², ranking 6 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 足利市、栃木市、鹿沼市、桐生市、館林市、みどり市 ほか1 です。",
+    "en": "It shares land borders with Ashikaga, Tochigi, Kanuma, Kiryu, Tatebayashi, Midori and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09205": [
+  {
+   "id": "09205-born-Q1975426",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒崎久志",
+    "en": "Hisashi Kurosaki"
+   },
+   "text": {
+    "ja": "黒崎久志（サッカー指導者・サッカー選手、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Hisashi Kurosaki (association football coach, association football player, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1975426"
+   },
+   "verification": "wikidata",
+   "qid": "Q1975426"
+  },
+  {
+   "id": "09205-born-Q3300574",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "和久井秀俊",
+    "en": "Hidetoshi Wakui"
+   },
+   "text": {
+    "ja": "和久井秀俊（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Hidetoshi Wakui (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3300574"
+   },
+   "verification": "wikidata",
+   "qid": "Q3300574"
+  },
+  {
+   "id": "09205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約491.6 km²で、栃木県の25市町村中3番目の広さです。",
+    "en": "Kanuma covers about 491.6 km², ranking 3 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、栃木市、佐野市、日光市、壬生町、みどり市 です。",
+    "en": "It shares land borders with Utsunomiya, Tochigi, Sano, Nikko, Mibu, Midori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09206": [
+  {
+   "id": "09206-site-Q1063133",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日光の社寺",
+    "en": "Shrines and Temples of Nikkō"
+   },
+   "text": {
+    "ja": "日光の社寺はユネスコの世界遺産に登録されています。",
+    "en": "Shrines and Temples of Nikkō is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1063133"
+   },
+   "verification": "wikidata",
+   "qid": "Q1063133"
+  },
+  {
+   "id": "09206-site-Q696641",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日光東照宮",
+    "en": "Nikkō Tōshō-gū"
+   },
+   "text": {
+    "ja": "日光東照宮（東照宮）は、世界遺産「日光の社寺」の構成資産です。",
+    "en": "Nikkō Tōshō-gū, a Tōshō-gū, is a component of the UNESCO World Heritage Site “Shrines and Temples of Nikkō”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q696641"
+   },
+   "verification": "wikidata",
+   "qid": "Q696641"
+  },
+  {
+   "id": "09206-site-Q701927",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日光二荒山神社",
+    "en": "Futarasan Shrine"
+   },
+   "text": {
+    "ja": "日光二荒山神社（神社）は、世界遺産「日光の社寺」の構成資産です。",
+    "en": "Futarasan Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site “Shrines and Temples of Nikkō”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q701927"
+   },
+   "verification": "wikidata",
+   "qid": "Q701927"
+  },
+  {
+   "id": "09206-site-Q2873976",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日光杉並木",
+    "en": "Cedar Avenue of Nikkō"
+   },
+   "text": {
+    "ja": "日光杉並木は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Cedar Avenue of Nikkō is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/467"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2873976"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204883"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q2873976"
+  },
+  {
+   "id": "09206-site-Q107020324",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "輪王寺大猷院霊廟 本殿・相の間・拝殿",
+    "en": null
+   },
+   "text": {
+    "ja": "輪王寺大猷院霊廟 本殿・相の間・拝殿（本殿）は国宝に指定されています。",
+    "en": "輪王寺大猷院霊廟 本殿・相の間・拝殿, a honden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/311"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020324"
+    }
+   ],
+   "period": {
+    "ja": "1908年指定",
+    "en": "designated 1908"
+   },
+   "verification": "official",
+   "qid": "Q107020324"
+  },
+  {
+   "id": "09206-site-Q6133107",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "戦場ヶ原",
+    "en": "Senjōgahara"
+   },
+   "text": {
+    "ja": "戦場ヶ原はラムサール条約の登録湿地です。",
+    "en": "Senjōgahara is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6133107"
+   },
+   "verification": "wikidata",
+   "qid": "Q6133107"
+  },
+  {
+   "id": "09206-site-Q37580",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "華厳滝",
+    "en": "Kegon Falls"
+   },
+   "text": {
+    "ja": "華厳滝は国の名勝に指定されています。",
+    "en": "Kegon Falls is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q37580"
+   },
+   "verification": "wikidata",
+   "qid": "Q37580"
+  },
+  {
+   "id": "09206-site-Q117923",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中禅寺湖",
+    "en": "Lake Chūzenji"
+   },
+   "text": {
+    "ja": "中禅寺湖は国の名勝に指定されています。",
+    "en": "Lake Chūzenji is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q117923"
+   },
+   "verification": "wikidata",
+   "qid": "Q117923"
+  },
+  {
+   "id": "09206-site-Q24898243",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "湯沢噴泉塔",
+    "en": "Yuzawa Sinter Cones"
+   },
+   "text": {
+    "ja": "湯沢噴泉塔は国の天然記念物に指定されています。",
+    "en": "Yuzawa Sinter Cones is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/469"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24898243"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q24898243"
+  },
+  {
+   "id": "09206-born-Q352496",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "井深大",
+    "en": "Masaru Ibuka"
+   },
+   "text": {
+    "ja": "井深大（著作家・エンジニア、1908年生まれ）の出生地です。",
+    "en": "Birthplace of Masaru Ibuka (writer, engineer, b. 1908)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q352496"
+   },
+   "verification": "wikidata",
+   "qid": "Q352496"
+  },
+  {
+   "id": "09206-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "栃木県の25市町村の中で最も広い自治体です（約1,452.59 km²）。",
+    "en": "Nikko is the largest of the 25 municipalities of Tochigi Prefecture by area (about 1,452.59 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09206-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "日光白根山",
+    "en": "Mount Nikkō-Shirane"
+   },
+   "text": {
+    "ja": "域内の最高地点は日光白根山（標高2,578 m）です。",
+    "en": "Its highest point is Mount Nikkō-Shirane, at 2,578 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2360542"
+   },
+   "verification": "wikidata",
+   "qid": "Q2360542"
+  },
+  {
+   "id": "09206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 檜枝岐村、南会津町、宇都宮市、鹿沼市、那須塩原市、塩谷町 ほか3 です。",
+    "en": "It shares land borders with Hinoemata, Minamiaizu, Utsunomiya, Kanuma, Nasushiobara, Shioya and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09208": [
+  {
+   "id": "09208-site-Q18337425",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "寺野東遺跡",
+    "en": "Teranohigashi Site"
+   },
+   "text": {
+    "ja": "寺野東遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Teranohigashi Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/497"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18337425"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204913"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18337425"
+  },
+  {
+   "id": "09208-site-Q103815764",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "乙女不動原瓦窯跡",
+    "en": "Otomefudōhara Tile Kiln"
+   },
+   "text": {
+    "ja": "乙女不動原瓦窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Otomefudōhara Tile Kiln, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/490"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q103815764"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q103815764"
+  },
+  {
+   "id": "09208-site-Q11362852",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中久喜城跡",
+    "en": "Nakakuki Castle"
+   },
+   "text": {
+    "ja": "中久喜城跡（日本の城）は国の史跡に指定されています。",
+    "en": "Nakakuki Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11362852"
+   },
+   "verification": "wikidata",
+   "qid": "Q11362852"
+  },
+  {
+   "id": "09208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約172.1 km²で、栃木県の25市町村中14番目の広さです。",
+    "en": "Oyama covers about 172.1 km², ranking 14 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、結城市、筑西市、栃木市、真岡市、下野市 ほか1 です。",
+    "en": "It shares land borders with Koga, Yuki, Chikusei, Tochigi, Mooka, Shimotsuke and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09209": [
+  {
+   "id": "09209-site-Q3478562",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本寺専修寺",
+    "en": "Honji Senju-ji Temple"
+   },
+   "text": {
+    "ja": "本寺専修寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Honji Senju-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3478562"
+   },
+   "period": {
+    "ja": "1225年",
+    "en": "1225"
+   },
+   "verification": "wikidata",
+   "qid": "Q3478562"
+  },
+  {
+   "id": "09209-site-Q99654163",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "桜町陣屋跡",
+    "en": "Sakuramachi Jin'ya"
+   },
+   "text": {
+    "ja": "桜町陣屋跡（陣屋）は国の史跡に指定されています。",
+    "en": "Sakuramachi Jin'ya, a jin'ya, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/478"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q99654163"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q99654163"
+  },
+  {
+   "id": "09209-site-Q11433065",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大前神社",
+    "en": "Ōsaki Shrine"
+   },
+   "text": {
+    "ja": "大前神社（神社）は国の重要文化財です。",
+    "en": "Ōsaki Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11433065"
+   },
+   "verification": "wikidata",
+   "qid": "Q11433065"
+  },
+  {
+   "id": "09209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約167.67 km²で、栃木県の25市町村中16番目の広さです。",
+    "en": "Mooka covers about 167.67 km², ranking 16 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 筑西市、桜川市、宇都宮市、小山市、下野市、上三川町 ほか3 です。",
+    "en": "It shares land borders with Chikusei, Sakuragawa, Utsunomiya, Oyama, Shimotsuke, Kaminokawa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09210": [
+  {
+   "id": "09210-site-Q55532929",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "那須神社",
+    "en": "Nasu Shrine"
+   },
+   "text": {
+    "ja": "那須神社は国の名勝に指定されています。",
+    "en": "Nasu Shrine is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55532929"
+   },
+   "verification": "wikidata",
+   "qid": "Q55532929"
+  },
+  {
+   "id": "09210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約355.03 km²で、栃木県の25市町村中7番目の広さです。",
+    "en": "Otawara covers about 355.03 km², ranking 7 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 棚倉町、大子町、矢板市、那須塩原市、さくら市、那須町 ほか1 です。",
+    "en": "It shares land borders with Tanagura, Daigo, Yaita, Nasushiobara, Sakura, Nasu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09211": [
+  {
+   "id": "09211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約170.79 km²で、栃木県の25市町村中15番目の広さです。",
+    "en": "Yaita covers about 170.79 km², ranking 15 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大田原市、那須塩原市、さくら市、塩谷町 です。",
+    "en": "It shares land borders with Otawara, Nasushiobara, Sakura, Shioya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09213": [
+  {
+   "id": "09213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約593.85 km²で、栃木県の25市町村中2番目の広さです。",
+    "en": "Nasushiobara covers about 593.85 km², ranking 2 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下郷町、南会津町、西郷村、日光市、大田原市、矢板市 ほか2 です。",
+    "en": "It shares land borders with Shimogo, Minamiaizu, Nishigo, Nikko, Otawara, Yaita and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09214": [
+  {
+   "id": "09214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約125.87 km²で、栃木県の25市町村中17番目の広さです。",
+    "en": "Sakura covers about 125.87 km², ranking 17 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、大田原市、矢板市、那須烏山市、塩谷町、高根沢町 ほか1 です。",
+    "en": "It shares land borders with Utsunomiya, Otawara, Yaita, Nasukarasuyama, Shioya, Takanezawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09215": [
+  {
+   "id": "09215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約174.68 km²で、栃木県の25市町村中12番目の広さです。",
+    "en": "Nasukarasuyama covers about 174.68 km², ranking 12 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常陸大宮市、さくら市、茂木町、市貝町、高根沢町、那珂川町 です。",
+    "en": "It shares land borders with Hitachiomiya, Sakura, Motegi, Ichikai, Takanezawa, Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09216": [
+  {
+   "id": "09216-site-Q11361399",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下野薬師寺跡",
+    "en": "Shimotsuke Yakushi-ji"
+   },
+   "text": {
+    "ja": "下野薬師寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Shimotsuke Yakushi-ji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361399"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361399"
+  },
+  {
+   "id": "09216-site-Q104860972",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小金井一里塚",
+    "en": "Kogane Ichirizuka"
+   },
+   "text": {
+    "ja": "小金井一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "Kogane Ichirizuka, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/466"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104860972"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190282"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104860972"
+  },
+  {
+   "id": "09216-born-Q14666407",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "髙藤直寿",
+    "en": "Naohisa Takato"
+   },
+   "text": {
+    "ja": "髙藤直寿（柔道家、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Naohisa Takato (judoka, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q14666407"
+   },
+   "verification": "wikidata",
+   "qid": "Q14666407"
+  },
+  {
+   "id": "09216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.74 km²で、栃木県の25市町村中19番目の広さです。",
+    "en": "Shimotsuke covers about 74.74 km², ranking 19 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、栃木市、小山市、真岡市、上三川町、壬生町 です。",
+    "en": "It shares land borders with Utsunomiya, Tochigi, Oyama, Mooka, Kaminokawa, Mibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09301": [
+  {
+   "id": "09301-born-Q209200",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉澤章",
+    "en": "Akira Yoshizawa"
+   },
+   "text": {
+    "ja": "吉澤章（芸術家、1911年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Yoshizawa (artist, b. 1911)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q209200"
+   },
+   "verification": "wikidata",
+   "qid": "Q209200"
+  },
+  {
+   "id": "09301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約54.49 km²で、栃木県の25市町村中24番目の広さです。",
+    "en": "Kaminokawa covers about 54.49 km², ranking 24 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "河内郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 河内郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、真岡市、下野市 です。",
+    "en": "It shares land borders with Utsunomiya, Mooka, Shimotsuke."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09342": [
+  {
+   "id": "09342-site-Q11394885",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "円通寺",
+    "en": "Entsū-ji Temple"
+   },
+   "text": {
+    "ja": "円通寺（仏教寺院）は国の重要文化財です。",
+    "en": "Entsū-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11394885"
+   },
+   "verification": "wikidata",
+   "qid": "Q11394885"
+  },
+  {
+   "id": "09342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約89.57 km²で、栃木県の25市町村中18番目の広さです。",
+    "en": "Mashiko covers about 89.57 km², ranking 18 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "芳賀郡に属しています（同じ郡：茂木町、市貝町、芳賀町）。",
+    "en": "It belongs to 芳賀郡 district, together with Motegi, Ichikai, Haga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 桜川市、真岡市、茂木町、市貝町 です。",
+    "en": "It shares land borders with Sakuragawa, Mooka, Motegi, Ichikai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09343": [
+  {
+   "id": "09343-site-Q1420895",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "モビリティリゾートもてぎ",
+    "en": "Mobility Resort Motegi"
+   },
+   "text": {
+    "ja": "モビリティリゾートもてぎ（テーマ・パーク）があります。",
+    "en": "Home to Mobility Resort Motegi (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1420895"
+   },
+   "verification": "wikidata",
+   "qid": "Q1420895"
+  },
+  {
+   "id": "09343-site-Q5892402",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ホンダコレクションホール",
+    "en": "Honda Collection Hall"
+   },
+   "text": {
+    "ja": "ホンダコレクションホール（自動車博物館）があります。",
+    "en": "Home to Honda Collection Hall (automobile museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5892402"
+   },
+   "verification": "wikidata",
+   "qid": "Q5892402"
+  },
+  {
+   "id": "09343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約173.04 km²で、栃木県の25市町村中13番目の広さです。",
+    "en": "Motegi covers about 173.04 km², ranking 13 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "芳賀郡に属しています（同じ郡：益子町、市貝町、芳賀町）。",
+    "en": "It belongs to 芳賀郡 district, together with Mashiko, Ichikai, Haga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 笠間市、常陸大宮市、桜川市、城里町、那須烏山市、益子町 ほか1 です。",
+    "en": "It shares land borders with Kasama, Hitachiomiya, Sakuragawa, Shirosato, Nasukarasuyama, Mashiko and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09344": [
+  {
+   "id": "09344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.38 km²で、栃木県の25市町村中22番目の広さです。",
+    "en": "Ichikai covers about 64.38 km², ranking 22 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "芳賀郡に属しています（同じ郡：益子町、茂木町、芳賀町）。",
+    "en": "It belongs to 芳賀郡 district, together with Mashiko, Motegi, Haga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 真岡市、那須烏山市、益子町、茂木町、芳賀町、高根沢町 です。",
+    "en": "It shares land borders with Mooka, Nasukarasuyama, Mashiko, Motegi, Haga, Takanezawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09345": [
+  {
+   "id": "09345-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.3 km²で、栃木県の25市町村中21番目の広さです。",
+    "en": "Haga covers about 70.3 km², ranking 21 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09345-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "芳賀郡に属しています（同じ郡：益子町、茂木町、市貝町）。",
+    "en": "It belongs to 芳賀郡 district, together with Mashiko, Motegi, Ichikai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09345-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、真岡市、市貝町、高根沢町 です。",
+    "en": "It shares land borders with Utsunomiya, Mooka, Ichikai, Takanezawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09361": [
+  {
+   "id": "09361-site-Q104861700",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "壬生一里塚",
+    "en": "Mibu Ichirizuka"
+   },
+   "text": {
+    "ja": "壬生一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "Mibu Ichirizuka, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104861700"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190292"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q104861700"
+  },
+  {
+   "id": "09361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.18 km²で、栃木県の25市町村中23番目の広さです。",
+    "en": "Mibu covers about 61.18 km², ranking 23 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下都賀郡に属しています（同じ郡：野木町）。",
+    "en": "It belongs to 下都賀郡 district, together with Nogi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、栃木市、鹿沼市、下野市 です。",
+    "en": "It shares land borders with Utsunomiya, Tochigi, Kanuma, Shimotsuke."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09364": [
+  {
+   "id": "09364-born-Q7505634",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小島秀仁",
+    "en": "Shuto Kojima"
+   },
+   "text": {
+    "ja": "小島秀仁（サッカー選手・陸上競技選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Shuto Kojima (association football player, athletics competitor, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7505634"
+   },
+   "verification": "wikidata",
+   "qid": "Q7505634"
+  },
+  {
+   "id": "09364-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "栃木県の25市町村の中で最も狭い自治体です（約30.33 km²）。",
+    "en": "Nogi is the smallest of the 25 municipalities of Tochigi Prefecture by area (about 30.33 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下都賀郡に属しています（同じ郡：壬生町）。",
+    "en": "It belongs to 下都賀郡 district, together with Mibu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、栃木市、小山市 です。",
+    "en": "It shares land borders with Koga, Tochigi, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09384": [
+  {
+   "id": "09384-site-Q11668908",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高原山",
+    "en": "Mount Takahara"
+   },
+   "text": {
+    "ja": "高原山（山脈）があります。",
+    "en": "Home to Mount Takahara (mountain range)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11668908"
+   },
+   "verification": "wikidata",
+   "qid": "Q11668908"
+  },
+  {
+   "id": "09384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約176.39 km²で、栃木県の25市町村中11番目の広さです。",
+    "en": "Shioya covers about 176.39 km², ranking 11 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "塩谷郡に属しています（同じ郡：高根沢町）。",
+    "en": "It belongs to 塩谷郡 district, together with Takanezawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、日光市、矢板市、那須塩原市、さくら市 です。",
+    "en": "It shares land borders with Utsunomiya, Nikko, Yaita, Nasushiobara, Sakura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09386": [
+  {
+   "id": "09386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71 km²で、栃木県の25市町村中20番目の広さです。",
+    "en": "Takanezawa covers about 71 km², ranking 20 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "塩谷郡に属しています（同じ郡：塩谷町）。",
+    "en": "It belongs to 塩谷郡 district, together with Shioya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宇都宮市、さくら市、那須烏山市、市貝町、芳賀町 です。",
+    "en": "It shares land borders with Utsunomiya, Sakura, Nasukarasuyama, Ichikai, Haga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09407": [
+  {
+   "id": "09407-site-Q2616914",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "殺生石",
+    "en": "Sesshō-seki"
+   },
+   "text": {
+    "ja": "殺生石は国の名勝に指定されています。",
+    "en": "Sesshō-seki is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2616914"
+   },
+   "verification": "wikidata",
+   "qid": "Q2616914"
+  },
+  {
+   "id": "09407-site-Q27919845",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大麻博物館",
+    "en": "Cannabis Museum"
+   },
+   "text": {
+    "ja": "大麻博物館（大麻博物館）があります。",
+    "en": "Home to Cannabis Museum (cannabis museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27919845"
+   },
+   "verification": "wikidata",
+   "qid": "Q27919845"
+  },
+  {
+   "id": "09407-born-Q2522024",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "渡辺三男",
+    "en": "Mitsuo Watanabe"
+   },
+   "text": {
+    "ja": "渡辺三男（サッカー選手、1953年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuo Watanabe (association football player, b. 1953)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2522024"
+   },
+   "verification": "wikidata",
+   "qid": "Q2522024"
+  },
+  {
+   "id": "09407-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約373.03 km²で、栃木県の25市町村中5番目の広さです。",
+    "en": "Nasu covers about 373.03 km², ranking 5 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09407-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "那須郡に属しています（同じ郡：那珂川町）。",
+    "en": "It belongs to 那須郡 district, together with Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09407-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 白河市、西郷村、棚倉町、大田原市、那須塩原市 です。",
+    "en": "It shares land borders with Shirakawa, Nishigo, Tanagura, Otawara, Nasushiobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "09411": [
+  {
+   "id": "09411-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約193.15 km²で、栃木県の25市町村中9番目の広さです。",
+    "en": "Nakagawa covers about 193.15 km², ranking 9 of 25 in Tochigi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09411-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "那須郡に属しています（同じ郡：那須町）。",
+    "en": "It belongs to 那須郡 district, together with Nasu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "09411-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常陸大宮市、大子町、大田原市、さくら市、那須烏山市 です。",
+    "en": "It shares land borders with Hitachiomiya, Daigo, Otawara, Sakura, Nasukarasuyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

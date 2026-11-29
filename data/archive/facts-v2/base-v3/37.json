@@ -1,0 +1,1735 @@
+{
+ "37201": [
+  {
+   "id": "37201-site-Q1071520",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "栗林公園",
+    "en": "Ritsurin Garden"
+   },
+   "text": {
+    "ja": "栗林公園は国の特別名勝に指定されています。",
+    "en": "Ritsurin Garden is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2502"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1071520"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163781"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q1071520"
+  },
+  {
+   "id": "37201-site-Q1101226",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "国分寺",
+    "en": "Sanuki Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "国分寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Sanuki Kokubun-ji Temple is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2509"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1101226"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162288"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1101226"
+  },
+  {
+   "id": "37201-site-Q107046977",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "藤原佐理筆詩懐紙",
+    "en": "Poetry Paper Written by Fujiwara no Sukemasa"
+   },
+   "text": {
+    "ja": "藤原佐理筆詩懐紙（墨書）は国宝に指定されています。",
+    "en": "Poetry Paper Written by Fujiwara no Sukemasa, a calligraphic work, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/661"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046977"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107046977"
+  },
+  {
+   "id": "37201-site-Q670725",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高松城",
+    "en": "Takamatsu Castle"
+   },
+   "text": {
+    "ja": "高松城（日本の城）は国の史跡に指定されています。",
+    "en": "Takamatsu Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q670725"
+   },
+   "period": {
+    "ja": "1590年",
+    "en": "1590"
+   },
+   "verification": "wikidata",
+   "qid": "Q670725"
+  },
+  {
+   "id": "37201-site-Q11465681",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屋島",
+    "en": "Yashima"
+   },
+   "text": {
+    "ja": "屋島（山）は国の史跡に指定されています。",
+    "en": "Yashima, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2512"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11465681"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11465681"
+  },
+  {
+   "id": "37201-site-Q85757280",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "百々陶器窯跡",
+    "en": "Dodo Sue Ware Kiln ruins"
+   },
+   "text": {
+    "ja": "百々陶器窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Dodo Sue Ware Kiln ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85757280"
+   },
+   "verification": "wikidata",
+   "qid": "Q85757280"
+  },
+  {
+   "id": "37201-site-Q3571906",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "屋島寺",
+    "en": "Yashima-ji Temple"
+   },
+   "text": {
+    "ja": "屋島寺（仏教寺院）は国の重要文化財です。",
+    "en": "Yashima-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3571906"
+   },
+   "verification": "wikidata",
+   "qid": "Q3571906"
+  },
+  {
+   "id": "37201-site-Q339004",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "女木島",
+    "en": "Megijima"
+   },
+   "text": {
+    "ja": "女木島（島）があります。",
+    "en": "Home to Megijima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q339004"
+   },
+   "verification": "wikidata",
+   "qid": "Q339004"
+  },
+  {
+   "id": "37201-site-Q3349795",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "男木島",
+    "en": "Ogijima"
+   },
+   "text": {
+    "ja": "男木島（島）があります。",
+    "en": "Home to Ogijima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3349795"
+   },
+   "verification": "wikidata",
+   "qid": "Q3349795"
+  },
+  {
+   "id": "37201-site-Q4250629",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "四国村",
+    "en": "Shikoku Mura"
+   },
+   "text": {
+    "ja": "四国村（テーマ・パーク）があります。",
+    "en": "Home to Shikoku Mura (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4250629"
+   },
+   "verification": "wikidata",
+   "qid": "Q4250629"
+  },
+  {
+   "id": "37201-born-Q647687",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菊池寛",
+    "en": "Kan Kikuchi"
+   },
+   "text": {
+    "ja": "菊池寛（著作家・政治家、1888年生まれ）の出生地です。",
+    "en": "Birthplace of Kan Kikuchi (writer, politician, b. 1888)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q647687"
+   },
+   "verification": "wikidata",
+   "qid": "Q647687"
+  },
+  {
+   "id": "37201-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "香川県の17市町村の中で最も広い自治体です（約376.46 km²）。",
+    "en": "Takamatsu is the largest of the 17 municipalities of Kagawa Prefecture by area (about 376.46 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は152もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 152 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37201-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "竜王山",
+    "en": "Mount Ryūō"
+   },
+   "text": {
+    "ja": "域内の最高地点は竜王山（標高1,060 m）です。",
+    "en": "Its highest point is Mount Ryūō, at 1,060 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11598360"
+   },
+   "verification": "wikidata",
+   "qid": "Q11598360"
+  },
+  {
+   "id": "37201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 玉野市、美馬市、坂出市、さぬき市、三木町、綾川町 ほか1 です。",
+    "en": "It shares land borders with Tamano, Mima, Sakaide, Sanuki, Miki, Ayagawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37202": [
+  {
+   "id": "37202-site-Q11599889",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "本島町笠島",
+    "en": "Honjima-chō Kasashima"
+   },
+   "text": {
+    "ja": "本島町笠島は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Honjima-chō Kasashima is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/32"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11599889"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203269"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11599889"
+  },
+  {
+   "id": "37202-site-Q250658",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "丸亀城",
+    "en": "Marugame Castle"
+   },
+   "text": {
+    "ja": "丸亀城（日本の城）は国の史跡に指定されています。",
+    "en": "Marugame Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q250658"
+   },
+   "period": {
+    "ja": "1597年",
+    "en": "1597"
+   },
+   "verification": "wikidata",
+   "qid": "Q250658"
+  },
+  {
+   "id": "37202-site-Q11428975",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "塩飽勤番所",
+    "en": "Shiwaku Kinbansho"
+   },
+   "text": {
+    "ja": "塩飽勤番所（歴史博物館）は国の史跡に指定されています。",
+    "en": "Shiwaku Kinbansho, a history museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11428975"
+   },
+   "verification": "wikidata",
+   "qid": "Q11428975"
+  },
+  {
+   "id": "37202-site-Q46999719",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "城山城",
+    "en": "Kiyama Castle"
+   },
+   "text": {
+    "ja": "城山城（古代山城）は国の史跡に指定されています。",
+    "en": "Kiyama Castle, an ancient mountain fortress in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q46999719"
+   },
+   "verification": "wikidata",
+   "qid": "Q46999719"
+  },
+  {
+   "id": "37202-site-Q4282960",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "香川県立丸亀競技場",
+    "en": "Kagawa Marugame Stadium"
+   },
+   "text": {
+    "ja": "香川県立丸亀競技場（スタジアム）があります。",
+    "en": "Home to Kagawa Marugame Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4282960"
+   },
+   "verification": "wikidata",
+   "qid": "Q4282960"
+  },
+  {
+   "id": "37202-site-Q11666715",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飯野山",
+    "en": "Mount Iino"
+   },
+   "text": {
+    "ja": "飯野山（山）があります。",
+    "en": "Home to Mount Iino (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666715"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666715"
+  },
+  {
+   "id": "37202-born-Q1255972",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前田信弘",
+    "en": "Nobuhiro Maeda"
+   },
+   "text": {
+    "ja": "前田信弘（サッカー選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuhiro Maeda (association football player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1255972"
+   },
+   "verification": "wikidata",
+   "qid": "Q1255972"
+  },
+  {
+   "id": "37202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.1 km²で、香川県の17市町村中7番目の広さです。",
+    "en": "Marugame covers about 112.1 km², ranking 7 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は29もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 29 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 坂出市、善通寺市、宇多津町、綾川町、多度津町、まんのう町 です。",
+    "en": "It shares land borders with Sakaide, Zentsuji, Utazu, Ayagawa, Tadotsu, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37203": [
+  {
+   "id": "37203-site-Q11590885",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "神谷神社",
+    "en": "Kandani Shrine"
+   },
+   "text": {
+    "ja": "神谷神社（神社）は国宝に指定されています。",
+    "en": "Kandani Shrine, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11590885"
+   },
+   "period": {
+    "ja": "812年",
+    "en": "812"
+   },
+   "verification": "wikidata",
+   "qid": "Q11590885"
+  },
+  {
+   "id": "37203-site-Q107020654",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "神谷神社本殿",
+    "en": "Main Shrine, Kandani-jinja"
+   },
+   "text": {
+    "ja": "神谷神社本殿（本殿）は国宝に指定されています。",
+    "en": "Main Shrine, Kandani-jinja, a honden, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3287"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020654"
+    }
+   ],
+   "period": {
+    "ja": "1904年指定",
+    "en": "designated 1904"
+   },
+   "verification": "official",
+   "qid": "Q107020654"
+  },
+  {
+   "id": "37203-site-Q46999719",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "城山城",
+    "en": "Kiyama Castle"
+   },
+   "text": {
+    "ja": "城山城（古代山城）は国の史跡に指定されています。",
+    "en": "Kiyama Castle, an ancient mountain fortress in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q46999719"
+   },
+   "verification": "wikidata",
+   "qid": "Q46999719"
+  },
+  {
+   "id": "37203-site-Q104529770",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "讃岐国府",
+    "en": "Sanuki Kokufu"
+   },
+   "text": {
+    "ja": "讃岐国府（国府）は国の史跡に指定されています。",
+    "en": "Sanuki Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004099"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104529770"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104529770"
+  },
+  {
+   "id": "37203-site-Q11579651",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "白峯寺",
+    "en": "Shiromine-ji Temple"
+   },
+   "text": {
+    "ja": "白峯寺（仏教寺院）は国の重要文化財です。",
+    "en": "Shiromine-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11579651"
+   },
+   "period": {
+    "ja": "860年",
+    "en": "860"
+   },
+   "verification": "wikidata",
+   "qid": "Q11579651"
+  },
+  {
+   "id": "37203-site-Q11666715",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飯野山",
+    "en": "Mount Iino"
+   },
+   "text": {
+    "ja": "飯野山（山）があります。",
+    "en": "Home to Mount Iino (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666715"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666715"
+  },
+  {
+   "id": "37203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約92.69 km²で、香川県の17市町村中10番目の広さです。",
+    "en": "Sakaide covers about 92.69 km², ranking 10 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は85もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 85 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高松市、丸亀市、宇多津町、綾川町 です。",
+    "en": "It shares land borders with Takamatsu, Marugame, Utazu, Ayagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37204": [
+  {
+   "id": "37204-site-Q107605129",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "有岡古墳群",
+    "en": "Arioka Kofun Cluster"
+   },
+   "text": {
+    "ja": "有岡古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Arioka Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2527"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107605129"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202756"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107605129"
+  },
+  {
+   "id": "37204-site-Q787035",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "善通寺",
+    "en": "Zentsū-ji Temple"
+   },
+   "text": {
+    "ja": "善通寺（仏教寺院）があります。",
+    "en": "Home to Zentsū-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q787035"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q787035"
+  },
+  {
+   "id": "37204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約40.03 km²で、香川県の17市町村中13番目の広さです。",
+    "en": "Zentsuji covers about 40.03 km², ranking 13 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 丸亀市、三豊市、琴平町、多度津町、まんのう町 です。",
+    "en": "It shares land borders with Marugame, Mitoyo, Kotohira, Tadotsu, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37205": [
+  {
+   "id": "37205-site-Q3363843",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "琴弾公園",
+    "en": "Kotohiki Park"
+   },
+   "text": {
+    "ja": "琴弾公園は国の名勝に指定されています。",
+    "en": "Kotohiki Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2514"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3363843"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3363843"
+  },
+  {
+   "id": "37205-site-Q3199184",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "琴弾八幡宮",
+    "en": "Kotohiki Hachimangū"
+   },
+   "text": {
+    "ja": "琴弾八幡宮（八幡宮）があります。",
+    "en": "Home to Kotohiki Hachimangū (Hachiman shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3199184"
+   },
+   "period": {
+    "ja": "703年",
+    "en": "703"
+   },
+   "verification": "wikidata",
+   "qid": "Q3199184"
+  },
+  {
+   "id": "37205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約118.13 km²で、香川県の17市町村中6番目の広さです。",
+    "en": "Kan'onji covers about 118.13 km², ranking 6 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、三豊市、四国中央市 です。",
+    "en": "It shares land borders with Miyoshi, Mitoyo, Shikokuchuo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37206": [
+  {
+   "id": "37206-site-Q667111",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大窪寺",
+    "en": "Ōkubo-ji Temple"
+   },
+   "text": {
+    "ja": "大窪寺（仏教寺院）があります。",
+    "en": "Home to Ōkubo-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q667111"
+   },
+   "verification": "wikidata",
+   "qid": "Q667111"
+  },
+  {
+   "id": "37206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約159.02 km²で、香川県の17市町村中4番目の広さです。",
+    "en": "Sanuki covers about 159.02 km², ranking 4 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は113もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 113 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美馬市、高松市、東かがわ市、三木町 です。",
+    "en": "It shares land borders with Mima, Takamatsu, Higashikagawa, Miki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37207": [
+  {
+   "id": "37207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約153.24 km²で、香川県の17市町村中5番目の広さです。",
+    "en": "Higashikagawa covers about 153.24 km², ranking 5 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は45もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 45 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳴門市、阿波市、板野町、上板町、さぬき市 です。",
+    "en": "It shares land borders with Naruto, Awa, Itano, Kamiita, Sanuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37208": [
+  {
+   "id": "37208-site-Q3325310",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "本山寺",
+    "en": "Motoyama-ji Temple"
+   },
+   "text": {
+    "ja": "本山寺（仏教寺院）は国宝に指定されています。",
+    "en": "Motoyama-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3325310"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q3325310"
+  },
+  {
+   "id": "37208-site-Q107020655",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "本山寺本堂",
+    "en": "Main Hall, Motoyamaji"
+   },
+   "text": {
+    "ja": "本山寺本堂（本堂）は国宝に指定されています。",
+    "en": "Main Hall, Motoyamaji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3305"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020655"
+    }
+   ],
+   "period": {
+    "ja": "1924年指定",
+    "en": "designated 1924"
+   },
+   "verification": "official",
+   "qid": "Q107020655"
+  },
+  {
+   "id": "37208-site-Q11605773",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "紫雲出山遺跡",
+    "en": "Shiudeyama Site"
+   },
+   "text": {
+    "ja": "紫雲出山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Shiudeyama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004086"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11605773"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/441336"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11605773"
+  },
+  {
+   "id": "37208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約223.25 km²で、香川県の17市町村中2番目の広さです。",
+    "en": "Mitoyo covers about 223.25 km², ranking 2 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37208-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は118もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 118 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三好市、東みよし町、善通寺市、観音寺市、琴平町、多度津町 ほか1 です。",
+    "en": "It shares land borders with Miyoshi, Higashimiyoshi, Zentsuji, Kan'onji, Kotohira, Tadotsu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37322": [
+  {
+   "id": "37322-site-Q7705474",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "豊島",
+    "en": "Teshima"
+   },
+   "text": {
+    "ja": "豊島（島）があります。",
+    "en": "Home to Teshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7705474"
+   },
+   "verification": "wikidata",
+   "qid": "Q7705474"
+  },
+  {
+   "id": "37322-site-Q2379884",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "豊島美術館",
+    "en": "Teshima Art Museum"
+   },
+   "text": {
+    "ja": "豊島美術館（美術館）があります。",
+    "en": "Home to Teshima Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2379884"
+   },
+   "verification": "wikidata",
+   "qid": "Q2379884"
+  },
+  {
+   "id": "37322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.42 km²で、香川県の17市町村中12番目の広さです。",
+    "en": "Tonosho covers about 74.42 km², ranking 12 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37322-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は56もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 56 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "小豆郡に属しています（同じ郡：小豆島町）。",
+    "en": "It belongs to 小豆郡 district, together with Shodoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小豆島町 です。",
+    "en": "It shares land borders with Shodoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37324": [
+  {
+   "id": "37324-site-Q6363624",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "寒霞渓",
+    "en": "Kankakei"
+   },
+   "text": {
+    "ja": "寒霞渓は国の名勝に指定されています。",
+    "en": "Kankakei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6363624"
+   },
+   "verification": "wikidata",
+   "qid": "Q6363624"
+  },
+  {
+   "id": "37324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約95.93 km²で、香川県の17市町村中9番目の広さです。",
+    "en": "Shodoshima covers about 95.93 km², ranking 9 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37324-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は55もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 55 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "小豆郡に属しています（同じ郡：土庄町）。",
+    "en": "It belongs to 小豆郡 district, together with Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土庄町 です。",
+    "en": "It shares land borders with Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37341": [
+  {
+   "id": "37341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.97 km²で、香川県の17市町村中11番目の広さです。",
+    "en": "Miki covers about 75.97 km², ranking 11 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 木田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美馬市、高松市、さぬき市 です。",
+    "en": "It shares land borders with Mima, Takamatsu, Sanuki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37364": [
+  {
+   "id": "37364-site-Q103946447",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "喜兵衛島製塩遺跡",
+    "en": "Kiheijima saltwork ruins"
+   },
+   "text": {
+    "ja": "喜兵衛島製塩遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kiheijima saltwork ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2525"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q103946447"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q103946447"
+  },
+  {
+   "id": "37364-site-Q4556499",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "地中美術館",
+    "en": "Chichu Art Museum"
+   },
+   "text": {
+    "ja": "地中美術館（美術館）があります。",
+    "en": "Home to Chichu Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4556499"
+   },
+   "verification": "wikidata",
+   "qid": "Q4556499"
+  },
+  {
+   "id": "37364-site-Q11373491",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "井島",
+    "en": "Ishima"
+   },
+   "text": {
+    "ja": "井島（島）があります。",
+    "en": "Home to Ishima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11373491"
+   },
+   "verification": "wikidata",
+   "qid": "Q11373491"
+  },
+  {
+   "id": "37364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.56 km²で、香川県の17市町村中15番目の広さです。",
+    "en": "Naoshima covers about 13.56 km², ranking 15 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37364-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は48もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 48 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "香川郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 香川郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 玉野市 です。",
+    "en": "It shares land borders with Tamano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37386": [
+  {
+   "id": "37386-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "香川県の17市町村の中で最も狭い自治体です（約8.12 km²）。",
+    "en": "Utazu is the smallest of the 17 municipalities of Kagawa Prefecture by area (about 8.12 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "綾歌郡に属しています（同じ郡：綾川町）。",
+    "en": "It belongs to 綾歌郡 district, together with Ayagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 丸亀市、坂出市 です。",
+    "en": "It shares land borders with Marugame, Sakaide."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37387": [
+  {
+   "id": "37387-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.02 km²で、香川県の17市町村中8番目の広さです。",
+    "en": "Ayagawa covers about 110.02 km², ranking 8 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37387-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "綾歌郡に属しています（同じ郡：宇多津町）。",
+    "en": "It belongs to 綾歌郡 district, together with Utazu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37387-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高松市、丸亀市、坂出市、まんのう町 です。",
+    "en": "It shares land borders with Takamatsu, Marugame, Sakaide, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37403": [
+  {
+   "id": "37403-site-Q94760",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金刀比羅宮",
+    "en": "Kotohira-gū"
+   },
+   "text": {
+    "ja": "金刀比羅宮（神社）は国の重要文化財です。",
+    "en": "Kotohira-gū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q94760"
+   },
+   "period": {
+    "ja": "100年",
+    "en": "100"
+   },
+   "verification": "wikidata",
+   "qid": "Q94760"
+  },
+  {
+   "id": "37403-site-Q4409991",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧金毘羅大芝居",
+    "en": "Konpira Grand Theatre"
+   },
+   "text": {
+    "ja": "旧金毘羅大芝居（劇場）は国の重要文化財です。",
+    "en": "Konpira Grand Theatre, a theatre building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4409991"
+   },
+   "period": {
+    "ja": "1835年",
+    "en": "1835"
+   },
+   "verification": "wikidata",
+   "qid": "Q4409991"
+  },
+  {
+   "id": "37403-site-Q123521206",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "金刀比羅宮表書院",
+    "en": "Omote Shoin, Kotohira-gū"
+   },
+   "text": {
+    "ja": "金刀比羅宮表書院（書院）は国の重要文化財です。",
+    "en": "Omote Shoin, Kotohira-gū, a shoin, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3299"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123521206"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q123521206"
+  },
+  {
+   "id": "37403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.49 km²で、香川県の17市町村中16番目の広さです。",
+    "en": "Kotohira covers about 8.49 km², ranking 16 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "仲多度郡に属しています（同じ郡：多度津町、まんのう町）。",
+    "en": "It belongs to 仲多度郡 district, together with Tadotsu, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 善通寺市、三豊市、まんのう町 です。",
+    "en": "It shares land borders with Zentsuji, Mitoyo, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37404": [
+  {
+   "id": "37404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.45 km²で、香川県の17市町村中14番目の広さです。",
+    "en": "Tadotsu covers about 24.45 km², ranking 14 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "仲多度郡に属しています（同じ郡：琴平町、まんのう町）。",
+    "en": "It belongs to 仲多度郡 district, together with Kotohira, Manno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 丸亀市、善通寺市、三豊市 です。",
+    "en": "It shares land borders with Marugame, Zentsuji, Mitoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "37406": [
+  {
+   "id": "37406-site-Q20983084",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "満濃池",
+    "en": "Mannō Lake"
+   },
+   "text": {
+    "ja": "満濃池は国の名勝に指定されています。",
+    "en": "Mannō Lake is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20983084"
+   },
+   "verification": "wikidata",
+   "qid": "Q20983084"
+  },
+  {
+   "id": "37406-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約194.94 km²で、香川県の17市町村中3番目の広さです。",
+    "en": "Manno covers about 194.94 km², ranking 3 of 17 in Kagawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37406-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "仲多度郡に属しています（同じ郡：琴平町、多度津町）。",
+    "en": "It belongs to 仲多度郡 district, together with Kotohira, Tadotsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "37406-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美馬市、三好市、東みよし町、高松市、丸亀市、善通寺市 ほか3 です。",
+    "en": "It shares land borders with Mima, Miyoshi, Higashimiyoshi, Takamatsu, Marugame, Zentsuji and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

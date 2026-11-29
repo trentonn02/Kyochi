@@ -1,0 +1,3009 @@
+{
+ "15100": [
+  {
+   "id": "15100-site-Q11411419",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "古津八幡山遺跡",
+    "en": "Furutsu Hachimanyama Site"
+   },
+   "text": {
+    "ja": "古津八幡山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Furutsu Hachimanyama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003455"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11411419"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11411419"
+  },
+  {
+   "id": "15100-site-Q60764960",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧新潟税関庁舎",
+    "en": "Former Niigata Customs House"
+   },
+   "text": {
+    "ja": "旧新潟税関庁舎（税関庁舎）は国の史跡に指定されています。",
+    "en": "Former Niigata Customs House, a custom house, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/632"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60764960"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q60764960"
+  },
+  {
+   "id": "15100-site-Q11630638",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "観音山古墳",
+    "en": "Kan'non-yama Kofun"
+   },
+   "text": {
+    "ja": "観音山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kan'non-yama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630638"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/566"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11630638"
+  },
+  {
+   "id": "15100-site-Q4854329",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "萬代橋",
+    "en": "Bandai Bridge"
+   },
+   "text": {
+    "ja": "萬代橋（アーチ橋）は国の重要文化財です。",
+    "en": "Bandai Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4854329"
+   },
+   "period": {
+    "ja": "1886年",
+    "en": "1886"
+   },
+   "verification": "wikidata",
+   "qid": "Q4854329"
+  },
+  {
+   "id": "15100-site-Q494749",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新潟スタジアム",
+    "en": "Denka Big Swan Stadium"
+   },
+   "text": {
+    "ja": "新潟スタジアム（スタジアム）があります。",
+    "en": "Home to Denka Big Swan Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q494749"
+   },
+   "verification": "wikidata",
+   "qid": "Q494749"
+  },
+  {
+   "id": "15100-born-Q219948",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋留美子",
+    "en": "Rumiko Takahashi"
+   },
+   "text": {
+    "ja": "高橋留美子（脚本家・日本の漫画家、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Rumiko Takahashi (screenwriter, mangaka, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q219948"
+   },
+   "verification": "wikidata",
+   "qid": "Q219948"
+  },
+  {
+   "id": "15100-born-Q2278157",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "神田勝夫",
+    "en": "Katsuo Kanda"
+   },
+   "text": {
+    "ja": "神田勝夫（サッカー選手、1966年生まれ）の出生地です。",
+    "en": "Birthplace of Katsuo Kanda (association football player, b. 1966)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2278157"
+   },
+   "verification": "wikidata",
+   "qid": "Q2278157"
+  },
+  {
+   "id": "15100-born-Q312684",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加藤澤男",
+    "en": "Sawao Katō"
+   },
+   "text": {
+    "ja": "加藤澤男（教授・スポーツ選手、1946年生まれ）の出生地です。",
+    "en": "Birthplace of Sawao Katō (professor, athlete, b. 1946)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q312684"
+   },
+   "verification": "wikidata",
+   "qid": "Q312684"
+  },
+  {
+   "id": "15100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約727.23 km²で、新潟県の30市町村中8番目の広さです。",
+    "en": "Niigata covers about 727.23 km², ranking 8 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、三条市、新発田市、加茂市、燕市、五泉市 ほか4 です。",
+    "en": "It shares land borders with Nagaoka, Sanjo, Shibata, Kamo, Tsubame, Gosen and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15101": [
+  {
+   "id": "15101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市東区、新潟市江南区、新発田市、阿賀野市、聖籠町 です。",
+    "en": "It shares land borders with Higashi, Konan, Shibata, Agano, Seiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15102": [
+  {
+   "id": "15102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市北区、新潟市中央区、新潟市江南区 です。",
+    "en": "It shares land borders with Kita, Chuo, Konan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15103": [
+  {
+   "id": "15103-site-Q5640656",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白山公園",
+    "en": "Hakusan Park"
+   },
+   "text": {
+    "ja": "白山公園は国の名勝に指定されています。",
+    "en": "Hakusan Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5640656"
+   },
+   "verification": "wikidata",
+   "qid": "Q5640656"
+  },
+  {
+   "id": "15103-site-Q60764960",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧新潟税関庁舎",
+    "en": "Former Niigata Customs House"
+   },
+   "text": {
+    "ja": "旧新潟税関庁舎（税関庁舎）は国の史跡に指定されています。",
+    "en": "Former Niigata Customs House, a custom house, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/632"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60764960"
+    }
+   ],
+   "period": {
+    "ja": "1969年指定",
+    "en": "designated 1969"
+   },
+   "verification": "official",
+   "qid": "Q60764960"
+  },
+  {
+   "id": "15103-site-Q11511062",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧齋藤家別邸",
+    "en": "Niigata Saitō Villa"
+   },
+   "text": {
+    "ja": "旧齋藤家別邸は国の名勝に指定されています。",
+    "en": "Niigata Saitō Villa is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511062"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511062"
+  },
+  {
+   "id": "15103-site-Q4854329",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "萬代橋",
+    "en": "Bandai Bridge"
+   },
+   "text": {
+    "ja": "萬代橋（アーチ橋）は国の重要文化財です。",
+    "en": "Bandai Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4854329"
+   },
+   "period": {
+    "ja": "1886年",
+    "en": "1886"
+   },
+   "verification": "wikidata",
+   "qid": "Q4854329"
+  },
+  {
+   "id": "15103-site-Q11503008",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "新潟県政記念館",
+    "en": "Niigata Prefectural Government Memorial Hall"
+   },
+   "text": {
+    "ja": "新潟県政記念館（博物館）は国の重要文化財です。",
+    "en": "Niigata Prefectural Government Memorial Hall, a museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11503008"
+   },
+   "period": {
+    "ja": "1883年",
+    "en": "1883"
+   },
+   "verification": "wikidata",
+   "qid": "Q11503008"
+  },
+  {
+   "id": "15103-site-Q494749",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新潟スタジアム",
+    "en": "Denka Big Swan Stadium"
+   },
+   "text": {
+    "ja": "新潟スタジアム（スタジアム）があります。",
+    "en": "Home to Denka Big Swan Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q494749"
+   },
+   "verification": "wikidata",
+   "qid": "Q494749"
+  },
+  {
+   "id": "15103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市東区、新潟市江南区、新潟市西区 です。",
+    "en": "It shares land borders with Higashi, Konan, Nishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15104": [
+  {
+   "id": "15104-site-Q11246368",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北方文化博物館",
+    "en": "Northern Culture Museum"
+   },
+   "text": {
+    "ja": "北方文化博物館（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Northern Culture Museum, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11246368"
+   },
+   "verification": "wikidata",
+   "qid": "Q11246368"
+  },
+  {
+   "id": "15104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市北区、新潟市東区、新潟市中央区、新潟市秋葉区、新潟市南区、新潟市西区 ほか1 です。",
+    "en": "It shares land borders with Kita, Higashi, Chuo, Akiha, Minami, Nishi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15105": [
+  {
+   "id": "15105-site-Q11411419",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "古津八幡山遺跡",
+    "en": "Furutsu Hachimanyama Site"
+   },
+   "text": {
+    "ja": "古津八幡山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Furutsu Hachimanyama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003455"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11411419"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11411419"
+  },
+  {
+   "id": "15105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市江南区、新潟市南区、五泉市、阿賀野市、田上町 です。",
+    "en": "It shares land borders with Konan, Minami, Gosen, Agano, Tagami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15106": [
+  {
+   "id": "15106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市江南区、新潟市秋葉区、新潟市西区、新潟市西蒲区、三条市、加茂市 ほか2 です。",
+    "en": "It shares land borders with Konan, Akiha, Nishi, Nishikan, Sanjo, Kamo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15107": [
+  {
+   "id": "15107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市中央区、新潟市江南区、新潟市南区、新潟市西蒲区 です。",
+    "en": "It shares land borders with Chuo, Konan, Minami, Nishikan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15108": [
+  {
+   "id": "15108-site-Q11630638",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "観音山古墳",
+    "en": "Kan'non-yama Kofun"
+   },
+   "text": {
+    "ja": "観音山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kan'non-yama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630638"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/566"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11630638"
+  },
+  {
+   "id": "15108-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は48もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 48 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市南区、新潟市西区、長岡市、燕市、弥彦村 です。",
+    "en": "It shares land borders with Minami, Nishi, Nagaoka, Tsubame, Yahiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15202": [
+  {
+   "id": "15202-site-Q11668122",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "馬高遺跡",
+    "en": "Umataka-Sanjūinaba Site"
+   },
+   "text": {
+    "ja": "馬高遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Umataka-Sanjūinaba Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11668122"
+   },
+   "verification": "wikidata",
+   "qid": "Q11668122"
+  },
+  {
+   "id": "15202-site-Q60750279",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "藤橋遺跡",
+    "en": "Fujihashi Site"
+   },
+   "text": {
+    "ja": "藤橋遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Fujihashi Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/877"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60750279"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216269"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60750279"
+  },
+  {
+   "id": "15202-site-Q60750294",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "荒屋遺跡",
+    "en": "Araya Site"
+   },
+   "text": {
+    "ja": "荒屋遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Araya Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60750294"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3430"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164611"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q60750294"
+  },
+  {
+   "id": "15202-site-Q152041",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "弥彦山",
+    "en": "Mount Yahiko"
+   },
+   "text": {
+    "ja": "弥彦山（山）があります。",
+    "en": "Home to Mount Yahiko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q152041"
+   },
+   "verification": "wikidata",
+   "qid": "Q152041"
+  },
+  {
+   "id": "15202-site-Q11652026",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "長岡城",
+    "en": "Nagaoka Castle"
+   },
+   "text": {
+    "ja": "長岡城（日本の城）があります。",
+    "en": "Home to Nagaoka Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11652026"
+   },
+   "period": {
+    "ja": "1537年",
+    "en": "1537"
+   },
+   "verification": "wikidata",
+   "qid": "Q11652026"
+  },
+  {
+   "id": "15202-born-Q152325",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山本五十六",
+    "en": "Isoroku Yamamoto"
+   },
+   "text": {
+    "ja": "山本五十六（海軍大将・士官、1884年生まれ）の出生地です。",
+    "en": "Birthplace of Isoroku Yamamoto (admiral, military officer, b. 1884)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q152325"
+   },
+   "verification": "wikidata",
+   "qid": "Q152325"
+  },
+  {
+   "id": "15202-born-Q316970",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "和月伸宏",
+    "en": "Nobuhiro Watsuki"
+   },
+   "text": {
+    "ja": "和月伸宏（脚本家・日本の漫画家、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuhiro Watsuki (screenwriter, mangaka, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q316970"
+   },
+   "verification": "wikidata",
+   "qid": "Q316970"
+  },
+  {
+   "id": "15202-born-Q1529750",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川口尚紀",
+    "en": "Naoki Kawaguchi"
+   },
+   "text": {
+    "ja": "川口尚紀（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Kawaguchi (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1529750"
+   },
+   "verification": "wikidata",
+   "qid": "Q1529750"
+  },
+  {
+   "id": "15202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約892.85 km²で、新潟県の30市町村中5番目の広さです。",
+    "en": "Nagaoka covers about 892.85 km², ranking 5 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は23もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 23 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市西蒲区、三条市、柏崎市、小千谷市、十日町市、見附市 ほか5 です。",
+    "en": "It shares land borders with Nishikan, Sanjo, Kashiwazaki, Ojiya, Tokamachi, Mitsuke and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15204": [
+  {
+   "id": "15204-born-Q247027",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川口信男",
+    "en": "Nobuo Kawaguchi"
+   },
+   "text": {
+    "ja": "川口信男（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Nobuo Kawaguchi (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q247027"
+   },
+   "verification": "wikidata",
+   "qid": "Q247027"
+  },
+  {
+   "id": "15204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約432.72 km²で、新潟県の30市町村中14番目の広さです。",
+    "en": "Sanjo covers about 432.72 km², ranking 14 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 只見町、新潟市南区、長岡市、加茂市、見附市、燕市 ほか3 です。",
+    "en": "It shares land borders with Tadami, Minami, Nagaoka, Kamo, Mitsuke, Tsubame and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15205": [
+  {
+   "id": "15205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約442.87 km²で、新潟県の30市町村中13番目の広さです。",
+    "en": "Kashiwazaki covers about 442.87 km², ranking 13 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は95もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 95 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、十日町市、上越市、出雲崎町、刈羽村 です。",
+    "en": "It shares land borders with Nagaoka, Tokamachi, Joetsu, Izumozaki, Kariwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15206": [
+  {
+   "id": "15206-site-Q11560872",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "清水園",
+    "en": "Shimizu-en"
+   },
+   "text": {
+    "ja": "清水園は国の名勝に指定されています。",
+    "en": "Shimizu-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11560872"
+   },
+   "verification": "wikidata",
+   "qid": "Q11560872"
+  },
+  {
+   "id": "15206-site-Q11372055",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "五十公野御茶屋",
+    "en": "Ijimino Ochaya"
+   },
+   "text": {
+    "ja": "五十公野御茶屋は国の名勝に指定されています。",
+    "en": "Ijimino Ochaya is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372055"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372055"
+  },
+  {
+   "id": "15206-site-Q1039103",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新発田城",
+    "en": "Shibata Castle"
+   },
+   "text": {
+    "ja": "新発田城（日本の城）は国の重要文化財です。",
+    "en": "Shibata Castle, a Japanese castle, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1039103"
+   },
+   "period": {
+    "ja": "1597年",
+    "en": "1597"
+   },
+   "verification": "wikidata",
+   "qid": "Q1039103"
+  },
+  {
+   "id": "15206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約533.96 km²で、新潟県の30市町村中11番目の広さです。",
+    "en": "Shibata covers about 533.96 km², ranking 11 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小国町、喜多方市、新潟市北区、阿賀野市、胎内市、聖籠町 ほか1 です。",
+    "en": "It shares land borders with Oguni, Kitakata, Kita, Agano, Tainai, Seiro and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15208": [
+  {
+   "id": "15208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約155.47 km²で、新潟県の30市町村中21番目の広さです。",
+    "en": "Ojiya covers about 155.47 km², ranking 21 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、十日町市、魚沼市 です。",
+    "en": "It shares land borders with Nagaoka, Tokamachi, Uonuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15209": [
+  {
+   "id": "15209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約133.95 km²で、新潟県の30市町村中22番目の広さです。",
+    "en": "Kamo covers about 133.95 km², ranking 22 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市南区、三条市、五泉市、田上町 です。",
+    "en": "It shares land borders with Minami, Sanjo, Gosen, Tagami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15210": [
+  {
+   "id": "15210-site-Q107045437",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新潟県笹山遺跡出土深鉢形土器",
+    "en": null
+   },
+   "text": {
+    "ja": "新潟県笹山遺跡出土深鉢形土器（縄文土器）は国宝に指定されています。",
+    "en": "新潟県笹山遺跡出土深鉢形土器, a Jōmon pottery, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10315"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045437"
+    }
+   ],
+   "period": {
+    "ja": "1992年指定",
+    "en": "designated 1992"
+   },
+   "verification": "official",
+   "qid": "Q107045437"
+  },
+  {
+   "id": "15210-site-Q11561258",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "清津峡",
+    "en": "Kiyotsu Gorge"
+   },
+   "text": {
+    "ja": "清津峡は国の名勝に指定されています。",
+    "en": "Kiyotsu Gorge is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/856"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11561258"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11561258"
+  },
+  {
+   "id": "15210-site-Q111824775",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "松苧神社",
+    "en": "Matsuo Shrine"
+   },
+   "text": {
+    "ja": "松苧神社（神社）は国の重要文化財です。",
+    "en": "Matsuo Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q111824775"
+   },
+   "verification": "wikidata",
+   "qid": "Q111824775"
+  },
+  {
+   "id": "15210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約592.42 km²で、新潟県の30市町村中9番目の広さです。",
+    "en": "Tokamachi covers about 592.42 km², ranking 9 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、柏崎市、小千谷市、上越市、魚沼市、南魚沼市 ほか3 です。",
+    "en": "It shares land borders with Nagaoka, Kashiwazaki, Ojiya, Joetsu, Uonuma, Minamiuonuma and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15211": [
+  {
+   "id": "15211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.05 km²で、新潟県の30市町村中24番目の広さです。",
+    "en": "Mitsuke covers about 78.05 km², ranking 24 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、三条市 です。",
+    "en": "It shares land borders with Nagaoka, Sanjo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15212": [
+  {
+   "id": "15212-site-Q85816580",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山元遺跡",
+    "en": "Yamamoto Site"
+   },
+   "text": {
+    "ja": "山元遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Yamamoto Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003946"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85816580"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/288473"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85816580"
+  },
+  {
+   "id": "15212-site-Q11522758",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "村上城",
+    "en": "Murakami Castle"
+   },
+   "text": {
+    "ja": "村上城（日本の城）があります。",
+    "en": "Home to Murakami Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11522758"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q11522758"
+  },
+  {
+   "id": "15212-born-Q4831824",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平野歩夢",
+    "en": "Ayumu Hirano"
+   },
+   "text": {
+    "ja": "平野歩夢（スノーボード選手・スケートボーダー、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Ayumu Hirano (snowboarder, skateboarder, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4831824"
+   },
+   "verification": "wikidata",
+   "qid": "Q4831824"
+  },
+  {
+   "id": "15212-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "新潟県の30市町村の中で最も広い自治体です（約1,172.32 km²）。",
+    "en": "Murakami is the largest of the 30 municipalities of Niigata Prefecture by area (about 1,172.32 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は968もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 968 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鶴岡市、西川町、小国町、胎内市、関川村 です。",
+    "en": "It shares land borders with Tsuruoka, Nishikawa, Oguni, Tainai, Sekikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15213": [
+  {
+   "id": "15213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.98 km²で、新潟県の30市町村中23番目の広さです。",
+    "en": "Tsubame covers about 110.98 km², ranking 23 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市南区、新潟市西蒲区、長岡市、三条市、弥彦村 です。",
+    "en": "It shares land borders with Minami, Nishikan, Nagaoka, Sanjo, Yahiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15216": [
+  {
+   "id": "15216-site-Q8015877",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "親不知",
+    "en": "Oyashirazu"
+   },
+   "text": {
+    "ja": "親不知は国の名勝に指定されています。",
+    "en": "Oyashirazu is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8015877"
+   },
+   "verification": "wikidata",
+   "qid": "Q8015877"
+  },
+  {
+   "id": "15216-site-Q60747710",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "長者ヶ原遺跡",
+    "en": "Chōjagahara Site"
+   },
+   "text": {
+    "ja": "長者ヶ原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Chōjagahara Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/868"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60747710"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209990"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60747710"
+  },
+  {
+   "id": "15216-site-Q60748414",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "寺地遺跡",
+    "en": "Teraji Site"
+   },
+   "text": {
+    "ja": "寺地遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Teraji Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/883"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60748414"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171885"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60748414"
+  },
+  {
+   "id": "15216-site-Q98582375",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "フォッサマグナパーク",
+    "en": "Fossa Magna Park"
+   },
+   "text": {
+    "ja": "フォッサマグナパークは国の天然記念物に指定されています。",
+    "en": "Fossa Magna Park is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q98582375"
+   },
+   "verification": "wikidata",
+   "qid": "Q98582375"
+  },
+  {
+   "id": "15216-site-Q3695451",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "火打山",
+    "en": "Mount Hiuchi"
+   },
+   "text": {
+    "ja": "火打山（山）があります。",
+    "en": "Home to Mount Hiuchi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695451"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695451"
+  },
+  {
+   "id": "15216-site-Q4179173",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新潟焼山",
+    "en": "Niigata-Yake-Yama"
+   },
+   "text": {
+    "ja": "新潟焼山（成層火山）があります。",
+    "en": "Home to Niigata-Yake-Yama (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4179173"
+   },
+   "verification": "wikidata",
+   "qid": "Q4179173"
+  },
+  {
+   "id": "15216-site-Q11659787",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雨飾山",
+    "en": "Mount Amakazari"
+   },
+   "text": {
+    "ja": "雨飾山（山）があります。",
+    "en": "Home to Mount Amakazari (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11659787"
+   },
+   "verification": "wikidata",
+   "qid": "Q11659787"
+  },
+  {
+   "id": "15216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約747.77 km²で、新潟県の30市町村中7番目の広さです。",
+    "en": "Itoigawa covers about 747.77 km², ranking 7 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15216-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は53もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 53 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 妙高市、上越市、朝日町、白馬村、小谷村 です。",
+    "en": "It shares land borders with Myoko, Joetsu, Asahi, Hakuba, Otari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15217": [
+  {
+   "id": "15217-site-Q17990293",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "観音平・天神堂古墳群",
+    "en": "Kannondaira-Tenjindō Kofun Group"
+   },
+   "text": {
+    "ja": "観音平・天神堂古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Kannondaira-Tenjindō Kofun Group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17990293"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/874"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q17990293"
+  },
+  {
+   "id": "15217-site-Q85766470",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "斐太遺跡群",
+    "en": "Hida Sites"
+   },
+   "text": {
+    "ja": "斐太遺跡群（遺跡）は国の史跡に指定されています。",
+    "en": "Hida Sites, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/873"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85766470"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q85766470"
+  },
+  {
+   "id": "15217-site-Q717458",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "妙高山",
+    "en": "Mount Myōkō"
+   },
+   "text": {
+    "ja": "妙高山（成層火山）があります。",
+    "en": "Home to Mount Myōkō (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q717458"
+   },
+   "verification": "wikidata",
+   "qid": "Q717458"
+  },
+  {
+   "id": "15217-site-Q3695451",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "火打山",
+    "en": "Mount Hiuchi"
+   },
+   "text": {
+    "ja": "火打山（山）があります。",
+    "en": "Home to Mount Hiuchi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695451"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695451"
+  },
+  {
+   "id": "15217-site-Q11669119",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高妻山",
+    "en": "Mount Takatsuma"
+   },
+   "text": {
+    "ja": "高妻山（山）があります。",
+    "en": "Home to Mount Takatsuma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669119"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669119"
+  },
+  {
+   "id": "15217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約446.46 km²で、新潟県の30市町村中12番目の広さです。",
+    "en": "Myoko covers about 446.46 km², ranking 12 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸魚川市、上越市、長野市、飯山市、小谷村、信濃町 です。",
+    "en": "It shares land borders with Itoigawa, Joetsu, Nagano, Iiyama, Otari, Shinano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15218": [
+  {
+   "id": "15218-born-Q312684",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加藤澤男",
+    "en": "Sawao Katō"
+   },
+   "text": {
+    "ja": "加藤澤男（教授・スポーツ選手、1946年生まれ）の出生地です。",
+    "en": "Birthplace of Sawao Katō (professor, athlete, b. 1946)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q312684"
+   },
+   "verification": "wikidata",
+   "qid": "Q312684"
+  },
+  {
+   "id": "15218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約350.69 km²で、新潟県の30市町村中16番目の広さです。",
+    "en": "Gosen covers about 350.69 km², ranking 16 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市秋葉区、三条市、加茂市、阿賀野市、田上町、阿賀町 です。",
+    "en": "It shares land borders with Akiha, Sanjo, Kamo, Agano, Tagami, Aga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15222": [
+  {
+   "id": "15222-site-Q1197131",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "春日山城",
+    "en": "Kasugayama Castle"
+   },
+   "text": {
+    "ja": "春日山城（日本の城）は国の史跡に指定されています。",
+    "en": "Kasugayama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1197131"
+   },
+   "verification": "wikidata",
+   "qid": "Q1197131"
+  },
+  {
+   "id": "15222-site-Q11549051",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水科古墳群",
+    "en": "Mizushina Kofun Group"
+   },
+   "text": {
+    "ja": "水科古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Mizushina Kofun Group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/870"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11549051"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11549051"
+  },
+  {
+   "id": "15222-site-Q11453446",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宮口古墳群",
+    "en": "Miyaguchi Kofun Group"
+   },
+   "text": {
+    "ja": "宮口古墳群（遺跡）は国の史跡に指定されています。",
+    "en": "Miyaguchi Kofun Group, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/871"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11453446"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11453446"
+  },
+  {
+   "id": "15222-site-Q10856387",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "高田城",
+    "en": "Takada Castle"
+   },
+   "text": {
+    "ja": "高田城（日本の城）があります。",
+    "en": "Home to Takada Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856387"
+   },
+   "period": {
+    "ja": "1614年",
+    "en": "1614"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856387"
+  },
+  {
+   "id": "15222-site-Q172417",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "居多神社",
+    "en": "Kota Shrine"
+   },
+   "text": {
+    "ja": "居多神社（神社）があります。",
+    "en": "Home to Kota Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q172417"
+   },
+   "verification": "wikidata",
+   "qid": "Q172417"
+  },
+  {
+   "id": "15222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約975.68 km²で、新潟県の30市町村中2番目の広さです。",
+    "en": "Joetsu covers about 975.68 km², ranking 2 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15222-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は46もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 46 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 柏崎市、十日町市、糸魚川市、妙高市、飯山市、栄村 です。",
+    "en": "It shares land borders with Kashiwazaki, Tokamachi, Itoigawa, Myoko, Iiyama, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15223": [
+  {
+   "id": "15223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約194.89 km²で、新潟県の30市町村中19番目の広さです。",
+    "en": "Agano covers about 194.89 km², ranking 19 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市北区、新潟市江南区、新潟市秋葉区、新発田市、五泉市、阿賀町 です。",
+    "en": "It shares land borders with Kita, Konan, Akiha, Shibata, Gosen, Aga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15224": [
+  {
+   "id": "15224-site-Q11248197",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "佐渡鉱山",
+    "en": "Sado Mine"
+   },
+   "text": {
+    "ja": "佐渡鉱山はユネスコの世界遺産に登録されています。",
+    "en": "Sado Mine is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11248197"
+   },
+   "verification": "wikidata",
+   "qid": "Q11248197"
+  },
+  {
+   "id": "15224-site-Q127378385",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "佐渡島の金山",
+    "en": "Sado Island Gold Mines"
+   },
+   "text": {
+    "ja": "佐渡島の金山はユネスコの世界遺産に登録されています。",
+    "en": "Sado Island Gold Mines is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q127378385"
+   },
+   "verification": "wikidata",
+   "qid": "Q127378385"
+  },
+  {
+   "id": "15224-site-Q118342381",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "西三川砂金山",
+    "en": "Nishimikawa Placer Gold Mine"
+   },
+   "text": {
+    "ja": "西三川砂金山（鉱山）は、世界遺産「佐渡鉱山」の構成資産です。",
+    "en": "Nishimikawa Placer Gold Mine, a mine, is a component of the UNESCO World Heritage Site “Sado Mine”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q118342381"
+   },
+   "verification": "wikidata",
+   "qid": "Q118342381"
+  },
+  {
+   "id": "15224-site-Q11455626",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宿根木",
+    "en": "Shukunegi"
+   },
+   "text": {
+    "ja": "宿根木は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Shukunegi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/5"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11455626"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177552"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11455626"
+  },
+  {
+   "id": "15224-site-Q29407937",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐渡国分寺",
+    "en": "Sado Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "佐渡国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Sado Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29407937"
+   },
+   "period": {
+    "ja": "800年",
+    "en": "800"
+   },
+   "verification": "wikidata",
+   "qid": "Q29407937"
+  },
+  {
+   "id": "15224-site-Q104093008",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下国府遺跡",
+    "en": "Shimokō Site"
+   },
+   "text": {
+    "ja": "下国府遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Shimokō Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/872"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104093008"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104093008"
+  },
+  {
+   "id": "15224-site-Q105043780",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "長者ヶ平遺跡",
+    "en": "Chōjagadaira Site"
+   },
+   "text": {
+    "ja": "長者ヶ平遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Chōjagadaira Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/885"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105043780"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105043780"
+  },
+  {
+   "id": "15224-site-Q11430495",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "外海府海岸",
+    "en": "Sotokaifu Coast"
+   },
+   "text": {
+    "ja": "外海府海岸は国の名勝に指定されています。",
+    "en": "Sotokaifu Coast is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/848"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11430495"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162511"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11430495"
+  },
+  {
+   "id": "15224-site-Q11621751",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "蓮華峰寺",
+    "en": "Rengebu-ji Temple"
+   },
+   "text": {
+    "ja": "蓮華峰寺（仏教寺院）は国の重要文化財です。",
+    "en": "Rengebu-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11621751"
+   },
+   "period": {
+    "ja": "900年",
+    "en": "900"
+   },
+   "verification": "wikidata",
+   "qid": "Q11621751"
+  },
+  {
+   "id": "15224-site-Q11446885",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "妙宣寺",
+    "en": "Myōsen-ji Temple"
+   },
+   "text": {
+    "ja": "妙宣寺（仏教寺院）は国の重要文化財です。",
+    "en": "Myōsen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11446885"
+   },
+   "period": {
+    "ja": "1221年",
+    "en": "1221"
+   },
+   "verification": "wikidata",
+   "qid": "Q11446885"
+  },
+  {
+   "id": "15224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約857.08 km²で、新潟県の30市町村中6番目の広さです。",
+    "en": "Sado covers about 857.08 km², ranking 6 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15224-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Sado shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15224-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,152もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,152 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15225": [
+  {
+   "id": "15225-site-Q2043091",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "尾瀬",
+    "en": "Oze"
+   },
+   "text": {
+    "ja": "尾瀬は国の特別天然記念物です。",
+    "en": "Oze is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2043091"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3089"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173645"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2043091"
+  },
+  {
+   "id": "15225-site-Q65275578",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "目黒邸",
+    "en": "Meguro Residence"
+   },
+   "text": {
+    "ja": "目黒邸（日本の古民家）は国の重要文化財です。",
+    "en": "Meguro Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65275578"
+   },
+   "verification": "wikidata",
+   "qid": "Q65275578"
+  },
+  {
+   "id": "15225-site-Q3695438",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "平ヶ岳",
+    "en": "Mount Hiragatake"
+   },
+   "text": {
+    "ja": "平ヶ岳（山）があります。",
+    "en": "Home to Mount Hiragatake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695438"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695438"
+  },
+  {
+   "id": "15225-site-Q11355802",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三条の滝",
+    "en": "Sanjō Falls"
+   },
+   "text": {
+    "ja": "三条の滝（滝）があります。",
+    "en": "Home to Sanjō Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11355802"
+   },
+   "verification": "wikidata",
+   "qid": "Q11355802"
+  },
+  {
+   "id": "15225-born-Q211553",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "渡辺謙",
+    "en": "Ken Watanabe"
+   },
+   "text": {
+    "ja": "渡辺謙（俳優・舞台俳優、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Ken Watanabe (actor, stage actor, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211553"
+   },
+   "verification": "wikidata",
+   "qid": "Q211553"
+  },
+  {
+   "id": "15225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約948.48 km²で、新潟県の30市町村中4番目の広さです。",
+    "en": "Uonuma covers about 948.48 km², ranking 4 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 檜枝岐村、只見町、片品村、みなかみ町、長岡市、三条市 ほか3 です。",
+    "en": "It shares land borders with Hinoemata, Tadami, Katashina, Minakami, Nagaoka, Sanjo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15226": [
+  {
+   "id": "15226-site-Q11479929",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "巻機山",
+    "en": "Mount Makihata"
+   },
+   "text": {
+    "ja": "巻機山（山）があります。",
+    "en": "Home to Mount Makihata (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11479929"
+   },
+   "verification": "wikidata",
+   "qid": "Q11479929"
+  },
+  {
+   "id": "15226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約585.63 km²で、新潟県の30市町村中10番目の広さです。",
+    "en": "Minamiuonuma covers about 585.63 km², ranking 10 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは みなかみ町、十日町市、魚沼市、湯沢町 です。",
+    "en": "It shares land borders with Minakami, Tokamachi, Uonuma, Yuzawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15227": [
+  {
+   "id": "15227-site-Q11369928",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "乙寶寺",
+    "en": "Oppo-ji Temple"
+   },
+   "text": {
+    "ja": "乙寶寺（仏教寺院）は国の重要文化財です。",
+    "en": "Oppo-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11369928"
+   },
+   "verification": "wikidata",
+   "qid": "Q11369928"
+  },
+  {
+   "id": "15227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約265.19 km²で、新潟県の30市町村中18番目の広さです。",
+    "en": "Tainai covers about 265.19 km², ranking 18 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小国町、新発田市、村上市、関川村 です。",
+    "en": "It shares land borders with Oguni, Shibata, Murakami, Sekikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15307": [
+  {
+   "id": "15307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.63 km²で、新潟県の30市町村中26番目の広さです。",
+    "en": "Seiro covers about 37.63 km², ranking 26 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北蒲原郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北蒲原郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市北区、新発田市 です。",
+    "en": "It shares land borders with Kita, Shibata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15342": [
+  {
+   "id": "15342-site-Q195684",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "彌彦神社",
+    "en": "Yahiko Shrine"
+   },
+   "text": {
+    "ja": "彌彦神社（神社）があります。",
+    "en": "Home to Yahiko Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q195684"
+   },
+   "verification": "wikidata",
+   "qid": "Q195684"
+  },
+  {
+   "id": "15342-site-Q152041",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "弥彦山",
+    "en": "Mount Yahiko"
+   },
+   "text": {
+    "ja": "弥彦山（山）があります。",
+    "en": "Home to Mount Yahiko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q152041"
+   },
+   "verification": "wikidata",
+   "qid": "Q152041"
+  },
+  {
+   "id": "15342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.21 km²で、新潟県の30市町村中29番目の広さです。",
+    "en": "Yahiko covers about 25.21 km², ranking 29 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西蒲原郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西蒲原郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市西蒲区、長岡市、燕市 です。",
+    "en": "It shares land borders with Nishikan, Nagaoka, Tsubame."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15361": [
+  {
+   "id": "15361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.77 km²で、新潟県の30市町村中27番目の広さです。",
+    "en": "Tagami covers about 31.77 km², ranking 27 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南蒲原郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南蒲原郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新潟市秋葉区、新潟市南区、加茂市、五泉市 です。",
+    "en": "It shares land borders with Akiha, Minami, Kamo, Gosen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15385": [
+  {
+   "id": "15385-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約954.52 km²で、新潟県の30市町村中3番目の広さです。",
+    "en": "Aga covers about 954.52 km², ranking 3 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15385-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東蒲原郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 東蒲原郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15385-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 喜多方市、只見町、西会津町、金山町、三条市、新発田市 ほか2 です。",
+    "en": "It shares land borders with Kitakata, Tadami, Nishiaizu, Kaneyama, Sanjo, Shibata and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15405": [
+  {
+   "id": "15405-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.49 km²で、新潟県の30市町村中25番目の広さです。",
+    "en": "Izumozaki covers about 44.49 km², ranking 25 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15405-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三島郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三島郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15405-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、柏崎市 です。",
+    "en": "It shares land borders with Nagaoka, Kashiwazaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15461": [
+  {
+   "id": "15461-site-Q1151186",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "フジロックフェスティバル",
+    "en": "Fuji Rock Festival"
+   },
+   "text": {
+    "ja": "フジロックフェスティバルが行われます。",
+    "en": "Fuji Rock Festival is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151186"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151186"
+  },
+  {
+   "id": "15461-site-Q1109030",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "谷川岳",
+    "en": "Mount Tanigawa"
+   },
+   "text": {
+    "ja": "谷川岳（山）があります。",
+    "en": "Home to Mount Tanigawa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1109030"
+   },
+   "verification": "wikidata",
+   "qid": "Q1109030"
+  },
+  {
+   "id": "15461-site-Q2345178",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "苗場山",
+    "en": "Mount Naeba"
+   },
+   "text": {
+    "ja": "苗場山（成層火山）があります。",
+    "en": "Home to Mount Naeba (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2345178"
+   },
+   "verification": "wikidata",
+   "qid": "Q2345178"
+  },
+  {
+   "id": "15461-site-Q6374700",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "カッサダム",
+    "en": "Kassa Dam"
+   },
+   "text": {
+    "ja": "カッサダム（ロックフィルダム）があります。",
+    "en": "Home to Kassa Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6374700"
+   },
+   "verification": "wikidata",
+   "qid": "Q6374700"
+  },
+  {
+   "id": "15461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約357.03 km²で、新潟県の30市町村中15番目の広さです。",
+    "en": "Yuzawa covers about 357.03 km², ranking 15 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南魚沼郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南魚沼郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中之条町、みなかみ町、十日町市、南魚沼市、津南町、栄村 です。",
+    "en": "It shares land borders with Nakanojo, Minakami, Tokamachi, Minamiuonuma, Tsunan, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15482": [
+  {
+   "id": "15482-site-Q11552475",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "沖ノ原遺跡",
+    "en": "Okinohara Site"
+   },
+   "text": {
+    "ja": "沖ノ原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Okinohara Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/875"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11552475"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138347"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11552475"
+  },
+  {
+   "id": "15482-site-Q2345178",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "苗場山",
+    "en": "Mount Naeba"
+   },
+   "text": {
+    "ja": "苗場山（成層火山）があります。",
+    "en": "Home to Mount Naeba (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2345178"
+   },
+   "verification": "wikidata",
+   "qid": "Q2345178"
+  },
+  {
+   "id": "15482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約170.53 km²で、新潟県の30市町村中20番目の広さです。",
+    "en": "Tsunan covers about 170.53 km², ranking 20 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中魚沼郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 中魚沼郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 十日町市、湯沢町、栄村 です。",
+    "en": "It shares land borders with Tokamachi, Yuzawa, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15504": [
+  {
+   "id": "15504-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約26.32 km²で、新潟県の30市町村中28番目の広さです。",
+    "en": "Kariwa covers about 26.32 km², ranking 28 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15504-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "刈羽郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 刈羽郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15504-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長岡市、柏崎市 です。",
+    "en": "It shares land borders with Nagaoka, Kashiwazaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15581": [
+  {
+   "id": "15581-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約300.12 km²で、新潟県の30市町村中17番目の広さです。",
+    "en": "Sekikawa covers about 300.12 km², ranking 17 of 30 in Niigata Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15581-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩船郡に属しています（同じ郡：粟島浦村）。",
+    "en": "It belongs to 岩船郡 district, together with Awashimaura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15581-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小国町、村上市、胎内市 です。",
+    "en": "It shares land borders with Oguni, Murakami, Tainai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "15586": [
+  {
+   "id": "15586-site-Q49511",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "粟島",
+    "en": "Awashima Island"
+   },
+   "text": {
+    "ja": "粟島（島）があります。",
+    "en": "Home to Awashima Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49511"
+   },
+   "verification": "wikidata",
+   "qid": "Q49511"
+  },
+  {
+   "id": "15586-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "新潟県の30市町村の中で最も狭い自治体です（約9.8 km²）。",
+    "en": "Awashimaura is the smallest of the 30 municipalities of Niigata Prefecture by area (about 9.8 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15586-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Awashimaura shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15586-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は257もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 257 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "15586-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "岩船郡に属しています（同じ郡：関川村）。",
+    "en": "It belongs to 岩船郡 district, together with Sekikawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

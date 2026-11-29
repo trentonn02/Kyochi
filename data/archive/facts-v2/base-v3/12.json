@@ -1,0 +1,4912 @@
+{
+ "12100": [
+  {
+   "id": "12100-site-Q11398640",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "加曽利貝塚",
+    "en": "Kasori Shell Mound"
+   },
+   "text": {
+    "ja": "加曽利貝塚は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kasori Shell Mound is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003988"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11398640"
+    }
+   ],
+   "period": {
+    "ja": "2017年指定",
+    "en": "designated 2017"
+   },
+   "verification": "official",
+   "qid": "Q11398640"
+  },
+  {
+   "id": "12100-site-Q104804198",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "月ノ木貝塚",
+    "en": "Tsukinoki Shell Mound"
+   },
+   "text": {
+    "ja": "月ノ木貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Tsukinoki Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/656"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804198"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201336"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804198"
+  },
+  {
+   "id": "12100-site-Q104804991",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "花輪貝塚",
+    "en": "Hanawa Shell Mound"
+   },
+   "text": {
+    "ja": "花輪貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Hanawa Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003500"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804991"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140284"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804991"
+  },
+  {
+   "id": "12100-site-Q486192",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "千葉マリンスタジアム",
+    "en": "ZOZO Marine Stadium"
+   },
+   "text": {
+    "ja": "千葉マリンスタジアム（スタジアム）があります。",
+    "en": "Home to ZOZO Marine Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q486192"
+   },
+   "verification": "wikidata",
+   "qid": "Q486192"
+  },
+  {
+   "id": "12100-site-Q5878014",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ホキ美術館",
+    "en": "Hoki Museum"
+   },
+   "text": {
+    "ja": "ホキ美術館（美術館）があります。",
+    "en": "Home to Hoki Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5878014"
+   },
+   "verification": "wikidata",
+   "qid": "Q5878014"
+  },
+  {
+   "id": "12100-site-Q2963263",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "千葉寺",
+    "en": "Chiba-dera Temple"
+   },
+   "text": {
+    "ja": "千葉寺（仏教寺院）があります。",
+    "en": "Home to Chiba-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2963263"
+   },
+   "period": {
+    "ja": "709年",
+    "en": "709"
+   },
+   "verification": "wikidata",
+   "qid": "Q2963263"
+  },
+  {
+   "id": "12100-born-Q558921",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山岸智",
+    "en": "Satoru Yamagishi"
+   },
+   "text": {
+    "ja": "山岸智（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Satoru Yamagishi (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558921"
+   },
+   "verification": "wikidata",
+   "qid": "Q558921"
+  },
+  {
+   "id": "12100-born-Q2464463",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "名良橋晃",
+    "en": "Akira Narahashi"
+   },
+   "text": {
+    "ja": "名良橋晃（サッカー選手、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Narahashi (association football player, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2464463"
+   },
+   "verification": "wikidata",
+   "qid": "Q2464463"
+  },
+  {
+   "id": "12100-born-Q558849",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "羽生直剛",
+    "en": "Naotake Hanyu"
+   },
+   "text": {
+    "ja": "羽生直剛（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Naotake Hanyu (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558849"
+   },
+   "verification": "wikidata",
+   "qid": "Q558849"
+  },
+  {
+   "id": "12100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約272.35 km²で、千葉県の54市町村中3番目の広さです。",
+    "en": "Chiba covers about 272.35 km², ranking 3 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、佐倉市、東金市、習志野市、市原市、八千代市 ほか3 です。",
+    "en": "It shares land borders with Mobara, Sakura, Togane, Narashino, Ichihara, Yachiyo and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12101": [
+  {
+   "id": "12101-site-Q104804198",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "月ノ木貝塚",
+    "en": "Tsukinoki Shell Mound"
+   },
+   "text": {
+    "ja": "月ノ木貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Tsukinoki Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/656"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804198"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201336"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804198"
+  },
+  {
+   "id": "12101-site-Q9008805",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "千葉県立中央博物館",
+    "en": "Natural History Museum and Institute"
+   },
+   "text": {
+    "ja": "千葉県立中央博物館（自然史博物館）があります。",
+    "en": "Home to Natural History Museum and Institute (natural history museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q9008805"
+   },
+   "verification": "wikidata",
+   "qid": "Q9008805"
+  },
+  {
+   "id": "12101-site-Q11406332",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "千葉県立美術館",
+    "en": "Chiba Prefectural Museum of Art"
+   },
+   "text": {
+    "ja": "千葉県立美術館（美術館）があります。",
+    "en": "Home to Chiba Prefectural Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11406332"
+   },
+   "verification": "wikidata",
+   "qid": "Q11406332"
+  },
+  {
+   "id": "12101-site-Q2963263",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "千葉寺",
+    "en": "Chiba-dera Temple"
+   },
+   "text": {
+    "ja": "千葉寺（仏教寺院）があります。",
+    "en": "Home to Chiba-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2963263"
+   },
+   "period": {
+    "ja": "709年",
+    "en": "709"
+   },
+   "verification": "wikidata",
+   "qid": "Q2963263"
+  },
+  {
+   "id": "12101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市稲毛区、千葉市若葉区、千葉市緑区、千葉市美浜区、市原市 です。",
+    "en": "It shares land borders with Inage, Wakaba, Midori, Mihama, Ichihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12102": [
+  {
+   "id": "12102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市稲毛区、千葉市美浜区、佐倉市、習志野市、八千代市、四街道市 です。",
+    "en": "It shares land borders with Inage, Mihama, Sakura, Narashino, Yachiyo, Yotsukaido."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12103": [
+  {
+   "id": "12103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市中央区、千葉市花見川区、千葉市若葉区、千葉市美浜区、四街道市 です。",
+    "en": "It shares land borders with Chuo, Hanamigawa, Wakaba, Mihama, Yotsukaido."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12104": [
+  {
+   "id": "12104-site-Q11398640",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "加曽利貝塚",
+    "en": "Kasori Shell Mound"
+   },
+   "text": {
+    "ja": "加曽利貝塚は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kasori Shell Mound is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003988"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11398640"
+    }
+   ],
+   "period": {
+    "ja": "2017年指定",
+    "en": "designated 2017"
+   },
+   "verification": "official",
+   "qid": "Q11398640"
+  },
+  {
+   "id": "12104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市中央区、千葉市稲毛区、千葉市緑区、佐倉市、東金市、四街道市 ほか1 です。",
+    "en": "It shares land borders with Chuo, Inage, Midori, Sakura, Togane, Yotsukaido and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12105": [
+  {
+   "id": "12105-site-Q5878014",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ホキ美術館",
+    "en": "Hoki Museum"
+   },
+   "text": {
+    "ja": "ホキ美術館（美術館）があります。",
+    "en": "Home to Hoki Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5878014"
+   },
+   "verification": "wikidata",
+   "qid": "Q5878014"
+  },
+  {
+   "id": "12105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市中央区、千葉市若葉区、茂原市、東金市、市原市、大網白里市 です。",
+    "en": "It shares land borders with Chuo, Wakaba, Mobara, Togane, Ichihara, Oamishirasato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12106": [
+  {
+   "id": "12106-site-Q486192",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "千葉マリンスタジアム",
+    "en": "ZOZO Marine Stadium"
+   },
+   "text": {
+    "ja": "千葉マリンスタジアム（スタジアム）があります。",
+    "en": "Home to ZOZO Marine Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q486192"
+   },
+   "verification": "wikidata",
+   "qid": "Q486192"
+  },
+  {
+   "id": "12106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市中央区、千葉市花見川区、千葉市稲毛区、習志野市 です。",
+    "en": "It shares land borders with Chuo, Hanamigawa, Inage, Narashino."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12202": [
+  {
+   "id": "12202-site-Q5004737",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屏風ヶ浦",
+    "en": "Byōbugaura"
+   },
+   "text": {
+    "ja": "屏風ヶ浦は国の名勝に指定されています。",
+    "en": "Byōbugaura is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003936"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5004737"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q5004737"
+  },
+  {
+   "id": "12202-site-Q131521615",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "犬吠埼の白亜紀浅海堆積物",
+    "en": null
+   },
+   "text": {
+    "ja": "犬吠埼の白亜紀浅海堆積物は国の天然記念物に指定されています。",
+    "en": "犬吠埼の白亜紀浅海堆積物 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3315"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q131521615"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q131521615"
+  },
+  {
+   "id": "12202-site-Q6059232",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "犬吠埼灯台",
+    "en": "Inubōsaki Lighthouse"
+   },
+   "text": {
+    "ja": "犬吠埼灯台（灯台）は国の重要文化財です。",
+    "en": "Inubōsaki Lighthouse, a lighthouse, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6059232"
+   },
+   "period": {
+    "ja": "1874年",
+    "en": "1874"
+   },
+   "verification": "wikidata",
+   "qid": "Q6059232"
+  },
+  {
+   "id": "12202-site-Q2937063",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "犬吠埼",
+    "en": "Cape Inubō"
+   },
+   "text": {
+    "ja": "犬吠埼（岬）があります。",
+    "en": "Home to Cape Inubō (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2937063"
+   },
+   "verification": "wikidata",
+   "qid": "Q2937063"
+  },
+  {
+   "id": "12202-site-Q3054530",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "円福寺",
+    "en": "Enpuku-ji Temple"
+   },
+   "text": {
+    "ja": "円福寺（仏教寺院）があります。",
+    "en": "Home to Enpuku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3054530"
+   },
+   "period": {
+    "ja": "900年",
+    "en": "900"
+   },
+   "verification": "wikidata",
+   "qid": "Q3054530"
+  },
+  {
+   "id": "12202-born-Q18817703",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木優磨",
+    "en": "Yuma Suzuki"
+   },
+   "text": {
+    "ja": "鈴木優磨（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Yuma Suzuki (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18817703"
+   },
+   "verification": "wikidata",
+   "qid": "Q18817703"
+  },
+  {
+   "id": "12202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約84.3 km²で、千葉県の54市町村中25番目の広さです。",
+    "en": "Choshi covers about 84.3 km², ranking 25 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は241もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 241 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神栖市、旭市、東庄町 です。",
+    "en": "It shares land borders with Kamisu, Asahi, Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12203": [
+  {
+   "id": "12203-site-Q11447343",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "姥山貝塚",
+    "en": "Ubayama Shell Mound"
+   },
+   "text": {
+    "ja": "姥山貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Ubayama Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11447343"
+   },
+   "verification": "wikidata",
+   "qid": "Q11447343"
+  },
+  {
+   "id": "12203-site-Q11427200",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "堀之内貝塚",
+    "en": "Horinouchi Shell Mound"
+   },
+   "text": {
+    "ja": "堀之内貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Horinouchi Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11427200"
+   },
+   "verification": "wikidata",
+   "qid": "Q11427200"
+  },
+  {
+   "id": "12203-site-Q11515418",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "曾谷貝塚",
+    "en": "Soya Shell Mound"
+   },
+   "text": {
+    "ja": "曾谷貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Soya Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/658"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11515418"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/160888"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11515418"
+  },
+  {
+   "id": "12203-site-Q786113",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "法華経寺",
+    "en": "Hokekyō-ji Temple"
+   },
+   "text": {
+    "ja": "法華経寺（仏教寺院）があります。",
+    "en": "Home to Hokekyō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q786113"
+   },
+   "verification": "wikidata",
+   "qid": "Q786113"
+  },
+  {
+   "id": "12203-born-Q331984",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "阿部勇樹",
+    "en": "Yuki Abe"
+   },
+   "text": {
+    "ja": "阿部勇樹（サッカー指導者・サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Yuki Abe (association football coach, association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331984"
+   },
+   "verification": "wikidata",
+   "qid": "Q331984"
+  },
+  {
+   "id": "12203-born-Q1939809",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "茶野隆行",
+    "en": "Takayuki Chano"
+   },
+   "text": {
+    "ja": "茶野隆行（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Takayuki Chano (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1939809"
+   },
+   "verification": "wikidata",
+   "qid": "Q1939809"
+  },
+  {
+   "id": "12203-born-Q11407749",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "南山千明",
+    "en": "Chiaki Minamiyama"
+   },
+   "text": {
+    "ja": "南山千明（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Chiaki Minamiyama (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11407749"
+   },
+   "verification": "wikidata",
+   "qid": "Q11407749"
+  },
+  {
+   "id": "12203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.05 km²で、千葉県の54市町村中32番目の広さです。",
+    "en": "Ichikawa covers about 57.05 km², ranking 32 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 船橋市、松戸市、鎌ケ谷市、浦安市、江戸川区 です。",
+    "en": "It shares land borders with Funabashi, Matsudo, Kamagaya, Urayasu, Edogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12204": [
+  {
+   "id": "12204-site-Q136239169",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "取掛西貝塚",
+    "en": "Torikakenishi Shell Mound"
+   },
+   "text": {
+    "ja": "取掛西貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Torikakenishi Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004141"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q136239169"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/598709"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q136239169"
+  },
+  {
+   "id": "12204-site-Q5331847",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "海老川",
+    "en": "Ebi River"
+   },
+   "text": {
+    "ja": "海老川（川）があります。",
+    "en": "Home to Ebi River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5331847"
+   },
+   "verification": "wikidata",
+   "qid": "Q5331847"
+  },
+  {
+   "id": "12204-born-Q57647",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野田佳彦",
+    "en": "Yoshihiko Noda"
+   },
+   "text": {
+    "ja": "野田佳彦（政治家・政府の長、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshihiko Noda (politician, head of government, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q57647"
+   },
+   "verification": "wikidata",
+   "qid": "Q57647"
+  },
+  {
+   "id": "12204-born-Q2428455",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "名塚善寛",
+    "en": "Yoshihiro Natsuka"
+   },
+   "text": {
+    "ja": "名塚善寛（サッカー選手・サッカー指導者、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshihiro Natsuka (association football player, association football coach, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2428455"
+   },
+   "verification": "wikidata",
+   "qid": "Q2428455"
+  },
+  {
+   "id": "12204-born-Q981991",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村直志",
+    "en": "Naoshi Nakamura"
+   },
+   "text": {
+    "ja": "中村直志（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Naoshi Nakamura (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q981991"
+   },
+   "verification": "wikidata",
+   "qid": "Q981991"
+  },
+  {
+   "id": "12204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約85.8 km²で、千葉県の54市町村中24番目の広さです。",
+    "en": "Funabashi covers about 85.8 km², ranking 24 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 市川市、習志野市、八千代市、鎌ケ谷市、白井市 です。",
+    "en": "It shares land borders with Ichikawa, Narashino, Yachiyo, Kamagaya, Shiroi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12205": [
+  {
+   "id": "12205-site-Q17193414",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "稲村城",
+    "en": "Inamura Castle"
+   },
+   "text": {
+    "ja": "稲村城（日本の城）は国の史跡に指定されています。",
+    "en": "Inamura Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17193414"
+   },
+   "period": {
+    "ja": "1491年",
+    "en": "1491"
+   },
+   "verification": "wikidata",
+   "qid": "Q17193414"
+  },
+  {
+   "id": "12205-site-Q556746",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "那古寺",
+    "en": "Nago-dera Temple"
+   },
+   "text": {
+    "ja": "那古寺（仏教寺院）があります。",
+    "en": "Home to Nago-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q556746"
+   },
+   "period": {
+    "ja": "717年",
+    "en": "717"
+   },
+   "verification": "wikidata",
+   "qid": "Q556746"
+  },
+  {
+   "id": "12205-site-Q1087248",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "洲埼灯台",
+    "en": "Sunosaki Lighthouse"
+   },
+   "text": {
+    "ja": "洲埼灯台（灯台）があります。",
+    "en": "Home to Sunosaki Lighthouse (lighthouse)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1087248"
+   },
+   "period": {
+    "ja": "1919年",
+    "en": "1919"
+   },
+   "verification": "wikidata",
+   "qid": "Q1087248"
+  },
+  {
+   "id": "12205-site-Q2970766",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "館山城",
+    "en": "Tateyama Castle"
+   },
+   "text": {
+    "ja": "館山城（日本の城跡）があります。",
+    "en": "Home to Tateyama Castle (castle ruin in Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2970766"
+   },
+   "period": {
+    "ja": "1580年",
+    "en": "1580"
+   },
+   "verification": "wikidata",
+   "qid": "Q2970766"
+  },
+  {
+   "id": "12205-born-Q311193",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "YOSHIKI",
+    "en": "Yoshiki"
+   },
+   "text": {
+    "ja": "YOSHIKI（作曲家・実業家、1965年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshiki (composer, businessperson, b. 1965)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q311193"
+   },
+   "verification": "wikidata",
+   "qid": "Q311193"
+  },
+  {
+   "id": "12205-born-Q3304133",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上田栄治",
+    "en": "Eiji Ueda"
+   },
+   "text": {
+    "ja": "上田栄治（サッカー指導者・サッカー選手、1953年生まれ）の出生地です。",
+    "en": "Birthplace of Eiji Ueda (association football coach, association football player, b. 1953)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3304133"
+   },
+   "verification": "wikidata",
+   "qid": "Q3304133"
+  },
+  {
+   "id": "12205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.3 km²で、千葉県の54市町村中16番目の広さです。",
+    "en": "Tateyama covers about 110.3 km², ranking 16 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は374もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 374 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南房総市 です。",
+    "en": "It shares land borders with Minamiboso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12206": [
+  {
+   "id": "12206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約139.2 km²で、千葉県の54市町村中11番目の広さです。",
+    "en": "Kisarazu covers about 139.2 km², ranking 11 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は27もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 27 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 市原市、君津市、袖ケ浦市 です。",
+    "en": "It shares land borders with Ichihara, Kimitsu, Sodegaura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12207": [
+  {
+   "id": "12207-site-Q60059829",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧徳川昭武庭園",
+    "en": "Former Tokugawa Akitake Garden"
+   },
+   "text": {
+    "ja": "旧徳川昭武庭園は国の名勝に指定されています。",
+    "en": "Former Tokugawa Akitake Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60059829"
+   },
+   "verification": "wikidata",
+   "qid": "Q60059829"
+  },
+  {
+   "id": "12207-site-Q11496314",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "戸定邸",
+    "en": "Tojō-tei"
+   },
+   "text": {
+    "ja": "戸定邸（歴史的家屋）は国の重要文化財です。",
+    "en": "Tojō-tei, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11496314"
+   },
+   "verification": "wikidata",
+   "qid": "Q11496314"
+  },
+  {
+   "id": "12207-site-Q2399336",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "万満寺",
+    "en": "Manman-ji Temple"
+   },
+   "text": {
+    "ja": "万満寺（仏教寺院）があります。",
+    "en": "Home to Manman-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2399336"
+   },
+   "period": {
+    "ja": "1256年",
+    "en": "1256"
+   },
+   "verification": "wikidata",
+   "qid": "Q2399336"
+  },
+  {
+   "id": "12207-born-Q232692",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山崎直子",
+    "en": "Naoko Yamazaki"
+   },
+   "text": {
+    "ja": "山崎直子（宇宙飛行士・エンジニア、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Naoko Yamazaki (astronaut, engineer, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q232692"
+   },
+   "verification": "wikidata",
+   "qid": "Q232692"
+  },
+  {
+   "id": "12207-born-Q16264433",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上野紗稀",
+    "en": "Saki Ueno"
+   },
+   "text": {
+    "ja": "上野紗稀（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Saki Ueno (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16264433"
+   },
+   "verification": "wikidata",
+   "qid": "Q16264433"
+  },
+  {
+   "id": "12207-born-Q27778122",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平尾知佳",
+    "en": "Chika Hirao"
+   },
+   "text": {
+    "ja": "平尾知佳（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Chika Hirao (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27778122"
+   },
+   "verification": "wikidata",
+   "qid": "Q27778122"
+  },
+  {
+   "id": "12207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.51 km²で、千葉県の54市町村中30番目の広さです。",
+    "en": "Matsudo covers about 61.51 km², ranking 30 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三郷市、市川市、柏市、流山市、鎌ケ谷市、葛飾区 ほか1 です。",
+    "en": "It shares land borders with Misato, Ichikawa, Kashiwa, Nagareyama, Kamagaya, Katsushika and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12208": [
+  {
+   "id": "12208-site-Q106761965",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山崎貝塚",
+    "en": "Yamazaki Shell Mound"
+   },
+   "text": {
+    "ja": "山崎貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Yamazaki Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q106761965"
+   },
+   "verification": "wikidata",
+   "qid": "Q106761965"
+  },
+  {
+   "id": "12208-site-Q108380468",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "髙梨氏庭園",
+    "en": "Takanashi Gardens"
+   },
+   "text": {
+    "ja": "髙梨氏庭園は国の名勝に指定されています。",
+    "en": "Takanashi Gardens is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q108380468"
+   },
+   "verification": "wikidata",
+   "qid": "Q108380468"
+  },
+  {
+   "id": "12208-site-Q11511124",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧花野井家住宅",
+    "en": "Former Hananoi Family House"
+   },
+   "text": {
+    "ja": "旧花野井家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Former Hananoi Family House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511124"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511124"
+  },
+  {
+   "id": "12208-site-Q2970671",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "関宿城",
+    "en": "Sekiyado Castle"
+   },
+   "text": {
+    "ja": "関宿城（日本の城）があります。",
+    "en": "Home to Sekiyado Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2970671"
+   },
+   "period": {
+    "ja": "1590年",
+    "en": "1590"
+   },
+   "verification": "wikidata",
+   "qid": "Q2970671"
+  },
+  {
+   "id": "12208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.77 km²で、千葉県の54市町村中18番目の広さです。",
+    "en": "Noda covers about 103.77 km², ranking 18 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常総市、守谷市、坂東市、五霞町、境町、春日部市 ほか6 です。",
+    "en": "It shares land borders with Joso, Moriya, Bando, Goka, Sakai, Kasukabe and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12210": [
+  {
+   "id": "12210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約100.14 km²で、千葉県の54市町村中20番目の広さです。",
+    "en": "Mobara covers about 100.14 km², ranking 20 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市緑区、市原市、大網白里市、睦沢町、長生村、白子町 ほか2 です。",
+    "en": "It shares land borders with Midori, Ichihara, Oamishirasato, Mutsuzawa, Chosei, Shirako and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12211": [
+  {
+   "id": "12211-site-Q11679371",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "龍角寺古墳群",
+    "en": "Ryūgakuji Kofun Cluster"
+   },
+   "text": {
+    "ja": "龍角寺古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ryūgakuji Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11679371"
+   },
+   "verification": "wikidata",
+   "qid": "Q11679371"
+  },
+  {
+   "id": "12211-site-Q3083875",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "成田山新勝寺",
+    "en": "Narita-san"
+   },
+   "text": {
+    "ja": "成田山新勝寺（仏教寺院）は国の重要文化財です。",
+    "en": "Narita-san, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3083875"
+   },
+   "period": {
+    "ja": "940年",
+    "en": "940"
+   },
+   "verification": "wikidata",
+   "qid": "Q3083875"
+  },
+  {
+   "id": "12211-site-Q11511057",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧御子神家住宅",
+    "en": "Old Mikogami Family House"
+   },
+   "text": {
+    "ja": "旧御子神家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Old Mikogami Family House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511057"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511057"
+  },
+  {
+   "id": "12211-born-Q76760760",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "橋本大輝",
+    "en": "Daiki Hashimoto"
+   },
+   "text": {
+    "ja": "橋本大輝（器械体操選手、2001年生まれ）の出生地です。",
+    "en": "Birthplace of Daiki Hashimoto (artistic gymnast, b. 2001)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q76760760"
+   },
+   "verification": "wikidata",
+   "qid": "Q76760760"
+  },
+  {
+   "id": "12211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.29 km²で、千葉県の54市町村中6番目の広さです。",
+    "en": "Narita covers about 214.29 km², ranking 6 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 河内町、印西市、富里市、香取市、酒々井町、栄町 ほか3 です。",
+    "en": "It shares land borders with Kawachi, Inzai, Tomisato, Katori, Shisui, Sakae and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12212": [
+  {
+   "id": "12212-site-Q107044868",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "額田寺伽藍並条里図",
+    "en": "Map of Nukata-dera and Its Vicinity"
+   },
+   "text": {
+    "ja": "額田寺伽藍並条里図（荘園絵図）は国宝に指定されています。",
+    "en": "Map of Nukata-dera and Its Vicinity, a shōen ezu, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/778"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044868"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107044868"
+  },
+  {
+   "id": "12212-site-Q107044872",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "自筆本後宇多院宸記",
+    "en": null
+   },
+   "text": {
+    "ja": "自筆本後宇多院宸記（宸翰）は国宝に指定されています。",
+    "en": "自筆本後宇多院宸記, a shinkan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/664"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044872"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107044872"
+  },
+  {
+   "id": "12212-site-Q11519850",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本佐倉城",
+    "en": "Moto Sakura Castle"
+   },
+   "text": {
+    "ja": "本佐倉城（日本の城）は国の史跡に指定されています。",
+    "en": "Moto Sakura Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11519850"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q11519850"
+  },
+  {
+   "id": "12212-site-Q104804197",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "井野長割遺跡",
+    "en": "Inonagawari Site"
+   },
+   "text": {
+    "ja": "井野長割遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Inonagawari Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3416"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804197"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140407"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804197"
+  },
+  {
+   "id": "12212-site-Q11511015",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧堀田邸",
+    "en": "Former Residence of Lord Hotta"
+   },
+   "text": {
+    "ja": "旧堀田邸は国の名勝に指定されています。",
+    "en": "Former Residence of Lord Hotta is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511015"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511015"
+  },
+  {
+   "id": "12212-site-Q3330690",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "国立歴史民俗博物館",
+    "en": "National Museum of Japanese History"
+   },
+   "text": {
+    "ja": "国立歴史民俗博物館（歴史博物館）があります。",
+    "en": "Home to National Museum of Japanese History (history museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3330690"
+   },
+   "verification": "wikidata",
+   "qid": "Q3330690"
+  },
+  {
+   "id": "12212-site-Q8014937",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "佐倉城",
+    "en": "Sakura Castle"
+   },
+   "text": {
+    "ja": "佐倉城（日本の城）があります。",
+    "en": "Home to Sakura Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8014937"
+   },
+   "period": {
+    "ja": "1610年",
+    "en": "1610"
+   },
+   "verification": "wikidata",
+   "qid": "Q8014937"
+  },
+  {
+   "id": "12212-born-Q17226371",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中谷進之介",
+    "en": "Shinnosuke Nakatani"
+   },
+   "text": {
+    "ja": "中谷進之介（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Shinnosuke Nakatani (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17226371"
+   },
+   "verification": "wikidata",
+   "qid": "Q17226371"
+  },
+  {
+   "id": "12212-born-Q29016823",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "永戸勝也",
+    "en": "Katsuya Nagato"
+   },
+   "text": {
+    "ja": "永戸勝也（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Katsuya Nagato (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29016823"
+   },
+   "verification": "wikidata",
+   "qid": "Q29016823"
+  },
+  {
+   "id": "12212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.92 km²で、千葉県の54市町村中17番目の広さです。",
+    "en": "Sakura covers about 103.92 km², ranking 17 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市花見川区、千葉市若葉区、八千代市、四街道市、八街市、印西市 ほか1 です。",
+    "en": "It shares land borders with Hanamigawa, Wakaba, Yachiyo, Yotsukaido, Yachimata, Inzai and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12213": [
+  {
+   "id": "12213-born-Q15427619",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長澤和輝",
+    "en": "Kazuki Nagasawa"
+   },
+   "text": {
+    "ja": "長澤和輝（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuki Nagasawa (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15427619"
+   },
+   "verification": "wikidata",
+   "qid": "Q15427619"
+  },
+  {
+   "id": "12213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約89.31 km²で、千葉県の54市町村中23番目の広さです。",
+    "en": "Togane covers about 89.31 km², ranking 23 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市若葉区、千葉市緑区、八街市、山武市、大網白里市、九十九里町 です。",
+    "en": "It shares land borders with Wakaba, Midori, Yachimata, Sanmu, Oamishirasato, Kujukuri."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12215": [
+  {
+   "id": "12215-site-Q5004737",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屏風ヶ浦",
+    "en": "Byōbugaura"
+   },
+   "text": {
+    "ja": "屏風ヶ浦は国の名勝に指定されています。",
+    "en": "Byōbugaura is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5004737"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003936"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q5004737"
+  },
+  {
+   "id": "12215-born-Q314254",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "富沢祥也",
+    "en": "Shoya Tomizawa"
+   },
+   "text": {
+    "ja": "富沢祥也（オートバイレーサー、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Shoya Tomizawa (motorcycle racer, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q314254"
+   },
+   "verification": "wikidata",
+   "qid": "Q314254"
+  },
+  {
+   "id": "12215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約130.76 km²で、千葉県の54市町村中12番目の広さです。",
+    "en": "Asahi covers about 130.76 km², ranking 12 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 銚子市、匝瑳市、香取市、東庄町 です。",
+    "en": "It shares land borders with Choshi, Sosa, Katori, Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12216": [
+  {
+   "id": "12216-site-Q3554940",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "谷津干潟",
+    "en": "Yatsu-higata"
+   },
+   "text": {
+    "ja": "谷津干潟はラムサール条約の登録湿地です。",
+    "en": "Yatsu-higata is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3554940"
+   },
+   "verification": "wikidata",
+   "qid": "Q3554940"
+  },
+  {
+   "id": "12216-born-Q1207879",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "北嶋秀朗",
+    "en": "Hideaki Kitajima"
+   },
+   "text": {
+    "ja": "北嶋秀朗（サッカー選手・サッカー指導者、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Hideaki Kitajima (association football player, association football coach, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1207879"
+   },
+   "verification": "wikidata",
+   "qid": "Q1207879"
+  },
+  {
+   "id": "12216-born-Q763926",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "服部公太",
+    "en": "Kota Hattori"
+   },
+   "text": {
+    "ja": "服部公太（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Kota Hattori (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q763926"
+   },
+   "verification": "wikidata",
+   "qid": "Q763926"
+  },
+  {
+   "id": "12216-born-Q1185561",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高田昌明",
+    "en": "Masaaki Takada"
+   },
+   "text": {
+    "ja": "高田昌明（サッカー選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Masaaki Takada (association football player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1185561"
+   },
+   "verification": "wikidata",
+   "qid": "Q1185561"
+  },
+  {
+   "id": "12216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.02 km²で、千葉県の54市町村中51番目の広さです。",
+    "en": "Narashino covers about 21.02 km², ranking 51 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市花見川区、千葉市美浜区、船橋市、八千代市 です。",
+    "en": "It shares land borders with Hanamigawa, Mihama, Funabashi, Yachiyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12217": [
+  {
+   "id": "12217-site-Q24876799",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧吉田家住宅",
+    "en": "Former Yoshida Family Residence"
+   },
+   "text": {
+    "ja": "旧吉田家住宅（歴史的建造物）は国の重要文化財です。",
+    "en": "Former Yoshida Family Residence, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24876799"
+   },
+   "verification": "wikidata",
+   "qid": "Q24876799"
+  },
+  {
+   "id": "12217-born-Q558887",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "酒井宏樹",
+    "en": "Hiroki Sakai"
+   },
+   "text": {
+    "ja": "酒井宏樹（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroki Sakai (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558887"
+   },
+   "verification": "wikidata",
+   "qid": "Q558887"
+  },
+  {
+   "id": "12217-born-Q2044577",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山中亮輔",
+    "en": "Ryosuke Yamanaka"
+   },
+   "text": {
+    "ja": "山中亮輔（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Ryosuke Yamanaka (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2044577"
+   },
+   "verification": "wikidata",
+   "qid": "Q2044577"
+  },
+  {
+   "id": "12217-born-Q210099",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "石川直樹",
+    "en": "Naoki Ishikawa"
+   },
+   "text": {
+    "ja": "石川直樹（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Ishikawa (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q210099"
+   },
+   "verification": "wikidata",
+   "qid": "Q210099"
+  },
+  {
+   "id": "12217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約114.99 km²で、千葉県の54市町村中15番目の広さです。",
+    "en": "Kashiwa covers about 114.99 km², ranking 15 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 取手市、守谷市、松戸市、野田市、流山市、我孫子市 ほか3 です。",
+    "en": "It shares land borders with Toride, Moriya, Matsudo, Noda, Nagareyama, Abiko and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12218": [
+  {
+   "id": "12218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約94.33 km²で、千葉県の54市町村中22番目の広さです。",
+    "en": "Katsuura covers about 94.33 km², ranking 22 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12218-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は36もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 36 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鴨川市、いすみ市、大多喜町、御宿町 です。",
+    "en": "It shares land borders with Kamogawa, Isumi, Otaki, Onjuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12219": [
+  {
+   "id": "12219-site-Q11360033",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上総国分寺",
+    "en": "Kazusa Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "上総国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Kazusa Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11360033"
+   },
+   "verification": "wikidata",
+   "qid": "Q11360033"
+  },
+  {
+   "id": "12219-site-Q11360035",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上総国分尼寺跡",
+    "en": "Kazusa Kokubun-niji"
+   },
+   "text": {
+    "ja": "上総国分尼寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Kazusa Kokubun-niji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/660"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11360035"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209850"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11360035"
+  },
+  {
+   "id": "12219-site-Q11666749",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "飯香岡八幡宮",
+    "en": "Iigaoka Hachimangū"
+   },
+   "text": {
+    "ja": "飯香岡八幡宮（神社）は国の重要文化財です。",
+    "en": "Iigaoka Hachimangū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666749"
+   },
+   "period": {
+    "ja": "675年",
+    "en": "675"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666749"
+  },
+  {
+   "id": "12219-site-Q60986767",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西願寺",
+    "en": "Saigan-ji Temple"
+   },
+   "text": {
+    "ja": "西願寺（仏教寺院）は国の重要文化財です。",
+    "en": "Saigan-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60986767"
+   },
+   "period": {
+    "ja": "1495年",
+    "en": "1495"
+   },
+   "verification": "wikidata",
+   "qid": "Q60986767"
+  },
+  {
+   "id": "12219-site-Q60986824",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鳳来寺",
+    "en": "Hōrai-ji Temple"
+   },
+   "text": {
+    "ja": "鳳来寺（仏教寺院）は国の重要文化財です。",
+    "en": "Hōrai-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60986824"
+   },
+   "verification": "wikidata",
+   "qid": "Q60986824"
+  },
+  {
+   "id": "12219-born-Q38276479",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三上尚子",
+    "en": "Shoko Mikami"
+   },
+   "text": {
+    "ja": "三上尚子（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Shoko Mikami (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38276479"
+   },
+   "verification": "wikidata",
+   "qid": "Q38276479"
+  },
+  {
+   "id": "12219-born-Q248286",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "石井正忠",
+    "en": "Masatada Ishii"
+   },
+   "text": {
+    "ja": "石井正忠（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Masatada Ishii (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q248286"
+   },
+   "verification": "wikidata",
+   "qid": "Q248286"
+  },
+  {
+   "id": "12219-born-Q1092214",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "工藤浩平",
+    "en": "Kohei Kudo"
+   },
+   "text": {
+    "ja": "工藤浩平（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Kohei Kudo (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092214"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092214"
+  },
+  {
+   "id": "12219-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "千葉県の54市町村の中で最も広い自治体です（約368.97 km²）。",
+    "en": "Ichihara is the largest of the 54 municipalities of Chiba Prefecture by area (about 368.97 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市中央区、千葉市緑区、木更津市、茂原市、君津市、袖ケ浦市 ほか3 です。",
+    "en": "It shares land borders with Chuo, Midori, Kisarazu, Mobara, Kimitsu, Sodegaura and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12220": [
+  {
+   "id": "12220-born-Q304594",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "酒井直樹",
+    "en": "Naoki Sakai"
+   },
+   "text": {
+    "ja": "酒井直樹（サッカー選手、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Sakai (association football player, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q304594"
+   },
+   "verification": "wikidata",
+   "qid": "Q304594"
+  },
+  {
+   "id": "12220-born-Q762735",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大谷秀和",
+    "en": "Hidekazu Otani"
+   },
+   "text": {
+    "ja": "大谷秀和（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Hidekazu Otani (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q762735"
+   },
+   "verification": "wikidata",
+   "qid": "Q762735"
+  },
+  {
+   "id": "12220-born-Q942065",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "指宿洋史",
+    "en": "Hiroshi Ibusuki"
+   },
+   "text": {
+    "ja": "指宿洋史（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Ibusuki (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q942065"
+   },
+   "verification": "wikidata",
+   "qid": "Q942065"
+  },
+  {
+   "id": "12220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.4 km²で、千葉県の54市町村中42番目の広さです。",
+    "en": "Nagareyama covers about 35.4 km², ranking 42 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三郷市、吉川市、松戸市、野田市、柏市 です。",
+    "en": "It shares land borders with Misato, Yoshikawa, Matsudo, Noda, Kashiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12221": [
+  {
+   "id": "12221-born-Q27917959",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "角田夏実",
+    "en": "Natsumi Tsunoda"
+   },
+   "text": {
+    "ja": "角田夏実（柔道家、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Natsumi Tsunoda (judoka, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27917959"
+   },
+   "verification": "wikidata",
+   "qid": "Q27917959"
+  },
+  {
+   "id": "12221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約51.5 km²で、千葉県の54市町村中34番目の広さです。",
+    "en": "Yachiyo covers about 51.5 km², ranking 34 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市花見川区、船橋市、佐倉市、習志野市、印西市、白井市 です。",
+    "en": "It shares land borders with Hanamigawa, Funabashi, Sakura, Narashino, Inzai, Shiroi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12222": [
+  {
+   "id": "12222-born-Q45819496",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村敬斗",
+    "en": "Keito Nakamura"
+   },
+   "text": {
+    "ja": "中村敬斗（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Keito Nakamura (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q45819496"
+   },
+   "verification": "wikidata",
+   "qid": "Q45819496"
+  },
+  {
+   "id": "12222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.24 km²で、千葉県の54市町村中39番目の広さです。",
+    "en": "Abiko covers about 43.24 km², ranking 39 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 取手市、利根町、柏市、印西市 です。",
+    "en": "It shares land borders with Toride, Tone, Kashiwa, Inzai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12223": [
+  {
+   "id": "12223-site-Q553018",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鯛の浦",
+    "en": "Tainoura"
+   },
+   "text": {
+    "ja": "鯛の浦は国の特別天然記念物です。",
+    "en": "Tainoura is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/632"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q553018"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190402"
+    }
+   ],
+   "period": {
+    "ja": "1967年指定",
+    "en": "designated 1967"
+   },
+   "verification": "official",
+   "qid": "Q553018"
+  },
+  {
+   "id": "12223-site-Q10855733",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "清澄の大スギ",
+    "en": "Great Cedar of Kiyosumi"
+   },
+   "text": {
+    "ja": "清澄の大スギは国の天然記念物に指定されています。",
+    "en": "Great Cedar of Kiyosumi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/633"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10855733"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q10855733"
+  },
+  {
+   "id": "12223-site-Q6921601",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "烏場山",
+    "en": "Mount Karasuba"
+   },
+   "text": {
+    "ja": "烏場山（山）があります。",
+    "en": "Home to Mount Karasuba (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921601"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921601"
+  },
+  {
+   "id": "12223-site-Q553044",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鴨川シーワールド",
+    "en": "Kamogawa Sea World"
+   },
+   "text": {
+    "ja": "鴨川シーワールド（水族館）があります。",
+    "en": "Home to Kamogawa Sea World (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q553044"
+   },
+   "verification": "wikidata",
+   "qid": "Q553044"
+  },
+  {
+   "id": "12223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約191.57 km²で、千葉県の54市町村中8番目の広さです。",
+    "en": "Kamogawa covers about 191.57 km², ranking 8 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12223-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は303もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 303 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 勝浦市、君津市、富津市、南房総市、大多喜町、鋸南町 です。",
+    "en": "It shares land borders with Katsuura, Kimitsu, Futtsu, Minamiboso, Otaki, Kyonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12224": [
+  {
+   "id": "12224-site-Q11361287",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下総小金中野牧跡",
+    "en": "Shimōsa Kogane Nakano Pasture"
+   },
+   "text": {
+    "ja": "下総小金中野牧跡（遺構）は国の史跡に指定されています。",
+    "en": "Shimōsa Kogane Nakano Pasture, a feature, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361287"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361287"
+  },
+  {
+   "id": "12224-born-Q8061829",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前澤友作",
+    "en": "Yusaku Maezawa"
+   },
+   "text": {
+    "ja": "前澤友作（宇宙飛行士・実業家、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Yusaku Maezawa (astronaut, businessperson, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8061829"
+   },
+   "verification": "wikidata",
+   "qid": "Q8061829"
+  },
+  {
+   "id": "12224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.13 km²で、千葉県の54市町村中50番目の広さです。",
+    "en": "Kamagaya covers about 21.13 km², ranking 50 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 市川市、船橋市、松戸市、柏市、白井市 です。",
+    "en": "It shares land borders with Ichikawa, Funabashi, Matsudo, Kashiwa, Shiroi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12225": [
+  {
+   "id": "12225-site-Q11669150",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高宕山",
+    "en": "Mount Takago"
+   },
+   "text": {
+    "ja": "高宕山は国の天然記念物に指定されています。",
+    "en": "Mount Takago is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669150"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669150"
+  },
+  {
+   "id": "12225-site-Q11590963",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "神野寺",
+    "en": "Jin'ya-ji Temple"
+   },
+   "text": {
+    "ja": "神野寺（仏教寺院）は国の重要文化財です。",
+    "en": "Jin'ya-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11590963"
+   },
+   "period": {
+    "ja": "598年",
+    "en": "598"
+   },
+   "verification": "wikidata",
+   "qid": "Q11590963"
+  },
+  {
+   "id": "12225-site-Q2969505",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "久留里城",
+    "en": "Kururi Castle"
+   },
+   "text": {
+    "ja": "久留里城（日本の城）があります。",
+    "en": "Home to Kururi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969505"
+   },
+   "period": {
+    "ja": "1456年",
+    "en": "1456"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969505"
+  },
+  {
+   "id": "12225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約319.5 km²で、千葉県の54市町村中2番目の広さです。",
+    "en": "Kimitsu covers about 319.5 km², ranking 2 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 木更津市、市原市、鴨川市、富津市、大多喜町 です。",
+    "en": "It shares land borders with Kisarazu, Ichihara, Kamogawa, Futtsu, Otaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12226": [
+  {
+   "id": "12226-site-Q11669150",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高宕山",
+    "en": "Mount Takago"
+   },
+   "text": {
+    "ja": "高宕山は国の天然記念物に指定されています。",
+    "en": "Mount Takago is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669150"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669150"
+  },
+  {
+   "id": "12226-site-Q11394583",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "内裏塚古墳",
+    "en": "Dairizuka Kofun"
+   },
+   "text": {
+    "ja": "内裏塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Dairizuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3336"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11394583"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11394583"
+  },
+  {
+   "id": "12226-site-Q131299581",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "竹岡のヒカリモ発生地",
+    "en": null
+   },
+   "text": {
+    "ja": "竹岡のヒカリモ発生地は国の天然記念物に指定されています。",
+    "en": "竹岡のヒカリモ発生地 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/636"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q131299581"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201316"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q131299581"
+  },
+  {
+   "id": "12226-site-Q5120896",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鋸山",
+    "en": "Mount Nokogiri"
+   },
+   "text": {
+    "ja": "鋸山（山）があります。",
+    "en": "Home to Mount Nokogiri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5120896"
+   },
+   "verification": "wikidata",
+   "qid": "Q5120896"
+  },
+  {
+   "id": "12226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約205.86 km²で、千葉県の54市町村中7番目の広さです。",
+    "en": "Futtsu covers about 205.86 km², ranking 7 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12226-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は24もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 24 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鴨川市、君津市、鋸南町 です。",
+    "en": "It shares land borders with Kamogawa, Kimitsu, Kyonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12227": [
+  {
+   "id": "12227-site-Q605492",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東京ディズニーリゾート",
+    "en": "Tokyo Disney Resort"
+   },
+   "text": {
+    "ja": "東京ディズニーリゾート（遊園地）があります。",
+    "en": "Home to Tokyo Disney Resort (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q605492"
+   },
+   "verification": "wikidata",
+   "qid": "Q605492"
+  },
+  {
+   "id": "12227-born-Q331997",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "玉田圭司",
+    "en": "Keiji Tamada"
+   },
+   "text": {
+    "ja": "玉田圭司（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Keiji Tamada (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331997"
+   },
+   "verification": "wikidata",
+   "qid": "Q331997"
+  },
+  {
+   "id": "12227-born-Q27917451",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "古賀太陽",
+    "en": "Taiyo Koga"
+   },
+   "text": {
+    "ja": "古賀太陽（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Taiyo Koga (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27917451"
+   },
+   "verification": "wikidata",
+   "qid": "Q27917451"
+  },
+  {
+   "id": "12227-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "千葉県の54市町村の中で最も狭い自治体です（約18.86 km²）。",
+    "en": "Urayasu is the smallest of the 54 municipalities of Chiba Prefecture by area (about 18.86 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 市川市、江戸川区 です。",
+    "en": "It shares land borders with Ichikawa, Edogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12228": [
+  {
+   "id": "12228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.6 km²で、千葉県の54市町村中43番目の広さです。",
+    "en": "Yotsukaido covers about 34.6 km², ranking 43 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市花見川区、千葉市稲毛区、千葉市若葉区、佐倉市 です。",
+    "en": "It shares land borders with Hanamigawa, Inage, Wakaba, Sakura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12229": [
+  {
+   "id": "12229-site-Q105109509",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山野貝塚",
+    "en": "Sanya Shell Mound"
+   },
+   "text": {
+    "ja": "山野貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Sanya Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q105109509"
+   },
+   "verification": "wikidata",
+   "qid": "Q105109509"
+  },
+  {
+   "id": "12229-born-Q1907596",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "廣山望",
+    "en": "Nozomi Hiroyama"
+   },
+   "text": {
+    "ja": "廣山望（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Nozomi Hiroyama (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1907596"
+   },
+   "verification": "wikidata",
+   "qid": "Q1907596"
+  },
+  {
+   "id": "12229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約95.03 km²で、千葉県の54市町村中21番目の広さです。",
+    "en": "Sodegaura covers about 95.03 km², ranking 21 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 木更津市、市原市 です。",
+    "en": "It shares land borders with Kisarazu, Ichihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12230": [
+  {
+   "id": "12230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.1 km²で、千葉県の54市町村中26番目の広さです。",
+    "en": "Yachimata covers about 75.1 km², ranking 26 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市若葉区、佐倉市、東金市、富里市、山武市、酒々井町 です。",
+    "en": "It shares land borders with Wakaba, Sakura, Togane, Tomisato, Sanmu, Shisui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12231": [
+  {
+   "id": "12231-site-Q65270938",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "木下貝層",
+    "en": null
+   },
+   "text": {
+    "ja": "木下貝層は国の天然記念物に指定されています。",
+    "en": "木下貝層 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3316"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q65270938"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q65270938"
+  },
+  {
+   "id": "12231-born-Q11523472",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村田沙耶香",
+    "en": "Sayaka Murata"
+   },
+   "text": {
+    "ja": "村田沙耶香（著作家・短編小説作家、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Sayaka Murata (writer, short story writer, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11523472"
+   },
+   "verification": "wikidata",
+   "qid": "Q11523472"
+  },
+  {
+   "id": "12231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約124.05 km²で、千葉県の54市町村中14番目の広さです。",
+    "en": "Inzai covers about 124.05 km², ranking 14 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12231-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 利根町、成田市、佐倉市、柏市、八千代市、我孫子市 ほか3 です。",
+    "en": "It shares land borders with Tone, Narita, Sakura, Kashiwa, Yachiyo, Abiko and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12232": [
+  {
+   "id": "12232-born-Q762794",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "兵働昭弘",
+    "en": "Akihiro Hyodo"
+   },
+   "text": {
+    "ja": "兵働昭弘（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Akihiro Hyodo (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q762794"
+   },
+   "verification": "wikidata",
+   "qid": "Q762794"
+  },
+  {
+   "id": "12232-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.56 km²で、千葉県の54市町村中41番目の広さです。",
+    "en": "Shiroi covers about 35.56 km², ranking 41 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12232-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 船橋市、柏市、八千代市、鎌ケ谷市、印西市 です。",
+    "en": "It shares land borders with Funabashi, Kashiwa, Yachiyo, Kamagaya, Inzai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12233": [
+  {
+   "id": "12233-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.99 km²で、千葉県の54市町村中33番目の広さです。",
+    "en": "Tomisato covers about 53.99 km², ranking 33 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12233-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 成田市、八街市、山武市、酒々井町、芝山町 です。",
+    "en": "It shares land borders with Narita, Yachimata, Sanmu, Shisui, Shibayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12234": [
+  {
+   "id": "12234-site-Q11585438",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "石堂寺",
+    "en": "Ishidō-ji Temple"
+   },
+   "text": {
+    "ja": "石堂寺（仏教寺院）は国の重要文化財です。",
+    "en": "Ishidō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11585438"
+   },
+   "verification": "wikidata",
+   "qid": "Q11585438"
+  },
+  {
+   "id": "12234-site-Q557396",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "富山",
+    "en": "Mount Tomi"
+   },
+   "text": {
+    "ja": "富山（山）があります。",
+    "en": "Home to Mount Tomi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q557396"
+   },
+   "verification": "wikidata",
+   "qid": "Q557396"
+  },
+  {
+   "id": "12234-site-Q6921601",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "烏場山",
+    "en": "Mount Karasuba"
+   },
+   "text": {
+    "ja": "烏場山（山）があります。",
+    "en": "Home to Mount Karasuba (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921601"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921601"
+  },
+  {
+   "id": "12234-site-Q6800065",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "愛宕山",
+    "en": "Mount Atago"
+   },
+   "text": {
+    "ja": "愛宕山（山）があります。",
+    "en": "Home to Mount Atago (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6800065"
+   },
+   "verification": "wikidata",
+   "qid": "Q6800065"
+  },
+  {
+   "id": "12234-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約230.08 km²で、千葉県の54市町村中5番目の広さです。",
+    "en": "Minamiboso covers about 230.08 km², ranking 5 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12234-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,137もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,137 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12234-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 館山市、鴨川市、鋸南町 です。",
+    "en": "It shares land borders with Tateyama, Kamogawa, Kyonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12235": [
+  {
+   "id": "12235-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.7 km²で、千葉県の54市町村中19番目の広さです。",
+    "en": "Sosa covers about 101.7 km², ranking 19 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12235-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 旭市、香取市、多古町、横芝光町 です。",
+    "en": "It shares land borders with Asahi, Katori, Tako, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12236": [
+  {
+   "id": "12236-site-Q107044863",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "伊能忠敬関係資料",
+    "en": "historical materials related to Inoh Tadataka"
+   },
+   "text": {
+    "ja": "伊能忠敬関係資料（歴史資料）は国宝に指定されています。",
+    "en": "Historical materials related to Inoh Tadataka, a historical materials, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10142"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044863"
+    }
+   ],
+   "period": {
+    "ja": "1957年指定",
+    "en": "designated 1957"
+   },
+   "verification": "official",
+   "qid": "Q107044863"
+  },
+  {
+   "id": "12236-site-Q11383027",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "佐原の町並み",
+    "en": "historic streets of Sawara"
+   },
+   "text": {
+    "ja": "佐原の町並みは国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Historic streets of Sawara is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/45"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11383027"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149551"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11383027"
+  },
+  {
+   "id": "12236-site-Q11379714",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊能忠敬旧宅",
+    "en": "historic house of Inoh Tadataka"
+   },
+   "text": {
+    "ja": "伊能忠敬旧宅（歴史的家屋）は国の史跡に指定されています。",
+    "en": "Historic house of Inoh Tadataka, a historic house, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11379714"
+   },
+   "verification": "wikidata",
+   "qid": "Q11379714"
+  },
+  {
+   "id": "12236-site-Q372380",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "香取神宮",
+    "en": "Katori Jingū"
+   },
+   "text": {
+    "ja": "香取神宮（神社）は国の重要文化財です。",
+    "en": "Katori Jingū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q372380"
+   },
+   "verification": "wikidata",
+   "qid": "Q372380"
+  },
+  {
+   "id": "12236-site-Q11486115",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "府馬の大クス",
+    "en": null
+   },
+   "text": {
+    "ja": "府馬の大クスは国の天然記念物に指定されています。",
+    "en": "府馬の大クス is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/634"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11486115"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11486115"
+  },
+  {
+   "id": "12236-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約262.91 km²で、千葉県の54市町村中4番目の広さです。",
+    "en": "Katori covers about 262.91 km², ranking 4 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12236-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 潮来市、稲敷市、神栖市、成田市、旭市、匝瑳市 ほか3 です。",
+    "en": "It shares land borders with Itako, Inashiki, Kamisu, Narita, Asahi, Sosa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12237": [
+  {
+   "id": "12237-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約147.09 km²で、千葉県の54市町村中10番目の広さです。",
+    "en": "Sanmu covers about 147.09 km², ranking 10 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12237-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 東金市、八街市、富里市、九十九里町、芝山町、横芝光町 です。",
+    "en": "It shares land borders with Togane, Yachimata, Tomisato, Kujukuri, Shibayama, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12238": [
+  {
+   "id": "12238-site-Q124149254",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "太東海浜植物群落",
+    "en": "Taito Seaside Plant Community"
+   },
+   "text": {
+    "ja": "太東海浜植物群落は国の天然記念物に指定されています。",
+    "en": "Taito Seaside Plant Community is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/630"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124149254"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124149254"
+  },
+  {
+   "id": "12238-site-Q11438522",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大聖寺",
+    "en": "Daishō-ji Temple"
+   },
+   "text": {
+    "ja": "大聖寺（仏教寺院）は国の重要文化財です。",
+    "en": "Daishō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11438522"
+   },
+   "period": {
+    "ja": "1248年",
+    "en": "1248"
+   },
+   "verification": "wikidata",
+   "qid": "Q11438522"
+  },
+  {
+   "id": "12238-site-Q3081222",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "清水寺",
+    "en": "Kiyomizu-dera Temple"
+   },
+   "text": {
+    "ja": "清水寺（仏教寺院）があります。",
+    "en": "Home to Kiyomizu-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3081222"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q3081222"
+  },
+  {
+   "id": "12238-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約157.86 km²で、千葉県の54市町村中9番目の広さです。",
+    "en": "Isumi covers about 157.86 km², ranking 9 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12238-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 勝浦市、一宮町、睦沢町、大多喜町、御宿町 です。",
+    "en": "It shares land borders with Katsuura, Ichinomiya, Mutsuzawa, Otaki, Onjuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12239": [
+  {
+   "id": "12239-born-Q236534",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮間あや",
+    "en": "Aya Miyama"
+   },
+   "text": {
+    "ja": "宮間あや（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Aya Miyama (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q236534"
+   },
+   "verification": "wikidata",
+   "qid": "Q236534"
+  },
+  {
+   "id": "12239-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.21 km²で、千葉県の54市町村中31番目の広さです。",
+    "en": "Oamishirasato covers about 58.21 km², ranking 31 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12239-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千葉市緑区、茂原市、東金市、九十九里町、白子町 です。",
+    "en": "It shares land borders with Midori, Mobara, Togane, Kujukuri, Shirako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12322": [
+  {
+   "id": "12322-site-Q11519850",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本佐倉城",
+    "en": "Moto Sakura Castle"
+   },
+   "text": {
+    "ja": "本佐倉城（日本の城）は国の史跡に指定されています。",
+    "en": "Moto Sakura Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11519850"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q11519850"
+  },
+  {
+   "id": "12322-site-Q106492743",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "墨古沢遺跡",
+    "en": "Sumi Furusawa Site"
+   },
+   "text": {
+    "ja": "墨古沢遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Sumi Furusawa Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q106492743"
+   },
+   "verification": "wikidata",
+   "qid": "Q106492743"
+  },
+  {
+   "id": "12322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.05 km²で、千葉県の54市町村中53番目の広さです。",
+    "en": "Shisui covers about 19.05 km², ranking 53 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "印旛郡に属しています（同じ郡：栄町）。",
+    "en": "It belongs to 印旛郡 district, together with Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 成田市、佐倉市、八街市、印西市、富里市 です。",
+    "en": "It shares land borders with Narita, Sakura, Yachimata, Inzai, Tomisato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12329": [
+  {
+   "id": "12329-site-Q11679371",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "龍角寺古墳群",
+    "en": "Ryūgakuji Kofun Cluster"
+   },
+   "text": {
+    "ja": "龍角寺古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ryūgakuji Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11679371"
+   },
+   "verification": "wikidata",
+   "qid": "Q11679371"
+  },
+  {
+   "id": "12329-site-Q11511057",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧御子神家住宅",
+    "en": "Old Mikogami Family House"
+   },
+   "text": {
+    "ja": "旧御子神家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Old Mikogami Family House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511057"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511057"
+  },
+  {
+   "id": "12329-born-Q3246685",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大友慧",
+    "en": "Satoshi Otomo"
+   },
+   "text": {
+    "ja": "大友慧（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Satoshi Otomo (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3246685"
+   },
+   "verification": "wikidata",
+   "qid": "Q3246685"
+  },
+  {
+   "id": "12329-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約32.58 km²で、千葉県の54市町村中44番目の広さです。",
+    "en": "Sakae covers about 32.58 km², ranking 44 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12329-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "印旛郡に属しています（同じ郡：酒々井町）。",
+    "en": "It belongs to 印旛郡 district, together with Shisui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12329-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 河内町、利根町、成田市、印西市 です。",
+    "en": "It shares land borders with Kawachi, Tone, Narita, Inzai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12342": [
+  {
+   "id": "12342-site-Q124285355",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "神崎の大クス",
+    "en": "Kozaki no Okusu"
+   },
+   "text": {
+    "ja": "神崎の大クスは国の天然記念物に指定されています。",
+    "en": "Kozaki no Okusu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/635"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124285355"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/171705"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124285355"
+  },
+  {
+   "id": "12342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.94 km²で、千葉県の54市町村中52番目の広さです。",
+    "en": "Kozaki covers about 19.94 km², ranking 52 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "香取郡に属しています（同じ郡：多古町、東庄町）。",
+    "en": "It belongs to 香取郡 district, together with Tako, Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 稲敷市、河内町、成田市、香取市 です。",
+    "en": "It shares land borders with Inashiki, Kawachi, Narita, Katori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12347": [
+  {
+   "id": "12347-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.96 km²で、千葉県の54市町村中27番目の広さです。",
+    "en": "Tako covers about 72.96 km², ranking 27 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12347-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "香取郡に属しています（同じ郡：神崎町、東庄町）。",
+    "en": "It belongs to 香取郡 district, together with Kozaki, Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12347-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 成田市、匝瑳市、香取市、芝山町、横芝光町 です。",
+    "en": "It shares land borders with Narita, Sosa, Katori, Shibayama, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12349": [
+  {
+   "id": "12349-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.35 km²で、千葉県の54市町村中36番目の広さです。",
+    "en": "Tonosho covers about 46.35 km², ranking 36 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12349-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "香取郡に属しています（同じ郡：神崎町、多古町）。",
+    "en": "It belongs to 香取郡 district, together with Kozaki, Tako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12349-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 神栖市、銚子市、旭市、香取市 です。",
+    "en": "It shares land borders with Kamisu, Choshi, Asahi, Katori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12403": [
+  {
+   "id": "12403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.49 km²で、千葉県の54市町村中48番目の広さです。",
+    "en": "Kujukuri covers about 24.49 km², ranking 48 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山武郡に属しています（同じ郡：芝山町、横芝光町）。",
+    "en": "It belongs to 山武郡 district, together with Shibayama, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 東金市、山武市、大網白里市 です。",
+    "en": "It shares land borders with Togane, Sanmu, Oamishirasato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12409": [
+  {
+   "id": "12409-site-Q11613905",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "航空科学博物館",
+    "en": "Museum of Aeronautical Science"
+   },
+   "text": {
+    "ja": "航空科学博物館（科学館）があります。",
+    "en": "Home to Museum of Aeronautical Science (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11613905"
+   },
+   "verification": "wikidata",
+   "qid": "Q11613905"
+  },
+  {
+   "id": "12409-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.34 km²で、千葉県の54市町村中38番目の広さです。",
+    "en": "Shibayama covers about 43.34 km², ranking 38 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12409-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山武郡に属しています（同じ郡：九十九里町、横芝光町）。",
+    "en": "It belongs to 山武郡 district, together with Kujukuri, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12409-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 成田市、富里市、山武市、多古町、横芝光町 です。",
+    "en": "It shares land borders with Narita, Tomisato, Sanmu, Tako, Yokoshibahikari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12410": [
+  {
+   "id": "12410-site-Q11614635",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "芝山古墳群",
+    "en": "Shibayama Kofun Cluster"
+   },
+   "text": {
+    "ja": "芝山古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Shibayama Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/647"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11614635"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11614635"
+  },
+  {
+   "id": "12410-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.15 km²で、千葉県の54市町村中28番目の広さです。",
+    "en": "Yokoshibahikari covers about 67.15 km², ranking 28 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12410-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山武郡に属しています（同じ郡：九十九里町、芝山町）。",
+    "en": "It belongs to 山武郡 district, together with Kujukuri, Shibayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12410-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 匝瑳市、山武市、多古町、芝山町 です。",
+    "en": "It shares land borders with Sosa, Sanmu, Tako, Shibayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12421": [
+  {
+   "id": "12421-site-Q564302",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "玉前神社",
+    "en": "Tamasaki Shrine"
+   },
+   "text": {
+    "ja": "玉前神社（神社）があります。",
+    "en": "Home to Tamasaki Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q564302"
+   },
+   "verification": "wikidata",
+   "qid": "Q564302"
+  },
+  {
+   "id": "12421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約23.03 km²で、千葉県の54市町村中49番目の広さです。",
+    "en": "Ichinomiya covers about 23.03 km², ranking 49 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：睦沢町、長生村、白子町、長柄町、長南町）。",
+    "en": "It belongs to 長生郡 district, together with Mutsuzawa, Chosei, Shirako, Nagara, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いすみ市、睦沢町、長生村 です。",
+    "en": "It shares land borders with Isumi, Mutsuzawa, Chosei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12422": [
+  {
+   "id": "12422-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.67 km²で、千葉県の54市町村中40番目の広さです。",
+    "en": "Mutsuzawa covers about 35.67 km², ranking 40 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：一宮町、長生村、白子町、長柄町、長南町）。",
+    "en": "It belongs to 長生郡 district, together with Ichinomiya, Chosei, Shirako, Nagara, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、いすみ市、一宮町、長生村、長南町、大多喜町 です。",
+    "en": "It shares land borders with Mobara, Isumi, Ichinomiya, Chosei, Chonan, Otaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12423": [
+  {
+   "id": "12423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.32 km²で、千葉県の54市町村中45番目の広さです。",
+    "en": "Chosei covers about 28.32 km², ranking 45 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：一宮町、睦沢町、白子町、長柄町、長南町）。",
+    "en": "It belongs to 長生郡 district, together with Ichinomiya, Mutsuzawa, Shirako, Nagara, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、一宮町、睦沢町、白子町 です。",
+    "en": "It shares land borders with Mobara, Ichinomiya, Mutsuzawa, Shirako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12424": [
+  {
+   "id": "12424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.56 km²で、千葉県の54市町村中46番目の広さです。",
+    "en": "Shirako covers about 27.56 km², ranking 46 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：一宮町、睦沢町、長生村、長柄町、長南町）。",
+    "en": "It belongs to 長生郡 district, together with Ichinomiya, Mutsuzawa, Chosei, Nagara, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、大網白里市、長生村 です。",
+    "en": "It shares land borders with Mobara, Oamishirasato, Chosei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12426": [
+  {
+   "id": "12426-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.22 km²で、千葉県の54市町村中35番目の広さです。",
+    "en": "Nagara covers about 47.22 km², ranking 35 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12426-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：一宮町、睦沢町、長生村、白子町、長南町）。",
+    "en": "It belongs to 長生郡 district, together with Ichinomiya, Mutsuzawa, Chosei, Shirako, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12426-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、市原市、長南町 です。",
+    "en": "It shares land borders with Mobara, Ichihara, Chonan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12427": [
+  {
+   "id": "12427-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.65 km²で、千葉県の54市町村中29番目の広さです。",
+    "en": "Chonan covers about 65.65 km², ranking 29 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12427-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "長生郡に属しています（同じ郡：一宮町、睦沢町、長生村、白子町、長柄町）。",
+    "en": "It belongs to 長生郡 district, together with Ichinomiya, Mutsuzawa, Chosei, Shirako, Nagara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12427-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茂原市、市原市、睦沢町、長柄町、大多喜町 です。",
+    "en": "It shares land borders with Mobara, Ichihara, Mutsuzawa, Nagara, Otaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12441": [
+  {
+   "id": "12441-site-Q11562207",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "渡辺家住宅",
+    "en": "Watanabe Family's Residence"
+   },
+   "text": {
+    "ja": "渡辺家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Watanabe Family's Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11562207"
+   },
+   "verification": "wikidata",
+   "qid": "Q11562207"
+  },
+  {
+   "id": "12441-site-Q2968402",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "大多喜城",
+    "en": "Ōtaki Castle"
+   },
+   "text": {
+    "ja": "大多喜城（日本の城）があります。",
+    "en": "Home to Ōtaki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968402"
+   },
+   "period": {
+    "ja": "1521年",
+    "en": "1521"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968402"
+  },
+  {
+   "id": "12441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約130.16 km²で、千葉県の54市町村中13番目の広さです。",
+    "en": "Otaki covers about 130.16 km², ranking 13 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "夷隅郡に属しています（同じ郡：御宿町）。",
+    "en": "It belongs to 夷隅郡 district, together with Onjuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 勝浦市、市原市、鴨川市、君津市、いすみ市、睦沢町 ほか1 です。",
+    "en": "It shares land borders with Katsuura, Ichihara, Kamogawa, Kimitsu, Isumi, Mutsuzawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12443": [
+  {
+   "id": "12443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.75 km²で、千葉県の54市町村中47番目の広さです。",
+    "en": "Onjuku covers about 24.75 km², ranking 47 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "夷隅郡に属しています（同じ郡：大多喜町）。",
+    "en": "It belongs to 夷隅郡 district, together with Otaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 勝浦市、いすみ市 です。",
+    "en": "It shares land borders with Katsuura, Isumi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "12463": [
+  {
+   "id": "12463-site-Q5120896",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鋸山",
+    "en": "Mount Nokogiri"
+   },
+   "text": {
+    "ja": "鋸山（山）があります。",
+    "en": "Home to Mount Nokogiri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5120896"
+   },
+   "verification": "wikidata",
+   "qid": "Q5120896"
+  },
+  {
+   "id": "12463-site-Q3341454",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "日本寺",
+    "en": "Nihon-ji Temple"
+   },
+   "text": {
+    "ja": "日本寺（仏教寺院）があります。",
+    "en": "Home to Nihon-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3341454"
+   },
+   "period": {
+    "ja": "725年",
+    "en": "725"
+   },
+   "verification": "wikidata",
+   "qid": "Q3341454"
+  },
+  {
+   "id": "12463-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.28 km²で、千葉県の54市町村中37番目の広さです。",
+    "en": "Kyonan covers about 45.28 km², ranking 37 of 54 in Chiba Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12463-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は39もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 39 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12463-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安房郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 安房郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "12463-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鴨川市、富津市、南房総市 です。",
+    "en": "It shares land borders with Kamogawa, Futtsu, Minamiboso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

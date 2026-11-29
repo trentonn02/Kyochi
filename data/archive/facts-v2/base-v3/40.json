@@ -1,0 +1,6416 @@
+{
+ "40100": [
+  {
+   "id": "40100-site-Q2943310",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "官営八幡製鐵所",
+    "en": "Yawata Steel Works"
+   },
+   "text": {
+    "ja": "官営八幡製鐵所は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Yawata Steel Works is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2943310"
+   },
+   "verification": "wikidata",
+   "qid": "Q2943310"
+  },
+  {
+   "id": "40100-site-Q494894",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "関門海峡",
+    "en": "Kanmon Straits"
+   },
+   "text": {
+    "ja": "関門海峡は文化庁の日本遺産に認定されています。",
+    "en": "Kanmon Straits is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q494894"
+   },
+   "verification": "wikidata",
+   "qid": "Q494894"
+  },
+  {
+   "id": "40100-site-Q11482445",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平尾台",
+    "en": "Hiraodai"
+   },
+   "text": {
+    "ja": "平尾台は国の天然記念物に指定されています。",
+    "en": "Hiraodai is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2642"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11482445"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11482445"
+  },
+  {
+   "id": "40100-site-Q7811554",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "戸畑祇園大山笠",
+    "en": "Tobata Gion Festival"
+   },
+   "text": {
+    "ja": "戸畑祇園大山笠が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Tobata Gion Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7811554"
+   },
+   "verification": "wikidata",
+   "qid": "Q7811554"
+  },
+  {
+   "id": "40100-site-Q115347570",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "夜宮の大珪化木",
+    "en": "Yomiya no dai keikaboku"
+   },
+   "text": {
+    "ja": "夜宮の大珪化木は国の天然記念物に指定されています。",
+    "en": "Yomiya no dai keikaboku is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q115347570"
+   },
+   "verification": "wikidata",
+   "qid": "Q115347570"
+  },
+  {
+   "id": "40100-site-Q7960851",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "若戸大橋",
+    "en": "Wakato Bridge"
+   },
+   "text": {
+    "ja": "若戸大橋（吊橋）は国の重要文化財です。",
+    "en": "Wakato Bridge, a suspension bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7960851"
+   },
+   "verification": "wikidata",
+   "qid": "Q7960851"
+  },
+  {
+   "id": "40100-site-Q7985572",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧松本家住宅",
+    "en": "West Japan Industrial Club"
+   },
+   "text": {
+    "ja": "旧松本家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "West Japan Industrial Club, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7985572"
+   },
+   "verification": "wikidata",
+   "qid": "Q7985572"
+  },
+  {
+   "id": "40100-site-Q17210863",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北九州市旧門司三井倶楽部",
+    "en": "Former Moji Mitsui Club"
+   },
+   "text": {
+    "ja": "北九州市旧門司三井倶楽部（歴史的建造物）は国の重要文化財です。",
+    "en": "Former Moji Mitsui Club, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17210863"
+   },
+   "period": {
+    "ja": "1921年",
+    "en": "1921"
+   },
+   "verification": "wikidata",
+   "qid": "Q17210863"
+  },
+  {
+   "id": "40100-site-Q3297769",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "北九州市立美術館",
+    "en": "Kitakyushu Municipal Museum of Art"
+   },
+   "text": {
+    "ja": "北九州市立美術館（美術館）があります。",
+    "en": "Home to Kitakyushu Municipal Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3297769"
+   },
+   "verification": "wikidata",
+   "qid": "Q3297769"
+  },
+  {
+   "id": "40100-site-Q11581132",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "皿倉山",
+    "en": "Mount Sarakura"
+   },
+   "text": {
+    "ja": "皿倉山（山）があります。",
+    "en": "Home to Mount Sarakura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11581132"
+   },
+   "verification": "wikidata",
+   "qid": "Q11581132"
+  },
+  {
+   "id": "40100-born-Q733535",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平山相太",
+    "en": "Sōta Hirayama"
+   },
+   "text": {
+    "ja": "平山相太（サッカー指導者・サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Sōta Hirayama (association football coach, association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q733535"
+   },
+   "verification": "wikidata",
+   "qid": "Q733535"
+  },
+  {
+   "id": "40100-born-Q2213316",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本田泰人",
+    "en": "Yasuto Honda"
+   },
+   "text": {
+    "ja": "本田泰人（サッカー選手、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuto Honda (association football player, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2213316"
+   },
+   "verification": "wikidata",
+   "qid": "Q2213316"
+  },
+  {
+   "id": "40100-born-Q558825",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本山雅志",
+    "en": "Masashi Motoyama"
+   },
+   "text": {
+    "ja": "本山雅志（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Masashi Motoyama (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558825"
+   },
+   "verification": "wikidata",
+   "qid": "Q558825"
+  },
+  {
+   "id": "40100-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福岡県の60市町村の中で最も広い自治体です（約493.56 km²）。",
+    "en": "Kitakyushu is the largest of the 60 municipalities of Fukuoka Prefecture by area (about 493.56 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 直方市、行橋市、中間市、芦屋町、水巻町、鞍手町 ほか4 です。",
+    "en": "It shares land borders with Nogata, Yukuhashi, Nakama, Ashiya, Mizumaki, Kurate and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40101": [
+  {
+   "id": "40101-site-Q17210863",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "北九州市旧門司三井倶楽部",
+    "en": "Former Moji Mitsui Club"
+   },
+   "text": {
+    "ja": "北九州市旧門司三井倶楽部（歴史的建造物）は国の重要文化財です。",
+    "en": "Former Moji Mitsui Club, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17210863"
+   },
+   "period": {
+    "ja": "1921年",
+    "en": "1921"
+   },
+   "verification": "wikidata",
+   "qid": "Q17210863"
+  },
+  {
+   "id": "40101-site-Q498698",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "和布刈神社",
+    "en": "Mekari Shrine"
+   },
+   "text": {
+    "ja": "和布刈神社（神社）があります。",
+    "en": "Home to Mekari Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q498698"
+   },
+   "verification": "wikidata",
+   "qid": "Q498698"
+  },
+  {
+   "id": "40101-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Moji shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40101-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は21もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 21 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40103": [
+  {
+   "id": "40103-site-Q7960851",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "若戸大橋",
+    "en": "Wakato Bridge"
+   },
+   "text": {
+    "ja": "若戸大橋（吊橋）は国の重要文化財です。",
+    "en": "Wakato Bridge, a suspension bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7960851"
+   },
+   "verification": "wikidata",
+   "qid": "Q7960851"
+  },
+  {
+   "id": "40103-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は73もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 73 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市八幡西区、芦屋町、水巻町 です。",
+    "en": "It shares land borders with Yahatanishi, Ashiya, Mizumaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40105": [
+  {
+   "id": "40105-site-Q7811554",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "戸畑祇園大山笠",
+    "en": "Tobata Gion Festival"
+   },
+   "text": {
+    "ja": "戸畑祇園大山笠が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Tobata Gion Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7811554"
+   },
+   "verification": "wikidata",
+   "qid": "Q7811554"
+  },
+  {
+   "id": "40105-site-Q115347570",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "夜宮の大珪化木",
+    "en": "Yomiya no dai keikaboku"
+   },
+   "text": {
+    "ja": "夜宮の大珪化木は国の天然記念物に指定されています。",
+    "en": "Yomiya no dai keikaboku is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q115347570"
+   },
+   "verification": "wikidata",
+   "qid": "Q115347570"
+  },
+  {
+   "id": "40105-site-Q7960851",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "若戸大橋",
+    "en": "Wakato Bridge"
+   },
+   "text": {
+    "ja": "若戸大橋（吊橋）は国の重要文化財です。",
+    "en": "Wakato Bridge, a suspension bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7960851"
+   },
+   "verification": "wikidata",
+   "qid": "Q7960851"
+  },
+  {
+   "id": "40105-site-Q7985572",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧松本家住宅",
+    "en": "West Japan Industrial Club"
+   },
+   "text": {
+    "ja": "旧松本家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "West Japan Industrial Club, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7985572"
+   },
+   "verification": "wikidata",
+   "qid": "Q7985572"
+  },
+  {
+   "id": "40105-site-Q3297769",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "北九州市立美術館",
+    "en": "Kitakyushu Municipal Museum of Art"
+   },
+   "text": {
+    "ja": "北九州市立美術館（美術館）があります。",
+    "en": "Home to Kitakyushu Municipal Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3297769"
+   },
+   "verification": "wikidata",
+   "qid": "Q3297769"
+  },
+  {
+   "id": "40105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市八幡東区 です。",
+    "en": "It shares land borders with Yahatahigashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40106": [
+  {
+   "id": "40106-site-Q581644",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "小倉城",
+    "en": "Kokura Castle"
+   },
+   "text": {
+    "ja": "小倉城（日本の城）があります。",
+    "en": "Home to Kokura Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q581644"
+   },
+   "period": {
+    "ja": "1602年",
+    "en": "1602"
+   },
+   "verification": "wikidata",
+   "qid": "Q581644"
+  },
+  {
+   "id": "40106-site-Q17210881",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "北九州市立松本清張記念館",
+    "en": "Matsumoto Seicho Memorial Museum"
+   },
+   "text": {
+    "ja": "北九州市立松本清張記念館（文学館）があります。",
+    "en": "Home to Matsumoto Seicho Memorial Museum (literary museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17210881"
+   },
+   "verification": "wikidata",
+   "qid": "Q17210881"
+  },
+  {
+   "id": "40106-site-Q17210872",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ミクニワールドスタジアム北九州",
+    "en": "Mikuni World Stadium Kitakyūshū"
+   },
+   "text": {
+    "ja": "ミクニワールドスタジアム北九州（スタジアム）があります。",
+    "en": "Home to Mikuni World Stadium Kitakyūshū (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17210872"
+   },
+   "verification": "wikidata",
+   "qid": "Q17210872"
+  },
+  {
+   "id": "40106-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は24もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 24 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区 です。",
+    "en": "It shares land borders with Kokuraminami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40107": [
+  {
+   "id": "40107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉北区、北九州市八幡東区、北九州市八幡西区、直方市、行橋市、香春町 ほか3 です。",
+    "en": "It shares land borders with Kokurakita, Yahatahigashi, Yahatanishi, Nogata, Yukuhashi, Kawara and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40108": [
+  {
+   "id": "40108-site-Q2943310",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "官営八幡製鐵所",
+    "en": "Yawata Steel Works"
+   },
+   "text": {
+    "ja": "官営八幡製鐵所は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Yawata Steel Works is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2943310"
+   },
+   "verification": "wikidata",
+   "qid": "Q2943310"
+  },
+  {
+   "id": "40108-site-Q107185113",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "南河内橋",
+    "en": null
+   },
+   "text": {
+    "ja": "南河内橋（レンズトラス橋）は国の重要文化財です。",
+    "en": "南河内橋, a lenticular truss bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004164"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107185113"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203059"
+    }
+   ],
+   "period": {
+    "ja": "2006年指定",
+    "en": "designated 2006"
+   },
+   "verification": "official",
+   "qid": "Q107185113"
+  },
+  {
+   "id": "40108-site-Q11581132",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "皿倉山",
+    "en": "Mount Sarakura"
+   },
+   "text": {
+    "ja": "皿倉山（山）があります。",
+    "en": "Home to Mount Sarakura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11581132"
+   },
+   "verification": "wikidata",
+   "qid": "Q11581132"
+  },
+  {
+   "id": "40108-site-Q18458746",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "河内藤園",
+    "en": "Kawachi Wisteria Garden"
+   },
+   "text": {
+    "ja": "河内藤園（フラワー・ガーデン）があります。",
+    "en": "Home to Kawachi Wisteria Garden (flower garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18458746"
+   },
+   "verification": "wikidata",
+   "qid": "Q18458746"
+  },
+  {
+   "id": "40108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市戸畑区、北九州市小倉南区、北九州市八幡西区 です。",
+    "en": "It shares land borders with Tobata, Kokuraminami, Yahatanishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40109": [
+  {
+   "id": "40109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市若松区、北九州市小倉南区、北九州市八幡東区、直方市、中間市、水巻町 ほか1 です。",
+    "en": "It shares land borders with Wakamatsu, Kokuraminami, Yahatahigashi, Nogata, Nakama, Mizumaki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40130": [
+  {
+   "id": "40130-site-Q22120259",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "へし切長谷部",
+    "en": "Heshikiri Hasebe"
+   },
+   "text": {
+    "ja": "へし切長谷部（打刀）は国宝に指定されています。",
+    "en": "Heshikiri Hasebe, an uchigatana, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/385"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22120259"
+    }
+   ],
+   "period": {
+    "ja": "1936年指定",
+    "en": "designated 1936"
+   },
+   "verification": "official",
+   "qid": "Q22120259"
+  },
+  {
+   "id": "40130-site-Q2154769",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "元寇防塁",
+    "en": "Genkō Bōrui"
+   },
+   "text": {
+    "ja": "元寇防塁（防塁）は国の史跡に指定されています。",
+    "en": "Genkō Bōrui, a bōrui, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2619"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2154769"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2154769"
+  },
+  {
+   "id": "40130-site-Q1749262",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "博多祇園山笠",
+    "en": "Hakata Gion Yamakasa Festival"
+   },
+   "text": {
+    "ja": "博多祇園山笠が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Hakata Gion Yamakasa Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1749262"
+   },
+   "verification": "wikidata",
+   "qid": "Q1749262"
+  },
+  {
+   "id": "40130-site-Q17215101",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野方遺跡",
+    "en": "Nokata Site"
+   },
+   "text": {
+    "ja": "野方遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nokata Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2671"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17215101"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139544"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17215101"
+  },
+  {
+   "id": "40130-site-Q113698144",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "長垂の含紅雲母ペグマタイト岩脈",
+    "en": "Pegmatite dikes of Nagatare"
+   },
+   "text": {
+    "ja": "長垂の含紅雲母ペグマタイト岩脈は国の天然記念物に指定されています。",
+    "en": "Pegmatite dikes of Nagatare is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2624"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113698144"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162388"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q113698144"
+  },
+  {
+   "id": "40130-site-Q115215398",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "名島の檣石",
+    "en": "Hobashiraishi Stones in Najima"
+   },
+   "text": {
+    "ja": "名島の檣石は国の天然記念物に指定されています。",
+    "en": "Hobashiraishi Stones in Najima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2625"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q115215398"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q115215398"
+  },
+  {
+   "id": "40130-site-Q123224009",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "博多遺跡",
+    "en": "Hakata Site"
+   },
+   "text": {
+    "ja": "博多遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hakata Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004192"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123224009"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/604830"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123224009"
+  },
+  {
+   "id": "40130-site-Q11408926",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "博多どんたく",
+    "en": "Hakata Dontaku"
+   },
+   "text": {
+    "ja": "博多どんたくが行われます。",
+    "en": "Hakata Dontaku is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11408926"
+   },
+   "verification": "wikidata",
+   "qid": "Q11408926"
+  },
+  {
+   "id": "40130-site-Q714742",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "筥崎宮",
+    "en": "Hakozaki Shrine"
+   },
+   "text": {
+    "ja": "筥崎宮（神社）は国の重要文化財です。",
+    "en": "Hakozaki Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714742"
+   },
+   "period": {
+    "ja": "923年",
+    "en": "923"
+   },
+   "verification": "wikidata",
+   "qid": "Q714742"
+  },
+  {
+   "id": "40130-site-Q1366106",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東平尾公園博多の森球技場",
+    "en": "Hakatanomori Football Stadium"
+   },
+   "text": {
+    "ja": "東平尾公園博多の森球技場（多目的スタジアム）があります。",
+    "en": "Home to Hakatanomori Football Stadium (multi-purpose stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1366106"
+   },
+   "verification": "wikidata",
+   "qid": "Q1366106"
+  },
+  {
+   "id": "40130-born-Q8056214",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大隅良典",
+    "en": "Yoshinori Ohsumi"
+   },
+   "text": {
+    "ja": "大隅良典（生物学者、1945年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshinori Ohsumi (biologist, b. 1945)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8056214"
+   },
+   "verification": "wikidata",
+   "qid": "Q8056214"
+  },
+  {
+   "id": "40130-born-Q188111",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "浜崎あゆみ",
+    "en": "Ayumi Hamasaki"
+   },
+   "text": {
+    "ja": "浜崎あゆみ（スポークスパーソン・著作家、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Ayumi Hamasaki (spokesperson, writer, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q188111"
+   },
+   "verification": "wikidata",
+   "qid": "Q188111"
+  },
+  {
+   "id": "40130-born-Q21286402",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "冨安健洋",
+    "en": "Takehiro Tomiyasu"
+   },
+   "text": {
+    "ja": "冨安健洋（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Takehiro Tomiyasu (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21286402"
+   },
+   "verification": "wikidata",
+   "qid": "Q21286402"
+  },
+  {
+   "id": "40130-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約344.37 km²で、福岡県の60市町村中3番目の広さです。",
+    "en": "Fukuoka covers about 344.37 km², ranking 3 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40130-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 春日市、大野城市、糸島市、那珂川市、宇美町、志免町 ほか5 です。",
+    "en": "It shares land borders with Kasuga, Onojo, Itoshima, Nakagawa, Umi, Shime and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40131": [
+  {
+   "id": "40131-site-Q115215398",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "名島の檣石",
+    "en": "Hobashiraishi Stones in Najima"
+   },
+   "text": {
+    "ja": "名島の檣石は国の天然記念物に指定されています。",
+    "en": "Hobashiraishi Stones in Najima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2625"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q115215398"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q115215398"
+  },
+  {
+   "id": "40131-site-Q714742",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "筥崎宮",
+    "en": "Hakozaki Shrine"
+   },
+   "text": {
+    "ja": "筥崎宮（神社）は国の重要文化財です。",
+    "en": "Hakozaki Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q714742"
+   },
+   "period": {
+    "ja": "923年",
+    "en": "923"
+   },
+   "verification": "wikidata",
+   "qid": "Q714742"
+  },
+  {
+   "id": "40131-site-Q631373",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "香椎宮",
+    "en": "Kashii-gū"
+   },
+   "text": {
+    "ja": "香椎宮（神社）は国の重要文化財です。",
+    "en": "Kashii-gū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q631373"
+   },
+   "period": {
+    "ja": "725年",
+    "en": "725"
+   },
+   "verification": "wikidata",
+   "qid": "Q631373"
+  },
+  {
+   "id": "40131-site-Q3077260",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "志賀島",
+    "en": "Shika Island"
+   },
+   "text": {
+    "ja": "志賀島（陸繋島）があります。",
+    "en": "Home to Shika Island (tied island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077260"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077260"
+  },
+  {
+   "id": "40131-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は305もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 305 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40131-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、志免町、久山町、粕屋町 です。",
+    "en": "It shares land borders with Hakata, Shime, Hisayama, Kasuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40132": [
+  {
+   "id": "40132-site-Q1749262",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "博多祇園山笠",
+    "en": "Hakata Gion Yamakasa Festival"
+   },
+   "text": {
+    "ja": "博多祇園山笠が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Hakata Gion Yamakasa Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1749262"
+   },
+   "verification": "wikidata",
+   "qid": "Q1749262"
+  },
+  {
+   "id": "40132-site-Q11532469",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "板付遺跡",
+    "en": "Itazuke Site"
+   },
+   "text": {
+    "ja": "板付遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Itazuke Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2675"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11532469"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162438"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11532469"
+  },
+  {
+   "id": "40132-site-Q125701009",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金隈遺跡",
+    "en": "Kanenokuma Site"
+   },
+   "text": {
+    "ja": "金隈遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kanenokuma Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2663"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125701009"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q125701009"
+  },
+  {
+   "id": "40132-site-Q103946162",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "比恵遺跡",
+    "en": "Hie Site"
+   },
+   "text": {
+    "ja": "比恵遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hie Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3304"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q103946162"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164501"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q103946162"
+  },
+  {
+   "id": "40132-site-Q123486959",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "櫛田の銀杏",
+    "en": "Kushida Ginkgo"
+   },
+   "text": {
+    "ja": "櫛田の銀杏は国の天然記念物に指定されています。",
+    "en": "Kushida Ginkgo is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123486959"
+   },
+   "verification": "wikidata",
+   "qid": "Q123486959"
+  },
+  {
+   "id": "40132-site-Q29682",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "住吉神社",
+    "en": "Sumiyoshi Shrine"
+   },
+   "text": {
+    "ja": "住吉神社（住吉神社）は国の重要文化財です。",
+    "en": "Sumiyoshi Shrine, a Sumiyoshi shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29682"
+   },
+   "verification": "wikidata",
+   "qid": "Q29682"
+  },
+  {
+   "id": "40132-site-Q1366106",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東平尾公園博多の森球技場",
+    "en": "Hakatanomori Football Stadium"
+   },
+   "text": {
+    "ja": "東平尾公園博多の森球技場（多目的スタジアム）があります。",
+    "en": "Home to Hakatanomori Football Stadium (multi-purpose stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1366106"
+   },
+   "verification": "wikidata",
+   "qid": "Q1366106"
+  },
+  {
+   "id": "40132-site-Q3511678",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "崇福寺",
+    "en": "Sōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "崇福寺（仏教寺院）があります。",
+    "en": "Home to Sōfuku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3511678"
+   },
+   "period": {
+    "ja": "1240年",
+    "en": "1240"
+   },
+   "verification": "wikidata",
+   "qid": "Q3511678"
+  },
+  {
+   "id": "40132-site-Q1568000",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "博多ポートタワー",
+    "en": "Hakata Port Tower"
+   },
+   "text": {
+    "ja": "博多ポートタワー（展望塔）があります。",
+    "en": "Home to Hakata Port Tower (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1568000"
+   },
+   "period": {
+    "ja": "1964年",
+    "en": "1964"
+   },
+   "verification": "wikidata",
+   "qid": "Q1568000"
+  },
+  {
+   "id": "40132-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市東区、福岡市中央区、福岡市南区、春日市、大野城市、宇美町 ほか1 です。",
+    "en": "It shares land borders with Higashi, Chuo, Minami, Kasuga, Onojo, Umi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40133": [
+  {
+   "id": "40133-site-Q1143944",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福岡城",
+    "en": "Fukuoka Castle"
+   },
+   "text": {
+    "ja": "福岡城（日本の城）は国の史跡に指定されています。",
+    "en": "Fukuoka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1143944"
+   },
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "wikidata",
+   "qid": "Q1143944"
+  },
+  {
+   "id": "40133-site-Q1749262",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "博多祇園山笠",
+    "en": "Hakata Gion Yamakasa Festival"
+   },
+   "text": {
+    "ja": "博多祇園山笠が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Hakata Gion Yamakasa Festival is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1749262"
+   },
+   "verification": "wikidata",
+   "qid": "Q1749262"
+  },
+  {
+   "id": "40133-site-Q11675677",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鴻臚館",
+    "en": "Kōrokan"
+   },
+   "text": {
+    "ja": "鴻臚館（遺跡）は国の史跡に指定されています。",
+    "en": "Kōrokan, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11675677"
+   },
+   "verification": "wikidata",
+   "qid": "Q11675677"
+  },
+  {
+   "id": "40133-site-Q116947292",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福岡城跡4号堀",
+    "en": "4th Moat of Fukuoka Castle"
+   },
+   "text": {
+    "ja": "福岡城跡4号堀（日本の城）は国の史跡に指定されています。",
+    "en": "4th Moat of Fukuoka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q116947292"
+   },
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "wikidata",
+   "qid": "Q116947292"
+  },
+  {
+   "id": "40133-site-Q85882853",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "福岡市赤煉瓦文化館",
+    "en": "Fukuoka City Akarenga Cultural Center"
+   },
+   "text": {
+    "ja": "福岡市赤煉瓦文化館（歴史的建造物）は国の重要文化財です。",
+    "en": "Fukuoka City Akarenga Cultural Center, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85882853"
+   },
+   "period": {
+    "ja": "1909年",
+    "en": "1909"
+   },
+   "verification": "wikidata",
+   "qid": "Q85882853"
+  },
+  {
+   "id": "40133-site-Q11592457",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧福岡県公会堂貴賓館",
+    "en": "Former Fukuoka Prefecture Public Hall Distinguished Guest House"
+   },
+   "text": {
+    "ja": "旧福岡県公会堂貴賓館（歴史的家屋）は国の重要文化財です。",
+    "en": "Former Fukuoka Prefecture Public Hall Distinguished Guest House, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11592457"
+   },
+   "verification": "wikidata",
+   "qid": "Q11592457"
+  },
+  {
+   "id": "40133-site-Q1365961",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福岡ドーム",
+    "en": "Fukuoka Dome"
+   },
+   "text": {
+    "ja": "福岡ドーム（ドーム球場）があります。",
+    "en": "Home to Fukuoka Dome (domed stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1365961"
+   },
+   "verification": "wikidata",
+   "qid": "Q1365961"
+  },
+  {
+   "id": "40133-site-Q847033",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "福岡タワー",
+    "en": "Fukuoka Tower"
+   },
+   "text": {
+    "ja": "福岡タワー（展望塔）があります。",
+    "en": "Home to Fukuoka Tower (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q847033"
+   },
+   "period": {
+    "ja": "1987年",
+    "en": "1987"
+   },
+   "verification": "wikidata",
+   "qid": "Q847033"
+  },
+  {
+   "id": "40133-site-Q3073273",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福岡市美術館",
+    "en": "Fukuoka Art Museum"
+   },
+   "text": {
+    "ja": "福岡市美術館（美術館）があります。",
+    "en": "Home to Fukuoka Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3073273"
+   },
+   "verification": "wikidata",
+   "qid": "Q3073273"
+  },
+  {
+   "id": "40133-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、福岡市南区、福岡市城南区、福岡市早良区 です。",
+    "en": "It shares land borders with Hakata, Minami, Jonan, Sawara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40134": [
+  {
+   "id": "40134-site-Q11554344",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "油山",
+    "en": "Mount Abura"
+   },
+   "text": {
+    "ja": "油山（山）があります。",
+    "en": "Home to Mount Abura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554344"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554344"
+  },
+  {
+   "id": "40134-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、福岡市中央区、福岡市城南区、福岡市早良区、春日市、那珂川市 です。",
+    "en": "It shares land borders with Hakata, Chuo, Jonan, Sawara, Kasuga, Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40135": [
+  {
+   "id": "40135-site-Q17215101",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野方遺跡",
+    "en": "Nokata Site"
+   },
+   "text": {
+    "ja": "野方遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nokata Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2671"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17215101"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139544"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17215101"
+  },
+  {
+   "id": "40135-site-Q113698144",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "長垂の含紅雲母ペグマタイト岩脈",
+    "en": "Pegmatite dikes of Nagatare"
+   },
+   "text": {
+    "ja": "長垂の含紅雲母ペグマタイト岩脈は国の天然記念物に指定されています。",
+    "en": "Pegmatite dikes of Nagatare is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2624"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113698144"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162388"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q113698144"
+  },
+  {
+   "id": "40135-site-Q105700894",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "今山遺跡",
+    "en": "Imayama Site"
+   },
+   "text": {
+    "ja": "今山遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Imayama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2691"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105700894"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139564"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105700894"
+  },
+  {
+   "id": "40135-site-Q103946619",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "今宿古墳群",
+    "en": "Imajuku Kofun Group"
+   },
+   "text": {
+    "ja": "今宿古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Imajuku Kofun Group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2614"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q103946619"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q103946619"
+  },
+  {
+   "id": "40135-site-Q10859834",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "能古島",
+    "en": "Noko Island"
+   },
+   "text": {
+    "ja": "能古島（島）があります。",
+    "en": "Home to Noko Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10859834"
+   },
+   "verification": "wikidata",
+   "qid": "Q10859834"
+  },
+  {
+   "id": "40135-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は630もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 630 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40135-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市早良区、糸島市 です。",
+    "en": "It shares land borders with Sawara, Itoshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40136": [
+  {
+   "id": "40136-site-Q11592423",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "福岡東洋陶磁美術館",
+    "en": "Fukuoka Oriental Ceramics Museum"
+   },
+   "text": {
+    "ja": "福岡東洋陶磁美術館（陶芸美術館）があります。",
+    "en": "Home to Fukuoka Oriental Ceramics Museum (ceramics museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11592423"
+   },
+   "verification": "wikidata",
+   "qid": "Q11592423"
+  },
+  {
+   "id": "40136-site-Q11554344",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "油山",
+    "en": "Mount Abura"
+   },
+   "text": {
+    "ja": "油山（山）があります。",
+    "en": "Home to Mount Abura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554344"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554344"
+  },
+  {
+   "id": "40136-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市中央区、福岡市南区、福岡市早良区 です。",
+    "en": "It shares land borders with Chuo, Minami, Sawara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40137": [
+  {
+   "id": "40137-site-Q847033",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "福岡タワー",
+    "en": "Fukuoka Tower"
+   },
+   "text": {
+    "ja": "福岡タワー（展望塔）があります。",
+    "en": "Home to Fukuoka Tower (observation tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q847033"
+   },
+   "period": {
+    "ja": "1987年",
+    "en": "1987"
+   },
+   "verification": "wikidata",
+   "qid": "Q847033"
+  },
+  {
+   "id": "40137-site-Q8528436",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "脊振山",
+    "en": "Mount Sefuri"
+   },
+   "text": {
+    "ja": "脊振山（山）があります。",
+    "en": "Home to Mount Sefuri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8528436"
+   },
+   "verification": "wikidata",
+   "qid": "Q8528436"
+  },
+  {
+   "id": "40137-site-Q11554344",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "油山",
+    "en": "Mount Abura"
+   },
+   "text": {
+    "ja": "油山（山）があります。",
+    "en": "Home to Mount Abura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11554344"
+   },
+   "verification": "wikidata",
+   "qid": "Q11554344"
+  },
+  {
+   "id": "40137-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市中央区、福岡市南区、福岡市西区、福岡市城南区、糸島市、那珂川市 ほか3 です。",
+    "en": "It shares land borders with Chuo, Minami, Nishi, Jonan, Itoshima, Nakagawa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40202": [
+  {
+   "id": "40202-site-Q11356133",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "三池港",
+    "en": "Port of Miike"
+   },
+   "text": {
+    "ja": "三池港は、世界遺産の構成資産です。",
+    "en": "Port of Miike is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11356133"
+   },
+   "verification": "wikidata",
+   "qid": "Q11356133"
+  },
+  {
+   "id": "40202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約81.67 km²で、福岡県の60市町村中18番目の広さです。",
+    "en": "Omuta covers about 81.67 km², ranking 18 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは みやま市、荒尾市、南関町 です。",
+    "en": "It shares land borders with Miyama, Arao, Nankan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40203": [
+  {
+   "id": "40203-site-Q125213837",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "筑後国府",
+    "en": "Chikugo Kokufu"
+   },
+   "text": {
+    "ja": "筑後国府（国府）は国の史跡に指定されています。",
+    "en": "Chikugo Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2693"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125213837"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202906"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q125213837"
+  },
+  {
+   "id": "40203-site-Q11549083",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "水縄断層",
+    "en": "Minō Fault"
+   },
+   "text": {
+    "ja": "水縄断層は国の天然記念物に指定されています。",
+    "en": "Minō Fault is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2694"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11549083"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11549083"
+  },
+  {
+   "id": "40203-site-Q109357697",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浦山古墳",
+    "en": "Urayama Kofun"
+   },
+   "text": {
+    "ja": "浦山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Urayama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2641"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109357697"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173245"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109357697"
+  },
+  {
+   "id": "40203-site-Q124818740",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田主丸古墳群",
+    "en": "Tanushimaru Kofun Cluster"
+   },
+   "text": {
+    "ja": "田主丸古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tanushimaru Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2656"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124818740"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217649"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124818740"
+  },
+  {
+   "id": "40203-site-Q715647",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "高良大社",
+    "en": "Kōra Taisha"
+   },
+   "text": {
+    "ja": "高良大社（神社）は国の重要文化財です。",
+    "en": "Kōra Taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q715647"
+   },
+   "verification": "wikidata",
+   "qid": "Q715647"
+  },
+  {
+   "id": "40203-site-Q17866872",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "梅林寺",
+    "en": "Bairin-ji Temple"
+   },
+   "text": {
+    "ja": "梅林寺（仏教寺院）は国の重要文化財です。",
+    "en": "Bairin-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17866872"
+   },
+   "verification": "wikidata",
+   "qid": "Q17866872"
+  },
+  {
+   "id": "40203-site-Q8342364",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "久留米城",
+    "en": "Kurume Castle"
+   },
+   "text": {
+    "ja": "久留米城（日本の城）があります。",
+    "en": "Home to Kurume Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8342364"
+   },
+   "period": {
+    "ja": "1600年",
+    "en": "1600"
+   },
+   "verification": "wikidata",
+   "qid": "Q8342364"
+  },
+  {
+   "id": "40203-site-Q11586698",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "久留米市美術館",
+    "en": "Kurume City Art Museum"
+   },
+   "text": {
+    "ja": "久留米市美術館（美術館）があります。",
+    "en": "Home to Kurume City Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11586698"
+   },
+   "verification": "wikidata",
+   "qid": "Q11586698"
+  },
+  {
+   "id": "40203-born-Q284007",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松田聖子",
+    "en": "Seiko Matsuda"
+   },
+   "text": {
+    "ja": "松田聖子（歌手・シンガーソングライター、1962年生まれ）の出生地です。",
+    "en": "Birthplace of Seiko Matsuda (singer, singer-songwriter, b. 1962)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q284007"
+   },
+   "verification": "wikidata",
+   "qid": "Q284007"
+  },
+  {
+   "id": "40203-born-Q762778",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "金古聖司",
+    "en": "Seiji Kaneko"
+   },
+   "text": {
+    "ja": "金古聖司（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Seiji Kaneko (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q762778"
+   },
+   "verification": "wikidata",
+   "qid": "Q762778"
+  },
+  {
+   "id": "40203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約230.58 km²で、福岡県の60市町村中5番目の広さです。",
+    "en": "Kurume covers about 230.58 km², ranking 5 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八女市、筑後市、大川市、小郡市、うきは市、大刀洗町 ほか5 です。",
+    "en": "It shares land borders with Yame, Chikugo, Okawa, Ogori, Ukiha, Tachiarai and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40204": [
+  {
+   "id": "40204-born-Q2360110",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小島宏美",
+    "en": "Hiromi Kojima"
+   },
+   "text": {
+    "ja": "小島宏美（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Hiromi Kojima (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2360110"
+   },
+   "verification": "wikidata",
+   "qid": "Q2360110"
+  },
+  {
+   "id": "40204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.58 km²で、福岡県の60市町村中24番目の広さです。",
+    "en": "Nogata covers about 61.58 km², ranking 24 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、北九州市八幡西区、飯塚市、宮若市、小竹町、鞍手町 ほか1 です。",
+    "en": "It shares land borders with Kokuraminami, Yahatanishi, Iizuka, Miyawaka, Kotake, Kurate and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40205": [
+  {
+   "id": "40205-site-Q60986841",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鹿毛馬神籠石",
+    "en": "Kagenouma Kōgoishi"
+   },
+   "text": {
+    "ja": "鹿毛馬神籠石（朝鮮式山城）は国の史跡に指定されています。",
+    "en": "Kagenouma Kōgoishi, a Korean-style fortress in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2639"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q60986841"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206543"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q60986841"
+  },
+  {
+   "id": "40205-site-Q109359748",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大分廃寺",
+    "en": "Daibu temple ruins"
+   },
+   "text": {
+    "ja": "大分廃寺（遺跡）は国の史跡に指定されています。",
+    "en": "Daibu temple ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2636"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109359748"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211360"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109359748"
+  },
+  {
+   "id": "40205-site-Q11510916",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧伊藤伝右衛門邸",
+    "en": "Old Ito Den-emon Residence"
+   },
+   "text": {
+    "ja": "旧伊藤伝右衛門邸は国の名勝に指定されています。",
+    "en": "Old Ito Den-emon Residence is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11510916"
+   },
+   "verification": "wikidata",
+   "qid": "Q11510916"
+  },
+  {
+   "id": "40205-born-Q132596",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "麻生太郎",
+    "en": "Tarō Asō"
+   },
+   "text": {
+    "ja": "麻生太郎（起業家・政治家、1940年生まれ）の出生地です。",
+    "en": "Birthplace of Tarō Asō (entrepreneur, politician, b. 1940)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q132596"
+   },
+   "verification": "wikidata",
+   "qid": "Q132596"
+  },
+  {
+   "id": "40205-born-Q247942",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "手島和希",
+    "en": "Kazuki Teshima"
+   },
+   "text": {
+    "ja": "手島和希（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuki Teshima (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q247942"
+   },
+   "verification": "wikidata",
+   "qid": "Q247942"
+  },
+  {
+   "id": "40205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.52 km²で、福岡県の60市町村中7番目の広さです。",
+    "en": "Iizuka covers about 214.52 km², ranking 7 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 直方市、田川市、筑紫野市、宮若市、嘉麻市、宇美町 ほか7 です。",
+    "en": "It shares land borders with Nogata, Tagawa, Chikushino, Miyawaka, Kama, Umi and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40206": [
+  {
+   "id": "40206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約54.66 km²で、福岡県の60市町村中25番目の広さです。",
+    "en": "Tagawa covers about 54.66 km², ranking 25 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、嘉麻市、香春町、糸田町、川崎町、大任町 ほか1 です。",
+    "en": "It shares land borders with Iizuka, Kama, Kawara, Itoda, Kawasaki, Oto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40207": [
+  {
+   "id": "40207-site-Q11598174",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "立花氏庭園",
+    "en": "Tachibana Garden"
+   },
+   "text": {
+    "ja": "立花氏庭園は国の名勝に指定されています。",
+    "en": "Tachibana Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2681"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11598174"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11598174"
+  },
+  {
+   "id": "40207-site-Q11511059",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧戸島家住宅",
+    "en": "Former Residence of the Toshima Family"
+   },
+   "text": {
+    "ja": "旧戸島家住宅は国の名勝に指定されています。",
+    "en": "Former Residence of the Toshima Family is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511059"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511059"
+  },
+  {
+   "id": "40207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約77.35 km²で、福岡県の60市町村中19番目の広さです。",
+    "en": "Yanagawa covers about 77.35 km², ranking 19 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 筑後市、大川市、みやま市、大木町、佐賀市 です。",
+    "en": "It shares land borders with Chikugo, Okawa, Miyama, Oki, Saga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40210": [
+  {
+   "id": "40210-site-Q132816810",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "武装石人",
+    "en": "Sekijin from Tsurumiyama Kofun"
+   },
+   "text": {
+    "ja": "武装石人（石人）は国の重要文化財です。",
+    "en": "Sekijin from Tsurumiyama Kofun, a sekijin, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011450"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132816810"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/223238"
+    }
+   ],
+   "period": {
+    "ja": "2010年指定",
+    "en": "designated 2010"
+   },
+   "verification": "official",
+   "qid": "Q132816810"
+  },
+  {
+   "id": "40210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約483.74 km²で、福岡県の60市町村中2番目の広さです。",
+    "en": "Yame covers about 483.74 km², ranking 2 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、筑後市、うきは市、みやま市、広川町、山鹿市 ほか2 です。",
+    "en": "It shares land borders with Kurume, Chikugo, Ukiha, Miyama, Hirokawa, Yamaga and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40211": [
+  {
+   "id": "40211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.9 km²で、福岡県の60市町村中34番目の広さです。",
+    "en": "Chikugo covers about 41.9 km², ranking 34 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、柳川市、八女市、みやま市、大木町、広川町 です。",
+    "en": "It shares land borders with Kurume, Yanagawa, Yame, Miyama, Oki, Hirokawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40212": [
+  {
+   "id": "40212-born-Q1092227",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "古賀正紘",
+    "en": "Masahiro Koga"
+   },
+   "text": {
+    "ja": "古賀正紘（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Masahiro Koga (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092227"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092227"
+  },
+  {
+   "id": "40212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.71 km²で、福岡県の60市町村中40番目の広さです。",
+    "en": "Okawa covers about 33.71 km², ranking 40 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、柳川市、大木町、佐賀市、神埼市 です。",
+    "en": "It shares land borders with Kurume, Yanagawa, Oki, Saga, Kanzaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40213": [
+  {
+   "id": "40213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.13 km²で、福岡県の60市町村中21番目の広さです。",
+    "en": "Yukuhashi covers about 70.13 km², ranking 21 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、苅田町、みやこ町、築上町 です。",
+    "en": "It shares land borders with Kokuraminami, Kanda, Miyako, Chikujo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40214": [
+  {
+   "id": "40214-site-Q11550484",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "求菩提山",
+    "en": "Mount Kubote"
+   },
+   "text": {
+    "ja": "求菩提山（山）は国の史跡に指定されています。",
+    "en": "Mount Kubote, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3306"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11550484"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11550484"
+  },
+  {
+   "id": "40214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約111.3 km²で、福岡県の60市町村中15番目の広さです。",
+    "en": "Buzen covers about 111.3 km², ranking 15 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 吉富町、上毛町、築上町、中津市 です。",
+    "en": "It shares land borders with Yoshitomi, Koge, Chikujo, Nakatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40215": [
+  {
+   "id": "40215-site-Q58889640",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "遠賀川水源地ポンプ室",
+    "en": "Onga River Pumping Station"
+   },
+   "text": {
+    "ja": "遠賀川水源地ポンプ室は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Onga River Pumping Station is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q58889640"
+   },
+   "verification": "wikidata",
+   "qid": "Q58889640"
+  },
+  {
+   "id": "40215-born-Q741184",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高倉健",
+    "en": "Ken Takakura"
+   },
+   "text": {
+    "ja": "高倉健（俳優・歌手、1931年生まれ）の出生地です。",
+    "en": "Birthplace of Ken Takakura (actor, singer, b. 1931)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q741184"
+   },
+   "verification": "wikidata",
+   "qid": "Q741184"
+  },
+  {
+   "id": "40215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16 km²で、福岡県の60市町村中51番目の広さです。",
+    "en": "Nakama covers about 16 km², ranking 51 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市八幡西区、水巻町、遠賀町、鞍手町 です。",
+    "en": "It shares land borders with Yahatanishi, Mizumaki, Onga, Kurate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40216": [
+  {
+   "id": "40216-born-Q1618035",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "猶本光",
+    "en": "Hikaru Naomoto"
+   },
+   "text": {
+    "ja": "猶本光（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Hikaru Naomoto (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1618035"
+   },
+   "verification": "wikidata",
+   "qid": "Q1618035"
+  },
+  {
+   "id": "40216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.63 km²で、福岡県の60市町村中30番目の広さです。",
+    "en": "Ogori covers about 45.63 km², ranking 30 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、筑紫野市、筑前町、大刀洗町、鳥栖市、基山町 です。",
+    "en": "It shares land borders with Kurume, Chikushino, Chikuzen, Tachiarai, Tosu, Kiyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40217": [
+  {
+   "id": "40217-site-Q11426463",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "基肄城",
+    "en": "Kii Castle"
+   },
+   "text": {
+    "ja": "基肄城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kii Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11426463"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3085"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11426463"
+  },
+  {
+   "id": "40217-site-Q11452604",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "宝満山",
+    "en": "Mount Hōman"
+   },
+   "text": {
+    "ja": "宝満山（山）は国の史跡に指定されています。",
+    "en": "Mount Hōman, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11452604"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003822"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11452604"
+  },
+  {
+   "id": "40217-site-Q5587116",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "五郎山古墳",
+    "en": "Gorōyama kofun"
+   },
+   "text": {
+    "ja": "五郎山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Gorōyama kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2640"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5587116"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139514"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q5587116"
+  },
+  {
+   "id": "40217-site-Q131661873",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "前畑遺跡",
+    "en": "Maehata Site"
+   },
+   "text": {
+    "ja": "前畑遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Maehata Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004219"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q131661873"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q131661873"
+  },
+  {
+   "id": "40217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約87.96 km²で、福岡県の60市町村中17番目の広さです。",
+    "en": "Chikushino covers about 87.96 km², ranking 17 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、小郡市、大野城市、太宰府市、那珂川市、宇美町 ほか3 です。",
+    "en": "It shares land borders with Iizuka, Ogori, Onojo, Dazaifu, Nakagawa, Umi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40218": [
+  {
+   "id": "40218-site-Q11473236",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "須玖岡本遺跡",
+    "en": "Sugu-Okamoto Site"
+   },
+   "text": {
+    "ja": "須玖岡本遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Sugu-Okamoto Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2688"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11473236"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11473236"
+  },
+  {
+   "id": "40218-born-Q262878",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "蒼井優",
+    "en": "Yu Aoi"
+   },
+   "text": {
+    "ja": "蒼井優（俳優・実業家、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Yu Aoi (actor, businessperson, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q262878"
+   },
+   "verification": "wikidata",
+   "qid": "Q262878"
+  },
+  {
+   "id": "40218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.18 km²で、福岡県の60市町村中54番目の広さです。",
+    "en": "Kasuga covers about 14.18 km², ranking 54 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、福岡市南区、大野城市、那珂川市 です。",
+    "en": "It shares land borders with Hakata, Minami, Onojo, Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40219": [
+  {
+   "id": "40219-site-Q105092553",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "牛頸須恵器窯跡",
+    "en": "Ushikubi Sue Ware Kiln Site"
+   },
+   "text": {
+    "ja": "牛頸須恵器窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Ushikubi Sue Ware Kiln Site, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003624"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105092553"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/207433"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105092553"
+  },
+  {
+   "id": "40219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約26.96 km²で、福岡県の60市町村中44番目の広さです。",
+    "en": "Onojo covers about 26.96 km², ranking 44 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、筑紫野市、春日市、太宰府市、那珂川市、宇美町 です。",
+    "en": "It shares land borders with Hakata, Chikushino, Kasuga, Dazaifu, Nakagawa, Umi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40220": [
+  {
+   "id": "40220-site-Q7082047",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "沖ノ島",
+    "en": "Okinoshima"
+   },
+   "text": {
+    "ja": "沖ノ島（島）は、世界遺産「「神宿る島」宗像・沖ノ島と関連遺産群」の構成資産です。",
+    "en": "Okinoshima, an island, is a component of the UNESCO World Heritage Site “Sacred Island of Okinoshima and Associated Sites in the Munakata Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7082047"
+   },
+   "verification": "wikidata",
+   "qid": "Q7082047"
+  },
+  {
+   "id": "40220-site-Q324638",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "「神宿る島」宗像・沖ノ島と関連遺産群",
+    "en": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region"
+   },
+   "text": {
+    "ja": "「神宿る島」宗像・沖ノ島と関連遺産群はユネスコの世界遺産に登録されています。",
+    "en": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q324638"
+   },
+   "verification": "wikidata",
+   "qid": "Q324638"
+  },
+  {
+   "id": "40220-site-Q704962",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "宗像大社",
+    "en": "Munakata Taisha"
+   },
+   "text": {
+    "ja": "宗像大社（神社）は、世界遺産「「神宿る島」宗像・沖ノ島と関連遺産群」の構成資産です。",
+    "en": "Munakata Taisha, a Shinto shrine, is a component of the UNESCO World Heritage Site “Sacred Island of Okinoshima and Associated Sites in the Munakata Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704962"
+   },
+   "verification": "wikidata",
+   "qid": "Q704962"
+  },
+  {
+   "id": "40220-site-Q109364578",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田熊石畑遺跡",
+    "en": "Taguma Ishihatake Site"
+   },
+   "text": {
+    "ja": "田熊石畑遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Taguma Ishihatake Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003662"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109364578"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/147114"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109364578"
+  },
+  {
+   "id": "40220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約120.25 km²で、福岡県の60市町村中12番目の広さです。",
+    "en": "Munakata covers about 120.25 km², ranking 12 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40220-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は648もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 648 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福津市、宮若市、岡垣町、鞍手町 です。",
+    "en": "It shares land borders with Fukutsu, Miyawaka, Okagaki, Kurate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40221": [
+  {
+   "id": "40221-site-Q107047021",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "観世音寺梵鐘",
+    "en": "Kanzeon-ji Temple Bell"
+   },
+   "text": {
+    "ja": "観世音寺梵鐘（梵鐘）は国宝に指定されています。",
+    "en": "Kanzeon-ji Temple Bell, a bonshō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/431"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107047021"
+    }
+   ],
+   "period": {
+    "ja": "1904年指定",
+    "en": "designated 1904"
+   },
+   "verification": "official",
+   "qid": "Q107047021"
+  },
+  {
+   "id": "40221-site-Q11452604",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "宝満山",
+    "en": "Mount Hōman"
+   },
+   "text": {
+    "ja": "宝満山（山）は国の史跡に指定されています。",
+    "en": "Mount Hōman, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003822"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11452604"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11452604"
+  },
+  {
+   "id": "40221-site-Q3192777",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "観世音寺",
+    "en": "Kanzeon-ji Temple"
+   },
+   "text": {
+    "ja": "観世音寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Kanzeon-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3192777"
+   },
+   "period": {
+    "ja": "700年",
+    "en": "700"
+   },
+   "verification": "wikidata",
+   "qid": "Q3192777"
+  },
+  {
+   "id": "40221-site-Q125457316",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "国分瓦窯跡",
+    "en": "Kokubu Tile Kiln ruins"
+   },
+   "text": {
+    "ja": "国分瓦窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kokubu Tile Kiln ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2606"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125457316"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q125457316"
+  },
+  {
+   "id": "40221-site-Q112167792",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "太宰府神社のクス",
+    "en": "Dazaifu Tenman-gū no Ōkusu"
+   },
+   "text": {
+    "ja": "太宰府神社のクスは国の天然記念物に指定されています。",
+    "en": "Dazaifu Tenman-gū no Ōkusu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2602"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q112167792"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q112167792"
+  },
+  {
+   "id": "40221-site-Q710786",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "太宰府天満宮",
+    "en": "Dazaifu Tenmangū"
+   },
+   "text": {
+    "ja": "太宰府天満宮（神社）は国の重要文化財です。",
+    "en": "Dazaifu Tenmangū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q710786"
+   },
+   "period": {
+    "ja": "919年",
+    "en": "919"
+   },
+   "verification": "wikidata",
+   "qid": "Q710786"
+  },
+  {
+   "id": "40221-site-Q148543",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "九州国立博物館",
+    "en": "Kyushu National Museum"
+   },
+   "text": {
+    "ja": "九州国立博物館（歴史博物館）があります。",
+    "en": "Home to Kyushu National Museum (history museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q148543"
+   },
+   "verification": "wikidata",
+   "qid": "Q148543"
+  },
+  {
+   "id": "40221-site-Q132686659",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "埴輪犬",
+    "en": "Haniwa \"Dog\" (?Deer?)"
+   },
+   "text": {
+    "ja": "埴輪犬（動物埴輪）は国の重要文化財です。",
+    "en": "Haniwa \"Dog\" (?Deer?), an animal-shaped haniwa, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/9793"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132686659"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/549238"
+    }
+   ],
+   "period": {
+    "ja": "1958年指定",
+    "en": "designated 1958"
+   },
+   "verification": "official",
+   "qid": "Q132686659"
+  },
+  {
+   "id": "40221-site-Q3191941",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "戒壇院",
+    "en": "Kaidan-in Temple"
+   },
+   "text": {
+    "ja": "戒壇院（仏教寺院）があります。",
+    "en": "Home to Kaidan-in Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3191941"
+   },
+   "period": {
+    "ja": "761年",
+    "en": "761"
+   },
+   "verification": "wikidata",
+   "qid": "Q3191941"
+  },
+  {
+   "id": "40221-site-Q865845",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "光明禅寺",
+    "en": "Kōmyōzen-ji"
+   },
+   "text": {
+    "ja": "光明禅寺（仏教寺院）があります。",
+    "en": "Home to Kōmyōzen-ji (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q865845"
+   },
+   "period": {
+    "ja": "1273年",
+    "en": "1273"
+   },
+   "verification": "wikidata",
+   "qid": "Q865845"
+  },
+  {
+   "id": "40221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.68 km²で、福岡県の60市町村中43番目の広さです。",
+    "en": "Dazaifu covers about 29.68 km², ranking 43 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 筑紫野市、大野城市、宇美町 です。",
+    "en": "It shares land borders with Chikushino, Onojo, Umi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40223": [
+  {
+   "id": "40223-site-Q48745414",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "船原古墳",
+    "en": "Fubabaru Kofun"
+   },
+   "text": {
+    "ja": "船原古墳（古墳）は国の史跡に指定されています。",
+    "en": "Fubabaru Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003954"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q48745414"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/245841"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q48745414"
+  },
+  {
+   "id": "40223-born-Q249719",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "YUI",
+    "en": "Yui"
+   },
+   "text": {
+    "ja": "YUI（俳優・作曲家、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Yui (actor, composer, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q249719"
+   },
+   "verification": "wikidata",
+   "qid": "Q249719"
+  },
+  {
+   "id": "40223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約42.18 km²で、福岡県の60市町村中32番目の広さです。",
+    "en": "Koga covers about 42.18 km², ranking 32 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福津市、宮若市、新宮町、久山町 です。",
+    "en": "It shares land borders with Fukutsu, Miyawaka, Shingu, Hisayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40224": [
+  {
+   "id": "40224-site-Q324638",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "「神宿る島」宗像・沖ノ島と関連遺産群",
+    "en": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region"
+   },
+   "text": {
+    "ja": "「神宿る島」宗像・沖ノ島と関連遺産群はユネスコの世界遺産に登録されています。",
+    "en": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q324638"
+   },
+   "verification": "wikidata",
+   "qid": "Q324638"
+  },
+  {
+   "id": "40224-site-Q22119078",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "新原・奴山古墳群",
+    "en": "Shinbaru-Nuyama Kofun Group"
+   },
+   "text": {
+    "ja": "新原・奴山古墳群（古墳群）は、世界遺産「「神宿る島」宗像・沖ノ島と関連遺産群」の構成資産です。",
+    "en": "Shinbaru-Nuyama Kofun Group, a kofungun, is a component of the UNESCO World Heritage Site “Sacred Island of Okinoshima and Associated Sites in the Munakata Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22119078"
+   },
+   "verification": "wikidata",
+   "qid": "Q22119078"
+  },
+  {
+   "id": "40224-site-Q109595331",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "津屋崎古墳群",
+    "en": "Tsuyazaki Kofun Group"
+   },
+   "text": {
+    "ja": "津屋崎古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Tsuyazaki Kofun Group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3422"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109595331"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109595331"
+  },
+  {
+   "id": "40224-site-Q3317296",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "宮地嶽神社",
+    "en": "Miyajidake Shrine"
+   },
+   "text": {
+    "ja": "宮地嶽神社（神社）があります。",
+    "en": "Home to Miyajidake Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3317296"
+   },
+   "verification": "wikidata",
+   "qid": "Q3317296"
+  },
+  {
+   "id": "40224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.9 km²で、福岡県の60市町村中26番目の広さです。",
+    "en": "Fukutsu covers about 52.9 km², ranking 26 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40224-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は44もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 44 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宗像市、古賀市、宮若市 です。",
+    "en": "It shares land borders with Munakata, Koga, Miyawaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40225": [
+  {
+   "id": "40225-site-Q11602802",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "筑後吉井",
+    "en": "Chikugo-Yoshii"
+   },
+   "text": {
+    "ja": "筑後吉井は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Chikugo-Yoshii is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/54"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11602802"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/197020"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11602802"
+  },
+  {
+   "id": "40225-site-Q18338989",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日岡古墳",
+    "en": "Hinooka Kofun"
+   },
+   "text": {
+    "ja": "日岡古墳（古墳）は国の史跡に指定されています。",
+    "en": "Hinooka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2615"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18338989"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217609"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18338989"
+  },
+  {
+   "id": "40225-site-Q11465692",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "屋形古墳群",
+    "en": "Yakata Kofun Cluster"
+   },
+   "text": {
+    "ja": "屋形古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Yakata Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2643"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11465692"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11465692"
+  },
+  {
+   "id": "40225-site-Q124854030",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "塚花塚古墳",
+    "en": "Tsukahanazuka Kofun"
+   },
+   "text": {
+    "ja": "塚花塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Tsukahanazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2608"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124854030"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191912"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124854030"
+  },
+  {
+   "id": "40225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約117.77 km²で、福岡県の60市町村中14番目の広さです。",
+    "en": "Ukiha covers about 117.77 km², ranking 14 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、八女市、朝倉市、日田市 です。",
+    "en": "It shares land borders with Kurume, Yame, Asakura, Hita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40226": [
+  {
+   "id": "40226-site-Q11599019",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "竹原古墳",
+    "en": "Takehara Kofun"
+   },
+   "text": {
+    "ja": "竹原古墳（古墳）は国の史跡に指定されています。",
+    "en": "Takehara Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2648"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11599019"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191952"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11599019"
+  },
+  {
+   "id": "40226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約140.36 km²で、福岡県の60市町村中9番目の広さです。",
+    "en": "Miyawaka covers about 140.36 km², ranking 9 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 直方市、飯塚市、宗像市、古賀市、福津市、篠栗町 ほか3 です。",
+    "en": "It shares land borders with Nogata, Iizuka, Munakata, Koga, Fukutsu, Sasaguri and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40227": [
+  {
+   "id": "40227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約135.47 km²で、福岡県の60市町村中10番目の広さです。",
+    "en": "Kama covers about 135.47 km², ranking 10 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、田川市、朝倉市、桂川町、筑前町、東峰村 ほか2 です。",
+    "en": "It shares land borders with Iizuka, Tagawa, Asakura, Keisen, Chikuzen, Toho and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40228": [
+  {
+   "id": "40228-site-Q17228007",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小田茶臼塚古墳",
+    "en": "Oda Chausutsuka Kofun"
+   },
+   "text": {
+    "ja": "小田茶臼塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Oda Chausutsuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2683"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17228007"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202896"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17228007"
+  },
+  {
+   "id": "40228-site-Q17229973",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平塚川添遺跡",
+    "en": "Hiratsuka Kawazoe Site"
+   },
+   "text": {
+    "ja": "平塚川添遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hiratsuka Kawazoe Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2692"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17229973"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173295"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17229973"
+  },
+  {
+   "id": "40228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約247.37 km²で、福岡県の60市町村中4番目の広さです。",
+    "en": "Asakura covers about 247.37 km², ranking 4 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは うきは市、嘉麻市、筑前町、東峰村、大刀洗町、日田市 です。",
+    "en": "It shares land borders with Ukiha, Kama, Chikuzen, Toho, Tachiarai, Hita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40229": [
+  {
+   "id": "40229-site-Q17994942",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "石神山古墳",
+    "en": "Sekijinsan Kofun"
+   },
+   "text": {
+    "ja": "石神山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sekijinsan Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2672"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17994942"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173275"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17994942"
+  },
+  {
+   "id": "40229-born-Q460399",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊藤整一",
+    "en": "Seiichi Itō"
+   },
+   "text": {
+    "ja": "伊藤整一（軍人・飛行士、1890年生まれ）の出生地です。",
+    "en": "Birthplace of Seiichi Itō (military personnel, aircraft pilot, b. 1890)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q460399"
+   },
+   "verification": "wikidata",
+   "qid": "Q460399"
+  },
+  {
+   "id": "40229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約105.5 km²で、福岡県の60市町村中16番目の広さです。",
+    "en": "Miyama covers about 105.5 km², ranking 16 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大牟田市、柳川市、八女市、筑後市、南関町、和水町 です。",
+    "en": "It shares land borders with Omuta, Yanagawa, Yame, Chikugo, Nankan, Nagomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40230": [
+  {
+   "id": "40230-site-Q107047016",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "福岡県平原方形周溝墓出土品",
+    "en": "Artifacts Excavated from the Square Moated Tombs of the Hirabaru Site"
+   },
+   "text": {
+    "ja": "福岡県平原方形周溝墓出土品（副葬品）は国宝に指定されています。",
+    "en": "Artifacts Excavated from the Square Moated Tombs of the Hirabaru Site, a grave good, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107047016"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/11231"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q107047016"
+  },
+  {
+   "id": "40230-site-Q109357954",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三雲・井原遺跡",
+    "en": "Mikumo–Iwara Site"
+   },
+   "text": {
+    "ja": "三雲・井原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mikumo–Iwara Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003998"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109357954"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/443493"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109357954"
+  },
+  {
+   "id": "40230-site-Q48759634",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雷山神籠石",
+    "en": "Raizan Castle"
+   },
+   "text": {
+    "ja": "雷山神籠石（古代山城）は国の史跡に指定されています。",
+    "en": "Raizan Castle, an ancient mountain fortress in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q48759634"
+   },
+   "verification": "wikidata",
+   "qid": "Q48759634"
+  },
+  {
+   "id": "40230-site-Q11491550",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "怡土城",
+    "en": "Ito Castle"
+   },
+   "text": {
+    "ja": "怡土城（日本の城）は国の史跡に指定されています。",
+    "en": "Ito Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11491550"
+   },
+   "verification": "wikidata",
+   "qid": "Q11491550"
+  },
+  {
+   "id": "40230-site-Q114575274",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白糸の滝",
+    "en": "Shiraito Falls"
+   },
+   "text": {
+    "ja": "白糸の滝は国の名勝に指定されています。",
+    "en": "Shiraito Falls is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q114575274"
+   },
+   "verification": "wikidata",
+   "qid": "Q114575274"
+  },
+  {
+   "id": "40230-site-Q30935934",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "芥屋の大門",
+    "en": null
+   },
+   "text": {
+    "ja": "芥屋の大門は国の天然記念物に指定されています。",
+    "en": "芥屋の大門 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30935934"
+   },
+   "verification": "wikidata",
+   "qid": "Q30935934"
+  },
+  {
+   "id": "40230-site-Q22118847",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桜井神社",
+    "en": "Sakurai Shrine"
+   },
+   "text": {
+    "ja": "桜井神社（神社）は国の重要文化財です。",
+    "en": "Sakurai Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22118847"
+   },
+   "period": {
+    "ja": "1632年",
+    "en": "1632"
+   },
+   "verification": "wikidata",
+   "qid": "Q22118847"
+  },
+  {
+   "id": "40230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約216.25 km²で、福岡県の60市町村中6番目の広さです。",
+    "en": "Itoshima covers about 216.25 km², ranking 6 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40230-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は412もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 412 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市西区、福岡市早良区、佐賀市、唐津市 です。",
+    "en": "It shares land borders with Nishi, Sawara, Saga, Karatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40231": [
+  {
+   "id": "40231-site-Q97311467",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安徳台遺跡",
+    "en": "Antokudai Site"
+   },
+   "text": {
+    "ja": "安徳台遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Antokudai Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q97311467"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004063"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q97311467"
+  },
+  {
+   "id": "40231-site-Q125236214",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安徳大塚古墳",
+    "en": "Antoku Ōtsuka Kofun"
+   },
+   "text": {
+    "ja": "安徳大塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Antoku Ōtsuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q125236214"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003941"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/245831"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q125236214"
+  },
+  {
+   "id": "40231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.14 km²で、福岡県の60市町村中20番目の広さです。",
+    "en": "Nakagawa covers about 75.14 km², ranking 20 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40231-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市南区、福岡市早良区、筑紫野市、春日市、大野城市、鳥栖市 ほか3 です。",
+    "en": "It shares land borders with Minami, Sawara, Chikushino, Kasuga, Onojo, Tosu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40341": [
+  {
+   "id": "40341-site-Q4503545",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大野城",
+    "en": "Ōno Castle"
+   },
+   "text": {
+    "ja": "大野城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Ōno Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4503545"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2622"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q4503545"
+  },
+  {
+   "id": "40341-site-Q84128643",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "光正寺古墳",
+    "en": "Kōshōji Kofun"
+   },
+   "text": {
+    "ja": "光正寺古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kōshōji Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q84128643"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2669"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191972"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q84128643"
+  },
+  {
+   "id": "40341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.29 km²で、福岡県の60市町村中42番目の広さです。",
+    "en": "Umi covers about 30.29 km², ranking 42 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：篠栗町、志免町、須恵町、新宮町、久山町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Sasaguri, Shime, Sue, Shingu, Hisayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市博多区、飯塚市、筑紫野市、大野城市、太宰府市、志免町 ほか1 です。",
+    "en": "It shares land borders with Hakata, Iizuka, Chikushino, Onojo, Dazaifu, Shime and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40342": [
+  {
+   "id": "40342-site-Q22330283",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "南蔵院",
+    "en": "Nanzo-in Temple"
+   },
+   "text": {
+    "ja": "南蔵院（仏教寺院）があります。",
+    "en": "Home to Nanzo-in Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q22330283"
+   },
+   "period": {
+    "ja": "1899年",
+    "en": "1899"
+   },
+   "verification": "wikidata",
+   "qid": "Q22330283"
+  },
+  {
+   "id": "40342-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約39.03 km²で、福岡県の60市町村中35番目の広さです。",
+    "en": "Sasaguri covers about 39.03 km², ranking 35 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、志免町、須恵町、新宮町、久山町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Shime, Sue, Shingu, Hisayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、宮若市、須恵町、久山町、粕屋町 です。",
+    "en": "It shares land borders with Iizuka, Miyawaka, Sue, Hisayama, Kasuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40343": [
+  {
+   "id": "40343-site-Q85874984",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "七夕池古墳",
+    "en": "Tanabata-ike Kofun"
+   },
+   "text": {
+    "ja": "七夕池古墳（古墳）は国の史跡に指定されています。",
+    "en": "Tanabata-ike Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85874984"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2670"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206573"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q85874984"
+  },
+  {
+   "id": "40343-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.71 km²で、福岡県の60市町村中58番目の広さです。",
+    "en": "Shime covers about 8.71 km², ranking 58 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、篠栗町、須恵町、新宮町、久山町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Sasaguri, Sue, Shingu, Hisayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市東区、福岡市博多区、宇美町、須恵町、粕屋町 です。",
+    "en": "It shares land borders with Higashi, Hakata, Umi, Sue, Kasuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40344": [
+  {
+   "id": "40344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.35 km²で、福岡県の60市町村中50番目の広さです。",
+    "en": "Sue covers about 16.35 km², ranking 50 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、篠栗町、志免町、新宮町、久山町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Sasaguri, Shime, Shingu, Hisayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、宇美町、篠栗町、志免町、粕屋町 です。",
+    "en": "It shares land borders with Iizuka, Umi, Sasaguri, Shime, Kasuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40345": [
+  {
+   "id": "40345-site-Q105092560",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "相島積石塚群",
+    "en": "Ainoshima Stone Tumuli"
+   },
+   "text": {
+    "ja": "相島積石塚群（古墳群）は国の史跡に指定されています。",
+    "en": "Ainoshima Stone Tumuli, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3297"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105092560"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105092560"
+  },
+  {
+   "id": "40345-site-Q11581975",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "相島",
+    "en": "Ainoshima"
+   },
+   "text": {
+    "ja": "相島（島）があります。",
+    "en": "Home to Ainoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11581975"
+   },
+   "verification": "wikidata",
+   "qid": "Q11581975"
+  },
+  {
+   "id": "40345-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.98 km²で、福岡県の60市町村中48番目の広さです。",
+    "en": "Shingu covers about 18.98 km², ranking 48 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40345-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は30もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 30 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40345-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、篠栗町、志免町、須恵町、久山町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Sasaguri, Shime, Sue, Hisayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40345-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古賀市、久山町 です。",
+    "en": "It shares land borders with Koga, Hisayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40348": [
+  {
+   "id": "40348-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.54 km²で、福岡県の60市町村中37番目の広さです。",
+    "en": "Hisayama covers about 37.54 km², ranking 37 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40348-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、篠栗町、志免町、須恵町、新宮町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Sasaguri, Shime, Sue, Shingu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40348-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市東区、古賀市、宮若市、篠栗町、新宮町、粕屋町 です。",
+    "en": "It shares land borders with Higashi, Koga, Miyawaka, Sasaguri, Shingu, Kasuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40349": [
+  {
+   "id": "40349-site-Q97018619",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "阿恵官衙遺跡",
+    "en": "Ae Kanga ruins"
+   },
+   "text": {
+    "ja": "阿恵官衙遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ae Kanga ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004101"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97018619"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/378024"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q97018619"
+  },
+  {
+   "id": "40349-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.17 km²で、福岡県の60市町村中55番目の広さです。",
+    "en": "Kasuya covers about 14.17 km², ranking 55 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40349-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "糟屋郡に属しています（同じ郡：宇美町、篠栗町、志免町、須恵町、新宮町 ほか1）。",
+    "en": "It belongs to 糟屋郡 district, together with Umi, Sasaguri, Shime, Sue, Shingu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40349-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市東区、篠栗町、志免町、須恵町、久山町 です。",
+    "en": "It shares land borders with Higashi, Sasaguri, Shime, Sue, Hisayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40381": [
+  {
+   "id": "40381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.61 km²で、福岡県の60市町村中56番目の広さです。",
+    "en": "Ashiya covers about 11.61 km², ranking 56 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40381-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は31もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 31 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "遠賀郡に属しています（同じ郡：水巻町、岡垣町、遠賀町）。",
+    "en": "It belongs to 遠賀郡 district, together with Mizumaki, Okagaki, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40381-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市若松区、水巻町、岡垣町、遠賀町 です。",
+    "en": "It shares land borders with Wakamatsu, Mizumaki, Okagaki, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40382": [
+  {
+   "id": "40382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.04 km²で、福岡県の60市町村中57番目の広さです。",
+    "en": "Mizumaki covers about 11.04 km², ranking 57 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "遠賀郡に属しています（同じ郡：芦屋町、岡垣町、遠賀町）。",
+    "en": "It belongs to 遠賀郡 district, together with Ashiya, Okagaki, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市若松区、北九州市八幡西区、中間市、芦屋町、遠賀町 です。",
+    "en": "It shares land borders with Wakamatsu, Yahatanishi, Nakama, Ashiya, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40383": [
+  {
+   "id": "40383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.76 km²で、福岡県の60市町村中29番目の広さです。",
+    "en": "Okagaki covers about 48.76 km², ranking 29 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40383-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は30もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 30 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "遠賀郡に属しています（同じ郡：芦屋町、水巻町、遠賀町）。",
+    "en": "It belongs to 遠賀郡 district, together with Ashiya, Mizumaki, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宗像市、芦屋町、遠賀町 です。",
+    "en": "It shares land borders with Munakata, Ashiya, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40384": [
+  {
+   "id": "40384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.12 km²で、福岡県の60市町村中46番目の広さです。",
+    "en": "Onga covers about 22.12 km², ranking 46 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "遠賀郡に属しています（同じ郡：芦屋町、水巻町、岡垣町）。",
+    "en": "It belongs to 遠賀郡 district, together with Ashiya, Mizumaki, Okagaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中間市、芦屋町、水巻町、岡垣町、鞍手町 です。",
+    "en": "It shares land borders with Nakama, Ashiya, Mizumaki, Okagaki, Kurate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40401": [
+  {
+   "id": "40401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.66 km²で、福岡県の60市町村中52番目の広さです。",
+    "en": "Kotake covers about 14.66 km², ranking 52 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鞍手郡に属しています（同じ郡：鞍手町）。",
+    "en": "It belongs to 鞍手郡 district, together with Kurate."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 直方市、飯塚市、宮若市 です。",
+    "en": "It shares land borders with Nogata, Iizuka, Miyawaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40402": [
+  {
+   "id": "40402-site-Q125287943",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "古月横穴",
+    "en": "Furutsuki Cave Tombs"
+   },
+   "text": {
+    "ja": "古月横穴（横穴墓）は国の史跡に指定されています。",
+    "en": "Furutsuki Cave Tombs, a cave tomb, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2623"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q125287943"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139697"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q125287943"
+  },
+  {
+   "id": "40402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.78 km²で、福岡県の60市町村中39番目の広さです。",
+    "en": "Kurate covers about 35.78 km², ranking 39 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "鞍手郡に属しています（同じ郡：小竹町）。",
+    "en": "It belongs to 鞍手郡 district, together with Kotake."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市八幡西区、直方市、中間市、宗像市、宮若市、遠賀町 です。",
+    "en": "It shares land borders with Yahatanishi, Nogata, Nakama, Munakata, Miyawaka, Onga."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40421": [
+  {
+   "id": "40421-site-Q11572952",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "王塚古墳",
+    "en": "Ōzuka Kofun"
+   },
+   "text": {
+    "ja": "王塚古墳は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Ōzuka Kofun is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2631"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11572952"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173235"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11572952"
+  },
+  {
+   "id": "40421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.19 km²で、福岡県の60市町村中47番目の広さです。",
+    "en": "Keisen covers about 20.19 km², ranking 47 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "嘉穂郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 嘉穂郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、嘉麻市 です。",
+    "en": "It shares land borders with Iizuka, Kama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40447": [
+  {
+   "id": "40447-site-Q126733346",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "朝倉須恵器窯跡",
+    "en": "Asakura Sue Ware Kiln Sites"
+   },
+   "text": {
+    "ja": "朝倉須恵器窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Asakura Sue Ware Kiln Sites, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126733346"
+   },
+   "verification": "wikidata",
+   "qid": "Q126733346"
+  },
+  {
+   "id": "40447-site-Q106670665",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "焼ノ峠古墳",
+    "en": "Yakenotōge Kofun"
+   },
+   "text": {
+    "ja": "焼ノ峠古墳（古墳）は国の史跡に指定されています。",
+    "en": "Yakenotōge Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2668"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106670665"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163931"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q106670665"
+  },
+  {
+   "id": "40447-site-Q109360130",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "仙道古墳",
+    "en": "Sendō Kofun"
+   },
+   "text": {
+    "ja": "仙道古墳（古墳）は国の史跡に指定されています。",
+    "en": "Sendō Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2679"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109360130"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/191982"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109360130"
+  },
+  {
+   "id": "40447-born-Q732955",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "久保竜彦",
+    "en": "Tatsuhiko Kubo"
+   },
+   "text": {
+    "ja": "久保竜彦（サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Tatsuhiko Kubo (association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q732955"
+   },
+   "verification": "wikidata",
+   "qid": "Q732955"
+  },
+  {
+   "id": "40447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.27 km²で、福岡県の60市町村中22番目の広さです。",
+    "en": "Chikuzen covers about 67.27 km², ranking 22 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "朝倉郡に属しています（同じ郡：東峰村）。",
+    "en": "It belongs to 朝倉郡 district, together with Toho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、小郡市、筑紫野市、嘉麻市、朝倉市、大刀洗町 です。",
+    "en": "It shares land borders with Iizuka, Ogori, Chikushino, Kama, Asakura, Tachiarai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40448": [
+  {
+   "id": "40448-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約52.11 km²で、福岡県の60市町村中27番目の広さです。",
+    "en": "Toho covers about 52.11 km², ranking 27 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40448-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "朝倉郡に属しています（同じ郡：筑前町）。",
+    "en": "It belongs to 朝倉郡 district, together with Chikuzen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40448-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嘉麻市、朝倉市、添田町、日田市 です。",
+    "en": "It shares land borders with Kama, Asakura, Soeda, Hita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40503": [
+  {
+   "id": "40503-site-Q11377089",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "今村教会",
+    "en": "Imamura Church"
+   },
+   "text": {
+    "ja": "今村教会（教会堂）は国の重要文化財です。",
+    "en": "Imamura Church, a church building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11377089"
+   },
+   "verification": "wikidata",
+   "qid": "Q11377089"
+  },
+  {
+   "id": "40503-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.9 km²で、福岡県の60市町村中45番目の広さです。",
+    "en": "Tachiarai covers about 22.9 km², ranking 45 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40503-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三井郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三井郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40503-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、小郡市、朝倉市、筑前町 です。",
+    "en": "It shares land borders with Kurume, Ogori, Asakura, Chikuzen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40522": [
+  {
+   "id": "40522-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.49 km²で、福岡県の60市町村中49番目の広さです。",
+    "en": "Oki covers about 18.49 km², ranking 49 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40522-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三潴郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 三潴郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40522-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、柳川市、筑後市、大川市 です。",
+    "en": "It shares land borders with Kurume, Yanagawa, Chikugo, Okawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40544": [
+  {
+   "id": "40544-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.04 km²で、福岡県の60市町村中36番目の広さです。",
+    "en": "Hirokawa covers about 38.04 km², ranking 36 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40544-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八女郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 八女郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40544-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、八女市、筑後市 です。",
+    "en": "It shares land borders with Kurume, Yame, Chikugo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40601": [
+  {
+   "id": "40601-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.62 km²で、福岡県の60市町村中31番目の広さです。",
+    "en": "Kawara covers about 44.62 km², ranking 31 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40601-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：添田町、糸田町、川崎町、大任町、赤村 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Soeda, Itoda, Kawasaki, Oto, Aka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40601-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、田川市、大任町、赤村、福智町、みやこ町 です。",
+    "en": "It shares land borders with Kokuraminami, Tagawa, Oto, Aka, Fukuchi, Miyako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40602": [
+  {
+   "id": "40602-site-Q3077886",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "英彦山",
+    "en": "Mount Hiko"
+   },
+   "text": {
+    "ja": "英彦山（山）は国の史跡に指定されています。",
+    "en": "Mount Hiko, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003970"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3077886"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3077886"
+  },
+  {
+   "id": "40602-site-Q11616915",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "英彦山神宮",
+    "en": "Hikosan Jingū"
+   },
+   "text": {
+    "ja": "英彦山神宮（神社）は国の重要文化財です。",
+    "en": "Hikosan Jingū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11616915"
+   },
+   "verification": "wikidata",
+   "qid": "Q11616915"
+  },
+  {
+   "id": "40602-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約132.65 km²で、福岡県の60市町村中11番目の広さです。",
+    "en": "Soeda covers about 132.65 km², ranking 11 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40602-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、糸田町、川崎町、大任町、赤村 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Itoda, Kawasaki, Oto, Aka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40602-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嘉麻市、東峰村、川崎町、大任町、赤村、みやこ町 ほか1 です。",
+    "en": "It shares land borders with Kama, Toho, Kawasaki, Oto, Aka, Miyako and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40604": [
+  {
+   "id": "40604-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.1 km²で、福岡県の60市町村中59番目の広さです。",
+    "en": "Itoda covers about 8.1 km², ranking 59 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40604-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、添田町、川崎町、大任町、赤村 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Soeda, Kawasaki, Oto, Aka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40604-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯塚市、田川市、福智町 です。",
+    "en": "It shares land borders with Iizuka, Tagawa, Fukuchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40605": [
+  {
+   "id": "40605-site-Q11673978",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "魚楽園",
+    "en": "Gyoraku-en"
+   },
+   "text": {
+    "ja": "魚楽園は国の名勝に指定されています。",
+    "en": "Gyoraku-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2682"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11673978"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11673978"
+  },
+  {
+   "id": "40605-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.23 km²で、福岡県の60市町村中38番目の広さです。",
+    "en": "Kawasaki covers about 36.23 km², ranking 38 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40605-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、添田町、糸田町、大任町、赤村 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Soeda, Itoda, Oto, Aka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40605-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田川市、嘉麻市、添田町、大任町 です。",
+    "en": "It shares land borders with Tagawa, Kama, Soeda, Oto."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40608": [
+  {
+   "id": "40608-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.29 km²で、福岡県の60市町村中53番目の広さです。",
+    "en": "Oto covers about 14.29 km², ranking 53 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40608-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、添田町、糸田町、川崎町、赤村 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Soeda, Itoda, Kawasaki, Aka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40608-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 田川市、香春町、添田町、川崎町、赤村 です。",
+    "en": "It shares land borders with Tagawa, Kawara, Soeda, Kawasaki, Aka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40609": [
+  {
+   "id": "40609-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約32.06 km²で、福岡県の60市町村中41番目の広さです。",
+    "en": "Aka covers about 32.06 km², ranking 41 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40609-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、添田町、糸田町、川崎町、大任町 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Soeda, Itoda, Kawasaki, Oto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40609-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 香春町、添田町、大任町、みやこ町 です。",
+    "en": "It shares land borders with Kawara, Soeda, Oto, Miyako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40610": [
+  {
+   "id": "40610-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約42.17 km²で、福岡県の60市町村中33番目の広さです。",
+    "en": "Fukuchi covers about 42.17 km², ranking 33 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40610-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "田川郡に属しています（同じ郡：香春町、添田町、糸田町、川崎町、大任町 ほか1）。",
+    "en": "It belongs to 田川郡 district, together with Kawara, Soeda, Itoda, Kawasaki, Oto and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40610-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、直方市、飯塚市、田川市、香春町、糸田町 です。",
+    "en": "It shares land borders with Kokuraminami, Nogata, Iizuka, Tagawa, Kawara, Itoda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40621": [
+  {
+   "id": "40621-born-Q311209",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大久保嘉人",
+    "en": "Yoshito Okubo"
+   },
+   "text": {
+    "ja": "大久保嘉人（サッカー選手・サッカー解説者、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshito Okubo (association football player, soccer commentator, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q311209"
+   },
+   "verification": "wikidata",
+   "qid": "Q311209"
+  },
+  {
+   "id": "40621-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.65 km²で、福岡県の60市町村中28番目の広さです。",
+    "en": "Kanda covers about 49.65 km², ranking 28 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40621-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "京都郡に属しています（同じ郡：みやこ町）。",
+    "en": "It belongs to 京都郡 district, together with Miyako."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40621-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、行橋市 です。",
+    "en": "It shares land borders with Kokuraminami, Yukuhashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40625": [
+  {
+   "id": "40625-site-Q55530105",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "豊前国分寺",
+    "en": "Buzen Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "豊前国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Buzen Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2676"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55530105"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q55530105"
+  },
+  {
+   "id": "40625-site-Q106509721",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "綾塚古墳",
+    "en": "Ayazuka Kofun"
+   },
+   "text": {
+    "ja": "綾塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ayazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2665"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106509721"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162428"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q106509721"
+  },
+  {
+   "id": "40625-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約151.74 km²で、福岡県の60市町村中8番目の広さです。",
+    "en": "Miyako covers about 151.74 km², ranking 8 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40625-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "京都郡に属しています（同じ郡：苅田町）。",
+    "en": "It belongs to 京都郡 district, together with Kanda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40625-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北九州市小倉南区、行橋市、香春町、添田町、赤村、築上町 ほか1 です。",
+    "en": "It shares land borders with Kokuraminami, Yukuhashi, Kawara, Soeda, Aka, Chikujo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40642": [
+  {
+   "id": "40642-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "福岡県の60市町村の中で最も狭い自治体です（約5.74 km²）。",
+    "en": "Yoshitomi is the smallest of the 60 municipalities of Fukuoka Prefecture by area (about 5.74 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40642-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "築上郡に属しています（同じ郡：上毛町、築上町）。",
+    "en": "It belongs to 築上郡 district, together with Koge, Chikujo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40642-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊前市、上毛町 です。",
+    "en": "It shares land borders with Buzen, Koge."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40646": [
+  {
+   "id": "40646-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.6 km²で、福岡県の60市町村中23番目の広さです。",
+    "en": "Koge covers about 62.6 km², ranking 23 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40646-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "築上郡に属しています（同じ郡：吉富町、築上町）。",
+    "en": "It belongs to 築上郡 district, together with Yoshitomi, Chikujo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40646-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊前市、吉富町、中津市 です。",
+    "en": "It shares land borders with Buzen, Yoshitomi, Nakatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "40647": [
+  {
+   "id": "40647-site-Q11550484",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "求菩提山",
+    "en": "Mount Kubote"
+   },
+   "text": {
+    "ja": "求菩提山（山）は国の史跡に指定されています。",
+    "en": "Mount Kubote, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3306"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11550484"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11550484"
+  },
+  {
+   "id": "40647-site-Q124683818",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "船迫窯跡",
+    "en": "Funasako Kiln ruins"
+   },
+   "text": {
+    "ja": "船迫窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Funasako Kiln ruins, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3227"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q124683818"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q124683818"
+  },
+  {
+   "id": "40647-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約119.88 km²で、福岡県の60市町村中13番目の広さです。",
+    "en": "Chikujo covers about 119.88 km², ranking 13 of 60 in Fukuoka Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40647-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "築上郡に属しています（同じ郡：吉富町、上毛町）。",
+    "en": "It belongs to 築上郡 district, together with Yoshitomi, Koge."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "40647-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 行橋市、豊前市、みやこ町、中津市 です。",
+    "en": "It shares land borders with Yukuhashi, Buzen, Miyako, Nakatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

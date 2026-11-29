@@ -1,0 +1,2010 @@
+{
+ "45201": [
+  {
+   "id": "45201-site-Q11383098",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐土原城",
+    "en": "Sadowara Castle"
+   },
+   "text": {
+    "ja": "佐土原城（日本の城）は国の史跡に指定されています。",
+    "en": "Sadowara Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3409"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11383098"
+    }
+   ],
+   "period": {
+    "ja": "1400年",
+    "en": "1400"
+   },
+   "verification": "official",
+   "qid": "Q11383098"
+  },
+  {
+   "id": "45201-site-Q11574825",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "生目古墳群",
+    "en": "Ikime Kofun Cluster"
+   },
+   "text": {
+    "ja": "生目古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Ikime Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2932"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11574825"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11574825"
+  },
+  {
+   "id": "45201-site-Q11621629",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "蓮ヶ池古墳群",
+    "en": "Hasugaike Kofun Cluster"
+   },
+   "text": {
+    "ja": "蓮ヶ池古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Hasugaike Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2955"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11621629"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162688"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11621629"
+  },
+  {
+   "id": "45201-site-Q136525403",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鬼の洗濯板",
+    "en": "Oni-no-Sentakuita"
+   },
+   "text": {
+    "ja": "鬼の洗濯板は国の天然記念物に指定されています。",
+    "en": "Oni-no-Sentakuita is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2920"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q136525403"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206793"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q136525403"
+  },
+  {
+   "id": "45201-site-Q4778779",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "青島",
+    "en": "Aoshima"
+   },
+   "text": {
+    "ja": "青島（タイダル・アイランド）があります。",
+    "en": "Home to Aoshima (tidal island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4778779"
+   },
+   "verification": "wikidata",
+   "qid": "Q4778779"
+  },
+  {
+   "id": "45201-site-Q3298536",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "宮崎県立美術館",
+    "en": "Miyazaki Prefectural Art Museum"
+   },
+   "text": {
+    "ja": "宮崎県立美術館（美術館）があります。",
+    "en": "Home to Miyazaki Prefectural Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3298536"
+   },
+   "verification": "wikidata",
+   "qid": "Q3298536"
+  },
+  {
+   "id": "45201-site-Q704686",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "宮﨑神宮",
+    "en": "Miyazaki Jingū"
+   },
+   "text": {
+    "ja": "宮﨑神宮（神社）があります。",
+    "en": "Home to Miyazaki Jingū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704686"
+   },
+   "verification": "wikidata",
+   "qid": "Q704686"
+  },
+  {
+   "id": "45201-born-Q982132",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "興梠慎三",
+    "en": "Shinzō Kōroki"
+   },
+   "text": {
+    "ja": "興梠慎三（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Shinzō Kōroki (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982132"
+   },
+   "verification": "wikidata",
+   "qid": "Q982132"
+  },
+  {
+   "id": "45201-born-Q558814",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊野波雅彦",
+    "en": "Masahiko Inoha"
+   },
+   "text": {
+    "ja": "伊野波雅彦（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Masahiko Inoha (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558814"
+   },
+   "verification": "wikidata",
+   "qid": "Q558814"
+  },
+  {
+   "id": "45201-born-Q982124",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "増田誓志",
+    "en": "Chikashi Masuda"
+   },
+   "text": {
+    "ja": "増田誓志（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Chikashi Masuda (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982124"
+   },
+   "verification": "wikidata",
+   "qid": "Q982124"
+  },
+  {
+   "id": "45201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約645.48 km²で、宮崎県の26市町村中3番目の広さです。",
+    "en": "Miyazaki covers about 645.48 km², ranking 3 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、日南市、小林市、西都市、三股町、国富町 ほか2 です。",
+    "en": "It shares land borders with Miyakonojo, Nichinan, Kobayashi, Saito, Mimata, Kunitomi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45202": [
+  {
+   "id": "45202-born-Q1524404",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "戸田光洋",
+    "en": "Mitsuhiro Toda"
+   },
+   "text": {
+    "ja": "戸田光洋（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuhiro Toda (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1524404"
+   },
+   "verification": "wikidata",
+   "qid": "Q1524404"
+  },
+  {
+   "id": "45202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約654.7 km²で、宮崎県の26市町村中2番目の広さです。",
+    "en": "Miyakonojo covers about 654.7 km², ranking 2 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、日南市、小林市、串間市、三股町、高原町 ほか3 です。",
+    "en": "It shares land borders with Miyazaki, Nichinan, Kobayashi, Kushima, Mimata, Takaharu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45203": [
+  {
+   "id": "45203-site-Q17177026",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "比叡山",
+    "en": "Mount Hiei"
+   },
+   "text": {
+    "ja": "比叡山は国の名勝に指定されています。",
+    "en": "Mount Hiei is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17177026"
+   },
+   "verification": "wikidata",
+   "qid": "Q17177026"
+  },
+  {
+   "id": "45203-site-Q123232046",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "南方古墳群",
+    "en": "Minamikata Kofun Cluster"
+   },
+   "text": {
+    "ja": "南方古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Minamikata Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2933"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123232046"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123232046"
+  },
+  {
+   "id": "45203-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "宮崎県の26市町村の中で最も広い自治体です（約870.46 km²）。",
+    "en": "Nobeoka is the largest of the 26 municipalities of Miyazaki Prefecture by area (about 870.46 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,045もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,045 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐伯市、門川町、美郷町、日之影町 です。",
+    "en": "It shares land borders with Saiki, Kadogawa, Misato, Hinokage."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45204": [
+  {
+   "id": "45204-site-Q11666105",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "飫肥",
+    "en": "Obi"
+   },
+   "text": {
+    "ja": "飫肥は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Obi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/37"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11666105"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125154"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11666105"
+  },
+  {
+   "id": "45204-site-Q137825287",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鞍埼灯台",
+    "en": "Kurasaki Lighthouse"
+   },
+   "text": {
+    "ja": "鞍埼灯台（灯台）は国の重要文化財です。",
+    "en": "Kurasaki Lighthouse, a lighthouse, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005636"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q137825287"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/545177"
+    }
+   ],
+   "period": {
+    "ja": "2024年指定",
+    "en": "designated 2024"
+   },
+   "verification": "official",
+   "qid": "Q137825287"
+  },
+  {
+   "id": "45204-site-Q704430",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "鵜戸神宮",
+    "en": "Udo Jingū"
+   },
+   "text": {
+    "ja": "鵜戸神宮（神社）があります。",
+    "en": "Home to Udo Jingū (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704430"
+   },
+   "period": {
+    "ja": "1711年",
+    "en": "1711"
+   },
+   "verification": "wikidata",
+   "qid": "Q704430"
+  },
+  {
+   "id": "45204-site-Q844044",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "飫肥城",
+    "en": "Obi Castle"
+   },
+   "text": {
+    "ja": "飫肥城（日本の城）があります。",
+    "en": "Home to Obi Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q844044"
+   },
+   "verification": "wikidata",
+   "qid": "Q844044"
+  },
+  {
+   "id": "45204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約537.12 km²で、宮崎県の26市町村中6番目の広さです。",
+    "en": "Nichinan covers about 537.12 km², ranking 6 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は327もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 327 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、都城市、串間市、三股町 です。",
+    "en": "It shares land borders with Miyazaki, Miyakonojo, Kushima, Mimata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45205": [
+  {
+   "id": "45205-site-Q514392",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "新燃岳",
+    "en": "Shinmoedake"
+   },
+   "text": {
+    "ja": "新燃岳（活火山）があります。",
+    "en": "Home to Shinmoedake (active volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q514392"
+   },
+   "verification": "wikidata",
+   "qid": "Q514392"
+  },
+  {
+   "id": "45205-site-Q3321904",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "韓国岳",
+    "en": "Mount Karakuni"
+   },
+   "text": {
+    "ja": "韓国岳（火山）があります。",
+    "en": "Home to Mount Karakuni (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321904"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321904"
+  },
+  {
+   "id": "45205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約571.18 km²で、宮崎県の26市町村中4番目の広さです。",
+    "en": "Kobayashi covers about 571.18 km², ranking 4 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多良木町、宮崎市、都城市、えびの市、高原町、綾町 ほか2 です。",
+    "en": "It shares land borders with Taragi, Miyazaki, Miyakonojo, Ebino, Takaharu, Aya and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45206": [
+  {
+   "id": "45206-site-Q11608659",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "美々津",
+    "en": "Mimitsu"
+   },
+   "text": {
+    "ja": "美々津は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Mimitsu is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/38"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11608659"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158885"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11608659"
+  },
+  {
+   "id": "45206-site-Q11446871",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "妙国寺庭園",
+    "en": "Myōkoku-ji Garden"
+   },
+   "text": {
+    "ja": "妙国寺庭園は国の名勝に指定されています。",
+    "en": "Myōkoku-ji Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2915"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11446871"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11446871"
+  },
+  {
+   "id": "45206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約337.88 km²で、宮崎県の26市町村中9番目の広さです。",
+    "en": "Hyuga covers about 337.88 km², ranking 9 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45206-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は365もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 365 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 木城町、都農町、門川町、美郷町 です。",
+    "en": "It shares land borders with Kijo, Tsuno, Kadogawa, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45207": [
+  {
+   "id": "45207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約295.83 km²で、宮崎県の26市町村中10番目の広さです。",
+    "en": "Kushima covers about 295.83 km², ranking 10 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は551もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 551 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、日南市、志布志市 です。",
+    "en": "It shares land borders with Miyakonojo, Nichinan, Shibushi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45208": [
+  {
+   "id": "45208-site-Q3469314",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "西都原古墳群",
+    "en": "Saitobaru Kofun Cluster"
+   },
+   "text": {
+    "ja": "西都原古墳群は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Saitobaru Kofun Cluster is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2918"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3469314"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164151"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q3469314"
+  },
+  {
+   "id": "45208-site-Q22119904",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新田原古墳群",
+    "en": "Nyūtabaru Kofun Cluster"
+   },
+   "text": {
+    "ja": "新田原古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Nyūtabaru Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2936"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22119904"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217899"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22119904"
+  },
+  {
+   "id": "45208-site-Q11405752",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "千畑古墳",
+    "en": "Chibatake Kofun"
+   },
+   "text": {
+    "ja": "千畑古墳（古墳）は国の史跡に指定されています。",
+    "en": "Chibatake Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2917"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11405752"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211610"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11405752"
+  },
+  {
+   "id": "45208-site-Q11481383",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "常心塚古墳",
+    "en": "Jōshinzuka Kofun"
+   },
+   "text": {
+    "ja": "常心塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Jōshinzuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2960"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11481383"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206833"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11481383"
+  },
+  {
+   "id": "45208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約440.08 km²で、宮崎県の26市町村中8番目の広さです。",
+    "en": "Saito covers about 440.08 km², ranking 8 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、国富町、高鍋町、新富町、西米良村、木城町 ほか2 です。",
+    "en": "It shares land borders with Miyazaki, Kunitomi, Takanabe, Shintomi, Nishimera, Kijo and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45209": [
+  {
+   "id": "45209-site-Q3321904",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "韓国岳",
+    "en": "Mount Karakuni"
+   },
+   "text": {
+    "ja": "韓国岳（火山）があります。",
+    "en": "Home to Mount Karakuni (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321904"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321904"
+  },
+  {
+   "id": "45209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約276.64 km²で、宮崎県の26市町村中12番目の広さです。",
+    "en": "Ebino covers about 276.64 km², ranking 12 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 人吉市、あさぎり町、小林市、霧島市、伊佐市、湧水町 です。",
+    "en": "It shares land borders with Hitoyoshi, Asagiri, Kobayashi, Kirishima, Isa, Yusui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45341": [
+  {
+   "id": "45341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約110.35 km²で、宮崎県の26市町村中20番目の広さです。",
+    "en": "Mimata covers about 110.35 km², ranking 20 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北諸県郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北諸県郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、都城市、日南市 です。",
+    "en": "It shares land borders with Miyazaki, Miyakonojo, Nichinan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45361": [
+  {
+   "id": "45361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約86.27 km²で、宮崎県の26市町村中24番目の広さです。",
+    "en": "Takaharu covers about 86.27 km², ranking 24 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西諸県郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西諸県郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 都城市、小林市、霧島市 です。",
+    "en": "It shares land borders with Miyakonojo, Kobayashi, Kirishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45382": [
+  {
+   "id": "45382-site-Q123357641",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本庄古墳群",
+    "en": "Honjō Kofun Cluster"
+   },
+   "text": {
+    "ja": "本庄古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Honjō Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2922"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123357641"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123357641"
+  },
+  {
+   "id": "45382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約131.02 km²で、宮崎県の26市町村中18番目の広さです。",
+    "en": "Kunitomi covers about 131.02 km², ranking 18 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東諸県郡に属しています（同じ郡：綾町）。",
+    "en": "It belongs to 東諸県郡 district, together with Aya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、西都市、綾町、西米良村 です。",
+    "en": "It shares land borders with Miyazaki, Saito, Aya, Nishimera."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45383": [
+  {
+   "id": "45383-site-Q2968200",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "綾城",
+    "en": "Aya Castle"
+   },
+   "text": {
+    "ja": "綾城（城）があります。",
+    "en": "Home to Aya Castle (castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968200"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968200"
+  },
+  {
+   "id": "45383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約95.78 km²で、宮崎県の26市町村中22番目の広さです。",
+    "en": "Aya covers about 95.78 km², ranking 22 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東諸県郡に属しています（同じ郡：国富町）。",
+    "en": "It belongs to 東諸県郡 district, together with Kunitomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、小林市、国富町、西米良村 です。",
+    "en": "It shares land borders with Miyazaki, Kobayashi, Kunitomi, Nishimera."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45401": [
+  {
+   "id": "45401-site-Q107346207",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "持田古墳群",
+    "en": "Mochida Kofun Cluster"
+   },
+   "text": {
+    "ja": "持田古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Mochida Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2950"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107346207"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107346207"
+  },
+  {
+   "id": "45401-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "宮崎県の26市町村の中で最も狭い自治体です（約43.93 km²）。",
+    "en": "Takanabe is the smallest of the 26 municipalities of Miyazaki Prefecture by area (about 43.93 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：新富町、西米良村、木城町、川南町、都農町）。",
+    "en": "It belongs to 児湯郡 district, together with Shintomi, Nishimera, Kijo, Kawaminami, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 西都市、新富町、木城町、川南町 です。",
+    "en": "It shares land borders with Saito, Shintomi, Kijo, Kawaminami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45402": [
+  {
+   "id": "45402-site-Q22119904",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新田原古墳群",
+    "en": "Nyūtabaru Kofun Cluster"
+   },
+   "text": {
+    "ja": "新田原古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Nyūtabaru Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2936"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22119904"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217899"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22119904"
+  },
+  {
+   "id": "45402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.66 km²で、宮崎県の26市町村中25番目の広さです。",
+    "en": "Shintomi covers about 61.66 km², ranking 25 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：高鍋町、西米良村、木城町、川南町、都農町）。",
+    "en": "It belongs to 児湯郡 district, together with Takanabe, Nishimera, Kijo, Kawaminami, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宮崎市、西都市、高鍋町 です。",
+    "en": "It shares land borders with Miyazaki, Saito, Takanabe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45403": [
+  {
+   "id": "45403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約272.3 km²で、宮崎県の26市町村中13番目の広さです。",
+    "en": "Nishimera covers about 272.3 km², ranking 13 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：高鍋町、新富町、木城町、川南町、都農町）。",
+    "en": "It belongs to 児湯郡 district, together with Takanabe, Shintomi, Kijo, Kawaminami, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多良木町、湯前町、水上村、小林市、西都市、国富町 ほか2 です。",
+    "en": "It shares land borders with Taragi, Yunomae, Mizukami, Kobayashi, Saito, Kunitomi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45404": [
+  {
+   "id": "45404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約146.38 km²で、宮崎県の26市町村中17番目の広さです。",
+    "en": "Kijo covers about 146.38 km², ranking 17 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：高鍋町、新富町、西米良村、川南町、都農町）。",
+    "en": "It belongs to 児湯郡 district, together with Takanabe, Shintomi, Nishimera, Kawaminami, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日向市、西都市、高鍋町、川南町、都農町、美郷町 です。",
+    "en": "It shares land borders with Hyuga, Saito, Takanabe, Kawaminami, Tsuno, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45405": [
+  {
+   "id": "45405-site-Q123221104",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "川南古墳群",
+    "en": "Kawaminami Kofun Cluster"
+   },
+   "text": {
+    "ja": "川南古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Kawaminami Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2951"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123221104"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123221104"
+  },
+  {
+   "id": "45405-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.39 km²で、宮崎県の26市町村中23番目の広さです。",
+    "en": "Kawaminami covers about 90.39 km², ranking 23 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45405-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：高鍋町、新富町、西米良村、木城町、都農町）。",
+    "en": "It belongs to 児湯郡 district, together with Takanabe, Shintomi, Nishimera, Kijo, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45405-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高鍋町、木城町、都農町 です。",
+    "en": "It shares land borders with Takanabe, Kijo, Tsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45406": [
+  {
+   "id": "45406-site-Q3541675",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "都農神社",
+    "en": "Tsuno Shrine"
+   },
+   "text": {
+    "ja": "都農神社（神社）があります。",
+    "en": "Home to Tsuno Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3541675"
+   },
+   "verification": "wikidata",
+   "qid": "Q3541675"
+  },
+  {
+   "id": "45406-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約102.41 km²で、宮崎県の26市町村中21番目の広さです。",
+    "en": "Tsuno covers about 102.41 km², ranking 21 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45406-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "児湯郡に属しています（同じ郡：高鍋町、新富町、西米良村、木城町、川南町）。",
+    "en": "It belongs to 児湯郡 district, together with Takanabe, Shintomi, Nishimera, Kijo, Kawaminami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45406-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日向市、木城町、川南町 です。",
+    "en": "It shares land borders with Hyuga, Kijo, Kawaminami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45421": [
+  {
+   "id": "45421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約120.74 km²で、宮崎県の26市町村中19番目の広さです。",
+    "en": "Kadogawa covers about 120.74 km², ranking 19 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45421-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は495もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 495 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45421-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東臼杵郡に属しています（同じ郡：諸塚村、椎葉村、美郷町）。",
+    "en": "It belongs to 東臼杵郡 district, together with Morotsuka, Shiiba, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45421-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 延岡市、日向市、美郷町 です。",
+    "en": "It shares land borders with Nobeoka, Hyuga, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45429": [
+  {
+   "id": "45429-site-Q6913322",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "諸塚ダム",
+    "en": "Morozuka Dam"
+   },
+   "text": {
+    "ja": "諸塚ダム（ダム）があります。",
+    "en": "Home to Morozuka Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6913322"
+   },
+   "period": {
+    "ja": "1958年",
+    "en": "1958"
+   },
+   "verification": "wikidata",
+   "qid": "Q6913322"
+  },
+  {
+   "id": "45429-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約188.1 km²で、宮崎県の26市町村中15番目の広さです。",
+    "en": "Morotsuka covers about 188.1 km², ranking 15 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45429-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東臼杵郡に属しています（同じ郡：門川町、椎葉村、美郷町）。",
+    "en": "It belongs to 東臼杵郡 district, together with Kadogawa, Shiiba, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45429-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 椎葉村、美郷町、高千穂町、日之影町、五ヶ瀬町 です。",
+    "en": "It shares land borders with Shiiba, Misato, Takachiho, Hinokage, Gokase."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45430": [
+  {
+   "id": "45430-site-Q96091819",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "椎葉村十根川",
+    "en": null
+   },
+   "text": {
+    "ja": "椎葉村十根川は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "椎葉村十根川 is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/55"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q96091819"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149561"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q96091819"
+  },
+  {
+   "id": "45430-site-Q11642920",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "那須家住宅",
+    "en": "Nasu Family Residence"
+   },
+   "text": {
+    "ja": "那須家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Nasu Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3626"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11642920"
+    }
+   ],
+   "period": {
+    "ja": "1956年指定",
+    "en": "designated 1956"
+   },
+   "verification": "official",
+   "qid": "Q11642920"
+  },
+  {
+   "id": "45430-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約538.82 km²で、宮崎県の26市町村中5番目の広さです。",
+    "en": "Shiiba covers about 538.82 km², ranking 5 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45430-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東臼杵郡に属しています（同じ郡：門川町、諸塚村、美郷町）。",
+    "en": "It belongs to 東臼杵郡 district, together with Kadogawa, Morotsuka, Misato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45430-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八代市、山都町、水上村、西都市、西米良村、諸塚村 ほか2 です。",
+    "en": "It shares land borders with Yatsushiro, Yamato, Mizukami, Saito, Nishimera, Morotsuka and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45431": [
+  {
+   "id": "45431-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約450.12 km²で、宮崎県の26市町村中7番目の広さです。",
+    "en": "Misato covers about 450.12 km², ranking 7 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45431-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東臼杵郡に属しています（同じ郡：門川町、諸塚村、椎葉村）。",
+    "en": "It belongs to 東臼杵郡 district, together with Kadogawa, Morotsuka, Shiiba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45431-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 延岡市、日向市、西都市、木城町、門川町、諸塚村 ほか2 です。",
+    "en": "It shares land borders with Nobeoka, Hyuga, Saito, Kijo, Kadogawa, Morotsuka and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45441": [
+  {
+   "id": "45441-site-Q2027215",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高千穂峡",
+    "en": "Takachihokyo"
+   },
+   "text": {
+    "ja": "高千穂峡は国の名勝に指定されています。",
+    "en": "Takachihokyo is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2923"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2027215"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203106"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2027215"
+  },
+  {
+   "id": "45441-site-Q55524817",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "柘の滝鍾乳洞",
+    "en": null
+   },
+   "text": {
+    "ja": "柘の滝鍾乳洞は国の天然記念物に指定されています。",
+    "en": "柘の滝鍾乳洞 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2913"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55524817"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q55524817"
+  },
+  {
+   "id": "45441-born-Q200188",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "神武天皇",
+    "en": "Emperor Jimmu"
+   },
+   "text": {
+    "ja": "神武天皇（君主・天皇）の出生地です。",
+    "en": "Birthplace of Emperor Jimmu (monarch, Emperor of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q200188"
+   },
+   "verification": "wikidata",
+   "qid": "Q200188"
+  },
+  {
+   "id": "45441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約238.2 km²で、宮崎県の26市町村中14番目の広さです。",
+    "en": "Takachiho covers about 238.2 km², ranking 14 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西臼杵郡に属しています（同じ郡：日之影町、五ヶ瀬町）。",
+    "en": "It belongs to 西臼杵郡 district, together with Hinokage, Gokase."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高森町、山都町、竹田市、豊後大野市、諸塚村、日之影町 ほか1 です。",
+    "en": "It shares land borders with Takamori, Yamato, Taketa, Bungo-ono, Morotsuka, Hinokage and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45442": [
+  {
+   "id": "45442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約278.45 km²で、宮崎県の26市町村中11番目の広さです。",
+    "en": "Hinokage covers about 278.45 km², ranking 11 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西臼杵郡に属しています（同じ郡：高千穂町、五ヶ瀬町）。",
+    "en": "It belongs to 西臼杵郡 district, together with Takachiho, Gokase."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐伯市、豊後大野市、延岡市、諸塚村、美郷町、高千穂町 です。",
+    "en": "It shares land borders with Saiki, Bungo-ono, Nobeoka, Morotsuka, Misato, Takachiho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "45443": [
+  {
+   "id": "45443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約172.21 km²で、宮崎県の26市町村中16番目の広さです。",
+    "en": "Gokase covers about 172.21 km², ranking 16 of 26 in Miyazaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西臼杵郡に属しています（同じ郡：高千穂町、日之影町）。",
+    "en": "It belongs to 西臼杵郡 district, together with Takachiho, Hinokage."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "45443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 山都町、諸塚村、椎葉村、高千穂町 です。",
+    "en": "It shares land borders with Yamato, Morotsuka, Shiiba, Takachiho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

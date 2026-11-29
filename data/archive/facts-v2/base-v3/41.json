@@ -1,0 +1,2492 @@
+{
+ "41201": [
+  {
+   "id": "41201-site-Q11357710",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "三重津海軍所",
+    "en": "Mietsu Naval Dock"
+   },
+   "text": {
+    "ja": "三重津海軍所は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Mietsu Naval Dock is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11357710"
+   },
+   "verification": "wikidata",
+   "qid": "Q11357710"
+  },
+  {
+   "id": "41201-site-Q48761660",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "東よか干潟",
+    "en": "Higashiyoka-higata"
+   },
+   "text": {
+    "ja": "東よか干潟はラムサール条約の登録湿地です。",
+    "en": "Higashiyoka-higata is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q48761660"
+   },
+   "verification": "wikidata",
+   "qid": "Q48761660"
+  },
+  {
+   "id": "41201-site-Q17214579",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "銚子塚古墳",
+    "en": "Chōshizuka Kofun"
+   },
+   "text": {
+    "ja": "銚子塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Chōshizuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2726"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17214579"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211440"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17214579"
+  },
+  {
+   "id": "41201-site-Q11611529",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "肥前国庁跡",
+    "en": "Hizen Provincial Capital Ruins"
+   },
+   "text": {
+    "ja": "肥前国庁跡（史跡）は国の史跡に指定されています。",
+    "en": "Hizen Provincial Capital Ruins, a historic site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2730"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11611529"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139594"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11611529"
+  },
+  {
+   "id": "41201-site-Q30925105",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "東名遺跡",
+    "en": "Higashimyō Site"
+   },
+   "text": {
+    "ja": "東名遺跡（低湿地遺跡）は国の史跡に指定されています。",
+    "en": "Higashimyō Site, a swampy archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003955"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30925105"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/273882"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30925105"
+  },
+  {
+   "id": "41201-site-Q1071095",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐賀城",
+    "en": "Saga Castle"
+   },
+   "text": {
+    "ja": "佐賀城（日本の城）は国の重要文化財です。",
+    "en": "Saga Castle, a Japanese castle, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1071095"
+   },
+   "period": {
+    "ja": "1602年",
+    "en": "1602"
+   },
+   "verification": "wikidata",
+   "qid": "Q1071095"
+  },
+  {
+   "id": "41201-site-Q134777085",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "下合瀬の大カツラ",
+    "en": null
+   },
+   "text": {
+    "ja": "下合瀬の大カツラは国の天然記念物に指定されています。",
+    "en": "下合瀬の大カツラ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2720"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134777085"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139584"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134777085"
+  },
+  {
+   "id": "41201-site-Q1056242",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "筑後川昇開橋",
+    "en": "Chikugo River Lift Bridge"
+   },
+   "text": {
+    "ja": "筑後川昇開橋（鉄道橋）は国の重要文化財です。",
+    "en": "Chikugo River Lift Bridge, a railway bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3808"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1056242"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158345"
+    }
+   ],
+   "period": {
+    "ja": "2003年指定",
+    "en": "designated 2003"
+   },
+   "verification": "official",
+   "qid": "Q1056242"
+  },
+  {
+   "id": "41201-site-Q134774136",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "吉村家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "吉村家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "吉村家住宅, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3513"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134774136"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/196170"
+    }
+   ],
+   "period": {
+    "ja": "1974年指定",
+    "en": "designated 1974"
+   },
+   "verification": "official",
+   "qid": "Q134774136"
+  },
+  {
+   "id": "41201-site-Q6371422",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "佐賀県立博物館",
+    "en": "Saga Prefectural Museum"
+   },
+   "text": {
+    "ja": "佐賀県立博物館（都道府県立博物館）があります。",
+    "en": "Home to Saga Prefectural Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6371422"
+   },
+   "period": {
+    "ja": "1970年",
+    "en": "1970"
+   },
+   "verification": "wikidata",
+   "qid": "Q6371422"
+  },
+  {
+   "id": "41201-born-Q243141",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大隈重信",
+    "en": "Ōkuma Shigenobu"
+   },
+   "text": {
+    "ja": "大隈重信（軍人・政治家、1838年生まれ）の出生地です。",
+    "en": "Birthplace of Ōkuma Shigenobu (military personnel, politician, b. 1838)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243141"
+   },
+   "verification": "wikidata",
+   "qid": "Q243141"
+  },
+  {
+   "id": "41201-born-Q548162",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山本常朝",
+    "en": "Yamamoto Tsunetomo"
+   },
+   "text": {
+    "ja": "山本常朝（著作家・侍、1659年生まれ）の出生地です。",
+    "en": "Birthplace of Yamamoto Tsunetomo (writer, samurai, b. 1659)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q548162"
+   },
+   "verification": "wikidata",
+   "qid": "Q548162"
+  },
+  {
+   "id": "41201-born-Q352469",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "坂井三郎",
+    "en": "Saburō Sakai"
+   },
+   "text": {
+    "ja": "坂井三郎（軍人・著作家、1916年生まれ）の出生地です。",
+    "en": "Birthplace of Saburō Sakai (military personnel, writer, b. 1916)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q352469"
+   },
+   "verification": "wikidata",
+   "qid": "Q352469"
+  },
+  {
+   "id": "41201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約433.62 km²で、佐賀県の20市町村中2番目の広さです。",
+    "en": "Saga covers about 433.62 km², ranking 2 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市早良区、柳川市、大川市、糸島市、唐津市、小城市 ほか2 です。",
+    "en": "It shares land borders with Sawara, Yanagawa, Okawa, Itoshima, Karatsu, Ogi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41202": [
+  {
+   "id": "41202-site-Q711685",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "名護屋城",
+    "en": "Nagoya Castle"
+   },
+   "text": {
+    "ja": "名護屋城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Nagoya Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2711"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q711685"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q711685"
+  },
+  {
+   "id": "41202-site-Q5370854",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "虹の松原",
+    "en": "Nijinomatsubara"
+   },
+   "text": {
+    "ja": "虹の松原は国の特別名勝に指定されています。",
+    "en": "Nijinomatsubara is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2710"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5370854"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139574"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q5370854"
+  },
+  {
+   "id": "41202-site-Q21655226",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "蕨野の棚田",
+    "en": "Warabino no Tanada"
+   },
+   "text": {
+    "ja": "蕨野の棚田は国の重要文化的景観に選定されています。",
+    "en": "Warabino no Tanada is designated an Important Cultural Landscape of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/412/00003604"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q21655226"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140384"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q21655226"
+  },
+  {
+   "id": "41202-site-Q11619976",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "菜畑遺跡",
+    "en": "Nabatake Site"
+   },
+   "text": {
+    "ja": "菜畑遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nabatake Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2729"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11619976"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206623"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11619976"
+  },
+  {
+   "id": "41202-site-Q11353344",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "屋形石の七ツ釜",
+    "en": "Yakataishi no Nanatsugama"
+   },
+   "text": {
+    "ja": "屋形石の七ツ釜は国の天然記念物に指定されています。",
+    "en": "Yakataishi no Nanatsugama is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2707"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11353344"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163961"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11353344"
+  },
+  {
+   "id": "41202-site-Q134705373",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "肥前陶器窯跡",
+    "en": "Hizen Pottery Kiln Sites"
+   },
+   "text": {
+    "ja": "肥前陶器窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Hizen Pottery Kiln Sites, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2715"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134705373"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217699"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134705373"
+  },
+  {
+   "id": "41202-site-Q126475056",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "谷口古墳",
+    "en": "Taniguchi Kofun"
+   },
+   "text": {
+    "ja": "谷口古墳（古墳）は国の史跡に指定されています。",
+    "en": "Taniguchi Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2716"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q126475056"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211430"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q126475056"
+  },
+  {
+   "id": "41202-site-Q63406384",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "広沢寺の大ソテツ",
+    "en": null
+   },
+   "text": {
+    "ja": "広沢寺の大ソテツは国の天然記念物に指定されています。",
+    "en": "広沢寺の大ソテツ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2706"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q63406384"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211420"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q63406384"
+  },
+  {
+   "id": "41202-site-Q53998075",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧高取家住宅",
+    "en": "Old Takatori Family Residence"
+   },
+   "text": {
+    "ja": "旧高取家住宅（邸宅）は国の重要文化財です。",
+    "en": "Old Takatori Family Residence, a mansion, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3507"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q53998075"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/124314"
+    }
+   ],
+   "period": {
+    "ja": "1998年指定",
+    "en": "designated 1998"
+   },
+   "verification": "official",
+   "qid": "Q53998075"
+  },
+  {
+   "id": "41202-site-Q4801489",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "佐賀県立名護屋城博物館",
+    "en": "Saga Prefectural Nagoya Castle Museum"
+   },
+   "text": {
+    "ja": "佐賀県立名護屋城博物館（都道府県立博物館）があります。",
+    "en": "Home to Saga Prefectural Nagoya Castle Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4801489"
+   },
+   "verification": "wikidata",
+   "qid": "Q4801489"
+  },
+  {
+   "id": "41202-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "佐賀県の20市町村の中で最も広い自治体です（約488.87 km²）。",
+    "en": "Karatsu is the largest of the 20 municipalities of Saga Prefecture by area (about 488.87 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は244もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 244 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸島市、佐賀市、多久市、伊万里市、武雄市、玄海町 です。",
+    "en": "It shares land borders with Itoshima, Saga, Taku, Imari, Takeo, Genkai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41203": [
+  {
+   "id": "41203-site-Q24861136",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "田代太田古墳",
+    "en": "Tashiro-Ōta Kofun"
+   },
+   "text": {
+    "ja": "田代太田古墳（古墳）は国の史跡に指定されています。",
+    "en": "Tashiro-Ōta Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2712"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q24861136"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202916"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q24861136"
+  },
+  {
+   "id": "41203-site-Q11400221",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "勝尾城",
+    "en": "Katsunoo Castle"
+   },
+   "text": {
+    "ja": "勝尾城（日本の城）は国の史跡に指定されています。",
+    "en": "Katsunoo Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003477"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11400221"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140467"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11400221"
+  },
+  {
+   "id": "41203-site-Q105109472",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安永田遺跡",
+    "en": "Yasunagata Site"
+   },
+   "text": {
+    "ja": "安永田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Yasunagata Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2728"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105109472"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192022"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105109472"
+  },
+  {
+   "id": "41203-site-Q1060615",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鳥栖スタジアム",
+    "en": "Tosu Stadium"
+   },
+   "text": {
+    "ja": "鳥栖スタジアム（スタジアム）があります。",
+    "en": "Home to Tosu Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1060615"
+   },
+   "verification": "wikidata",
+   "qid": "Q1060615"
+  },
+  {
+   "id": "41203-born-Q717038",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "孫正義",
+    "en": "Masayoshi Son"
+   },
+   "text": {
+    "ja": "孫正義（エンジニア・起業家、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Masayoshi Son (engineer, entrepreneur, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q717038"
+   },
+   "verification": "wikidata",
+   "qid": "Q717038"
+  },
+  {
+   "id": "41203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71.91 km²で、佐賀県の20市町村中12番目の広さです。",
+    "en": "Tosu covers about 71.91 km², ranking 12 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、小郡市、筑紫野市、那珂川市、基山町、みやき町 です。",
+    "en": "It shares land borders with Kurume, Ogori, Chikushino, Nakagawa, Kiyama, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41204": [
+  {
+   "id": "41204-site-Q2278548",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "多久聖廟",
+    "en": "Taku Seibyō"
+   },
+   "text": {
+    "ja": "多久聖廟（孔子廟）は国の史跡に指定されています。",
+    "en": "Taku Seibyō, a temple of Confucius, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2704"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2278548"
+    }
+   ],
+   "period": {
+    "ja": "1708年",
+    "en": "1708"
+   },
+   "verification": "official",
+   "qid": "Q2278548"
+  },
+  {
+   "id": "41204-site-Q134705373",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "肥前陶器窯跡",
+    "en": "Hizen Pottery Kiln Sites"
+   },
+   "text": {
+    "ja": "肥前陶器窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Hizen Pottery Kiln Sites, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2715"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134705373"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217699"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134705373"
+  },
+  {
+   "id": "41204-site-Q134771726",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "川打家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "川打家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "川打家住宅, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3510"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134771726"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/124517"
+    }
+   ],
+   "period": {
+    "ja": "1974年指定",
+    "en": "designated 1974"
+   },
+   "verification": "official",
+   "qid": "Q134771726"
+  },
+  {
+   "id": "41204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約96.82 km²で、佐賀県の20市町村中9番目の広さです。",
+    "en": "Taku covers about 96.82 km², ranking 9 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 唐津市、武雄市、小城市、大町町、江北町 です。",
+    "en": "It shares land borders with Karatsu, Takeo, Ogi, Omachi, Kohoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41205": [
+  {
+   "id": "41205-site-Q108605326",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大川内鍋島窯跡",
+    "en": null
+   },
+   "text": {
+    "ja": "大川内鍋島窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "大川内鍋島窯跡, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3383"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q108605326"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q108605326"
+  },
+  {
+   "id": "41205-site-Q135104345",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "伊万里湾カブトガニ繁殖地",
+    "en": null
+   },
+   "text": {
+    "ja": "伊万里湾カブトガニ繁殖地は国の天然記念物に指定されています。",
+    "en": "伊万里湾カブトガニ繁殖地 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003885"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q135104345"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/278356"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q135104345"
+  },
+  {
+   "id": "41205-site-Q117305592",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "田嶋神社",
+    "en": "Tashima Shrine (Imari)"
+   },
+   "text": {
+    "ja": "田嶋神社（神社）は国の重要文化財です。",
+    "en": "Tashima Shrine (Imari), a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3511"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q117305592"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/147208"
+    }
+   ],
+   "period": {
+    "ja": "1987年指定",
+    "en": "designated 1987"
+   },
+   "verification": "official",
+   "qid": "Q117305592"
+  },
+  {
+   "id": "41205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約255.93 km²で、佐賀県の20市町村中3番目の広さです。",
+    "en": "Imari covers about 255.93 km², ranking 3 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 唐津市、武雄市、有田町、佐世保市、松浦市 です。",
+    "en": "It shares land borders with Karatsu, Takeo, Arita, Sasebo, Matsuura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41206": [
+  {
+   "id": "41206-site-Q126723444",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "おつぼ山城",
+    "en": "Otsuboyama Kōgoishi"
+   },
+   "text": {
+    "ja": "おつぼ山城は国の史跡に指定されています。",
+    "en": "Otsuboyama Kōgoishi is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2722"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q126723444"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202926"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q126723444"
+  },
+  {
+   "id": "41206-site-Q134705373",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "肥前陶器窯跡",
+    "en": "Hizen Pottery Kiln Sites"
+   },
+   "text": {
+    "ja": "肥前陶器窯跡（窯跡）は国の史跡に指定されています。",
+    "en": "Hizen Pottery Kiln Sites, a kiln ruins, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2715"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134705373"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217699"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134705373"
+  },
+  {
+   "id": "41206-site-Q112167804",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "川古のクス",
+    "en": "Kawago no kusu"
+   },
+   "text": {
+    "ja": "川古のクスは国の天然記念物に指定されています。",
+    "en": "Kawago no kusu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2705"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q112167804"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217689"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q112167804"
+  },
+  {
+   "id": "41206-site-Q137185832",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "黒髪山カネコシダ自生地",
+    "en": null
+   },
+   "text": {
+    "ja": "黒髪山カネコシダ自生地は国の天然記念物に指定されています。",
+    "en": "黒髪山カネコシダ自生地 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2713"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q137185832"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139777"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q137185832"
+  },
+  {
+   "id": "41206-site-Q96323705",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "武雄温泉楼門",
+    "en": "Takeo Onsen Tower Gate"
+   },
+   "text": {
+    "ja": "武雄温泉楼門（楼門）は国の重要文化財です。",
+    "en": "Takeo Onsen Tower Gate, a rōmon, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q96323705"
+   },
+   "verification": "wikidata",
+   "qid": "Q96323705"
+  },
+  {
+   "id": "41206-site-Q96323719",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "武雄温泉新館",
+    "en": "Takeo Onsen Shinkan"
+   },
+   "text": {
+    "ja": "武雄温泉新館（博物館）は国の重要文化財です。",
+    "en": "Takeo Onsen Shinkan, a museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00003933"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q96323719"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202859"
+    }
+   ],
+   "period": {
+    "ja": "2005年指定",
+    "en": "designated 2005"
+   },
+   "verification": "official",
+   "qid": "Q96323719"
+  },
+  {
+   "id": "41206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約195.92 km²で、佐賀県の20市町村中4番目の広さです。",
+    "en": "Takeo covers about 195.92 km², ranking 4 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 唐津市、多久市、伊万里市、嬉野市、有田町、大町町 ほか2 です。",
+    "en": "It shares land borders with Karatsu, Taku, Imari, Ureshino, Arita, Omachi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41207": [
+  {
+   "id": "41207-site-Q93473292",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鹿島市浜庄津町浜金屋町",
+    "en": "Hamashozumachi Hamakanayamachi"
+   },
+   "text": {
+    "ja": "鹿島市浜庄津町浜金屋町は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Hamashozumachi Hamakanayamachi is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000080"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q93473292"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125194"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q93473292"
+  },
+  {
+   "id": "41207-site-Q96707019",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鹿島市浜中町八本木宿",
+    "en": "Hamanakamachi Hachihongishuku"
+   },
+   "text": {
+    "ja": "鹿島市浜中町八本木宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Hamanakamachi Hachihongishuku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000081"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q96707019"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158925"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q96707019"
+  },
+  {
+   "id": "41207-site-Q120467711",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "肥前鹿島干潟",
+    "en": null
+   },
+   "text": {
+    "ja": "肥前鹿島干潟はラムサール条約の登録湿地です。",
+    "en": "肥前鹿島干潟 is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q120467711"
+   },
+   "verification": "wikidata",
+   "qid": "Q120467711"
+  },
+  {
+   "id": "41207-site-Q251682",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "祐徳稲荷神社",
+    "en": "Yūtoku Inari Shrine"
+   },
+   "text": {
+    "ja": "祐徳稲荷神社（稲荷神社）があります。",
+    "en": "Home to Yūtoku Inari Shrine (Inari shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251682"
+   },
+   "period": {
+    "ja": "1687年",
+    "en": "1687"
+   },
+   "verification": "wikidata",
+   "qid": "Q251682"
+  },
+  {
+   "id": "41207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.42 km²で、佐賀県の20市町村中7番目の広さです。",
+    "en": "Kashima covers about 112.42 km², ranking 7 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬉野市、白石町、太良町、大村市 です。",
+    "en": "It shares land borders with Ureshino, Shiroishi, Tara, Omura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41208": [
+  {
+   "id": "41208-site-Q104816414",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "土生遺跡",
+    "en": "Habu Site"
+   },
+   "text": {
+    "ja": "土生遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Habu Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2724"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104816414"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162478"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104816414"
+  },
+  {
+   "id": "41208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約96.07 km²で、佐賀県の20市町村中10番目の広さです。",
+    "en": "Ogi covers about 96.07 km², ranking 10 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐賀市、多久市、江北町、白石町 です。",
+    "en": "It shares land borders with Saga, Taku, Kohoku, Shiroishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41209": [
+  {
+   "id": "41209-site-Q109600983",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "塩田津",
+    "en": "Shiotatsu"
+   },
+   "text": {
+    "ja": "塩田津は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Shiotatsu is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000075"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109600983"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/197040"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109600983"
+  },
+  {
+   "id": "41209-site-Q11447792",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "嬉野の大チャノキ",
+    "en": "Great tea tree of Ureshino"
+   },
+   "text": {
+    "ja": "嬉野の大チャノキは国の天然記念物に指定されています。",
+    "en": "Great tea tree of Ureshino is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2709"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11447792"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206603"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11447792"
+  },
+  {
+   "id": "41209-site-Q11627942",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西岡家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "西岡家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "西岡家住宅, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3515"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11627942"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/176752"
+    }
+   ],
+   "period": {
+    "ja": "1974年指定",
+    "en": "designated 1974"
+   },
+   "verification": "official",
+   "qid": "Q11627942"
+  },
+  {
+   "id": "41209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約126.76 km²で、佐賀県の20市町村中5番目の広さです。",
+    "en": "Ureshino covers about 126.76 km², ranking 5 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 武雄市、鹿島市、白石町、大村市、東彼杵町、川棚町 ほか1 です。",
+    "en": "It shares land borders with Takeo, Kashima, Shiroishi, Omura, Higashisonogi, Kawatana and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41210": [
+  {
+   "id": "41210-site-Q1049645",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "吉野ヶ里遺跡",
+    "en": "Yoshinogari site"
+   },
+   "text": {
+    "ja": "吉野ヶ里遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Yoshinogari site is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2732"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1049645"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202936"
+    }
+   ],
+   "period": {
+    "ja": "1991年指定",
+    "en": "designated 1991"
+   },
+   "verification": "official",
+   "qid": "Q1049645"
+  },
+  {
+   "id": "41210-site-Q11447271",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "姉川城",
+    "en": "Anegawa Castle"
+   },
+   "text": {
+    "ja": "姉川城（日本の城）は国の史跡に指定されています。",
+    "en": "Anegawa Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003663"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11447271"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/180845"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11447271"
+  },
+  {
+   "id": "41210-site-Q11370369",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "九年庵",
+    "en": "Kunen'an"
+   },
+   "text": {
+    "ja": "九年庵は国の名勝に指定されています。",
+    "en": "Kunen'an is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2733"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11370369"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139797"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11370369"
+  },
+  {
+   "id": "41210-site-Q8528436",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "脊振山",
+    "en": "Mount Sefuri"
+   },
+   "text": {
+    "ja": "脊振山（山）があります。",
+    "en": "Home to Mount Sefuri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8528436"
+   },
+   "verification": "wikidata",
+   "qid": "Q8528436"
+  },
+  {
+   "id": "41210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約124.81 km²で、佐賀県の20市町村中6番目の広さです。",
+    "en": "Kanzaki covers about 124.81 km², ranking 6 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市早良区、久留米市、大川市、佐賀市、吉野ヶ里町、みやき町 です。",
+    "en": "It shares land borders with Sawara, Kurume, Okawa, Saga, Yoshinogari, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41327": [
+  {
+   "id": "41327-site-Q1049645",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "吉野ヶ里遺跡",
+    "en": "Yoshinogari site"
+   },
+   "text": {
+    "ja": "吉野ヶ里遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Yoshinogari site is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2732"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1049645"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202936"
+    }
+   ],
+   "period": {
+    "ja": "1991年指定",
+    "en": "designated 1991"
+   },
+   "verification": "official",
+   "qid": "Q1049645"
+  },
+  {
+   "id": "41327-site-Q134777399",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "千石山サザンカ自生北限地帯",
+    "en": null
+   },
+   "text": {
+    "ja": "千石山サザンカ自生北限地帯は国の天然記念物に指定されています。",
+    "en": "千石山サザンカ自生北限地帯 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2719"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q134777399"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206613"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q134777399"
+  },
+  {
+   "id": "41327-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.11 km²で、佐賀県の20市町村中15番目の広さです。",
+    "en": "Yoshinogari covers about 44.11 km², ranking 15 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41327-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "神埼郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 神埼郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41327-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 福岡市早良区、那珂川市、神埼市、上峰町、みやき町 です。",
+    "en": "It shares land borders with Sawara, Nakagawa, Kanzaki, Kamimine, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41341": [
+  {
+   "id": "41341-site-Q11426463",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "基肄城",
+    "en": "Kii Castle"
+   },
+   "text": {
+    "ja": "基肄城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kii Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11426463"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3085"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11426463"
+  },
+  {
+   "id": "41341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.2 km²で、佐賀県の20市町村中18番目の広さです。",
+    "en": "Kiyama covers about 22.2 km², ranking 18 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三養基郡に属しています（同じ郡：上峰町、みやき町）。",
+    "en": "It belongs to 三養基郡 district, together with Kamimine, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 小郡市、筑紫野市、鳥栖市 です。",
+    "en": "It shares land borders with Ogori, Chikushino, Tosu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41345": [
+  {
+   "id": "41345-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.96 km²で、佐賀県の20市町村中19番目の広さです。",
+    "en": "Kamimine covers about 14.96 km², ranking 19 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41345-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三養基郡に属しています（同じ郡：基山町、みやき町）。",
+    "en": "It belongs to 三養基郡 district, together with Kiyama, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41345-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那珂川市、吉野ヶ里町、みやき町 です。",
+    "en": "It shares land borders with Nakagawa, Yoshinogari, Miyaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41346": [
+  {
+   "id": "41346-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.92 km²で、佐賀県の20市町村中14番目の広さです。",
+    "en": "Miyaki covers about 49.92 km², ranking 14 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41346-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三養基郡に属しています（同じ郡：基山町、上峰町）。",
+    "en": "It belongs to 三養基郡 district, together with Kiyama, Kamimine."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41346-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 久留米市、那珂川市、鳥栖市、神埼市、吉野ヶ里町、上峰町 です。",
+    "en": "It shares land borders with Kurume, Nakagawa, Tosu, Kanzaki, Yoshinogari, Kamimine."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41387": [
+  {
+   "id": "41387-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.02 km²で、佐賀県の20市町村中16番目の広さです。",
+    "en": "Genkai covers about 36.02 km², ranking 16 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41387-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は26もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 26 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41387-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東松浦郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 東松浦郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41387-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 唐津市 です。",
+    "en": "It shares land borders with Karatsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41401": [
+  {
+   "id": "41401-site-Q123255656",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "有田町有田内山伝統的建造物群保存地区",
+    "en": "Arita Uchiyama"
+   },
+   "text": {
+    "ja": "有田町有田内山伝統的建造物群保存地区は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Arita Uchiyama is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/34"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q123255656"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149541"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q123255656"
+  },
+  {
+   "id": "41401-site-Q111605751",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "有田のイチョウ",
+    "en": "Arita no Icho"
+   },
+   "text": {
+    "ja": "有田のイチョウは国の天然記念物に指定されています。",
+    "en": "Arita no Icho is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2708"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q111605751"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192002"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q111605751"
+  },
+  {
+   "id": "41401-site-Q105109469",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "柿右衛門窯跡",
+    "en": "Kakiemon Kiln Site"
+   },
+   "text": {
+    "ja": "柿右衛門窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Kakiemon Kiln Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2731"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q105109469"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173325"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q105109469"
+  },
+  {
+   "id": "41401-site-Q123118346",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "泉山磁石場",
+    "en": "Izumiyama Quarry"
+   },
+   "text": {
+    "ja": "泉山磁石場（採石場）は国の史跡に指定されています。",
+    "en": "Izumiyama Quarry, a quarry, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123118346"
+   },
+   "verification": "wikidata",
+   "qid": "Q123118346"
+  },
+  {
+   "id": "41401-site-Q6452794",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "佐賀県立九州陶磁文化館",
+    "en": "Kyushu Ceramic Museum"
+   },
+   "text": {
+    "ja": "佐賀県立九州陶磁文化館（都道府県立博物館）があります。",
+    "en": "Home to Kyushu Ceramic Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6452794"
+   },
+   "verification": "wikidata",
+   "qid": "Q6452794"
+  },
+  {
+   "id": "41401-site-Q251156",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "陶山神社",
+    "en": "Tōzan Shrine"
+   },
+   "text": {
+    "ja": "陶山神社（八幡宮）があります。",
+    "en": "Home to Tōzan Shrine (Hachiman shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q251156"
+   },
+   "period": {
+    "ja": "1658年",
+    "en": "1658"
+   },
+   "verification": "wikidata",
+   "qid": "Q251156"
+  },
+  {
+   "id": "41401-site-Q11598402",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "竜門ダム",
+    "en": "Ryumon Dam"
+   },
+   "text": {
+    "ja": "竜門ダム（ダム）があります。",
+    "en": "Home to Ryumon Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11598402"
+   },
+   "period": {
+    "ja": "1968年",
+    "en": "1968"
+   },
+   "verification": "wikidata",
+   "qid": "Q11598402"
+  },
+  {
+   "id": "41401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.03 km²で、佐賀県の20市町村中13番目の広さです。",
+    "en": "Arita covers about 66.03 km², ranking 13 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41401-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西松浦郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西松浦郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41401-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊万里市、武雄市、佐世保市、波佐見町 です。",
+    "en": "It shares land borders with Imari, Takeo, Sasebo, Hasami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41423": [
+  {
+   "id": "41423-site-Q11422960",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "土井家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "土井家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "土井家住宅, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3514"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11422960"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148711"
+    }
+   ],
+   "period": {
+    "ja": "1974年指定",
+    "en": "designated 1974"
+   },
+   "verification": "official",
+   "qid": "Q11422960"
+  },
+  {
+   "id": "41423-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "佐賀県の20市町村の中で最も狭い自治体です（約11.53 km²）。",
+    "en": "Omachi is the smallest of the 20 municipalities of Saga Prefecture by area (about 11.53 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "杵島郡に属しています（同じ郡：江北町、白石町）。",
+    "en": "It belongs to 杵島郡 district, together with Kohoku, Shiroishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多久市、武雄市、江北町、白石町 です。",
+    "en": "It shares land borders with Taku, Takeo, Kohoku, Shiroishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41424": [
+  {
+   "id": "41424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.95 km²で、佐賀県の20市町村中17番目の広さです。",
+    "en": "Kohoku covers about 24.95 km², ranking 17 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "杵島郡に属しています（同じ郡：大町町、白石町）。",
+    "en": "It belongs to 杵島郡 district, together with Omachi, Shiroishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多久市、小城市、大町町、白石町 です。",
+    "en": "It shares land borders with Taku, Ogi, Omachi, Shiroishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41425": [
+  {
+   "id": "41425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.83 km²で、佐賀県の20市町村中8番目の広さです。",
+    "en": "Shiroishi covers about 99.83 km², ranking 8 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "杵島郡に属しています（同じ郡：大町町、江北町）。",
+    "en": "It belongs to 杵島郡 district, together with Omachi, Kohoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐賀市、武雄市、鹿島市、小城市、嬉野市、大町町 ほか1 です。",
+    "en": "It shares land borders with Saga, Takeo, Kashima, Ogi, Ureshino, Omachi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "41441": [
+  {
+   "id": "41441-site-Q11329427",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "多良岳",
+    "en": "Tara-dake"
+   },
+   "text": {
+    "ja": "多良岳（山）があります。",
+    "en": "Home to Tara-dake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11329427"
+   },
+   "verification": "wikidata",
+   "qid": "Q11329427"
+  },
+  {
+   "id": "41441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.51 km²で、佐賀県の20市町村中11番目の広さです。",
+    "en": "Tara covers about 74.51 km², ranking 11 of 20 in Saga Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "藤津郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 藤津郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "41441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿島市、諫早市、大村市 です。",
+    "en": "It shares land borders with Kashima, Isahaya, Omura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

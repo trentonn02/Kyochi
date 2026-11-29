@@ -1,0 +1,7638 @@
+{
+ "13101": [
+  {
+   "id": "13101-site-Q2660430",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "ニコライ堂",
+    "en": "Holy Resurrection Cathedral"
+   },
+   "text": {
+    "ja": "ニコライ堂は国の重要文化財です。",
+    "en": "Holy Resurrection Cathedral is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2660430"
+   },
+   "verification": "wikidata",
+   "qid": "Q2660430"
+  },
+  {
+   "id": "13101-site-Q112791806",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "江戸城跡のヒカリゴケ生育地",
+    "en": "habitat of Schistostega pennata in the ruins of Edo Castle"
+   },
+   "text": {
+    "ja": "江戸城跡のヒカリゴケ生育地は国の天然記念物に指定されています。",
+    "en": "Habitat of Schistostega pennata in the ruins of Edo Castle is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/726"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q112791806"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q112791806"
+  },
+  {
+   "id": "13101-site-Q11508443",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "日本水準原点",
+    "en": "Japan Vertical Datum"
+   },
+   "text": {
+    "ja": "日本水準原点（水準点）は国の重要文化財です。",
+    "en": "Japan Vertical Datum, a benchmark, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005184"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11508443"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/445073"
+    }
+   ],
+   "period": {
+    "ja": "2019年指定",
+    "en": "designated 2019"
+   },
+   "verification": "official",
+   "qid": "Q11508443"
+  },
+  {
+   "id": "13101-site-Q11244578",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "法務省旧本館",
+    "en": "Old Ministry of Justice Building"
+   },
+   "text": {
+    "ja": "法務省旧本館（歴史的建造物）は国の重要文化財です。",
+    "en": "Old Ministry of Justice Building, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11244578"
+   },
+   "period": {
+    "ja": "1895年",
+    "en": "1895"
+   },
+   "verification": "wikidata",
+   "qid": "Q11244578"
+  },
+  {
+   "id": "13101-site-Q242803",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "靖国神社",
+    "en": "Yasukuni Shrine"
+   },
+   "text": {
+    "ja": "靖国神社（神社）があります。",
+    "en": "Home to Yasukuni Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242803"
+   },
+   "period": {
+    "ja": "1869年",
+    "en": "1869"
+   },
+   "verification": "wikidata",
+   "qid": "Q242803"
+  },
+  {
+   "id": "13101-site-Q500681",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "皇居",
+    "en": "Tokyo Imperial Palace"
+   },
+   "text": {
+    "ja": "皇居（王宮）があります。",
+    "en": "Home to Tokyo Imperial Palace (royal palace)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q500681"
+   },
+   "verification": "wikidata",
+   "qid": "Q500681"
+  },
+  {
+   "id": "13101-site-Q1359908",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東京国立近代美術館",
+    "en": "The National Museum of Modern Art"
+   },
+   "text": {
+    "ja": "東京国立近代美術館（美術館）があります。",
+    "en": "Home to The National Museum of Modern Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1359908"
+   },
+   "verification": "wikidata",
+   "qid": "Q1359908"
+  },
+  {
+   "id": "13101-born-Q1335527",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "石破茂",
+    "en": "Shigeru Ishiba"
+   },
+   "text": {
+    "ja": "石破茂（政治家、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Shigeru Ishiba (politician, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1335527"
+   },
+   "verification": "wikidata",
+   "qid": "Q1335527"
+  },
+  {
+   "id": "13101-born-Q229333",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒田清子",
+    "en": "Sayako Kuroda"
+   },
+   "text": {
+    "ja": "黒田清子（鳥類学者・研究者、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Sayako Kuroda (ornithologist, researcher, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q229333"
+   },
+   "verification": "wikidata",
+   "qid": "Q229333"
+  },
+  {
+   "id": "13101-born-Q509565",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小室眞子",
+    "en": "Mako Komuro"
+   },
+   "text": {
+    "ja": "小室眞子（研究者、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Mako Komuro (researcher, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q509565"
+   },
+   "verification": "wikidata",
+   "qid": "Q509565"
+  },
+  {
+   "id": "13101-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.38 km²で、東京都の62市町村中49番目の広さです。",
+    "en": "Chiyoda covers about 11.38 km², ranking 49 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中央区、港区 です。",
+    "en": "It shares land borders with Chuo, Minato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13102": [
+  {
+   "id": "13102-site-Q1033333",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浜離宮恩賜庭園",
+    "en": "Hamarikyu Gardens"
+   },
+   "text": {
+    "ja": "浜離宮恩賜庭園は国の特別名勝に指定されています。",
+    "en": "Hamarikyu Gardens is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/712"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1033333"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1033333"
+  },
+  {
+   "id": "13102-site-Q107044971",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "熊野御幸記",
+    "en": "Kumano Gokōki"
+   },
+   "text": {
+    "ja": "熊野御幸記（古文書）は国宝に指定されています。",
+    "en": "Kumano Gokōki, a komonjo, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/786"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044971"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107044971"
+  },
+  {
+   "id": "13102-site-Q107045087",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "卯花墻",
+    "en": "Unohanagaki"
+   },
+   "text": {
+    "ja": "卯花墻（伝統工芸品）は国宝に指定されています。",
+    "en": "Unohanagaki, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/521"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045087"
+    }
+   ],
+   "period": {
+    "ja": "1955年指定",
+    "en": "designated 1955"
+   },
+   "verification": "official",
+   "qid": "Q107045087"
+  },
+  {
+   "id": "13102-site-Q107045228",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "船氏王後墓誌",
+    "en": "Epitaph of Funa no Ōgo"
+   },
+   "text": {
+    "ja": "船氏王後墓誌（エピタフ）は国宝に指定されています。",
+    "en": "Epitaph of Funa no Ōgo, an epitaph, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/859"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045228"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q107045228"
+  },
+  {
+   "id": "13102-site-Q943255",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "築地本願寺",
+    "en": "Tsukiji Hongan-ji Temple"
+   },
+   "text": {
+    "ja": "築地本願寺（仏教寺院）は国の重要文化財です。",
+    "en": "Tsukiji Hongan-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q943255"
+   },
+   "period": {
+    "ja": "1617年",
+    "en": "1617"
+   },
+   "verification": "wikidata",
+   "qid": "Q943255"
+  },
+  {
+   "id": "13102-site-Q4844361",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "勝鬨橋",
+    "en": "Kachidoki Bridge"
+   },
+   "text": {
+    "ja": "勝鬨橋（道路橋）は国の重要文化財です。",
+    "en": "Kachidoki Bridge, a road bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4844361"
+   },
+   "period": {
+    "ja": "1940年",
+    "en": "1940"
+   },
+   "verification": "wikidata",
+   "qid": "Q4844361"
+  },
+  {
+   "id": "13102-site-Q11509316",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "日本銀行本店",
+    "en": "Bank of Japan Head Office"
+   },
+   "text": {
+    "ja": "日本銀行本店（銀行建築）は国の重要文化財です。",
+    "en": "Bank of Japan Head Office, a bank building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11509316"
+   },
+   "period": {
+    "ja": "1896年",
+    "en": "1896"
+   },
+   "verification": "wikidata",
+   "qid": "Q11509316"
+  },
+  {
+   "id": "13102-site-Q1633586",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "中銀カプセルタワービル",
+    "en": "Nakagin Capsule Tower"
+   },
+   "text": {
+    "ja": "中銀カプセルタワービル（高層建築物）があります。",
+    "en": "Home to Nakagin Capsule Tower (tower block)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1633586"
+   },
+   "period": {
+    "ja": "1970年",
+    "en": "1970"
+   },
+   "verification": "wikidata",
+   "qid": "Q1633586"
+  },
+  {
+   "id": "13102-site-Q913808",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "アーティゾン美術館",
+    "en": "Artizon Museum"
+   },
+   "text": {
+    "ja": "アーティゾン美術館（美術館）があります。",
+    "en": "Home to Artizon Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q913808"
+   },
+   "verification": "wikidata",
+   "qid": "Q913808"
+  },
+  {
+   "id": "13102-site-Q3136772",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神田川",
+    "en": "Kanda River"
+   },
+   "text": {
+    "ja": "神田川（川）があります。",
+    "en": "Home to Kanda River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136772"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136772"
+  },
+  {
+   "id": "13102-born-Q2522258",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松木安太郎",
+    "en": "Yasutaro Matsuki"
+   },
+   "text": {
+    "ja": "松木安太郎（サッカー指導者・サッカー選手、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Yasutaro Matsuki (association football coach, association football player, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2522258"
+   },
+   "verification": "wikidata",
+   "qid": "Q2522258"
+  },
+  {
+   "id": "13102-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.04 km²で、東京都の62市町村中57番目の広さです。",
+    "en": "Chuo covers about 10.04 km², ranking 57 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千代田区、港区 です。",
+    "en": "It shares land borders with Chiyoda, Minato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13103": [
+  {
+   "id": "13103-site-Q555255",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "迎賓館赤坂離宮",
+    "en": "Akasaka Palace"
+   },
+   "text": {
+    "ja": "迎賓館赤坂離宮（離宮）は国宝に指定されています。",
+    "en": "Akasaka Palace, a detached palace, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q555255"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/4367"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q555255"
+  },
+  {
+   "id": "13103-site-Q107045267",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "浮線綾螺鈿蒔絵手箱",
+    "en": "Box with Fusenryō Design in Mother-of-Pearl Inlay and Maki-e"
+   },
+   "text": {
+    "ja": "浮線綾螺鈿蒔絵手箱（伝統工芸品）は国宝に指定されています。",
+    "en": "Box with Fusenryō Design in Mother-of-Pearl Inlay and Maki-e, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/540"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045267"
+    }
+   ],
+   "period": {
+    "ja": "1937年指定",
+    "en": "designated 1937"
+   },
+   "verification": "official",
+   "qid": "Q107045267"
+  },
+  {
+   "id": "13103-site-Q107046576",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "蝶螺鈿蒔絵手箱",
+    "en": null
+   },
+   "text": {
+    "ja": "蝶螺鈿蒔絵手箱（伝統工芸品）は国宝に指定されています。",
+    "en": "蝶螺鈿蒔絵手箱, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/499"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046576"
+    }
+   ],
+   "period": {
+    "ja": "1931年指定",
+    "en": "designated 1931"
+   },
+   "verification": "official",
+   "qid": "Q107046576"
+  },
+  {
+   "id": "13103-site-Q3266874",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "旧芝離宮恩賜庭園",
+    "en": "Kyu Shiba Rikyu Garden"
+   },
+   "text": {
+    "ja": "旧芝離宮恩賜庭園（大名庭園）は国の史跡に指定されています。",
+    "en": "Kyu Shiba Rikyu Garden, a daimyō garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3266874"
+   },
+   "verification": "wikidata",
+   "qid": "Q3266874"
+  },
+  {
+   "id": "13103-site-Q7497865",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "汐留駅",
+    "en": "Shiodome Freight Terminal"
+   },
+   "text": {
+    "ja": "汐留駅（産業遺産）は国の史跡に指定されています。",
+    "en": "Shiodome Freight Terminal, an industrial heritage site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7497865"
+   },
+   "verification": "wikidata",
+   "qid": "Q7497865"
+  },
+  {
+   "id": "13103-site-Q2750171",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "東禅寺",
+    "en": "Tōzen-ji Temple"
+   },
+   "text": {
+    "ja": "東禅寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Tōzen-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2750171"
+   },
+   "period": {
+    "ja": "1609年",
+    "en": "1609"
+   },
+   "verification": "wikidata",
+   "qid": "Q2750171"
+  },
+  {
+   "id": "13103-site-Q17222727",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "善福寺のイチョウ",
+    "en": "Ginkgo tree of Zenpuku-ji"
+   },
+   "text": {
+    "ja": "善福寺のイチョウは国の天然記念物に指定されています。",
+    "en": "Ginkgo tree of Zenpuku-ji is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/691"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17222727"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17222727"
+  },
+  {
+   "id": "13103-site-Q249139",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "増上寺",
+    "en": "Zōjō-ji Temple"
+   },
+   "text": {
+    "ja": "増上寺（仏教寺院）は国の重要文化財です。",
+    "en": "Zōjō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q249139"
+   },
+   "period": {
+    "ja": "1393年",
+    "en": "1393"
+   },
+   "verification": "wikidata",
+   "qid": "Q249139"
+  },
+  {
+   "id": "13103-site-Q743773",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "東京都庭園美術館",
+    "en": "Tokyo Metropolitan Teien Art Museum"
+   },
+   "text": {
+    "ja": "東京都庭園美術館（美術館）は国の重要文化財です。",
+    "en": "Tokyo Metropolitan Teien Art Museum, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q743773"
+   },
+   "verification": "wikidata",
+   "qid": "Q743773"
+  },
+  {
+   "id": "13103-site-Q183536",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "東京タワー",
+    "en": "Tokyo Tower"
+   },
+   "text": {
+    "ja": "東京タワー（電波塔）があります。",
+    "en": "Home to Tokyo Tower (transmitter mast)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q183536"
+   },
+   "period": {
+    "ja": "1957年",
+    "en": "1957"
+   },
+   "verification": "wikidata",
+   "qid": "Q183536"
+  },
+  {
+   "id": "13103-born-Q348466",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "徳川家茂",
+    "en": "Tokugawa Iemochi"
+   },
+   "text": {
+    "ja": "徳川家茂（征夷大将軍、1846年生まれ）の出生地です。",
+    "en": "Birthplace of Tokugawa Iemochi (shogun, b. 1846)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q348466"
+   },
+   "verification": "wikidata",
+   "qid": "Q348466"
+  },
+  {
+   "id": "13103-born-Q52320157",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮代大聖",
+    "en": "Taisei Miyashiro"
+   },
+   "text": {
+    "ja": "宮代大聖（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Taisei Miyashiro (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q52320157"
+   },
+   "verification": "wikidata",
+   "qid": "Q52320157"
+  },
+  {
+   "id": "13103-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.9 km²で、東京都の62市町村中28番目の広さです。",
+    "en": "Minato covers about 20.9 km², ranking 28 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 千代田区、中央区、品川区 です。",
+    "en": "It shares land borders with Chiyoda, Chuo, Shinagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13104": [
+  {
+   "id": "13104-site-Q9087421",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "哲学堂公園",
+    "en": "Tetsugaku-dō Park"
+   },
+   "text": {
+    "ja": "哲学堂公園は国の名勝に指定されています。",
+    "en": "Tetsugaku-dō Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004108"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q9087421"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q9087421"
+  },
+  {
+   "id": "13104-site-Q5153794",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "聖徳記念絵画館",
+    "en": "Meiji Memorial Picture Gallery"
+   },
+   "text": {
+    "ja": "聖徳記念絵画館（美術館）は国の重要文化財です。",
+    "en": "Meiji Memorial Picture Gallery, an art museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5153794"
+   },
+   "verification": "wikidata",
+   "qid": "Q5153794"
+  },
+  {
+   "id": "13104-site-Q2870807",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大隈講堂",
+    "en": "Ōkuma Auditorium"
+   },
+   "text": {
+    "ja": "大隈講堂（オーディトリアム）は国の重要文化財です。",
+    "en": "Ōkuma Auditorium, an auditorium, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2870807"
+   },
+   "verification": "wikidata",
+   "qid": "Q2870807"
+  },
+  {
+   "id": "13104-site-Q14862239",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立競技場",
+    "en": "Japan National Stadium"
+   },
+   "text": {
+    "ja": "国立競技場（オリンピック・スタジアム）があります。",
+    "en": "Home to Japan National Stadium (Olympic stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q14862239"
+   },
+   "verification": "wikidata",
+   "qid": "Q14862239"
+  },
+  {
+   "id": "13104-site-Q330033",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立霞ヶ丘陸上競技場",
+    "en": "National Stadium in Tokyo"
+   },
+   "text": {
+    "ja": "国立霞ヶ丘陸上競技場（オリンピック・スタジアム）があります。",
+    "en": "Home to National Stadium in Tokyo (Olympic stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q330033"
+   },
+   "verification": "wikidata",
+   "qid": "Q330033"
+  },
+  {
+   "id": "13104-site-Q776863",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新宿御苑",
+    "en": "Shinjuku Gyoen"
+   },
+   "text": {
+    "ja": "新宿御苑（植物園）があります。",
+    "en": "Home to Shinjuku Gyoen (botanical garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q776863"
+   },
+   "verification": "wikidata",
+   "qid": "Q776863"
+  },
+  {
+   "id": "13104-born-Q132345",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安倍晋三",
+    "en": "Shinzō Abe"
+   },
+   "text": {
+    "ja": "安倍晋三（政治家、1954年生まれ）の出生地です。",
+    "en": "Birthplace of Shinzō Abe (politician, b. 1954)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q132345"
+   },
+   "verification": "wikidata",
+   "qid": "Q132345"
+  },
+  {
+   "id": "13104-born-Q507062",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "永井雄一郎",
+    "en": "Yuichiro Nagai"
+   },
+   "text": {
+    "ja": "永井雄一郎（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Yuichiro Nagai (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q507062"
+   },
+   "verification": "wikidata",
+   "qid": "Q507062"
+  },
+  {
+   "id": "13104-born-Q171297",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐藤琢磨",
+    "en": "Takuma Sato"
+   },
+   "text": {
+    "ja": "佐藤琢磨（カーレーサー・F1ドライバー、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Takuma Sato (racing automobile driver, Formula One driver, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q171297"
+   },
+   "verification": "wikidata",
+   "qid": "Q171297"
+  },
+  {
+   "id": "13104-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.26 km²で、東京都の62市町村中33番目の広さです。",
+    "en": "Shinjuku covers about 18.26 km², ranking 33 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 文京区、渋谷区、中野区、豊島区 です。",
+    "en": "It shares land borders with Bunkyo, Shibuya, Nakano, Toshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13105": [
+  {
+   "id": "13105-site-Q1778881",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小石川後楽園",
+    "en": "Koishikawa Kōrakuen Garden"
+   },
+   "text": {
+    "ja": "小石川後楽園は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Koishikawa Kōrakuen Garden is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/683"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1778881"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/160898"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1778881"
+  },
+  {
+   "id": "13105-site-Q1889010",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "六義園",
+    "en": "Rikugi Garden"
+   },
+   "text": {
+    "ja": "六義園は国の特別名勝に指定されています。",
+    "en": "Rikugi Garden is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/703"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1889010"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/160918"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q1889010"
+  },
+  {
+   "id": "13105-site-Q11476802",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "島津家文書",
+    "en": "Documents of the Shimazu Family"
+   },
+   "text": {
+    "ja": "島津家文書（蔵本）は国宝に指定されています。",
+    "en": "Documents of the Shimazu Family, a library fund, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11476802"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10713"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11476802"
+  },
+  {
+   "id": "13105-site-Q107044943",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "柏木兎螺鈿鞍",
+    "en": "Saddle with horned owl and oak design in mother-of-pearl inlay"
+   },
+   "text": {
+    "ja": "柏木兎螺鈿鞍（和鞍）は国宝に指定されています。",
+    "en": "Saddle with horned owl and oak design in mother-of-pearl inlay, a kura, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/434"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044943"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107044943"
+  },
+  {
+   "id": "13105-site-Q107044946",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "生駒光忠",
+    "en": "Ikoma Mitsutada"
+   },
+   "text": {
+    "ja": "生駒光忠（打刀）は国宝に指定されています。",
+    "en": "Ikoma Mitsutada, an uchigatana, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/456"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044946"
+    }
+   ],
+   "period": {
+    "ja": "1936年指定",
+    "en": "designated 1936"
+   },
+   "verification": "official",
+   "qid": "Q107044946"
+  },
+  {
+   "id": "13105-site-Q1760591",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "湯島聖堂",
+    "en": "Yushima Seidō"
+   },
+   "text": {
+    "ja": "湯島聖堂（孔子廟）は国の史跡に指定されています。",
+    "en": "Yushima Seidō, a temple of Confucius, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1760591"
+   },
+   "period": {
+    "ja": "1690年",
+    "en": "1690"
+   },
+   "verification": "wikidata",
+   "qid": "Q1760591"
+  },
+  {
+   "id": "13105-site-Q11433961",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大塚先儒墓所",
+    "en": "Ōtsuka Senju Bosho"
+   },
+   "text": {
+    "ja": "大塚先儒墓所（墓地）は国の史跡に指定されています。",
+    "en": "Ōtsuka Senju Bosho, a cemetery, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11433961"
+   },
+   "verification": "wikidata",
+   "qid": "Q11433961"
+  },
+  {
+   "id": "13105-site-Q335612",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "根津神社",
+    "en": "Nezu Shrine"
+   },
+   "text": {
+    "ja": "根津神社（神社）は国の重要文化財です。",
+    "en": "Nezu Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335612"
+   },
+   "period": {
+    "ja": "1705年",
+    "en": "1705"
+   },
+   "verification": "wikidata",
+   "qid": "Q335612"
+  },
+  {
+   "id": "13105-site-Q1534481",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "護国寺",
+    "en": "Gokoku-ji Temple"
+   },
+   "text": {
+    "ja": "護国寺（仏教寺院）は国の重要文化財です。",
+    "en": "Gokoku-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1534481"
+   },
+   "period": {
+    "ja": "1480年",
+    "en": "1480"
+   },
+   "verification": "wikidata",
+   "qid": "Q1534481"
+  },
+  {
+   "id": "13105-site-Q109594506",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "懐徳館庭園",
+    "en": "Kaitokukan Garden"
+   },
+   "text": {
+    "ja": "懐徳館庭園は国の名勝に指定されています。",
+    "en": "Kaitokukan Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003904"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109594506"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/215034"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109594506"
+  },
+  {
+   "id": "13105-born-Q55400",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮崎駿",
+    "en": "Hayao Miyazaki"
+   },
+   "text": {
+    "ja": "宮崎駿（脚本家・撮影監督、1941年生まれ）の出生地です。",
+    "en": "Birthplace of Hayao Miyazaki (screenwriter, cinematographer, b. 1941)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55400"
+   },
+   "verification": "wikidata",
+   "qid": "Q55400"
+  },
+  {
+   "id": "13105-born-Q131077",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鳩山由紀夫",
+    "en": "Yukio Hatoyama"
+   },
+   "text": {
+    "ja": "鳩山由紀夫（政治家・エンジニア、1947年生まれ）の出生地です。",
+    "en": "Birthplace of Yukio Hatoyama (politician, engineer, b. 1947)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q131077"
+   },
+   "verification": "wikidata",
+   "qid": "Q131077"
+  },
+  {
+   "id": "13105-born-Q2522383",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "種田孝一",
+    "en": "Koichi Oita"
+   },
+   "text": {
+    "ja": "種田孝一（サッカー指導者・サッカー選手、1914年生まれ）の出生地です。",
+    "en": "Birthplace of Koichi Oita (association football coach, association football player, b. 1914)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2522383"
+   },
+   "verification": "wikidata",
+   "qid": "Q2522383"
+  },
+  {
+   "id": "13105-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.31 km²で、東京都の62市町村中51番目の広さです。",
+    "en": "Bunkyo covers about 11.31 km², ranking 51 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新宿区、台東区、豊島区、北区、荒川区 です。",
+    "en": "It shares land borders with Shinjuku, Taito, Toshima, Kita, Arakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13106": [
+  {
+   "id": "13106-site-Q1362629",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "国立西洋美術館",
+    "en": "National Museum of Western Art"
+   },
+   "text": {
+    "ja": "国立西洋美術館（美術館）は、世界遺産の構成資産です。",
+    "en": "National Museum of Western Art, an art museum, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1362629"
+   },
+   "period": {
+    "ja": "1959年",
+    "en": "1959"
+   },
+   "verification": "wikidata",
+   "qid": "Q1362629"
+  },
+  {
+   "id": "13106-site-Q28418167",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "破墨山水図",
+    "en": "Haboku sansui"
+   },
+   "text": {
+    "ja": "破墨山水図（詩画軸）は国宝に指定されています。",
+    "en": "Haboku sansui, a shigajiku, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/55"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28418167"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28418167"
+  },
+  {
+   "id": "13106-site-Q11417283",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "和歌体十種",
+    "en": null
+   },
+   "text": {
+    "ja": "和歌体十種（古典籍）は国宝に指定されています。",
+    "en": "和歌体十種, a Kotenseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/752"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11417283"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11417283"
+  },
+  {
+   "id": "13106-site-Q11595807",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "秋萩帖",
+    "en": "Akihagi-jō"
+   },
+   "text": {
+    "ja": "秋萩帖（墨書）は国宝に指定されています。",
+    "en": "Akihagi-jō, a calligraphic work, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/745"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11595807"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11595807"
+  },
+  {
+   "id": "13106-site-Q30925115",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "横山大観記念館",
+    "en": "Yokoyama Taikan Memorial Hall"
+   },
+   "text": {
+    "ja": "横山大観記念館（美術館）は国の史跡に指定されています。",
+    "en": "Yokoyama Taikan Memorial Hall, an art museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30925115"
+   },
+   "verification": "wikidata",
+   "qid": "Q30925115"
+  },
+  {
+   "id": "13106-site-Q670049",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "浅草神社",
+    "en": "Asakusa Shrine"
+   },
+   "text": {
+    "ja": "浅草神社（神社）は国の重要文化財です。",
+    "en": "Asakusa Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q670049"
+   },
+   "period": {
+    "ja": "http年",
+    "en": "http"
+   },
+   "verification": "wikidata",
+   "qid": "Q670049"
+  },
+  {
+   "id": "13106-site-Q3120766",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "寛永寺",
+    "en": "Kan'ei-ji Temple"
+   },
+   "text": {
+    "ja": "寛永寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kan'ei-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3120766"
+   },
+   "period": {
+    "ja": "1625年",
+    "en": "1625"
+   },
+   "verification": "wikidata",
+   "qid": "Q3120766"
+  },
+  {
+   "id": "13106-site-Q1358767",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧岩崎邸庭園",
+    "en": "Kyu-Iwasaki-tei Garden"
+   },
+   "text": {
+    "ja": "旧岩崎邸庭園（東京都立公園）は国の重要文化財です。",
+    "en": "Kyu-Iwasaki-tei Garden, a Tokyo metropolitan park, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1358767"
+   },
+   "verification": "wikidata",
+   "qid": "Q1358767"
+  },
+  {
+   "id": "13106-site-Q615183",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "浅草寺",
+    "en": "Sensō-ji Temple"
+   },
+   "text": {
+    "ja": "浅草寺（仏教寺院）があります。",
+    "en": "Home to Sensō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q615183"
+   },
+   "period": {
+    "ja": "645年",
+    "en": "645"
+   },
+   "verification": "wikidata",
+   "qid": "Q615183"
+  },
+  {
+   "id": "13106-site-Q3136772",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神田川",
+    "en": "Kanda River"
+   },
+   "text": {
+    "ja": "神田川（川）があります。",
+    "en": "Home to Kanda River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136772"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136772"
+  },
+  {
+   "id": "13106-born-Q3074303",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "河内桃子",
+    "en": "Momoko Kōchi"
+   },
+   "text": {
+    "ja": "河内桃子（俳優・日本の声優、1932年生まれ）の出生地です。",
+    "en": "Birthplace of Momoko Kōchi (actor, seiyū, b. 1932)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3074303"
+   },
+   "verification": "wikidata",
+   "qid": "Q3074303"
+  },
+  {
+   "id": "13106-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.13 km²で、東京都の62市町村中56番目の広さです。",
+    "en": "Taito covers about 10.13 km², ranking 56 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 文京区、墨田区、荒川区 です。",
+    "en": "It shares land borders with Bunkyo, Sumida, Arakawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13107": [
+  {
+   "id": "13107-site-Q107045128",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘国行／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘国行／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘国行／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/442"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045128"
+    }
+   ],
+   "period": {
+    "ja": "1954年指定",
+    "en": "designated 1954"
+   },
+   "verification": "official",
+   "qid": "Q107045128"
+  },
+  {
+   "id": "13107-site-Q107045147",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘延吉／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘延吉／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘延吉／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/380"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045147"
+    }
+   ],
+   "period": {
+    "ja": "1936年指定",
+    "en": "designated 1936"
+   },
+   "verification": "official",
+   "qid": "Q107045147"
+  },
+  {
+   "id": "13107-site-Q7076776",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "向島百花園",
+    "en": "Mukōjima-Hyakkaen Garden"
+   },
+   "text": {
+    "ja": "向島百花園は国の名勝に指定されています。",
+    "en": "Mukōjima-Hyakkaen Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/730"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q7076776"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q7076776"
+  },
+  {
+   "id": "13107-site-Q57965",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "東京スカイツリー",
+    "en": "Tokyo Skytree"
+   },
+   "text": {
+    "ja": "東京スカイツリー（電波塔）があります。",
+    "en": "Home to Tokyo Skytree (transmitter mast)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q57965"
+   },
+   "period": {
+    "ja": "2012年",
+    "en": "2012"
+   },
+   "verification": "wikidata",
+   "qid": "Q57965"
+  },
+  {
+   "id": "13107-site-Q1191042",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "東京都江戸東京博物館",
+    "en": "Edo-Tokyo Museum"
+   },
+   "text": {
+    "ja": "東京都江戸東京博物館（歴史博物館）があります。",
+    "en": "Home to Edo-Tokyo Museum (history museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191042"
+   },
+   "period": {
+    "ja": "1993年",
+    "en": "1993"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191042"
+  },
+  {
+   "id": "13107-site-Q3080489",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "両国橋",
+    "en": "Ryōgoku Bridge"
+   },
+   "text": {
+    "ja": "両国橋（橋）があります。",
+    "en": "Home to Ryōgoku Bridge (bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3080489"
+   },
+   "period": {
+    "ja": "1932年",
+    "en": "1932"
+   },
+   "verification": "wikidata",
+   "qid": "Q3080489"
+  },
+  {
+   "id": "13107-born-Q732103",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "王貞治",
+    "en": "Sadaharu Oh"
+   },
+   "text": {
+    "ja": "王貞治（野球指導者・プロ野球選手、1940年生まれ）の出生地です。",
+    "en": "Birthplace of Sadaharu Oh (baseball coach, professional baseball player, b. 1940)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q732103"
+   },
+   "verification": "wikidata",
+   "qid": "Q732103"
+  },
+  {
+   "id": "13107-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.8 km²で、東京都の62市町村中44番目の広さです。",
+    "en": "Sumida covers about 13.8 km², ranking 44 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 台東区、江東区、荒川区、足立区、葛飾区、江戸川区 です。",
+    "en": "It shares land borders with Taito, Koto, Arakawa, Adachi, Katsushika, Edogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13108": [
+  {
+   "id": "13108-site-Q4388146",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "清澄庭園",
+    "en": "Kiyosumi Garden"
+   },
+   "text": {
+    "ja": "清澄庭園は国の名勝に指定されています。",
+    "en": "Kiyosumi Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4388146"
+   },
+   "verification": "wikidata",
+   "qid": "Q4388146"
+  },
+  {
+   "id": "13108-site-Q11512300",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "明治丸",
+    "en": "Meiji Maru"
+   },
+   "text": {
+    "ja": "明治丸（灯台見回り船）は国の重要文化財です。",
+    "en": "Meiji Maru, a lighthouse tender, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11512300"
+   },
+   "period": {
+    "ja": "1874年",
+    "en": "1874"
+   },
+   "verification": "wikidata",
+   "qid": "Q11512300"
+  },
+  {
+   "id": "13108-site-Q11549876",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "永代橋",
+    "en": "Eitai Bridge"
+   },
+   "text": {
+    "ja": "永代橋（橋）は国の重要文化財です。",
+    "en": "Eitai Bridge, a bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11549876"
+   },
+   "period": {
+    "ja": "1698年",
+    "en": "1698"
+   },
+   "verification": "wikidata",
+   "qid": "Q11549876"
+  },
+  {
+   "id": "13108-site-Q11561268",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "清洲橋",
+    "en": "Kiyosu Bridge"
+   },
+   "text": {
+    "ja": "清洲橋（道路橋）は国の重要文化財です。",
+    "en": "Kiyosu Bridge, a road bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11561268"
+   },
+   "period": {
+    "ja": "1928年",
+    "en": "1928"
+   },
+   "verification": "wikidata",
+   "qid": "Q11561268"
+  },
+  {
+   "id": "13108-site-Q211861",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "お台場",
+    "en": "Odaiba"
+   },
+   "text": {
+    "ja": "お台場（人工島）があります。",
+    "en": "Home to Odaiba (artificial island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211861"
+   },
+   "verification": "wikidata",
+   "qid": "Q211861"
+  },
+  {
+   "id": "13108-site-Q11431452",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "夢の島公園",
+    "en": "Yumenoshima Park"
+   },
+   "text": {
+    "ja": "夢の島公園（東京都立公園）があります。",
+    "en": "Home to Yumenoshima Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11431452"
+   },
+   "verification": "wikidata",
+   "qid": "Q11431452"
+  },
+  {
+   "id": "13108-site-Q656957",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "日本科学未来館",
+    "en": "Miraikan"
+   },
+   "text": {
+    "ja": "日本科学未来館（科学技術博物館）があります。",
+    "en": "Home to Miraikan (technology museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q656957"
+   },
+   "verification": "wikidata",
+   "qid": "Q656957"
+  },
+  {
+   "id": "13108-born-Q66363755",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "堀米雄斗",
+    "en": "Yūto Horigome"
+   },
+   "text": {
+    "ja": "堀米雄斗（スケートボーダー、1999年生まれ）の出生地です。",
+    "en": "Birthplace of Yūto Horigome (skateboarder, b. 1999)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q66363755"
+   },
+   "verification": "wikidata",
+   "qid": "Q66363755"
+  },
+  {
+   "id": "13108-born-Q719551",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "勝新太郎",
+    "en": "Shintarō Katsu"
+   },
+   "text": {
+    "ja": "勝新太郎（脚本家・俳優、1931年生まれ）の出生地です。",
+    "en": "Birthplace of Shintarō Katsu (screenwriter, actor, b. 1931)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q719551"
+   },
+   "verification": "wikidata",
+   "qid": "Q719551"
+  },
+  {
+   "id": "13108-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.29 km²で、東京都の62市町村中16番目の広さです。",
+    "en": "Koto covers about 44.29 km², ranking 16 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13108-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は75もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 75 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 墨田区、大田区、江戸川区 です。",
+    "en": "It shares land borders with Sumida, Ota, Edogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13109": [
+  {
+   "id": "13109-site-Q11436418",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大森貝塚",
+    "en": "Omori Shell Mounds"
+   },
+   "text": {
+    "ja": "大森貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Omori Shell Mounds, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11436418"
+   },
+   "verification": "wikidata",
+   "qid": "Q11436418"
+  },
+  {
+   "id": "13109-site-Q211861",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "お台場",
+    "en": "Odaiba"
+   },
+   "text": {
+    "ja": "お台場（人工島）があります。",
+    "en": "Home to Odaiba (artificial island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211861"
+   },
+   "verification": "wikidata",
+   "qid": "Q211861"
+  },
+  {
+   "id": "13109-site-Q6630204",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "潮風公園",
+    "en": "Shiokaze Park"
+   },
+   "text": {
+    "ja": "潮風公園（東京都立公園）があります。",
+    "en": "Home to Shiokaze Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6630204"
+   },
+   "verification": "wikidata",
+   "qid": "Q6630204"
+  },
+  {
+   "id": "13109-site-Q8010297",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "目黒川",
+    "en": "Meguro River"
+   },
+   "text": {
+    "ja": "目黒川（川）があります。",
+    "en": "Home to Meguro River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8010297"
+   },
+   "verification": "wikidata",
+   "qid": "Q8010297"
+  },
+  {
+   "id": "13109-born-Q2535794",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋武夫",
+    "en": "Takeo Takahashi"
+   },
+   "text": {
+    "ja": "高橋武夫（サッカー指導者・サッカー選手、1947年生まれ）の出生地です。",
+    "en": "Birthplace of Takeo Takahashi (association football coach, association football player, b. 1947)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2535794"
+   },
+   "verification": "wikidata",
+   "qid": "Q2535794"
+  },
+  {
+   "id": "13109-born-Q705522",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "真田広之",
+    "en": "Hiroyuki Sanada"
+   },
+   "text": {
+    "ja": "真田広之（俳優・歌手、1960年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroyuki Sanada (actor, singer, b. 1960)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705522"
+   },
+   "verification": "wikidata",
+   "qid": "Q705522"
+  },
+  {
+   "id": "13109-born-Q229686",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "荒川静香",
+    "en": "Shizuka Arakawa"
+   },
+   "text": {
+    "ja": "荒川静香（フィギュアスケート振付師・フィギュアスケート選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Shizuka Arakawa (figure skating choreographer, figure skater, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q229686"
+   },
+   "verification": "wikidata",
+   "qid": "Q229686"
+  },
+  {
+   "id": "13109-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.9 km²で、東京都の62市町村中25番目の広さです。",
+    "en": "Shinagawa covers about 22.9 km², ranking 25 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 港区、目黒区、大田区、渋谷区 です。",
+    "en": "It shares land borders with Minato, Meguro, Ota, Shibuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13110": [
+  {
+   "id": "13110-site-Q11394854",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "円融寺",
+    "en": "En'yū-ji Temple"
+   },
+   "text": {
+    "ja": "円融寺（仏教寺院）は国の重要文化財です。",
+    "en": "En'yū-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11394854"
+   },
+   "period": {
+    "ja": "853年",
+    "en": "853"
+   },
+   "verification": "wikidata",
+   "qid": "Q11394854"
+  },
+  {
+   "id": "13110-site-Q862884",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東京都写真美術館",
+    "en": "Tokyo Photographic Art Museum"
+   },
+   "text": {
+    "ja": "東京都写真美術館（美術館）があります。",
+    "en": "Home to Tokyo Photographic Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q862884"
+   },
+   "verification": "wikidata",
+   "qid": "Q862884"
+  },
+  {
+   "id": "13110-site-Q8010297",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "目黒川",
+    "en": "Meguro River"
+   },
+   "text": {
+    "ja": "目黒川（川）があります。",
+    "en": "Home to Meguro River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8010297"
+   },
+   "verification": "wikidata",
+   "qid": "Q8010297"
+  },
+  {
+   "id": "13110-site-Q2021485",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "駒沢オリンピック公園",
+    "en": "Komazawa Olympic Park"
+   },
+   "text": {
+    "ja": "駒沢オリンピック公園（オリンピック公園）があります。",
+    "en": "Home to Komazawa Olympic Park (Olympic Park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2021485"
+   },
+   "verification": "wikidata",
+   "qid": "Q2021485"
+  },
+  {
+   "id": "13110-born-Q956020",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岩谷徹",
+    "en": "Tōru Iwatani"
+   },
+   "text": {
+    "ja": "岩谷徹（教員・デザイナー、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Tōru Iwatani (teacher, designer, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q956020"
+   },
+   "verification": "wikidata",
+   "qid": "Q956020"
+  },
+  {
+   "id": "13110-born-Q1573671",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "原竜太",
+    "en": "Ryuta Hara"
+   },
+   "text": {
+    "ja": "原竜太（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuta Hara (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1573671"
+   },
+   "verification": "wikidata",
+   "qid": "Q1573671"
+  },
+  {
+   "id": "13110-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約14.71 km²で、東京都の62市町村中43番目の広さです。",
+    "en": "Meguro covers about 14.71 km², ranking 43 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13110-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 品川区、大田区、世田谷区、渋谷区 です。",
+    "en": "It shares land borders with Shinagawa, Ota, Setagaya, Shibuya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13111": [
+  {
+   "id": "13111-site-Q11371013",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "亀甲山古墳",
+    "en": "Kamenokoyama Kofun"
+   },
+   "text": {
+    "ja": "亀甲山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kamenokoyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/695"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11371013"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11371013"
+  },
+  {
+   "id": "13111-site-Q11436418",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大森貝塚",
+    "en": "Omori Shell Mounds"
+   },
+   "text": {
+    "ja": "大森貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Omori Shell Mounds, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11436418"
+   },
+   "verification": "wikidata",
+   "qid": "Q11436418"
+  },
+  {
+   "id": "13111-site-Q1537312",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "池上本門寺",
+    "en": "Ikegami Honmon-ji Temple"
+   },
+   "text": {
+    "ja": "池上本門寺（仏教寺院）は国の重要文化財です。",
+    "en": "Ikegami Honmon-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1537312"
+   },
+   "period": {
+    "ja": "1282年",
+    "en": "1282"
+   },
+   "verification": "wikidata",
+   "qid": "Q1537312"
+  },
+  {
+   "id": "13111-site-Q11432120",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "大井ふ頭中央海浜公園",
+    "en": "Ōi Futō Chūō Kaihin Park"
+   },
+   "text": {
+    "ja": "大井ふ頭中央海浜公園（海浜公園）があります。",
+    "en": "Home to Ōi Futō Chūō Kaihin Park (seaside park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11432120"
+   },
+   "verification": "wikidata",
+   "qid": "Q11432120"
+  },
+  {
+   "id": "13111-born-Q270764",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "丸山桂里奈",
+    "en": "Karina Maruyama"
+   },
+   "text": {
+    "ja": "丸山桂里奈（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Karina Maruyama (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q270764"
+   },
+   "verification": "wikidata",
+   "qid": "Q270764"
+  },
+  {
+   "id": "13111-born-Q285084",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "押井守",
+    "en": "Mamoru Oshii"
+   },
+   "text": {
+    "ja": "押井守（脚本家・著作家、1951年生まれ）の出生地です。",
+    "en": "Birthplace of Mamoru Oshii (screenwriter, writer, b. 1951)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q285084"
+   },
+   "verification": "wikidata",
+   "qid": "Q285084"
+  },
+  {
+   "id": "13111-born-Q271861",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "若林映子",
+    "en": "Akiko Wakabayashi"
+   },
+   "text": {
+    "ja": "若林映子（俳優、1939年生まれ）の出生地です。",
+    "en": "Birthplace of Akiko Wakabayashi (actor, b. 1939)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q271861"
+   },
+   "verification": "wikidata",
+   "qid": "Q271861"
+  },
+  {
+   "id": "13111-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約61.99 km²で、東京都の62市町村中10番目の広さです。",
+    "en": "Ota covers about 61.99 km², ranking 10 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13111-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 江東区、品川区、目黒区、世田谷区、川崎市川崎区、川崎市幸区 ほか1 です。",
+    "en": "It shares land borders with Koto, Shinagawa, Meguro, Setagaya, Kawasaki, Saiwai and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13112": [
+  {
+   "id": "13112-site-Q107045265",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "山門疏",
+    "en": null
+   },
+   "text": {
+    "ja": "山門疏（禅林墨跡）は国宝に指定されています。",
+    "en": "山門疏, a bokuseki, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/762"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045265"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q107045265"
+  },
+  {
+   "id": "13112-site-Q107045253",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日向国西都原古墳出土金銅馬具類",
+    "en": null
+   },
+   "text": {
+    "ja": "日向国西都原古墳出土金銅馬具類（考古資料）は国宝に指定されています。",
+    "en": "日向国西都原古墳出土金銅馬具類, an archaeological record, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/853"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045253"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107045253"
+  },
+  {
+   "id": "13112-site-Q24859574",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "世田谷代官屋敷",
+    "en": "Setagaya Daikanyashiki"
+   },
+   "text": {
+    "ja": "世田谷代官屋敷（日本の古民家）は国の重要文化財です。",
+    "en": "Setagaya Daikanyashiki, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24859574"
+   },
+   "verification": "wikidata",
+   "qid": "Q24859574"
+  },
+  {
+   "id": "13112-site-Q11667807",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "馬事公苑",
+    "en": "Equestrian Park"
+   },
+   "text": {
+    "ja": "馬事公苑（都市公園）があります。",
+    "en": "Home to Equestrian Park (urban park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11667807"
+   },
+   "verification": "wikidata",
+   "qid": "Q11667807"
+  },
+  {
+   "id": "13112-site-Q8010297",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "目黒川",
+    "en": "Meguro River"
+   },
+   "text": {
+    "ja": "目黒川（川）があります。",
+    "en": "Home to Meguro River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8010297"
+   },
+   "verification": "wikidata",
+   "qid": "Q8010297"
+  },
+  {
+   "id": "13112-site-Q11634381",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "豪徳寺",
+    "en": "Gōtoku-ji Temple"
+   },
+   "text": {
+    "ja": "豪徳寺（仏教寺院）があります。",
+    "en": "Home to Gōtoku-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11634381"
+   },
+   "period": {
+    "ja": "1480年",
+    "en": "1480"
+   },
+   "verification": "wikidata",
+   "qid": "Q11634381"
+  },
+  {
+   "id": "13112-born-Q34580",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "水木一郎",
+    "en": "Ichirō Mizuki"
+   },
+   "text": {
+    "ja": "水木一郎（俳優・作曲家、1948年生まれ）の出生地です。",
+    "en": "Birthplace of Ichirō Mizuki (actor, composer, b. 1948)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q34580"
+   },
+   "verification": "wikidata",
+   "qid": "Q34580"
+  },
+  {
+   "id": "13112-born-Q101137",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "福田康夫",
+    "en": "Yasuo Fukuda"
+   },
+   "text": {
+    "ja": "福田康夫（政治家・経済学者、1936年生まれ）の出生地です。",
+    "en": "Birthplace of Yasuo Fukuda (politician, economist, b. 1936)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q101137"
+   },
+   "verification": "wikidata",
+   "qid": "Q101137"
+  },
+  {
+   "id": "13112-born-Q15401668",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "武藤嘉紀",
+    "en": "Yoshinori Muto"
+   },
+   "text": {
+    "ja": "武藤嘉紀（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Yoshinori Muto (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15401668"
+   },
+   "verification": "wikidata",
+   "qid": "Q15401668"
+  },
+  {
+   "id": "13112-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.18 km²で、東京都の62市町村中11番目の広さです。",
+    "en": "Setagaya covers about 58.18 km², ranking 11 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13112-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 目黒区、大田区、渋谷区、杉並区、三鷹市、調布市 ほか4 です。",
+    "en": "It shares land borders with Meguro, Ota, Shibuya, Suginami, Mitaka, Chofu and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13113": [
+  {
+   "id": "13113-site-Q287165",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "明治神宮",
+    "en": "Meiji Jingū"
+   },
+   "text": {
+    "ja": "明治神宮（神社）は国の重要文化財です。",
+    "en": "Meiji Jingū, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q287165"
+   },
+   "period": {
+    "ja": "1920年",
+    "en": "1920"
+   },
+   "verification": "wikidata",
+   "qid": "Q287165"
+  },
+  {
+   "id": "13113-site-Q16944532",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧朝倉家住宅",
+    "en": "Kyu Asakura House"
+   },
+   "text": {
+    "ja": "旧朝倉家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Kyu Asakura House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16944532"
+   },
+   "verification": "wikidata",
+   "qid": "Q16944532"
+  },
+  {
+   "id": "13113-site-Q1204253",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "代々木公園",
+    "en": "Yoyogi Park"
+   },
+   "text": {
+    "ja": "代々木公園（都市公園）があります。",
+    "en": "Home to Yoyogi Park (urban park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1204253"
+   },
+   "verification": "wikidata",
+   "qid": "Q1204253"
+  },
+  {
+   "id": "13113-site-Q776863",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "新宿御苑",
+    "en": "Shinjuku Gyoen"
+   },
+   "text": {
+    "ja": "新宿御苑（植物園）があります。",
+    "en": "Home to Shinjuku Gyoen (botanical garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q776863"
+   },
+   "verification": "wikidata",
+   "qid": "Q776863"
+  },
+  {
+   "id": "13113-site-Q2090752",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "NTTドコモ代々木ビル",
+    "en": "NTT Docomo Yoyogi Building"
+   },
+   "text": {
+    "ja": "NTTドコモ代々木ビル（高層建築物）があります。",
+    "en": "Home to NTT Docomo Yoyogi Building (tower block)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2090752"
+   },
+   "period": {
+    "ja": "2000年",
+    "en": "2000"
+   },
+   "verification": "wikidata",
+   "qid": "Q2090752"
+  },
+  {
+   "id": "13113-born-Q359480",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岸田文雄",
+    "en": "Fumio Kishida"
+   },
+   "text": {
+    "ja": "岸田文雄（政治家・大臣、1957年生まれ）の出生地です。",
+    "en": "Birthplace of Fumio Kishida (politician, minister, b. 1957)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q359480"
+   },
+   "verification": "wikidata",
+   "qid": "Q359480"
+  },
+  {
+   "id": "13113-born-Q309374",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "橋本龍太郎",
+    "en": "Ryutaro Hashimoto"
+   },
+   "text": {
+    "ja": "橋本龍太郎（政治家、1937年生まれ）の出生地です。",
+    "en": "Birthplace of Ryutaro Hashimoto (politician, b. 1937)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q309374"
+   },
+   "verification": "wikidata",
+   "qid": "Q309374"
+  },
+  {
+   "id": "13113-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.14 km²で、東京都の62市町村中42番目の広さです。",
+    "en": "Shibuya covers about 15.14 km², ranking 42 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13113-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新宿区、品川区、目黒区、世田谷区、中野区、杉並区 です。",
+    "en": "It shares land borders with Shinjuku, Shinagawa, Meguro, Setagaya, Nakano, Suginami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13114": [
+  {
+   "id": "13114-site-Q9087421",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "哲学堂公園",
+    "en": "Tetsugaku-dō Park"
+   },
+   "text": {
+    "ja": "哲学堂公園は国の名勝に指定されています。",
+    "en": "Tetsugaku-dō Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004108"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q9087421"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q9087421"
+  },
+  {
+   "id": "13114-site-Q3136772",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神田川",
+    "en": "Kanda River"
+   },
+   "text": {
+    "ja": "神田川（川）があります。",
+    "en": "Home to Kanda River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136772"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136772"
+  },
+  {
+   "id": "13114-born-Q345494",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "坂本龍一",
+    "en": "Ryuichi Sakamoto"
+   },
+   "text": {
+    "ja": "坂本龍一（俳優・作曲家、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuichi Sakamoto (actor, composer, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q345494"
+   },
+   "verification": "wikidata",
+   "qid": "Q345494"
+  },
+  {
+   "id": "13114-born-Q2008895",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "重松健太郎",
+    "en": "Kentaro Shigematsu"
+   },
+   "text": {
+    "ja": "重松健太郎（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Kentaro Shigematsu (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2008895"
+   },
+   "verification": "wikidata",
+   "qid": "Q2008895"
+  },
+  {
+   "id": "13114-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.63 km²で、東京都の62市町村中40番目の広さです。",
+    "en": "Nakano covers about 15.63 km², ranking 40 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13114-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新宿区、渋谷区、杉並区、豊島区、練馬区 です。",
+    "en": "It shares land borders with Shinjuku, Shibuya, Suginami, Toshima, Nerima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13115": [
+  {
+   "id": "13115-site-Q20041530",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "荻外荘公園",
+    "en": "Tekigaisō Park"
+   },
+   "text": {
+    "ja": "荻外荘公園（都市公園）は国の史跡に指定されています。",
+    "en": "Tekigaisō Park, an urban park, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20041530"
+   },
+   "verification": "wikidata",
+   "qid": "Q20041530"
+  },
+  {
+   "id": "13115-site-Q10869430",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "東京高円寺阿波おどり",
+    "en": "Kōenji Awa Odori"
+   },
+   "text": {
+    "ja": "東京高円寺阿波おどりが行われます。",
+    "en": "Kōenji Awa Odori is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10869430"
+   },
+   "verification": "wikidata",
+   "qid": "Q10869430"
+  },
+  {
+   "id": "13115-site-Q11446948",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "妙法寺",
+    "en": "Myōhō-ji Temple"
+   },
+   "text": {
+    "ja": "妙法寺（仏教寺院）は国の重要文化財です。",
+    "en": "Myōhō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11446948"
+   },
+   "verification": "wikidata",
+   "qid": "Q11446948"
+  },
+  {
+   "id": "13115-site-Q3136772",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神田川",
+    "en": "Kanda River"
+   },
+   "text": {
+    "ja": "神田川（川）があります。",
+    "en": "Home to Kanda River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136772"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136772"
+  },
+  {
+   "id": "13115-site-Q3425473",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "蓮光寺",
+    "en": "Renkō-ji Temple"
+   },
+   "text": {
+    "ja": "蓮光寺（仏教寺院）があります。",
+    "en": "Home to Renkō-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3425473"
+   },
+   "period": {
+    "ja": "1594年",
+    "en": "1594"
+   },
+   "verification": "wikidata",
+   "qid": "Q3425473"
+  },
+  {
+   "id": "13115-born-Q1151134",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "工藤壮人",
+    "en": "Masato Kudō"
+   },
+   "text": {
+    "ja": "工藤壮人（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Masato Kudō (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151134"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151134"
+  },
+  {
+   "id": "13115-born-Q253873",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮﨑あおい",
+    "en": "Aoi Miyazaki"
+   },
+   "text": {
+    "ja": "宮﨑あおい（俳優・子役、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Aoi Miyazaki (actor, child actor, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q253873"
+   },
+   "verification": "wikidata",
+   "qid": "Q253873"
+  },
+  {
+   "id": "13115-born-Q546592",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "冨田勲",
+    "en": "Isao Tomita"
+   },
+   "text": {
+    "ja": "冨田勲（作曲家・音楽家、1932年生まれ）の出生地です。",
+    "en": "Birthplace of Isao Tomita (composer, musician, b. 1932)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q546592"
+   },
+   "verification": "wikidata",
+   "qid": "Q546592"
+  },
+  {
+   "id": "13115-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.13 km²で、東京都の62市町村中18番目の広さです。",
+    "en": "Suginami covers about 34.13 km², ranking 18 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13115-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 世田谷区、渋谷区、中野区、練馬区、武蔵野市、三鷹市 です。",
+    "en": "It shares land borders with Setagaya, Shibuya, Nakano, Nerima, Musashino, Mitaka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13116": [
+  {
+   "id": "13116-site-Q3136772",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神田川",
+    "en": "Kanda River"
+   },
+   "text": {
+    "ja": "神田川（川）があります。",
+    "en": "Home to Kanda River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3136772"
+   },
+   "verification": "wikidata",
+   "qid": "Q3136772"
+  },
+  {
+   "id": "13116-site-Q1048740",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "古代オリエント博物館",
+    "en": "Ancient Orient Museum"
+   },
+   "text": {
+    "ja": "古代オリエント博物館（考古学博物館）があります。",
+    "en": "Home to Ancient Orient Museum (archaeological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1048740"
+   },
+   "verification": "wikidata",
+   "qid": "Q1048740"
+  },
+  {
+   "id": "13116-site-Q1956181",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "東京芸術劇場",
+    "en": "Tokyo Metropolitan Theatre"
+   },
+   "text": {
+    "ja": "東京芸術劇場（劇場）があります。",
+    "en": "Home to Tokyo Metropolitan Theatre (theatre building)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1956181"
+   },
+   "period": {
+    "ja": "1990年",
+    "en": "1990"
+   },
+   "verification": "wikidata",
+   "qid": "Q1956181"
+  },
+  {
+   "id": "13116-born-Q347428",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "松本潤",
+    "en": "Jun Matsumoto"
+   },
+   "text": {
+    "ja": "松本潤（俳優・歌手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Jun Matsumoto (actor, singer, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q347428"
+   },
+   "verification": "wikidata",
+   "qid": "Q347428"
+  },
+  {
+   "id": "13116-born-Q253690",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "柴咲コウ",
+    "en": "Kō Shibasaki"
+   },
+   "text": {
+    "ja": "柴咲コウ（俳優・歌手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Kō Shibasaki (actor, singer, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q253690"
+   },
+   "verification": "wikidata",
+   "qid": "Q253690"
+  },
+  {
+   "id": "13116-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.04 km²で、東京都の62市町村中46番目の広さです。",
+    "en": "Toshima covers about 13.04 km², ranking 46 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13116-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新宿区、文京区、中野区、北区、板橋区、練馬区 です。",
+    "en": "It shares land borders with Shinjuku, Bunkyo, Nakano, Kita, Itabashi, Nerima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13117": [
+  {
+   "id": "13117-site-Q3082256",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧古河庭園",
+    "en": "Kyu-Furukawa Gardens"
+   },
+   "text": {
+    "ja": "旧古河庭園は国の名勝に指定されています。",
+    "en": "Kyu-Furukawa Gardens is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003480"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3082256"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/212120"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3082256"
+  },
+  {
+   "id": "13117-site-Q11367409",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中里貝塚",
+    "en": "Nakazato Shell Mound"
+   },
+   "text": {
+    "ja": "中里貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Nakazato Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3261"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11367409"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211920"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11367409"
+  },
+  {
+   "id": "13117-site-Q104903676",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "西ヶ原一里塚",
+    "en": "Nishigahara Ichirizuka"
+   },
+   "text": {
+    "ja": "西ヶ原一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "Nishigahara Ichirizuka, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/680"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104903676"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104903676"
+  },
+  {
+   "id": "13117-site-Q11254595",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "渋沢史料館",
+    "en": "Shibusawa Memorial Museum"
+   },
+   "text": {
+    "ja": "渋沢史料館（人物記念館）は国の重要文化財です。",
+    "en": "Shibusawa Memorial Museum, a biographical museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11254595"
+   },
+   "verification": "wikidata",
+   "qid": "Q11254595"
+  },
+  {
+   "id": "13117-site-Q901172",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "飛鳥山公園",
+    "en": "Asukayama Park"
+   },
+   "text": {
+    "ja": "飛鳥山公園（公園）があります。",
+    "en": "Home to Asukayama Park (park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q901172"
+   },
+   "verification": "wikidata",
+   "qid": "Q901172"
+  },
+  {
+   "id": "13117-site-Q11573004",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "王子神社",
+    "en": "Ōji Shrine"
+   },
+   "text": {
+    "ja": "王子神社（神社）があります。",
+    "en": "Home to Ōji Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11573004"
+   },
+   "period": {
+    "ja": "1321年",
+    "en": "1321"
+   },
+   "verification": "wikidata",
+   "qid": "Q11573004"
+  },
+  {
+   "id": "13117-born-Q186273",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安部公房",
+    "en": "Kōbō Abe"
+   },
+   "text": {
+    "ja": "安部公房（脚本家・写真家、1924年生まれ）の出生地です。",
+    "en": "Birthplace of Kōbō Abe (screenwriter, photographer, b. 1924)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q186273"
+   },
+   "verification": "wikidata",
+   "qid": "Q186273"
+  },
+  {
+   "id": "13117-born-Q11365943",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村航輔",
+    "en": "Kosuke Nakamura"
+   },
+   "text": {
+    "ja": "中村航輔（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Kosuke Nakamura (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11365943"
+   },
+   "verification": "wikidata",
+   "qid": "Q11365943"
+  },
+  {
+   "id": "13117-born-Q27917453",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安部裕葵",
+    "en": "Hiroki Abe"
+   },
+   "text": {
+    "ja": "安部裕葵（サッカー選手、1999年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroki Abe (association football player, b. 1999)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27917453"
+   },
+   "verification": "wikidata",
+   "qid": "Q27917453"
+  },
+  {
+   "id": "13117-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.65 km²で、東京都の62市町村中29番目の広さです。",
+    "en": "Kita covers about 20.65 km², ranking 29 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13117-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川口市、戸田市、文京区、豊島区、荒川区、板橋区 ほか1 です。",
+    "en": "It shares land borders with Kawaguchi, Toda, Bunkyo, Toshima, Arakawa, Itabashi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13118": [
+  {
+   "id": "13118-site-Q10895707",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "浄閑寺",
+    "en": "Jōkan-ji Temple"
+   },
+   "text": {
+    "ja": "浄閑寺（仏教寺院）があります。",
+    "en": "Home to Jōkan-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10895707"
+   },
+   "period": {
+    "ja": "1655年",
+    "en": "1655"
+   },
+   "verification": "wikidata",
+   "qid": "Q10895707"
+  },
+  {
+   "id": "13118-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.18 km²で、東京都の62市町村中54番目の広さです。",
+    "en": "Arakawa covers about 10.18 km², ranking 54 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13118-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 文京区、台東区、墨田区、北区、足立区 です。",
+    "en": "It shares land borders with Bunkyo, Taito, Sumida, Kita, Adachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13119": [
+  {
+   "id": "13119-site-Q104804792",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志村一里塚",
+    "en": "Milepost at Shimura"
+   },
+   "text": {
+    "ja": "志村一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "Milepost at Shimura, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104804792"
+   },
+   "verification": "wikidata",
+   "qid": "Q104804792"
+  },
+  {
+   "id": "13119-site-Q11271573",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "城北中央公園",
+    "en": "Jōhoku Chūō Park"
+   },
+   "text": {
+    "ja": "城北中央公園（東京都立公園）があります。",
+    "en": "Home to Jōhoku Chūō Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11271573"
+   },
+   "verification": "wikidata",
+   "qid": "Q11271573"
+  },
+  {
+   "id": "13119-born-Q11543950",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "橋本拳人",
+    "en": "Kento Hashimoto"
+   },
+   "text": {
+    "ja": "橋本拳人（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Kento Hashimoto (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11543950"
+   },
+   "verification": "wikidata",
+   "qid": "Q11543950"
+  },
+  {
+   "id": "13119-born-Q352437",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村上隆",
+    "en": "Takashi Murakami"
+   },
+   "text": {
+    "ja": "村上隆（画家・彫刻家、1962年生まれ）の出生地です。",
+    "en": "Birthplace of Takashi Murakami (painter, sculptor, b. 1962)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q352437"
+   },
+   "verification": "wikidata",
+   "qid": "Q352437"
+  },
+  {
+   "id": "13119-born-Q3081100",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小針清允",
+    "en": "Kiyomitsu Kobari"
+   },
+   "text": {
+    "ja": "小針清允（サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Kiyomitsu Kobari (association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3081100"
+   },
+   "verification": "wikidata",
+   "qid": "Q3081100"
+  },
+  {
+   "id": "13119-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約32.29 km²で、東京都の62市町村中19番目の広さです。",
+    "en": "Itabashi covers about 32.29 km², ranking 19 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13119-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 戸田市、和光市、豊島区、北区、練馬区 です。",
+    "en": "It shares land borders with Toda, Wako, Toshima, Kita, Nerima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13120": [
+  {
+   "id": "13120-site-Q11608086",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "練馬白山神社の大ケヤキ",
+    "en": null
+   },
+   "text": {
+    "ja": "練馬白山神社の大ケヤキは国の天然記念物に指定されています。",
+    "en": "練馬白山神社の大ケヤキ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/702"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11608086"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138227"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11608086"
+  },
+  {
+   "id": "13120-site-Q4388784",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "石神井公園",
+    "en": "Shakujii Park"
+   },
+   "text": {
+    "ja": "石神井公園（風致公園）があります。",
+    "en": "Home to Shakujii Park (scenic park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4388784"
+   },
+   "verification": "wikidata",
+   "qid": "Q4388784"
+  },
+  {
+   "id": "13120-site-Q423559",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "としまえん",
+    "en": "Toshimaen"
+   },
+   "text": {
+    "ja": "としまえん（遊園地）があります。",
+    "en": "Home to Toshimaen (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q423559"
+   },
+   "period": {
+    "ja": "1984年",
+    "en": "1984"
+   },
+   "verification": "wikidata",
+   "qid": "Q423559"
+  },
+  {
+   "id": "13120-site-Q11271573",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "城北中央公園",
+    "en": "Jōhoku Chūō Park"
+   },
+   "text": {
+    "ja": "城北中央公園（東京都立公園）があります。",
+    "en": "Home to Jōhoku Chūō Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11271573"
+   },
+   "verification": "wikidata",
+   "qid": "Q11271573"
+  },
+  {
+   "id": "13120-born-Q5975593",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大西卓哉",
+    "en": "Takuya Ōnishi"
+   },
+   "text": {
+    "ja": "大西卓哉（宇宙飛行士・エンジニア、1975年生まれ）の出生地です。",
+    "en": "Birthplace of Takuya Ōnishi (astronaut, engineer, b. 1975)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5975593"
+   },
+   "verification": "wikidata",
+   "qid": "Q5975593"
+  },
+  {
+   "id": "13120-born-Q2153304",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "横山知伸",
+    "en": "Tomonobu Yokoyama"
+   },
+   "text": {
+    "ja": "横山知伸（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Tomonobu Yokoyama (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2153304"
+   },
+   "verification": "wikidata",
+   "qid": "Q2153304"
+  },
+  {
+   "id": "13120-born-Q16264219",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "稲垣祥",
+    "en": "Sho Inagaki"
+   },
+   "text": {
+    "ja": "稲垣祥（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Sho Inagaki (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16264219"
+   },
+   "verification": "wikidata",
+   "qid": "Q16264219"
+  },
+  {
+   "id": "13120-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.19 km²で、東京都の62市町村中15番目の広さです。",
+    "en": "Nerima covers about 48.19 km², ranking 15 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13120-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 朝霞市、和光市、新座市、中野区、杉並区、豊島区 ほか3 です。",
+    "en": "It shares land borders with Asaka, Wako, Niiza, Nakano, Suginami, Toshima and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13121": [
+  {
+   "id": "13121-site-Q3567665",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "舎人公園",
+    "en": "Toneri Park"
+   },
+   "text": {
+    "ja": "舎人公園（東京都立公園）があります。",
+    "en": "Home to Toneri Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3567665"
+   },
+   "verification": "wikidata",
+   "qid": "Q3567665"
+  },
+  {
+   "id": "13121-born-Q26372",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "ビートたけし",
+    "en": "Takeshi Kitano"
+   },
+   "text": {
+    "ja": "ビートたけし（脚本家・俳優、1947年生まれ）の出生地です。",
+    "en": "Birthplace of Takeshi Kitano (screenwriter, actor, b. 1947)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q26372"
+   },
+   "verification": "wikidata",
+   "qid": "Q26372"
+  },
+  {
+   "id": "13121-born-Q21019784",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山下杏也加",
+    "en": "Ayaka Yamashita"
+   },
+   "text": {
+    "ja": "山下杏也加（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Ayaka Yamashita (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21019784"
+   },
+   "verification": "wikidata",
+   "qid": "Q21019784"
+  },
+  {
+   "id": "13121-born-Q29688170",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "杉岡大暉",
+    "en": "Daiki Sugioka"
+   },
+   "text": {
+    "ja": "杉岡大暉（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Daiki Sugioka (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q29688170"
+   },
+   "verification": "wikidata",
+   "qid": "Q29688170"
+  },
+  {
+   "id": "13121-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.36 km²で、東京都の62市町村中13番目の広さです。",
+    "en": "Adachi covers about 53.36 km², ranking 13 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13121-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 川口市、草加市、八潮市、墨田区、北区、荒川区 ほか1 です。",
+    "en": "It shares land borders with Kawaguchi, Soka, Yashio, Sumida, Kita, Arakawa and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13122": [
+  {
+   "id": "13122-site-Q3137192",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "柴又帝釈天",
+    "en": "Shibamata Taishakuten"
+   },
+   "text": {
+    "ja": "柴又帝釈天（仏教寺院）があります。",
+    "en": "Home to Shibamata Taishakuten (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3137192"
+   },
+   "period": {
+    "ja": "1629年",
+    "en": "1629"
+   },
+   "verification": "wikidata",
+   "qid": "Q3137192"
+  },
+  {
+   "id": "13122-site-Q3541303",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "水元公園",
+    "en": "Mizumoto Park"
+   },
+   "text": {
+    "ja": "水元公園（東京都立公園）があります。",
+    "en": "Home to Mizumoto Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3541303"
+   },
+   "verification": "wikidata",
+   "qid": "Q3541303"
+  },
+  {
+   "id": "13122-born-Q38457764",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "ウルフアロン",
+    "en": "Aaron Wolf"
+   },
+   "text": {
+    "ja": "ウルフアロン（プロレスラー・柔道家、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Aaron Wolf (professional wrestler, judoka, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q38457764"
+   },
+   "verification": "wikidata",
+   "qid": "Q38457764"
+  },
+  {
+   "id": "13122-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.95 km²で、東京都の62市町村中17番目の広さです。",
+    "en": "Katsushika covers about 34.95 km², ranking 17 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13122-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八潮市、三郷市、松戸市、墨田区、足立区、江戸川区 です。",
+    "en": "It shares land borders with Yashio, Misato, Matsudo, Sumida, Adachi, Edogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13123": [
+  {
+   "id": "13123-site-Q49509425",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "葛西海浜公園",
+    "en": "Kasai Marine Park"
+   },
+   "text": {
+    "ja": "葛西海浜公園はラムサール条約の登録湿地です。",
+    "en": "Kasai Marine Park is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q49509425"
+   },
+   "verification": "wikidata",
+   "qid": "Q49509425"
+  },
+  {
+   "id": "13123-site-Q11488086",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "影向のマツ",
+    "en": "Yōgō no Matsu"
+   },
+   "text": {
+    "ja": "影向のマツは国の天然記念物に指定されています。",
+    "en": "Yōgō no Matsu is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003727"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11488086"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11488086"
+  },
+  {
+   "id": "13123-site-Q1038727",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "葛西臨海公園",
+    "en": "Kasai Rinkai Park"
+   },
+   "text": {
+    "ja": "葛西臨海公園（東京都立公園）があります。",
+    "en": "Home to Kasai Rinkai Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1038727"
+   },
+   "verification": "wikidata",
+   "qid": "Q1038727"
+  },
+  {
+   "id": "13123-site-Q4925165",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "葛西臨海水族園",
+    "en": "Tokyo Sea Life Park"
+   },
+   "text": {
+    "ja": "葛西臨海水族園（水族館）があります。",
+    "en": "Home to Tokyo Sea Life Park (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4925165"
+   },
+   "verification": "wikidata",
+   "qid": "Q4925165"
+  },
+  {
+   "id": "13123-born-Q233902",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "朴璐美",
+    "en": "Romi Park"
+   },
+   "text": {
+    "ja": "朴璐美（俳優・歌手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Romi Park (actor, singer, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q233902"
+   },
+   "verification": "wikidata",
+   "qid": "Q233902"
+  },
+  {
+   "id": "13123-born-Q234099",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "後藤真希",
+    "en": "Maki Goto"
+   },
+   "text": {
+    "ja": "後藤真希（歌手・タレント、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Maki Goto (singer, tarento, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q234099"
+   },
+   "verification": "wikidata",
+   "qid": "Q234099"
+  },
+  {
+   "id": "13123-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約48.96 km²で、東京都の62市町村中14番目の広さです。",
+    "en": "Edogawa covers about 48.96 km², ranking 14 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13123-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 市川市、松戸市、浦安市、墨田区、江東区、葛飾区 です。",
+    "en": "It shares land borders with Ichikawa, Matsudo, Urayasu, Sumida, Koto, Katsushika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13201": [
+  {
+   "id": "13201-site-Q1329959",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "高尾山",
+    "en": "Mount Takao"
+   },
+   "text": {
+    "ja": "高尾山は文化庁の日本遺産に認定されています。",
+    "en": "Mount Takao is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1329959"
+   },
+   "verification": "wikidata",
+   "qid": "Q1329959"
+  },
+  {
+   "id": "13201-site-Q2969389",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "八王子城",
+    "en": "Hachiōji Castle"
+   },
+   "text": {
+    "ja": "八王子城（日本の城）は国の史跡に指定されています。",
+    "en": "Hachiōji Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969389"
+   },
+   "period": {
+    "ja": "1571年",
+    "en": "1571"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969389"
+  },
+  {
+   "id": "13201-site-Q11565113",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "滝山城",
+    "en": "Takiyama Castle"
+   },
+   "text": {
+    "ja": "滝山城（日本の城）は国の史跡に指定されています。",
+    "en": "Takiyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11565113"
+   },
+   "period": {
+    "ja": "1521年",
+    "en": "1521"
+   },
+   "verification": "wikidata",
+   "qid": "Q11565113"
+  },
+  {
+   "id": "13201-site-Q11458828",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小仏関所",
+    "en": "Kobotoke Barrier"
+   },
+   "text": {
+    "ja": "小仏関所（関所）は国の史跡に指定されています。",
+    "en": "Kobotoke Barrier, a sekisho, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/693"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11458828"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/160908"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11458828"
+  },
+  {
+   "id": "13201-site-Q1233913",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東京富士美術館",
+    "en": "Tokyo Fuji Art Museum"
+   },
+   "text": {
+    "ja": "東京富士美術館（美術館）があります。",
+    "en": "Home to Tokyo Fuji Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1233913"
+   },
+   "verification": "wikidata",
+   "qid": "Q1233913"
+  },
+  {
+   "id": "13201-site-Q23043420",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋川",
+    "en": "Akigawa River"
+   },
+   "text": {
+    "ja": "秋川（川）があります。",
+    "en": "Home to Akigawa River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q23043420"
+   },
+   "verification": "wikidata",
+   "qid": "Q23043420"
+  },
+  {
+   "id": "13201-site-Q4803153",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅川",
+    "en": "Asa River"
+   },
+   "text": {
+    "ja": "浅川（川）があります。",
+    "en": "Home to Asa River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4803153"
+   },
+   "verification": "wikidata",
+   "qid": "Q4803153"
+  },
+  {
+   "id": "13201-born-Q7503330",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中島翔哉",
+    "en": "Shoya Nakajima"
+   },
+   "text": {
+    "ja": "中島翔哉（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Shoya Nakajima (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7503330"
+   },
+   "verification": "wikidata",
+   "qid": "Q7503330"
+  },
+  {
+   "id": "13201-born-Q3631394",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "原歩",
+    "en": "Ayumi Hara"
+   },
+   "text": {
+    "ja": "原歩（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Ayumi Hara (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3631394"
+   },
+   "verification": "wikidata",
+   "qid": "Q3631394"
+  },
+  {
+   "id": "13201-born-Q1092115",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平本一樹",
+    "en": "Kazuki Hiramoto"
+   },
+   "text": {
+    "ja": "平本一樹（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuki Hiramoto (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092115"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092115"
+  },
+  {
+   "id": "13201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約186.78 km²で、東京都の62市町村中2番目の広さです。",
+    "en": "Hachioji covers about 186.78 km², ranking 2 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 昭島市、町田市、日野市、福生市、多摩市、あきる野市 ほか2 です。",
+    "en": "It shares land borders with Akishima, Machida, Hino, Fussa, Tama, Akiruno and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13202": [
+  {
+   "id": "13202-site-Q1213729",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立極地研究所",
+    "en": "National Institute of Polar Research"
+   },
+   "text": {
+    "ja": "国立極地研究所（科学館）があります。",
+    "en": "Home to National Institute of Polar Research (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1213729"
+   },
+   "verification": "wikidata",
+   "qid": "Q1213729"
+  },
+  {
+   "id": "13202-born-Q17230437",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "皆川佑介",
+    "en": "Yusuke Minagawa"
+   },
+   "text": {
+    "ja": "皆川佑介（サッカー選手、1991年生まれ）の出生地です。",
+    "en": "Birthplace of Yusuke Minagawa (association football player, b. 1991)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17230437"
+   },
+   "verification": "wikidata",
+   "qid": "Q17230437"
+  },
+  {
+   "id": "13202-born-Q433945",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "アラン・ヘール",
+    "en": null
+   },
+   "text": {
+    "ja": "アラン・ヘール（天文学者、1958年生まれ）の出生地です。",
+    "en": "Birthplace of アラン・ヘール (astronomer, b. 1958)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q433945"
+   },
+   "verification": "wikidata",
+   "qid": "Q433945"
+  },
+  {
+   "id": "13202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.41 km²で、東京都の62市町村中24番目の広さです。",
+    "en": "Tachikawa covers about 24.41 km², ranking 24 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 昭島市、小平市、日野市、国分寺市、国立市、福生市 ほか2 です。",
+    "en": "It shares land borders with Akishima, Kodaira, Hino, Kokubunji, Kunitachi, Fussa and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13203": [
+  {
+   "id": "13203-site-Q947907",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "三鷹の森ジブリ美術館",
+    "en": "Ghibli Museum"
+   },
+   "text": {
+    "ja": "三鷹の森ジブリ美術館（美術館）があります。",
+    "en": "Home to Ghibli Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q947907"
+   },
+   "verification": "wikidata",
+   "qid": "Q947907"
+  },
+  {
+   "id": "13203-site-Q1200884",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "井の頭恩賜公園",
+    "en": "Inokashira Park"
+   },
+   "text": {
+    "ja": "井の頭恩賜公園（東京都立公園）があります。",
+    "en": "Home to Inokashira Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1200884"
+   },
+   "verification": "wikidata",
+   "qid": "Q1200884"
+  },
+  {
+   "id": "13203-born-Q270767",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "岩渕真奈",
+    "en": "Mana Iwabuchi"
+   },
+   "text": {
+    "ja": "岩渕真奈（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Mana Iwabuchi (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q270767"
+   },
+   "verification": "wikidata",
+   "qid": "Q270767"
+  },
+  {
+   "id": "13203-born-Q18054827",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三竿健斗",
+    "en": "Kento Misao"
+   },
+   "text": {
+    "ja": "三竿健斗（サッカー選手、1996年生まれ）の出生地です。",
+    "en": "Birthplace of Kento Misao (association football player, b. 1996)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18054827"
+   },
+   "verification": "wikidata",
+   "qid": "Q18054827"
+  },
+  {
+   "id": "13203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11 km²で、東京都の62市町村中52番目の広さです。",
+    "en": "Musashino covers about 11 km², ranking 52 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 杉並区、練馬区、三鷹市、小金井市、西東京市 です。",
+    "en": "It shares land borders with Suginami, Nerima, Mitaka, Koganei, Nishitokyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13204": [
+  {
+   "id": "13204-site-Q947907",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "三鷹の森ジブリ美術館",
+    "en": "Ghibli Museum"
+   },
+   "text": {
+    "ja": "三鷹の森ジブリ美術館（美術館）があります。",
+    "en": "Home to Ghibli Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q947907"
+   },
+   "verification": "wikidata",
+   "qid": "Q947907"
+  },
+  {
+   "id": "13204-site-Q1327713",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立天文台",
+    "en": "National Astronomical Observatory of Japan"
+   },
+   "text": {
+    "ja": "国立天文台（研究所）があります。",
+    "en": "Home to National Astronomical Observatory of Japan (research institute)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1327713"
+   },
+   "verification": "wikidata",
+   "qid": "Q1327713"
+  },
+  {
+   "id": "13204-site-Q1200884",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "井の頭恩賜公園",
+    "en": "Inokashira Park"
+   },
+   "text": {
+    "ja": "井の頭恩賜公園（東京都立公園）があります。",
+    "en": "Home to Inokashira Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1200884"
+   },
+   "verification": "wikidata",
+   "qid": "Q1200884"
+  },
+  {
+   "id": "13204-born-Q194965",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中澤聡太",
+    "en": "Sota Nakazawa"
+   },
+   "text": {
+    "ja": "中澤聡太（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Sota Nakazawa (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q194965"
+   },
+   "verification": "wikidata",
+   "qid": "Q194965"
+  },
+  {
+   "id": "13204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.46 km²で、東京都の62市町村中38番目の広さです。",
+    "en": "Mitaka covers about 16.46 km², ranking 38 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 世田谷区、杉並区、武蔵野市、調布市、小金井市 です。",
+    "en": "It shares land borders with Setagaya, Suginami, Musashino, Chofu, Koganei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13205": [
+  {
+   "id": "13205-site-Q30922759",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "御岳ノ神代欅",
+    "en": null
+   },
+   "text": {
+    "ja": "御岳ノ神代欅は国の天然記念物に指定されています。",
+    "en": "御岳ノ神代欅 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/697"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30922759"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30922759"
+  },
+  {
+   "id": "13205-site-Q1432565",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御岳山",
+    "en": "Mount Mitake"
+   },
+   "text": {
+    "ja": "御岳山（山）があります。",
+    "en": "Home to Mount Mitake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1432565"
+   },
+   "verification": "wikidata",
+   "qid": "Q1432565"
+  },
+  {
+   "id": "13205-born-Q195451",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上田康太",
+    "en": "Kota Ueda"
+   },
+   "text": {
+    "ja": "上田康太（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Kota Ueda (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q195451"
+   },
+   "verification": "wikidata",
+   "qid": "Q195451"
+  },
+  {
+   "id": "13205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.53 km²で、東京都の62市町村中5番目の広さです。",
+    "en": "Ome covers about 103.53 km², ranking 5 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯能市、入間市、羽村市、あきる野市、瑞穂町、日の出町 ほか1 です。",
+    "en": "It shares land borders with Hanno, Iruma, Hamura, Akiruno, Mizuho, Hinode and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13206": [
+  {
+   "id": "13206-site-Q11546339",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "武蔵国府",
+    "en": "Musashi Kokufu"
+   },
+   "text": {
+    "ja": "武蔵国府（国府）は国の史跡に指定されています。",
+    "en": "Musashi Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003641"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11546339"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/212270"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11546339"
+  },
+  {
+   "id": "13206-site-Q11546361",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "武蔵府中熊野神社古墳",
+    "en": "Musashi Fuchū Kumano Shrine Kofun"
+   },
+   "text": {
+    "ja": "武蔵府中熊野神社古墳（古墳）は国の史跡に指定されています。",
+    "en": "Musashi Fuchū Kumano Shrine Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003452"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11546361"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11546361"
+  },
+  {
+   "id": "13206-site-Q11667865",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "馬場大門のケヤキ並木",
+    "en": "Babadaimon no Keyaki Namiki"
+   },
+   "text": {
+    "ja": "馬場大門のケヤキ並木は国の天然記念物に指定されています。",
+    "en": "Babadaimon no Keyaki Namiki is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/685"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11667865"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11667865"
+  },
+  {
+   "id": "13206-site-Q611678",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大國魂神社",
+    "en": "Ōkunitama Shrine"
+   },
+   "text": {
+    "ja": "大國魂神社（神社）があります。",
+    "en": "Home to Ōkunitama Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q611678"
+   },
+   "verification": "wikidata",
+   "qid": "Q611678"
+  },
+  {
+   "id": "13206-born-Q230865",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "澤穂希",
+    "en": "Homare Sawa"
+   },
+   "text": {
+    "ja": "澤穂希（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Homare Sawa (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q230865"
+   },
+   "verification": "wikidata",
+   "qid": "Q230865"
+  },
+  {
+   "id": "13206-born-Q348436",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "浦沢直樹",
+    "en": "Naoki Urasawa"
+   },
+   "text": {
+    "ja": "浦沢直樹（著作家・日本の漫画家、1960年生まれ）の出生地です。",
+    "en": "Birthplace of Naoki Urasawa (writer, mangaka, b. 1960)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q348436"
+   },
+   "verification": "wikidata",
+   "qid": "Q348436"
+  },
+  {
+   "id": "13206-born-Q2153585",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "滝澤邦彦",
+    "en": "Kunihiko Takizawa"
+   },
+   "text": {
+    "ja": "滝澤邦彦（サッカー選手、1978年生まれ）の出生地です。",
+    "en": "Birthplace of Kunihiko Takizawa (association football player, b. 1978)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2153585"
+   },
+   "verification": "wikidata",
+   "qid": "Q2153585"
+  },
+  {
+   "id": "13206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.49 km²で、東京都の62市町村中20番目の広さです。",
+    "en": "Fuchu covers about 29.49 km², ranking 20 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 調布市、小金井市、日野市、国分寺市、国立市、多摩市 ほか1 です。",
+    "en": "It shares land borders with Chofu, Koganei, Hino, Kokubunji, Kunitachi, Tama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13207": [
+  {
+   "id": "13207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約17.38 km²で、東京都の62市町村中35番目の広さです。",
+    "en": "Akishima covers about 17.38 km², ranking 35 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、立川市、日野市、福生市 です。",
+    "en": "It shares land borders with Hachioji, Tachikawa, Hino, Fussa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13208": [
+  {
+   "id": "13208-site-Q11559939",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "深大寺城",
+    "en": "Jindaiji Castle"
+   },
+   "text": {
+    "ja": "深大寺城（日本の城）は国の史跡に指定されています。",
+    "en": "Jindaiji Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11559939"
+   },
+   "verification": "wikidata",
+   "qid": "Q11559939"
+  },
+  {
+   "id": "13208-site-Q103960303",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下布田遺跡",
+    "en": "Shimofuda Site"
+   },
+   "text": {
+    "ja": "下布田遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Shimofuda Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/732"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q103960303"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190482"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q103960303"
+  },
+  {
+   "id": "13208-site-Q24868795",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "青渭神社のケヤキ",
+    "en": null
+   },
+   "text": {
+    "ja": "青渭神社のケヤキは国の天然記念物に指定されています。",
+    "en": "青渭神社のケヤキ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24868795"
+   },
+   "verification": "wikidata",
+   "qid": "Q24868795"
+  },
+  {
+   "id": "13208-site-Q412824",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "東京スタジアム",
+    "en": "Ajinomoto Stadium"
+   },
+   "text": {
+    "ja": "東京スタジアム（スタジアム）があります。",
+    "en": "Home to Ajinomoto Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q412824"
+   },
+   "verification": "wikidata",
+   "qid": "Q412824"
+  },
+  {
+   "id": "13208-site-Q606827",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "神代植物公園",
+    "en": "Jindai Botanical Garden"
+   },
+   "text": {
+    "ja": "神代植物公園（植物園）があります。",
+    "en": "Home to Jindai Botanical Garden (botanical garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q606827"
+   },
+   "verification": "wikidata",
+   "qid": "Q606827"
+  },
+  {
+   "id": "13208-site-Q500736",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "深大寺",
+    "en": "Jindai-ji Temple"
+   },
+   "text": {
+    "ja": "深大寺（仏教寺院）があります。",
+    "en": "Home to Jindai-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q500736"
+   },
+   "period": {
+    "ja": "733年",
+    "en": "733"
+   },
+   "verification": "wikidata",
+   "qid": "Q500736"
+  },
+  {
+   "id": "13208-born-Q56349145",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "相馬勇紀",
+    "en": "Yūki Sōma"
+   },
+   "text": {
+    "ja": "相馬勇紀（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Yūki Sōma (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56349145"
+   },
+   "verification": "wikidata",
+   "qid": "Q56349145"
+  },
+  {
+   "id": "13208-born-Q362254",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "木村拓哉",
+    "en": "Takuya Kimura"
+   },
+   "text": {
+    "ja": "木村拓哉（俳優・歌手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Takuya Kimura (actor, singer, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q362254"
+   },
+   "verification": "wikidata",
+   "qid": "Q362254"
+  },
+  {
+   "id": "13208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.63 km²で、東京都の62市町村中26番目の広さです。",
+    "en": "Chofu covers about 21.63 km², ranking 26 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 世田谷区、三鷹市、府中市、小金井市、狛江市、稲城市 ほか1 です。",
+    "en": "It shares land borders with Setagaya, Mitaka, Fuchu, Koganei, Komae, Inagi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13209": [
+  {
+   "id": "13209-site-Q6723564",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "町田市立陸上競技場",
+    "en": "Machida Athletic Stadium"
+   },
+   "text": {
+    "ja": "町田市立陸上競技場（スタジアム）があります。",
+    "en": "Home to Machida Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6723564"
+   },
+   "verification": "wikidata",
+   "qid": "Q6723564"
+  },
+  {
+   "id": "13209-site-Q3363841",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "こどもの国",
+    "en": "Kodomonokuni Theme Park"
+   },
+   "text": {
+    "ja": "こどもの国（遊園地）があります。",
+    "en": "Home to Kodomonokuni Theme Park (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3363841"
+   },
+   "verification": "wikidata",
+   "qid": "Q3363841"
+  },
+  {
+   "id": "13209-born-Q1208340",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "北澤豪",
+    "en": "Tsuyoshi Kitazawa"
+   },
+   "text": {
+    "ja": "北澤豪（サッカー選手・サッカー解説者、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Tsuyoshi Kitazawa (association football player, soccer commentator, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1208340"
+   },
+   "verification": "wikidata",
+   "qid": "Q1208340"
+  },
+  {
+   "id": "13209-born-Q982159",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "太田宏介",
+    "en": "Kosuke Ota"
+   },
+   "text": {
+    "ja": "太田宏介（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Kosuke Ota (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982159"
+   },
+   "verification": "wikidata",
+   "qid": "Q982159"
+  },
+  {
+   "id": "13209-born-Q373211",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "戸田和幸",
+    "en": "Kazuyuki Toda"
+   },
+   "text": {
+    "ja": "戸田和幸（サッカー指導者・サッカー選手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuyuki Toda (association football coach, association football player, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q373211"
+   },
+   "verification": "wikidata",
+   "qid": "Q373211"
+  },
+  {
+   "id": "13209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71.7 km²で、東京都の62市町村中9番目の広さです。",
+    "en": "Machida covers about 71.7 km², ranking 9 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、多摩市、横浜市緑区、横浜市瀬谷区、横浜市青葉区、川崎市麻生区 ほか4 です。",
+    "en": "It shares land borders with Hachioji, Tama, Midori, Seya, Aoba, Asao and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13210": [
+  {
+   "id": "13210-site-Q104398537",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "小金井桜",
+    "en": "Koganei Zakura"
+   },
+   "text": {
+    "ja": "小金井桜は国の名勝に指定されています。",
+    "en": "Koganei Zakura is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104398537"
+   },
+   "verification": "wikidata",
+   "qid": "Q104398537"
+  },
+  {
+   "id": "13210-site-Q1051229",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "江戸東京たてもの園",
+    "en": "Edo-Tokyo Open Air Architectural Museum"
+   },
+   "text": {
+    "ja": "江戸東京たてもの園（野外博物館）があります。",
+    "en": "Home to Edo-Tokyo Open Air Architectural Museum (open-air museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1051229"
+   },
+   "verification": "wikidata",
+   "qid": "Q1051229"
+  },
+  {
+   "id": "13210-site-Q2856049",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "小金井公園",
+    "en": "Koganei Park"
+   },
+   "text": {
+    "ja": "小金井公園（公園）があります。",
+    "en": "Home to Koganei Park (park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2856049"
+   },
+   "verification": "wikidata",
+   "qid": "Q2856049"
+  },
+  {
+   "id": "13210-born-Q172252",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高橋国光",
+    "en": "Kunimitsu Takahashi"
+   },
+   "text": {
+    "ja": "高橋国光（オートバイレーサー・カーレーサー、1940年生まれ）の出生地です。",
+    "en": "Birthplace of Kunimitsu Takahashi (motorcycle racer, racing automobile driver, b. 1940)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q172252"
+   },
+   "verification": "wikidata",
+   "qid": "Q172252"
+  },
+  {
+   "id": "13210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.32 km²で、東京都の62市町村中50番目の広さです。",
+    "en": "Koganei covers about 11.32 km², ranking 50 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 武蔵野市、三鷹市、府中市、調布市、小平市、国分寺市 ほか1 です。",
+    "en": "It shares land borders with Musashino, Mitaka, Fuchu, Chofu, Kodaira, Kokubunji and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13211": [
+  {
+   "id": "13211-born-Q331947",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村憲剛",
+    "en": "Kengo Nakamura"
+   },
+   "text": {
+    "ja": "中村憲剛（サッカー指導者・サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Kengo Nakamura (association football coach, association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q331947"
+   },
+   "verification": "wikidata",
+   "qid": "Q331947"
+  },
+  {
+   "id": "13211-born-Q1522870",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "阿部拓馬",
+    "en": "Takuma Abe"
+   },
+   "text": {
+    "ja": "阿部拓馬（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Takuma Abe (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1522870"
+   },
+   "verification": "wikidata",
+   "qid": "Q1522870"
+  },
+  {
+   "id": "13211-born-Q3300627",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉本一謙",
+    "en": "Kazunori Yoshimoto"
+   },
+   "text": {
+    "ja": "吉本一謙（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Kazunori Yoshimoto (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3300627"
+   },
+   "verification": "wikidata",
+   "qid": "Q3300627"
+  },
+  {
+   "id": "13211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.56 km²で、東京都の62市町村中30番目の広さです。",
+    "en": "Kodaira covers about 20.56 km², ranking 30 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 立川市、小金井市、東村山市、国分寺市、東大和市、東久留米市 ほか1 です。",
+    "en": "It shares land borders with Tachikawa, Koganei, Higashimurayama, Kokubunji, Higashiyamato, Higashikurume and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13212": [
+  {
+   "id": "13212-site-Q6587312",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金剛寺",
+    "en": "Takahata Fu-dō Temple"
+   },
+   "text": {
+    "ja": "金剛寺（仏教寺院）は国の重要文化財です。",
+    "en": "Takahata Fu-dō Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6587312"
+   },
+   "verification": "wikidata",
+   "qid": "Q6587312"
+  },
+  {
+   "id": "13212-site-Q1413736",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "多摩動物公園",
+    "en": "Tama Zoological Park"
+   },
+   "text": {
+    "ja": "多摩動物公園（東京都立公園）があります。",
+    "en": "Home to Tama Zoological Park (Tokyo metropolitan park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1413736"
+   },
+   "verification": "wikidata",
+   "qid": "Q1413736"
+  },
+  {
+   "id": "13212-site-Q4803153",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅川",
+    "en": "Asa River"
+   },
+   "text": {
+    "ja": "浅川（川）があります。",
+    "en": "Home to Asa River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4803153"
+   },
+   "verification": "wikidata",
+   "qid": "Q4803153"
+  },
+  {
+   "id": "13212-born-Q1906721",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "桜井政博",
+    "en": "Masahiro Sakurai"
+   },
+   "text": {
+    "ja": "桜井政博（脚本家・日本の声優、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Masahiro Sakurai (screenwriter, seiyū, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1906721"
+   },
+   "verification": "wikidata",
+   "qid": "Q1906721"
+  },
+  {
+   "id": "13212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.6 km²で、東京都の62市町村中22番目の広さです。",
+    "en": "Hino covers about 27.6 km², ranking 22 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、立川市、府中市、昭島市、国立市、多摩市 です。",
+    "en": "It shares land borders with Hachioji, Tachikawa, Fuchu, Akishima, Kunitachi, Tama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13213": [
+  {
+   "id": "13213-site-Q3482770",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "正福寺",
+    "en": "Shōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "正福寺（仏教寺院）は国宝に指定されています。",
+    "en": "Shōfuku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3482770"
+   },
+   "period": {
+    "ja": "1270年",
+    "en": "1270"
+   },
+   "verification": "wikidata",
+   "qid": "Q3482770"
+  },
+  {
+   "id": "13213-site-Q107020329",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "正福寺地蔵堂",
+    "en": "Shōfuku-ji Jizō Hall"
+   },
+   "text": {
+    "ja": "正福寺地蔵堂（地蔵堂）は国宝に指定されています。",
+    "en": "Shōfuku-ji Jizō Hall, a Jizō-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/572"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020329"
+    }
+   ],
+   "period": {
+    "ja": "1928年指定",
+    "en": "designated 1928"
+   },
+   "verification": "official",
+   "qid": "Q107020329"
+  },
+  {
+   "id": "13213-born-Q1320080",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "志村けん",
+    "en": "Ken Shimura"
+   },
+   "text": {
+    "ja": "志村けん（俳優・日本の声優、1950年生まれ）の出生地です。",
+    "en": "Birthplace of Ken Shimura (actor, seiyū, b. 1950)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1320080"
+   },
+   "verification": "wikidata",
+   "qid": "Q1320080"
+  },
+  {
+   "id": "13213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約17.17 km²で、東京都の62市町村中36番目の広さです。",
+    "en": "Higashimurayama covers about 17.17 km², ranking 36 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、小平市、東大和市、清瀬市、東久留米市 です。",
+    "en": "It shares land borders with Tokorozawa, Kodaira, Higashiyamato, Kiyose, Higashikurume."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13214": [
+  {
+   "id": "13214-site-Q7076787",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "殿ヶ谷戸庭園",
+    "en": "Tonogayato Garden"
+   },
+   "text": {
+    "ja": "殿ヶ谷戸庭園は国の名勝に指定されています。",
+    "en": "Tonogayato Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7076787"
+   },
+   "verification": "wikidata",
+   "qid": "Q7076787"
+  },
+  {
+   "id": "13214-site-Q11546338",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "武蔵国分寺跡",
+    "en": "Musashi Kokubun-ji Remains"
+   },
+   "text": {
+    "ja": "武蔵国分寺跡（国分寺）は国の史跡に指定されています。",
+    "en": "Musashi Kokubun-ji Remains, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11546338"
+   },
+   "verification": "wikidata",
+   "qid": "Q11546338"
+  },
+  {
+   "id": "13214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.48 km²で、東京都の62市町村中48番目の広さです。",
+    "en": "Kokubunji covers about 11.48 km², ranking 48 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 立川市、府中市、小金井市、小平市、国立市 です。",
+    "en": "It shares land borders with Tachikawa, Fuchu, Koganei, Kodaira, Kunitachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13215": [
+  {
+   "id": "13215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.17 km²で、東京都の62市町村中59番目の広さです。",
+    "en": "Kunitachi covers about 8.17 km², ranking 59 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 立川市、府中市、日野市、国分寺市 です。",
+    "en": "It shares land borders with Tachikawa, Fuchu, Hino, Kokubunji."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13218": [
+  {
+   "id": "13218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.18 km²で、東京都の62市町村中55番目の広さです。",
+    "en": "Fussa covers about 10.18 km², ranking 55 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、立川市、昭島市、武蔵村山市、羽村市、あきる野市 ほか1 です。",
+    "en": "It shares land borders with Hachioji, Tachikawa, Akishima, Musashimurayama, Hamura, Akiruno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13219": [
+  {
+   "id": "13219-site-Q116779030",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "狛江淡水クラゲ発生地",
+    "en": "fresh water jellyfish of Komae"
+   },
+   "text": {
+    "ja": "狛江淡水クラゲ発生地は国の天然記念物に指定されています。",
+    "en": "Fresh water jellyfish of Komae is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q116779030"
+   },
+   "verification": "wikidata",
+   "qid": "Q116779030"
+  },
+  {
+   "id": "13219-born-Q4700607",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野田朱美",
+    "en": "Akemi Noda"
+   },
+   "text": {
+    "ja": "野田朱美（サッカー指導者・サッカー選手、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Akemi Noda (association football coach, association football player, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4700607"
+   },
+   "verification": "wikidata",
+   "qid": "Q4700607"
+  },
+  {
+   "id": "13219-born-Q353244",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "荒木貞夫",
+    "en": "Sadao Araki"
+   },
+   "text": {
+    "ja": "荒木貞夫（政治家・士官、1877年生まれ）の出生地です。",
+    "en": "Birthplace of Sadao Araki (politician, military officer, b. 1877)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q353244"
+   },
+   "verification": "wikidata",
+   "qid": "Q353244"
+  },
+  {
+   "id": "13219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約6.4 km²で、東京都の62市町村中60番目の広さです。",
+    "en": "Komae covers about 6.4 km², ranking 60 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 世田谷区、調布市、川崎市多摩区 です。",
+    "en": "It shares land borders with Setagaya, Chofu, Tama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13220": [
+  {
+   "id": "13220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.45 km²で、東京都の62市町村中45番目の広さです。",
+    "en": "Higashiyamato covers about 13.45 km², ranking 45 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、立川市、小平市、東村山市、武蔵村山市 です。",
+    "en": "It shares land borders with Tokorozawa, Tachikawa, Kodaira, Higashimurayama, Musashimurayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13221": [
+  {
+   "id": "13221-born-Q740758",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "是枝裕和",
+    "en": "Hirokazu Kore-eda"
+   },
+   "text": {
+    "ja": "是枝裕和（脚本家・著作家、1962年生まれ）の出生地です。",
+    "en": "Birthplace of Hirokazu Kore-eda (screenwriter, writer, b. 1962)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q740758"
+   },
+   "verification": "wikidata",
+   "qid": "Q740758"
+  },
+  {
+   "id": "13221-born-Q864761",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "堀北真希",
+    "en": "Maki Horikita"
+   },
+   "text": {
+    "ja": "堀北真希（俳優・日本の声優、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Maki Horikita (actor, seiyū, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q864761"
+   },
+   "verification": "wikidata",
+   "qid": "Q864761"
+  },
+  {
+   "id": "13221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.25 km²で、東京都の62市町村中53番目の広さです。",
+    "en": "Kiyose covers about 10.25 km², ranking 53 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、新座市、東村山市、東久留米市 です。",
+    "en": "It shares land borders with Tokorozawa, Niiza, Higashimurayama, Higashikurume."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13222": [
+  {
+   "id": "13222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約12.91 km²で、東京都の62市町村中47番目の広さです。",
+    "en": "Higashikurume covers about 12.91 km², ranking 47 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新座市、小平市、東村山市、清瀬市、西東京市 です。",
+    "en": "It shares land borders with Niiza, Kodaira, Higashimurayama, Kiyose, Nishitokyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13223": [
+  {
+   "id": "13223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.35 km²で、東京都の62市町村中41番目の広さです。",
+    "en": "Musashimurayama covers about 15.35 km², ranking 41 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、立川市、福生市、東大和市、瑞穂町 です。",
+    "en": "It shares land borders with Tokorozawa, Tachikawa, Fussa, Higashiyamato, Mizuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13224": [
+  {
+   "id": "13224-site-Q1133851",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "サンリオピューロランド",
+    "en": "Sanrio Puroland"
+   },
+   "text": {
+    "ja": "サンリオピューロランド（テーマ・パーク）があります。",
+    "en": "Home to Sanrio Puroland (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1133851"
+   },
+   "verification": "wikidata",
+   "qid": "Q1133851"
+  },
+  {
+   "id": "13224-born-Q558804",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "坪井慶介",
+    "en": "Keisuke Tsuboi"
+   },
+   "text": {
+    "ja": "坪井慶介（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Keisuke Tsuboi (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558804"
+   },
+   "verification": "wikidata",
+   "qid": "Q558804"
+  },
+  {
+   "id": "13224-born-Q982155",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "関口訓充",
+    "en": "Kunimitsu Sekiguchi"
+   },
+   "text": {
+    "ja": "関口訓充（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Kunimitsu Sekiguchi (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982155"
+   },
+   "verification": "wikidata",
+   "qid": "Q982155"
+  },
+  {
+   "id": "13224-born-Q11461596",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林弥生",
+    "en": "Yayoi Kobayashi"
+   },
+   "text": {
+    "ja": "小林弥生（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Yayoi Kobayashi (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11461596"
+   },
+   "verification": "wikidata",
+   "qid": "Q11461596"
+  },
+  {
+   "id": "13224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.06 km²で、東京都の62市町村中27番目の広さです。",
+    "en": "Tama covers about 21.06 km², ranking 27 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、府中市、町田市、日野市、稲城市、川崎市麻生区 です。",
+    "en": "It shares land borders with Hachioji, Fuchu, Machida, Hino, Inagi, Asao."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13225": [
+  {
+   "id": "13225-site-Q1046970",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "よみうりランド",
+    "en": "Yomiuriland"
+   },
+   "text": {
+    "ja": "よみうりランド（遊園地）があります。",
+    "en": "Home to Yomiuriland (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1046970"
+   },
+   "verification": "wikidata",
+   "qid": "Q1046970"
+  },
+  {
+   "id": "13225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.01 km²で、東京都の62市町村中34番目の広さです。",
+    "en": "Inagi covers about 18.01 km², ranking 34 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 府中市、調布市、多摩市、川崎市多摩区、川崎市麻生区 です。",
+    "en": "It shares land borders with Fuchu, Chofu, Tama, Tama, Asao."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13227": [
+  {
+   "id": "13227-born-Q1996664",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林祐三",
+    "en": "Yuzo Kobayashi"
+   },
+   "text": {
+    "ja": "小林祐三（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Yuzo Kobayashi (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1996664"
+   },
+   "verification": "wikidata",
+   "qid": "Q1996664"
+  },
+  {
+   "id": "13227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約9.92 km²で、東京都の62市町村中58番目の広さです。",
+    "en": "Hamura covers about 9.92 km², ranking 58 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 青梅市、福生市、あきる野市、瑞穂町 です。",
+    "en": "It shares land borders with Ome, Fussa, Akiruno, Mizuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13228": [
+  {
+   "id": "13228-site-Q23043420",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋川",
+    "en": "Akigawa River"
+   },
+   "text": {
+    "ja": "秋川（川）があります。",
+    "en": "Home to Akigawa River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q23043420"
+   },
+   "verification": "wikidata",
+   "qid": "Q23043420"
+  },
+  {
+   "id": "13228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約73.63 km²で、東京都の62市町村中7番目の広さです。",
+    "en": "Akiruno covers about 73.63 km², ranking 7 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、青梅市、福生市、羽村市、日の出町、檜原村 ほか1 です。",
+    "en": "It shares land borders with Hachioji, Ome, Fussa, Hamura, Hinode, Hinohara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13229": [
+  {
+   "id": "13229-born-Q4990802",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山口麻美",
+    "en": "Mami Yamaguchi"
+   },
+   "text": {
+    "ja": "山口麻美（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Mami Yamaguchi (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4990802"
+   },
+   "verification": "wikidata",
+   "qid": "Q4990802"
+  },
+  {
+   "id": "13229-born-Q242300",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "きゃりーぱみゅぱみゅ",
+    "en": "Kyary Pamyu Pamyu"
+   },
+   "text": {
+    "ja": "きゃりーぱみゅぱみゅ（実業家・歌手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Kyary Pamyu Pamyu (businessperson, singer, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242300"
+   },
+   "verification": "wikidata",
+   "qid": "Q242300"
+  },
+  {
+   "id": "13229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.79 km²で、東京都の62市町村中39番目の広さです。",
+    "en": "Nishitokyo covers about 15.79 km², ranking 39 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 新座市、練馬区、武蔵野市、小金井市、小平市、東久留米市 です。",
+    "en": "It shares land borders with Niiza, Nerima, Musashino, Koganei, Kodaira, Higashikurume."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13303": [
+  {
+   "id": "13303-born-Q2155402",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中村忠",
+    "en": "Tadashi Nakamura"
+   },
+   "text": {
+    "ja": "中村忠（サッカー指導者・サッカー選手、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Tadashi Nakamura (association football coach, association football player, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2155402"
+   },
+   "verification": "wikidata",
+   "qid": "Q2155402"
+  },
+  {
+   "id": "13303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.88 km²で、東京都の62市町村中37番目の広さです。",
+    "en": "Mizuho covers about 16.88 km², ranking 37 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西多摩郡に属しています（同じ郡：日の出町、檜原村、奥多摩町）。",
+    "en": "It belongs to 西多摩郡 district, together with Hinode, Hinohara, Okutama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 所沢市、入間市、青梅市、福生市、武蔵村山市、羽村市 です。",
+    "en": "It shares land borders with Tokorozawa, Iruma, Ome, Fussa, Musashimurayama, Hamura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13305": [
+  {
+   "id": "13305-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.13 km²で、東京都の62市町村中21番目の広さです。",
+    "en": "Hinode covers about 28.13 km², ranking 21 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13305-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西多摩郡に属しています（同じ郡：瑞穂町、檜原村、奥多摩町）。",
+    "en": "It belongs to 西多摩郡 district, together with Mizuho, Hinohara, Okutama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13305-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 青梅市、あきる野市 です。",
+    "en": "It shares land borders with Ome, Akiruno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13307": [
+  {
+   "id": "13307-site-Q97217762",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "小林家住宅",
+    "en": "Kobayashi Family Residence"
+   },
+   "text": {
+    "ja": "小林家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Kobayashi Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/573"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97217762"
+    }
+   ],
+   "period": {
+    "ja": "1978年指定",
+    "en": "designated 1978"
+   },
+   "verification": "official",
+   "qid": "Q97217762"
+  },
+  {
+   "id": "13307-site-Q23043420",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "秋川",
+    "en": "Akigawa River"
+   },
+   "text": {
+    "ja": "秋川（川）があります。",
+    "en": "Home to Akigawa River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q23043420"
+   },
+   "verification": "wikidata",
+   "qid": "Q23043420"
+  },
+  {
+   "id": "13307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約105.63 km²で、東京都の62市町村中4番目の広さです。",
+    "en": "Hinohara covers about 105.63 km², ranking 4 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西多摩郡に属しています（同じ郡：瑞穂町、日の出町、奥多摩町）。",
+    "en": "It belongs to 西多摩郡 district, together with Mizuho, Hinode, Okutama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 八王子市、あきる野市、奥多摩町、相模原市緑区、上野原市 です。",
+    "en": "It shares land borders with Hachioji, Akiruno, Okutama, Midori, Uenohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13308": [
+  {
+   "id": "13308-site-Q11505009",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "日原鍾乳洞",
+    "en": "Nippara Cave"
+   },
+   "text": {
+    "ja": "日原鍾乳洞は国の天然記念物に指定されています。",
+    "en": "Nippara Cave is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11505009"
+   },
+   "verification": "wikidata",
+   "qid": "Q11505009"
+  },
+  {
+   "id": "13308-site-Q1781878",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雲取山",
+    "en": "Mount Kumotori"
+   },
+   "text": {
+    "ja": "雲取山（山）があります。",
+    "en": "Home to Mount Kumotori (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1781878"
+   },
+   "verification": "wikidata",
+   "qid": "Q1781878"
+  },
+  {
+   "id": "13308-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "東京都の62市町村の中で最も広い自治体です（約226.01 km²）。",
+    "en": "Okutama is the largest of the 62 municipalities of Tokyo Prefecture by area (about 226.01 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13308-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西多摩郡に属しています（同じ郡：瑞穂町、日の出町、檜原村）。",
+    "en": "It belongs to 西多摩郡 district, together with Mizuho, Hinode, Hinohara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13308-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 秩父市、飯能市、青梅市、あきる野市、檜原村、上野原市 ほか2 です。",
+    "en": "It shares land borders with Chichibu, Hanno, Ome, Akiruno, Hinohara, Uenohara and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13361": [
+  {
+   "id": "13361-site-Q113483660",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大島のサクラ株",
+    "en": "Ōshima cherry trunk"
+   },
+   "text": {
+    "ja": "大島のサクラ株は国の特別天然記念物です。",
+    "en": "Ōshima cherry trunk is a Special Natural Monument of Japan, the highest rank of natural heritage protection."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/701"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113483660"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201366"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q113483660"
+  },
+  {
+   "id": "13361-site-Q1070580",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊豆大島",
+    "en": "Izu Ōshima"
+   },
+   "text": {
+    "ja": "伊豆大島（火山島）があります。",
+    "en": "Home to Izu Ōshima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1070580"
+   },
+   "verification": "wikidata",
+   "qid": "Q1070580"
+  },
+  {
+   "id": "13361-site-Q1138683",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三原山",
+    "en": "Mount Mihara"
+   },
+   "text": {
+    "ja": "三原山（火山）があります。",
+    "en": "Home to Mount Mihara (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1138683"
+   },
+   "verification": "wikidata",
+   "qid": "Q1138683"
+  },
+  {
+   "id": "13361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.98 km²で、東京都の62市町村中6番目の広さです。",
+    "en": "Oshima covers about 90.98 km², ranking 6 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13361-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Oshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13361-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は330もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 330 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13362": [
+  {
+   "id": "13362-site-Q26721546",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "利島",
+    "en": "Toshima"
+   },
+   "text": {
+    "ja": "利島（火山島）があります。",
+    "en": "Home to Toshima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q26721546"
+   },
+   "verification": "wikidata",
+   "qid": "Q26721546"
+  },
+  {
+   "id": "13362-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "東京都の62市町村の中で最も狭い自治体です（約4.05 km²）。",
+    "en": "Toshima is the smallest of the 62 municipalities of Tokyo Prefecture by area (about 4.05 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13362-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Toshima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13363": [
+  {
+   "id": "13363-site-Q1191108",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "新島",
+    "en": "Nii-jima"
+   },
+   "text": {
+    "ja": "新島（火山島）があります。",
+    "en": "Home to Nii-jima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191108"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191108"
+  },
+  {
+   "id": "13363-site-Q1344326",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "式根島",
+    "en": "Shikine-jima"
+   },
+   "text": {
+    "ja": "式根島（島）があります。",
+    "en": "Home to Shikine-jima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1344326"
+   },
+   "verification": "wikidata",
+   "qid": "Q1344326"
+  },
+  {
+   "id": "13363-site-Q942626",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鵜渡根島",
+    "en": "Udone-shima"
+   },
+   "text": {
+    "ja": "鵜渡根島（島）があります。",
+    "en": "Home to Udone-shima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q942626"
+   },
+   "verification": "wikidata",
+   "qid": "Q942626"
+  },
+  {
+   "id": "13363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.6 km²で、東京都の62市町村中23番目の広さです。",
+    "en": "Niijima covers about 27.6 km², ranking 23 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13363-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Niijima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13363-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は714もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 714 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13364": [
+  {
+   "id": "13364-site-Q301669",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神津島",
+    "en": "Kōzu-shima"
+   },
+   "text": {
+    "ja": "神津島（火山島）があります。",
+    "en": "Home to Kōzu-shima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q301669"
+   },
+   "verification": "wikidata",
+   "qid": "Q301669"
+  },
+  {
+   "id": "13364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.63 km²で、東京都の62市町村中32番目の広さです。",
+    "en": "Kozushima covers about 18.63 km², ranking 32 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13364-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Kozushima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13364-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は452もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 452 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13381": [
+  {
+   "id": "13381-site-Q1075076",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三宅島",
+    "en": "Miyakejima"
+   },
+   "text": {
+    "ja": "三宅島（火山島）があります。",
+    "en": "Home to Miyakejima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1075076"
+   },
+   "verification": "wikidata",
+   "qid": "Q1075076"
+  },
+  {
+   "id": "13381-site-Q385710",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大野原島",
+    "en": "Ōnohara Islands"
+   },
+   "text": {
+    "ja": "大野原島（島）があります。",
+    "en": "Home to Ōnohara Islands (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q385710"
+   },
+   "verification": "wikidata",
+   "qid": "Q385710"
+  },
+  {
+   "id": "13381-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約55.4 km²で、東京都の62市町村中12番目の広さです。",
+    "en": "Miyake covers about 55.4 km², ranking 12 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13381-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Miyake shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13381-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は54もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 54 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13382": [
+  {
+   "id": "13382-site-Q1197235",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御蔵島",
+    "en": "Mikura-jima"
+   },
+   "text": {
+    "ja": "御蔵島（火山島）があります。",
+    "en": "Home to Mikura-jima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1197235"
+   },
+   "verification": "wikidata",
+   "qid": "Q1197235"
+  },
+  {
+   "id": "13382-site-Q629058",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "藺灘波島",
+    "en": "Inamba-jima"
+   },
+   "text": {
+    "ja": "藺灘波島（島）があります。",
+    "en": "Home to Inamba-jima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q629058"
+   },
+   "verification": "wikidata",
+   "qid": "Q629058"
+  },
+  {
+   "id": "13382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約20.44 km²で、東京都の62市町村中31番目の広さです。",
+    "en": "Mikurajima covers about 20.44 km², ranking 31 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13382-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Mikurajima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13382-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は63もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 63 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13401": [
+  {
+   "id": "13401-site-Q1191120",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八丈島",
+    "en": "Hachijō-jima"
+   },
+   "text": {
+    "ja": "八丈島（火山島）があります。",
+    "en": "Home to Hachijō-jima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191120"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191120"
+  },
+  {
+   "id": "13401-site-Q1039445",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八丈小島",
+    "en": "Hachijō-kojima"
+   },
+   "text": {
+    "ja": "八丈小島（島）があります。",
+    "en": "Home to Hachijō-kojima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1039445"
+   },
+   "verification": "wikidata",
+   "qid": "Q1039445"
+  },
+  {
+   "id": "13401-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.43 km²で、東京都の62市町村中8番目の広さです。",
+    "en": "Hachijo covers about 72.43 km², ranking 8 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13401-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Hachijo shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13401-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は136もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 136 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13402": [
+  {
+   "id": "13402-site-Q615578",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "青ヶ島",
+    "en": "Aogashima"
+   },
+   "text": {
+    "ja": "青ヶ島（火山島）があります。",
+    "en": "Home to Aogashima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q615578"
+   },
+   "verification": "wikidata",
+   "qid": "Q615578"
+  },
+  {
+   "id": "13402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約5.97 km²で、東京都の62市町村中61番目の広さです。",
+    "en": "Aogashima covers about 5.97 km², ranking 61 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13402-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Aogashima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13402-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は54もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 54 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "13421": [
+  {
+   "id": "13421-site-Q1072125",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "父島",
+    "en": "Chichijima"
+   },
+   "text": {
+    "ja": "父島（島）は、世界遺産の構成資産です。",
+    "en": "Chichijima, an island, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1072125"
+   },
+   "verification": "wikidata",
+   "qid": "Q1072125"
+  },
+  {
+   "id": "13421-site-Q1187278",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "西之島",
+    "en": "Nishinoshima"
+   },
+   "text": {
+    "ja": "西之島（無人島）は、世界遺産の構成資産です。",
+    "en": "Nishinoshima, an uninhabited island, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1187278"
+   },
+   "verification": "wikidata",
+   "qid": "Q1187278"
+  },
+  {
+   "id": "13421-site-Q1151821",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "北硫黄島",
+    "en": "North Iwo Jima"
+   },
+   "text": {
+    "ja": "北硫黄島（火山島）は、世界遺産の構成資産です。",
+    "en": "North Iwo Jima, a volcanic island, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1151821"
+   },
+   "verification": "wikidata",
+   "qid": "Q1151821"
+  },
+  {
+   "id": "13421-site-Q1373738",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "摺鉢山",
+    "en": "Mount Suribachi"
+   },
+   "text": {
+    "ja": "摺鉢山（火山）があります。",
+    "en": "Home to Mount Suribachi (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1373738"
+   },
+   "verification": "wikidata",
+   "qid": "Q1373738"
+  },
+  {
+   "id": "13421-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約113.51 km²で、東京都の62市町村中3番目の広さです。",
+    "en": "Ogasawara covers about 113.51 km², ranking 3 of 62 in Tokyo Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13421-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Ogasawara shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "13421-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は4,812もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 4,812 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

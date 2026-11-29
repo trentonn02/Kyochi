@@ -1,0 +1,3206 @@
+{
+ "34100": [
+  {
+   "id": "34100-site-Q73444",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "不動院",
+    "en": "Fudō-in Temple"
+   },
+   "text": {
+    "ja": "不動院（仏教寺院）は国宝に指定されています。",
+    "en": "Fudō-in Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q73444"
+   },
+   "verification": "wikidata",
+   "qid": "Q73444"
+  },
+  {
+   "id": "34100-site-Q107020648",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "不動院金堂",
+    "en": null
+   },
+   "text": {
+    "ja": "不動院金堂（本堂）は国宝に指定されています。",
+    "en": "不動院金堂, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3104"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020648"
+    }
+   ],
+   "period": {
+    "ja": "1900年指定",
+    "en": "designated 1900"
+   },
+   "verification": "official",
+   "qid": "Q107020648"
+  },
+  {
+   "id": "34100-site-Q1207208",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平和記念公園",
+    "en": "Hiroshima Peace Memorial Park"
+   },
+   "text": {
+    "ja": "平和記念公園は国の名勝に指定されています。",
+    "en": "Hiroshima Peace Memorial Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003522"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1207208"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1207208"
+  },
+  {
+   "id": "34100-site-Q2576732",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "縮景園",
+    "en": "Shukkei-en"
+   },
+   "text": {
+    "ja": "縮景園は国の名勝に指定されています。",
+    "en": "Shukkei-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2330"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2576732"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2576732"
+  },
+  {
+   "id": "34100-site-Q82113",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "広島国際アニメーションフェスティバル",
+    "en": "Hiroshima International Animation Festival"
+   },
+   "text": {
+    "ja": "広島国際アニメーションフェスティバルが行われます。",
+    "en": "Hiroshima International Animation Festival is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q82113"
+   },
+   "verification": "wikidata",
+   "qid": "Q82113"
+  },
+  {
+   "id": "34100-site-Q11420581",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "國前寺",
+    "en": "Kokuzen-ji Temple"
+   },
+   "text": {
+    "ja": "國前寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kokuzen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11420581"
+   },
+   "period": {
+    "ja": "1340年",
+    "en": "1340"
+   },
+   "verification": "wikidata",
+   "qid": "Q11420581"
+  },
+  {
+   "id": "34100-site-Q1366020",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島広域公園陸上競技場",
+    "en": "Hiroshima Big Arch"
+   },
+   "text": {
+    "ja": "広島広域公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Hiroshima Big Arch (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1366020"
+   },
+   "verification": "wikidata",
+   "qid": "Q1366020"
+  },
+  {
+   "id": "34100-site-Q4425941",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "世界平和記念聖堂",
+    "en": "Assumption of Mary Cathedral, Hiroshima"
+   },
+   "text": {
+    "ja": "世界平和記念聖堂（カトリック大聖堂）があります。",
+    "en": "Home to Assumption of Mary Cathedral, Hiroshima (Catholic cathedral)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4425941"
+   },
+   "verification": "wikidata",
+   "qid": "Q4425941"
+  },
+  {
+   "id": "34100-site-Q93425",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島市現代美術館",
+    "en": "Hiroshima City Museum of Contemporary Art"
+   },
+   "text": {
+    "ja": "広島市現代美術館（美術館）があります。",
+    "en": "Home to Hiroshima City Museum of Contemporary Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q93425"
+   },
+   "verification": "wikidata",
+   "qid": "Q93425"
+  },
+  {
+   "id": "34100-born-Q275841",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森重真人",
+    "en": "Masato Morishige"
+   },
+   "text": {
+    "ja": "森重真人（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Masato Morishige (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275841"
+   },
+   "verification": "wikidata",
+   "qid": "Q275841"
+  },
+  {
+   "id": "34100-born-Q495796",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森島寛晃",
+    "en": "Hiroaki Morishima"
+   },
+   "text": {
+    "ja": "森島寛晃（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroaki Morishima (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q495796"
+   },
+   "verification": "wikidata",
+   "qid": "Q495796"
+  },
+  {
+   "id": "34100-born-Q558869",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "槙野智章",
+    "en": "Tomoaki Makino"
+   },
+   "text": {
+    "ja": "槙野智章（サッカー選手・サッカー指導者、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Tomoaki Makino (association football player, association football coach, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558869"
+   },
+   "verification": "wikidata",
+   "qid": "Q558869"
+  },
+  {
+   "id": "34100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約908.88 km²で、広島県の23市町村中2番目の広さです。",
+    "en": "Hiroshima covers about 908.88 km², ranking 2 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34100-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "大峯山",
+    "en": "Mount Ōmine"
+   },
+   "text": {
+    "ja": "域内の最高地点は大峯山（標高1,050 m）です。",
+    "en": "Its highest point is Mount Ōmine, at 1,050 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q31692405"
+   },
+   "verification": "wikidata",
+   "qid": "Q31692405"
+  },
+  {
+   "id": "34100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 呉市、東広島市、廿日市市、安芸高田市、府中町、海田町 ほか4 です。",
+    "en": "It shares land borders with Kure, Higashihiroshima, Hatsukaichi, Akitakata, Fuchu, Kaita and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34101": [
+  {
+   "id": "34101-site-Q231140",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "原爆ドーム",
+    "en": "Hiroshima Peace Memorial"
+   },
+   "text": {
+    "ja": "原爆ドームはユネスコの世界遺産に登録されています。",
+    "en": "Hiroshima Peace Memorial is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q231140"
+   },
+   "verification": "wikidata",
+   "qid": "Q231140"
+  },
+  {
+   "id": "34101-site-Q1207208",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平和記念公園",
+    "en": "Hiroshima Peace Memorial Park"
+   },
+   "text": {
+    "ja": "平和記念公園は国の名勝に指定されています。",
+    "en": "Hiroshima Peace Memorial Park is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003522"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1207208"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1207208"
+  },
+  {
+   "id": "34101-site-Q41977",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "広島城",
+    "en": "Hiroshima Castle"
+   },
+   "text": {
+    "ja": "広島城（博物館）は国の史跡に指定されています。",
+    "en": "Hiroshima Castle, a museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q41977"
+   },
+   "period": {
+    "ja": "1592年",
+    "en": "1592"
+   },
+   "verification": "wikidata",
+   "qid": "Q41977"
+  },
+  {
+   "id": "34101-site-Q2576732",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "縮景園",
+    "en": "Shukkei-en"
+   },
+   "text": {
+    "ja": "縮景園は国の名勝に指定されています。",
+    "en": "Shukkei-en is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2330"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2576732"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2576732"
+  },
+  {
+   "id": "34101-site-Q1200076",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "広島平和記念資料館",
+    "en": "Hiroshima Peace Memorial Museum"
+   },
+   "text": {
+    "ja": "広島平和記念資料館（軍事博物館）は国の重要文化財です。",
+    "en": "Hiroshima Peace Memorial Museum, a military museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004081"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1200076"
+    }
+   ],
+   "period": {
+    "ja": "2006年指定",
+    "en": "designated 2006"
+   },
+   "verification": "official",
+   "qid": "Q1200076"
+  },
+  {
+   "id": "34101-site-Q11665011",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "頼山陽史跡資料館",
+    "en": "Rai San'yō Historic Site Museum"
+   },
+   "text": {
+    "ja": "頼山陽史跡資料館（人物記念館）は国の史跡に指定されています。",
+    "en": "Rai San'yō Historic Site Museum, a biographical museum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11665011"
+   },
+   "verification": "wikidata",
+   "qid": "Q11665011"
+  },
+  {
+   "id": "34101-site-Q63828",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ひろしま美術館",
+    "en": "Hiroshima Museum of Art"
+   },
+   "text": {
+    "ja": "ひろしま美術館（美術館）があります。",
+    "en": "Home to Hiroshima Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63828"
+   },
+   "verification": "wikidata",
+   "qid": "Q63828"
+  },
+  {
+   "id": "34101-site-Q119875243",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "エディオンピースウイング広島",
+    "en": "Edion Peace Wing Hiroshima"
+   },
+   "text": {
+    "ja": "エディオンピースウイング広島（スタジアム）があります。",
+    "en": "Home to Edion Peace Wing Hiroshima (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q119875243"
+   },
+   "verification": "wikidata",
+   "qid": "Q119875243"
+  },
+  {
+   "id": "34101-site-Q84008",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "広島護国神社",
+    "en": "Hiroshima Gokoku Shrine"
+   },
+   "text": {
+    "ja": "広島護国神社（神社）があります。",
+    "en": "Home to Hiroshima Gokoku Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q84008"
+   },
+   "period": {
+    "ja": "1868年",
+    "en": "1868"
+   },
+   "verification": "wikidata",
+   "qid": "Q84008"
+  },
+  {
+   "id": "34101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市東区、広島市南区、広島市西区 です。",
+    "en": "It shares land borders with Higashi, Minami, Nishi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34102": [
+  {
+   "id": "34102-site-Q73444",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "不動院",
+    "en": "Fudō-in Temple"
+   },
+   "text": {
+    "ja": "不動院（仏教寺院）は国宝に指定されています。",
+    "en": "Fudō-in Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q73444"
+   },
+   "verification": "wikidata",
+   "qid": "Q73444"
+  },
+  {
+   "id": "34102-site-Q107020648",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "不動院金堂",
+    "en": null
+   },
+   "text": {
+    "ja": "不動院金堂（本堂）は国宝に指定されています。",
+    "en": "不動院金堂, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3104"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020648"
+    }
+   ],
+   "period": {
+    "ja": "1900年指定",
+    "en": "designated 1900"
+   },
+   "verification": "official",
+   "qid": "Q107020648"
+  },
+  {
+   "id": "34102-site-Q11420581",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "國前寺",
+    "en": "Kokuzen-ji Temple"
+   },
+   "text": {
+    "ja": "國前寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kokuzen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11420581"
+   },
+   "period": {
+    "ja": "1340年",
+    "en": "1340"
+   },
+   "verification": "wikidata",
+   "qid": "Q11420581"
+  },
+  {
+   "id": "34102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市中区、広島市南区、広島市西区、広島市安佐南区、広島市安佐北区、広島市安芸区 ほか1 です。",
+    "en": "It shares land borders with Naka, Minami, Nishi, Asaminami, Asakita, Aki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34103": [
+  {
+   "id": "34103-site-Q93425",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島市現代美術館",
+    "en": "Hiroshima City Museum of Contemporary Art"
+   },
+   "text": {
+    "ja": "広島市現代美術館（美術館）があります。",
+    "en": "Home to Hiroshima City Museum of Contemporary Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q93425"
+   },
+   "verification": "wikidata",
+   "qid": "Q93425"
+  },
+  {
+   "id": "34103-site-Q1038647",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "MAZDA Zoom-Zoom スタジアム広島",
+    "en": "Hiroshima Municipal Stadium"
+   },
+   "text": {
+    "ja": "MAZDA Zoom-Zoom スタジアム広島（多目的スタジアム）があります。",
+    "en": "Home to Hiroshima Municipal Stadium (multi-purpose stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1038647"
+   },
+   "verification": "wikidata",
+   "qid": "Q1038647"
+  },
+  {
+   "id": "34103-site-Q5361563",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "似島",
+    "en": "Ninoshima"
+   },
+   "text": {
+    "ja": "似島（島）があります。",
+    "en": "Home to Ninoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5361563"
+   },
+   "verification": "wikidata",
+   "qid": "Q5361563"
+  },
+  {
+   "id": "34103-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は20もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 20 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市中区、広島市東区、広島市安芸区、府中町 です。",
+    "en": "It shares land borders with Naka, Higashi, Aki, Fuchu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34104": [
+  {
+   "id": "34104-site-Q5139096",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島県総合グランドメインスタジアム",
+    "en": "Coca-Cola West Hiroshima Stadium"
+   },
+   "text": {
+    "ja": "広島県総合グランドメインスタジアム（スタジアム）があります。",
+    "en": "Home to Coca-Cola West Hiroshima Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5139096"
+   },
+   "verification": "wikidata",
+   "qid": "Q5139096"
+  },
+  {
+   "id": "34104-site-Q63712",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "三瀧寺",
+    "en": "Mitaki-dera Temple"
+   },
+   "text": {
+    "ja": "三瀧寺（仏教寺院）があります。",
+    "en": "Home to Mitaki-dera Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63712"
+   },
+   "period": {
+    "ja": "809年",
+    "en": "809"
+   },
+   "verification": "wikidata",
+   "qid": "Q63712"
+  },
+  {
+   "id": "34104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市中区、広島市東区、広島市安佐南区、広島市佐伯区 です。",
+    "en": "It shares land borders with Naka, Higashi, Asaminami, Saeki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34105": [
+  {
+   "id": "34105-site-Q1366020",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島広域公園陸上競技場",
+    "en": "Hiroshima Big Arch"
+   },
+   "text": {
+    "ja": "広島広域公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Hiroshima Big Arch (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1366020"
+   },
+   "verification": "wikidata",
+   "qid": "Q1366020"
+  },
+  {
+   "id": "34105-site-Q5358361",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島市交通科学館",
+    "en": "Hiroshima City Transportation Museum"
+   },
+   "text": {
+    "ja": "広島市交通科学館（科学館）があります。",
+    "en": "Home to Hiroshima City Transportation Museum (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5358361"
+   },
+   "verification": "wikidata",
+   "qid": "Q5358361"
+  },
+  {
+   "id": "34105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市東区、広島市西区、広島市安佐北区、広島市佐伯区 です。",
+    "en": "It shares land borders with Higashi, Nishi, Asakita, Saeki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34106": [
+  {
+   "id": "34106-site-Q81821",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島市安佐動物公園",
+    "en": "Hiroshima City Asa Zoological Park"
+   },
+   "text": {
+    "ja": "広島市安佐動物公園（動物園）があります。",
+    "en": "Home to Hiroshima City Asa Zoological Park (zoo)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q81821"
+   },
+   "verification": "wikidata",
+   "qid": "Q81821"
+  },
+  {
+   "id": "34106-born-Q2314988",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田坂和昭",
+    "en": "Kazuaki Tasaka"
+   },
+   "text": {
+    "ja": "田坂和昭（サッカー選手・サッカー指導者、1971年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuaki Tasaka (association football player, association football coach, b. 1971)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2314988"
+   },
+   "verification": "wikidata",
+   "qid": "Q2314988"
+  },
+  {
+   "id": "34106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市東区、広島市安佐南区、広島市安芸区、広島市佐伯区、東広島市、安芸高田市 ほか2 です。",
+    "en": "It shares land borders with Higashi, Asaminami, Aki, Saeki, Higashihiroshima, Akitakata and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34107": [
+  {
+   "id": "34107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市東区、広島市南区、広島市安佐北区、呉市、東広島市、府中町 ほか3 です。",
+    "en": "It shares land borders with Higashi, Minami, Asakita, Kure, Higashihiroshima, Fuchu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34108": [
+  {
+   "id": "34108-site-Q63203",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島市植物公園",
+    "en": "Hiroshima Botanical Garden"
+   },
+   "text": {
+    "ja": "広島市植物公園（植物園）があります。",
+    "en": "Home to Hiroshima Botanical Garden (botanical garden)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63203"
+   },
+   "verification": "wikidata",
+   "qid": "Q63203"
+  },
+  {
+   "id": "34108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市西区、広島市安佐南区、広島市安佐北区、廿日市市、安芸太田町 です。",
+    "en": "It shares land borders with Nishi, Asaminami, Asakita, Hatsukaichi, Akiota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34202": [
+  {
+   "id": "34202-site-Q11489089",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "御手洗",
+    "en": "Mitarai"
+   },
+   "text": {
+    "ja": "御手洗は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Mitarai is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/27"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11489089"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125144"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11489089"
+  },
+  {
+   "id": "34202-site-Q133534",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "安芸灘大橋",
+    "en": "Akinada Bridge"
+   },
+   "text": {
+    "ja": "安芸灘大橋（吊橋）があります。",
+    "en": "Home to Akinada Bridge (suspension bridge)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q133534"
+   },
+   "verification": "wikidata",
+   "qid": "Q133534"
+  },
+  {
+   "id": "34202-site-Q1063071",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "呉市海事歴史科学館",
+    "en": "Yamato Museum"
+   },
+   "text": {
+    "ja": "呉市海事歴史科学館（博物館）があります。",
+    "en": "Home to Yamato Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1063071"
+   },
+   "verification": "wikidata",
+   "qid": "Q1063071"
+  },
+  {
+   "id": "34202-site-Q3805303",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "海上自衛隊呉史料館",
+    "en": "JMSDF Kure Museum"
+   },
+   "text": {
+    "ja": "海上自衛隊呉史料館（博物館）があります。",
+    "en": "Home to JMSDF Kure Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3805303"
+   },
+   "verification": "wikidata",
+   "qid": "Q3805303"
+  },
+  {
+   "id": "34202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約352.92 km²で、広島県の23市町村中11番目の広さです。",
+    "en": "Kure covers about 352.92 km², ranking 11 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は168もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 168 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市安芸区、東広島市、熊野町、坂町 です。",
+    "en": "It shares land borders with Aki, Higashihiroshima, Kumano, Saka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34203": [
+  {
+   "id": "34203-site-Q11599011",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "竹原",
+    "en": "Takehara"
+   },
+   "text": {
+    "ja": "竹原は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Takehara is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/26"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11599011"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192173"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11599011"
+  },
+  {
+   "id": "34203-site-Q385313",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大久野島",
+    "en": "Ōkunoshima"
+   },
+   "text": {
+    "ja": "大久野島（島）があります。",
+    "en": "Home to Ōkunoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q385313"
+   },
+   "verification": "wikidata",
+   "qid": "Q385313"
+  },
+  {
+   "id": "34203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約118.52 km²で、広島県の23市町村中16番目の広さです。",
+    "en": "Takehara covers about 118.52 km², ranking 16 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は30もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 30 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三原市、東広島市 です。",
+    "en": "It shares land borders with Mihara, Higashihiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34204": [
+  {
+   "id": "34204-site-Q2969891",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三原城",
+    "en": "Mihara Castle"
+   },
+   "text": {
+    "ja": "三原城（日本の城）は国の史跡に指定されています。",
+    "en": "Mihara Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969891"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969891"
+  },
+  {
+   "id": "34204-site-Q11669343",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高山城",
+    "en": "Takayama Castle"
+   },
+   "text": {
+    "ja": "高山城（日本の城）は国の史跡に指定されています。",
+    "en": "Takayama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669343"
+   },
+   "period": {
+    "ja": "1206年",
+    "en": "1206"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669343"
+  },
+  {
+   "id": "34204-site-Q11504315",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新高山城",
+    "en": "Niitakayama Castle"
+   },
+   "text": {
+    "ja": "新高山城（日本の城）は国の史跡に指定されています。",
+    "en": "Niitakayama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11504315"
+   },
+   "period": {
+    "ja": "1552年",
+    "en": "1552"
+   },
+   "verification": "wikidata",
+   "qid": "Q11504315"
+  },
+  {
+   "id": "34204-site-Q2928994",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "佛通寺",
+    "en": "Buttsū-ji Temple"
+   },
+   "text": {
+    "ja": "佛通寺（仏教寺院）は国の重要文化財です。",
+    "en": "Buttsū-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2928994"
+   },
+   "period": {
+    "ja": "1397年",
+    "en": "1397"
+   },
+   "verification": "wikidata",
+   "qid": "Q2928994"
+  },
+  {
+   "id": "34204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約472.66 km²で、広島県の23市町村中9番目の広さです。",
+    "en": "Mihara covers about 472.66 km², ranking 9 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は23もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 23 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 竹原市、尾道市、東広島市、世羅町 です。",
+    "en": "It shares land borders with Takehara, Onomichi, Higashihiroshima, Sera."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34205": [
+  {
+   "id": "34205-site-Q3191227g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "浄土寺",
+    "en": "Jōdo-ji Temple"
+   },
+   "text": {
+    "ja": "浄土寺には国宝に指定されたものが2件あります（浄土寺多宝塔、浄土寺本堂）。",
+    "en": "Jōdo-ji Temple holds 2 designated National Treasures of Japan, including Tahōtō, Jōdo-ji, Main Hall, Jōdo-ji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3191227"
+   },
+   "period": {
+    "ja": "616年",
+    "en": "616"
+   },
+   "verification": "wikidata",
+   "qid": "Q3191227"
+  },
+  {
+   "id": "34205-site-Q11415863",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "向上寺",
+    "en": "Kōjō-ji Temple"
+   },
+   "text": {
+    "ja": "向上寺（仏教寺院）は国宝に指定されています。",
+    "en": "Kōjō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11415863"
+   },
+   "period": {
+    "ja": "1400年",
+    "en": "1400"
+   },
+   "verification": "wikidata",
+   "qid": "Q11415863"
+  },
+  {
+   "id": "34205-site-Q107020645",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "向上寺三重塔",
+    "en": "Three-storied Pagoda, Kōjō-ji"
+   },
+   "text": {
+    "ja": "向上寺三重塔（三重塔）は国宝に指定されています。",
+    "en": "Three-storied Pagoda, Kōjō-ji, a three-storied pagoda, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3188"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020645"
+    }
+   ],
+   "period": {
+    "ja": "1913年指定",
+    "en": "designated 1913"
+   },
+   "verification": "official",
+   "qid": "Q107020645"
+  },
+  {
+   "id": "34205-site-Q24887789",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "尾道",
+    "en": "Onomichi"
+   },
+   "text": {
+    "ja": "尾道は文化庁の日本遺産に認定されています。",
+    "en": "Onomichi is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24887789"
+   },
+   "verification": "wikidata",
+   "qid": "Q24887789"
+  },
+  {
+   "id": "34205-site-Q24862385",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "吉原家住宅",
+    "en": "Yoshihara Family Residence"
+   },
+   "text": {
+    "ja": "吉原家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Yoshihara Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24862385"
+   },
+   "verification": "wikidata",
+   "qid": "Q24862385"
+  },
+  {
+   "id": "34205-site-Q4914312",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "広島県立びんご運動公園陸上競技場",
+    "en": "Bingo Athletic Stadium"
+   },
+   "text": {
+    "ja": "広島県立びんご運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Bingo Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4914312"
+   },
+   "verification": "wikidata",
+   "qid": "Q4914312"
+  },
+  {
+   "id": "34205-site-Q11420237",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "因島",
+    "en": "Innoshima"
+   },
+   "text": {
+    "ja": "因島（島）があります。",
+    "en": "Home to Innoshima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11420237"
+   },
+   "verification": "wikidata",
+   "qid": "Q11420237"
+  },
+  {
+   "id": "34205-site-Q11415952",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "向島",
+    "en": "Mukaishima"
+   },
+   "text": {
+    "ja": "向島（島）があります。",
+    "en": "Home to Mukaishima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11415952"
+   },
+   "verification": "wikidata",
+   "qid": "Q11415952"
+  },
+  {
+   "id": "34205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約285.58 km²で、広島県の23市町村中13番目の広さです。",
+    "en": "Onomichi covers about 285.58 km², ranking 13 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34205-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は59もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 59 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三原市、福山市、府中市、世羅町、今治市 です。",
+    "en": "It shares land borders with Mihara, Fukuyama, Fuchu, Sera, Imabari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34207": [
+  {
+   "id": "34207-site-Q2363723g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "明王院",
+    "en": "Myōō-in Temple"
+   },
+   "text": {
+    "ja": "明王院には国宝に指定されたものが2件あります（明王院五重塔、明王院本堂）。",
+    "en": "Myōō-in Temple holds 2 designated National Treasures of Japan, including Five-storied Pagoda, Myōō-in, Main Hall, Myōō-in."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2363723"
+   },
+   "period": {
+    "ja": "807年",
+    "en": "807"
+   },
+   "verification": "wikidata",
+   "qid": "Q2363723"
+  },
+  {
+   "id": "34207-site-Q8194022",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鞆の浦",
+    "en": "Tomonoura"
+   },
+   "text": {
+    "ja": "鞆の浦は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tomonoura is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000120"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q8194022"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/223217"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q8194022"
+  },
+  {
+   "id": "34207-site-Q107046953",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "会津新藤五",
+    "en": "Aizu Shintōgo"
+   },
+   "text": {
+    "ja": "会津新藤五（短刀）は国宝に指定されています。",
+    "en": "Aizu Shintōgo, a tantō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/292"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046953"
+    }
+   ],
+   "period": {
+    "ja": "1933年指定",
+    "en": "designated 1933"
+   },
+   "verification": "official",
+   "qid": "Q107046953"
+  },
+  {
+   "id": "34207-site-Q11486322",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "廉塾",
+    "en": "Renjuku"
+   },
+   "text": {
+    "ja": "廉塾は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Renjuku is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2324"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11486322"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202596"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q11486322"
+  },
+  {
+   "id": "34207-site-Q107046955",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太閤左文字",
+    "en": "Taikō Samonji"
+   },
+   "text": {
+    "ja": "太閤左文字（短刀）は国宝に指定されています。",
+    "en": "Taikō Samonji, a tantō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/364"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107046955"
+    }
+   ],
+   "period": {
+    "ja": "1934年指定",
+    "en": "designated 1934"
+   },
+   "verification": "official",
+   "qid": "Q107046955"
+  },
+  {
+   "id": "34207-site-Q1071869",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福山城",
+    "en": "Fukuyama Castle"
+   },
+   "text": {
+    "ja": "福山城（日本の城）は国の史跡に指定されています。",
+    "en": "Fukuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1071869"
+   },
+   "period": {
+    "ja": "1619年",
+    "en": "1619"
+   },
+   "verification": "wikidata",
+   "qid": "Q1071869"
+  },
+  {
+   "id": "34207-site-Q11594397",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福禅寺",
+    "en": "Fukuzen-ji Temple"
+   },
+   "text": {
+    "ja": "福禅寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Fukuzen-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11594397"
+   },
+   "period": {
+    "ja": "963年",
+    "en": "963"
+   },
+   "verification": "wikidata",
+   "qid": "Q11594397"
+  },
+  {
+   "id": "34207-site-Q17230203",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "法宣寺の天蓋マツ",
+    "en": "Tengai Pine Tree"
+   },
+   "text": {
+    "ja": "法宣寺の天蓋マツは国の天然記念物に指定されています。",
+    "en": "Tengai Pine Tree is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q17230203"
+   },
+   "verification": "wikidata",
+   "qid": "Q17230203"
+  },
+  {
+   "id": "34207-site-Q6404042",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "吉備津神社",
+    "en": "Kibitsu Shrine"
+   },
+   "text": {
+    "ja": "吉備津神社（神社）は国の重要文化財です。",
+    "en": "Kibitsu Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6404042"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q6404042"
+  },
+  {
+   "id": "34207-born-Q558902",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "永井謙佑",
+    "en": "Kensuke Nagai"
+   },
+   "text": {
+    "ja": "永井謙佑（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kensuke Nagai (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q558902"
+   },
+   "verification": "wikidata",
+   "qid": "Q558902"
+  },
+  {
+   "id": "34207-born-Q2023680",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森孝慈",
+    "en": "Takaji Mori"
+   },
+   "text": {
+    "ja": "森孝慈（サッカー選手・サッカー指導者、1943年生まれ）の出生地です。",
+    "en": "Birthplace of Takaji Mori (association football player, association football coach, b. 1943)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2023680"
+   },
+   "verification": "wikidata",
+   "qid": "Q2023680"
+  },
+  {
+   "id": "34207-born-Q197878",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森脇良太",
+    "en": "Ryota Moriwaki"
+   },
+   "text": {
+    "ja": "森脇良太（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Ryota Moriwaki (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q197878"
+   },
+   "verification": "wikidata",
+   "qid": "Q197878"
+  },
+  {
+   "id": "34207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約518.97 km²で、広島県の23市町村中7番目の広さです。",
+    "en": "Fukuyama covers about 518.97 km², ranking 7 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は156もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 156 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 笠岡市、井原市、尾道市、府中市、神石高原町 です。",
+    "en": "It shares land borders with Kasaoka, Ibara, Onomichi, Fuchu, Jinsekikogen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34208": [
+  {
+   "id": "34208-site-Q28682318",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "備後国府",
+    "en": "Bingo Kokufu"
+   },
+   "text": {
+    "ja": "備後国府（国府）は国の史跡に指定されています。",
+    "en": "Bingo Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003950"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28682318"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/221647"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28682318"
+  },
+  {
+   "id": "34208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約196.22 km²で、広島県の23市町村中15番目の広さです。",
+    "en": "Fuchu covers about 196.22 km², ranking 15 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 尾道市、福山市、三次市、庄原市、世羅町、神石高原町 です。",
+    "en": "It shares land borders with Onomichi, Fukuyama, Miyoshi, Shobara, Sera, Jinsekikogen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34209": [
+  {
+   "id": "34209-site-Q28688908",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "矢谷墳丘墓",
+    "en": "Yadani Kofun"
+   },
+   "text": {
+    "ja": "矢谷墳丘墓は国の史跡に指定されています。",
+    "en": "Yadani Kofun is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2346"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28688908"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162168"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28688908"
+  },
+  {
+   "id": "34209-site-Q55524556",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浄楽寺・七ツ塚古墳群",
+    "en": "Jōrakuji-Nanatsuzuka Kofun Cluster"
+   },
+   "text": {
+    "ja": "浄楽寺・七ツ塚古墳群（円墳）は国の史跡に指定されています。",
+    "en": "Jōrakuji-Nanatsuzuka Kofun Cluster, a circular kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2342"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q55524556"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q55524556"
+  },
+  {
+   "id": "34209-site-Q104804982",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "花園遺跡",
+    "en": "Hanazono Site"
+   },
+   "text": {
+    "ja": "花園遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hanazono Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2344"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804982"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/202616"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804982"
+  },
+  {
+   "id": "34209-site-Q106678254",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "湯本豪一記念日本妖怪博物館",
+    "en": "Miyoshi Mononoke Museum"
+   },
+   "text": {
+    "ja": "湯本豪一記念日本妖怪博物館（博物館）があります。",
+    "en": "Home to Miyoshi Mononoke Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q106678254"
+   },
+   "verification": "wikidata",
+   "qid": "Q106678254"
+  },
+  {
+   "id": "34209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約780.02 km²で、広島県の23市町村中3番目の広さです。",
+    "en": "Miyoshi covers about 780.02 km², ranking 3 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯南町、美郷町、邑南町、府中市、庄原市、東広島市 ほか2 です。",
+    "en": "It shares land borders with Iinan, Misato, Onan, Fuchu, Shobara, Higashihiroshima and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34210": [
+  {
+   "id": "34210-site-Q3077314",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "帝釈峡",
+    "en": "Taishaku Valley"
+   },
+   "text": {
+    "ja": "帝釈峡は国の名勝に指定されています。",
+    "en": "Taishaku Valley is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077314"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077314"
+  },
+  {
+   "id": "34210-site-Q8536381",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "道後山",
+    "en": "Mount Dōgo"
+   },
+   "text": {
+    "ja": "道後山（山）があります。",
+    "en": "Home to Mount Dōgo (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8536381"
+   },
+   "verification": "wikidata",
+   "qid": "Q8536381"
+  },
+  {
+   "id": "34210-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "広島県の23市町村の中で最も広い自治体です（約1,249.39 km²）。",
+    "en": "Shobara is the largest of the 23 municipalities of Hiroshima Prefecture by area (about 1,249.39 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日南町、雲南市、奥出雲町、飯南町、高梁市、新見市 ほか3 です。",
+    "en": "It shares land borders with Nichinan, Unnan, Okuizumo, Iinan, Takahashi, Niimi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34211": [
+  {
+   "id": "34211-site-Q132176507",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "下瀬美術館",
+    "en": "Simose Art Museum"
+   },
+   "text": {
+    "ja": "下瀬美術館（美術館）があります。",
+    "en": "Home to Simose Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q132176507"
+   },
+   "verification": "wikidata",
+   "qid": "Q132176507"
+  },
+  {
+   "id": "34211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.86 km²で、広島県の23市町村中18番目の広さです。",
+    "en": "Otake covers about 78.86 km², ranking 18 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は24もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 24 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 廿日市市、岩国市、和木町 です。",
+    "en": "It shares land borders with Hatsukaichi, Iwakuni, Waki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34212": [
+  {
+   "id": "34212-site-Q87504364",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安芸国分寺",
+    "en": "Aki Kokubun-ji Temple"
+   },
+   "text": {
+    "ja": "安芸国分寺（国分寺）は国の史跡に指定されています。",
+    "en": "Aki Kokubun-ji Temple, a provincial temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q87504364"
+   },
+   "verification": "wikidata",
+   "qid": "Q87504364"
+  },
+  {
+   "id": "34212-born-Q1092129",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "平繁龍一",
+    "en": "Ryuichi Hirashige"
+   },
+   "text": {
+    "ja": "平繁龍一（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuichi Hirashige (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1092129"
+   },
+   "verification": "wikidata",
+   "qid": "Q1092129"
+  },
+  {
+   "id": "34212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約636.7 km²で、広島県の23市町村中5番目の広さです。",
+    "en": "Higashihiroshima covers about 636.7 km², ranking 5 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は20もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 20 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市安佐北区、広島市安芸区、呉市、竹原市、三原市、三次市 ほか3 です。",
+    "en": "It shares land borders with Asakita, Aki, Kure, Takehara, Mihara, Miyoshi and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34213": [
+  {
+   "id": "34213-site-Q191763",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "厳島神社",
+    "en": "Itsukushima Shrine"
+   },
+   "text": {
+    "ja": "厳島神社はユネスコの世界遺産に登録されています。",
+    "en": "Itsukushima Shrine is inscribed as a UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q191763"
+   },
+   "period": {
+    "ja": "593年",
+    "en": "593"
+   },
+   "verification": "wikidata",
+   "qid": "Q191763"
+  },
+  {
+   "id": "34213-site-Q11405762",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "千畳閣",
+    "en": "Senjōkaku"
+   },
+   "text": {
+    "ja": "千畳閣（経蔵）は、世界遺産の構成資産です。",
+    "en": "Senjōkaku, a kyōzō, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11405762"
+   },
+   "period": {
+    "ja": "1910年指定",
+    "en": "designated 1910"
+   },
+   "verification": "wikidata",
+   "qid": "Q11405762"
+  },
+  {
+   "id": "34213-site-Q97940130",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "厳島神社大鳥居",
+    "en": "Itsukushima Shrine Ōtorii"
+   },
+   "text": {
+    "ja": "厳島神社大鳥居は、世界遺産の構成資産です。",
+    "en": "Itsukushima Shrine Ōtorii is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q97940130"
+   },
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "wikidata",
+   "qid": "Q97940130"
+  },
+  {
+   "id": "34213-site-Q875301",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "厳島",
+    "en": "Itsukushima"
+   },
+   "text": {
+    "ja": "厳島は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Itsukushima is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2315"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q875301"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139447"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q875301"
+  },
+  {
+   "id": "34213-site-Q3109237",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "弥山",
+    "en": "Mount Misen"
+   },
+   "text": {
+    "ja": "弥山は国の天然記念物に指定されています。",
+    "en": "Mount Misen is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3109237"
+   },
+   "verification": "wikidata",
+   "qid": "Q3109237"
+  },
+  {
+   "id": "34213-site-Q22120642",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "紅葉谷川庭園砂防施設",
+    "en": "Erosion and Sediment Control Work for the Momijidani River Park"
+   },
+   "text": {
+    "ja": "紅葉谷川庭園砂防施設（庭園）は国の重要文化財です。",
+    "en": "Erosion and Sediment Control Work for the Momijidani River Park, a garden, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005288"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22120642"
+    }
+   ],
+   "period": {
+    "ja": "2020年指定",
+    "en": "designated 2020"
+   },
+   "verification": "official",
+   "qid": "Q22120642"
+  },
+  {
+   "id": "34213-site-Q3012169",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大聖院",
+    "en": "Daishō-in Temple"
+   },
+   "text": {
+    "ja": "大聖院（仏教寺院）があります。",
+    "en": "Home to Daishō-in Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3012169"
+   },
+   "period": {
+    "ja": "806年",
+    "en": "806"
+   },
+   "verification": "wikidata",
+   "qid": "Q3012169"
+  },
+  {
+   "id": "34213-site-Q2969919",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "宮尾城",
+    "en": "Miyao Castle"
+   },
+   "text": {
+    "ja": "宮尾城（日本の城）があります。",
+    "en": "Home to Miyao Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2969919"
+   },
+   "verification": "wikidata",
+   "qid": "Q2969919"
+  },
+  {
+   "id": "34213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約490.69 km²で、広島県の23市町村中8番目の広さです。",
+    "en": "Hatsukaichi covers about 490.69 km², ranking 8 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34213-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は49もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 49 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 益田市、広島市佐伯区、大竹市、安芸太田町、岩国市 です。",
+    "en": "It shares land borders with Masuda, Saeki, Otake, Akiota, Iwakuni."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34214": [
+  {
+   "id": "34214-site-Q1036410",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "吉田郡山城",
+    "en": "Yoshida-Kōriyama Castle"
+   },
+   "text": {
+    "ja": "吉田郡山城（日本の城）は国の史跡に指定されています。",
+    "en": "Yoshida-Kōriyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1036410"
+   },
+   "period": {
+    "ja": "1336年",
+    "en": "1336"
+   },
+   "verification": "wikidata",
+   "qid": "Q1036410"
+  },
+  {
+   "id": "34214-site-Q11430841",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "多治比猿掛城",
+    "en": "Tajihi-Sarugake Castle"
+   },
+   "text": {
+    "ja": "多治比猿掛城（日本の城）は国の史跡に指定されています。",
+    "en": "Tajihi-Sarugake Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11430841"
+   },
+   "verification": "wikidata",
+   "qid": "Q11430841"
+  },
+  {
+   "id": "34214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約538.99 km²で、広島県の23市町村中6番目の広さです。",
+    "en": "Akitakata covers about 538.99 km², ranking 6 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 邑南町、広島市安佐北区、三次市、東広島市、北広島町 です。",
+    "en": "It shares land borders with Onan, Asakita, Miyoshi, Higashihiroshima, Kitahiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34215": [
+  {
+   "id": "34215-site-Q169589",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "江田島",
+    "en": "Etajima"
+   },
+   "text": {
+    "ja": "江田島（島）があります。",
+    "en": "Home to Etajima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q169589"
+   },
+   "verification": "wikidata",
+   "qid": "Q169589"
+  },
+  {
+   "id": "34215-born-Q741869",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "荒井公三",
+    "en": "Kozo Arai"
+   },
+   "text": {
+    "ja": "荒井公三（サッカー選手、1950年生まれ）の出生地です。",
+    "en": "Birthplace of Kozo Arai (association football player, b. 1950)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q741869"
+   },
+   "verification": "wikidata",
+   "qid": "Q741869"
+  },
+  {
+   "id": "34215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約100.9 km²で、広島県の23市町村中17番目の広さです。",
+    "en": "Etajima covers about 100.9 km², ranking 17 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34215-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Etajima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は67もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 67 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34302": [
+  {
+   "id": "34302-site-Q11430665",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "多家神社",
+    "en": "Take Shrine"
+   },
+   "text": {
+    "ja": "多家神社（神社）があります。",
+    "en": "Home to Take Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11430665"
+   },
+   "verification": "wikidata",
+   "qid": "Q11430665"
+  },
+  {
+   "id": "34302-born-Q295073",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "久保帯人",
+    "en": "Tite Kubo"
+   },
+   "text": {
+    "ja": "久保帯人（脚本家・著作家、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Tite Kubo (screenwriter, writer, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q295073"
+   },
+   "verification": "wikidata",
+   "qid": "Q295073"
+  },
+  {
+   "id": "34302-born-Q24284511",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "硤合憲三",
+    "en": "Kensō Soai"
+   },
+   "text": {
+    "ja": "硤合憲三（化学者・有機化学者、1950年生まれ）の出生地です。",
+    "en": "Birthplace of Kensō Soai (chemist, organic chemist, b. 1950)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24284511"
+   },
+   "verification": "wikidata",
+   "qid": "Q24284511"
+  },
+  {
+   "id": "34302-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "広島県の23市町村の中で最も狭い自治体です（約10.44 km²）。",
+    "en": "Fuchu is the smallest of the 23 municipalities of Hiroshima Prefecture by area (about 10.44 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：海田町、熊野町、坂町）。",
+    "en": "It belongs to 安芸郡 district, together with Kaita, Kumano, Saka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市東区、広島市南区、広島市安芸区 です。",
+    "en": "It shares land borders with Higashi, Minami, Aki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34304": [
+  {
+   "id": "34304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.83 km²で、広島県の23市町村中22番目の広さです。",
+    "en": "Kaita covers about 13.83 km², ranking 22 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：府中町、熊野町、坂町）。",
+    "en": "It belongs to 安芸郡 district, together with Fuchu, Kumano, Saka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34304-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市安芸区、熊野町 です。",
+    "en": "It shares land borders with Aki, Kumano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34307": [
+  {
+   "id": "34307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.85 km²で、広島県の23市町村中20番目の広さです。",
+    "en": "Kumano covers about 33.85 km², ranking 20 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：府中町、海田町、坂町）。",
+    "en": "It belongs to 安芸郡 district, together with Fuchu, Kaita, Saka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市安芸区、呉市、東広島市、海田町 です。",
+    "en": "It shares land borders with Aki, Kure, Higashihiroshima, Kaita."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34309": [
+  {
+   "id": "34309-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.73 km²で、広島県の23市町村中21番目の広さです。",
+    "en": "Saka covers about 15.73 km², ranking 21 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34309-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "安芸郡に属しています（同じ郡：府中町、海田町、熊野町）。",
+    "en": "It belongs to 安芸郡 district, together with Fuchu, Kaita, Kumano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34309-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 広島市安芸区、呉市 です。",
+    "en": "It shares land borders with Aki, Kure."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34368": [
+  {
+   "id": "34368-site-Q3137717",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "三段峡",
+    "en": "Sandan-kyō"
+   },
+   "text": {
+    "ja": "三段峡は国の特別名勝に指定されています。",
+    "en": "Sandan-kyō is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2318"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3137717"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/211100"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q3137717"
+  },
+  {
+   "id": "34368-site-Q1976445",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "恐羅漢山",
+    "en": "Mount Osorakan"
+   },
+   "text": {
+    "ja": "恐羅漢山（山）があります。",
+    "en": "Home to Mount Osorakan (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1976445"
+   },
+   "verification": "wikidata",
+   "qid": "Q1976445"
+  },
+  {
+   "id": "34368-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約342.71 km²で、広島県の23市町村中12番目の広さです。",
+    "en": "Akiota covers about 342.71 km², ranking 12 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34368-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山県郡に属しています（同じ郡：北広島町）。",
+    "en": "It belongs to 山県郡 district, together with Kitahiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34368-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 益田市、広島市安佐北区、広島市佐伯区、廿日市市、北広島町 です。",
+    "en": "It shares land borders with Masuda, Asakita, Saeki, Hatsukaichi, Kitahiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34369": [
+  {
+   "id": "34369-site-Q3307937",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "壬生の花田植",
+    "en": "Mibu no Hana Taue"
+   },
+   "text": {
+    "ja": "壬生の花田植が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Mibu no Hana Taue is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3307937"
+   },
+   "verification": "wikidata",
+   "qid": "Q3307937"
+  },
+  {
+   "id": "34369-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約647.73 km²で、広島県の23市町村中4番目の広さです。",
+    "en": "Kitahiroshima covers about 647.73 km², ranking 4 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34369-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "山県郡に属しています（同じ郡：安芸太田町）。",
+    "en": "It belongs to 山県郡 district, together with Akiota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34369-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜田市、益田市、邑南町、広島市安佐北区、安芸高田市、安芸太田町 です。",
+    "en": "It shares land borders with Hamada, Masuda, Onan, Asakita, Akitakata, Akiota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34431": [
+  {
+   "id": "34431-site-Q11435005",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大崎上島",
+    "en": "Ōsakikamijima"
+   },
+   "text": {
+    "ja": "大崎上島（島）があります。",
+    "en": "Home to Ōsakikamijima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11435005"
+   },
+   "verification": "wikidata",
+   "qid": "Q11435005"
+  },
+  {
+   "id": "34431-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.22 km²で、広島県の23市町村中19番目の広さです。",
+    "en": "Osakikamijima covers about 43.22 km², ranking 19 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34431-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Osakikamijima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34431-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は56もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 56 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34431-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "豊田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 豊田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34462": [
+  {
+   "id": "34462-site-Q5681935",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "八田原ダム",
+    "en": "Hattabara Dam"
+   },
+   "text": {
+    "ja": "八田原ダム（ダム）があります。",
+    "en": "Home to Hattabara Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5681935"
+   },
+   "period": {
+    "ja": "1973年",
+    "en": "1973"
+   },
+   "verification": "wikidata",
+   "qid": "Q5681935"
+  },
+  {
+   "id": "34462-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約278.8 km²で、広島県の23市町村中14番目の広さです。",
+    "en": "Sera covers about 278.8 km², ranking 14 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34462-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "世羅郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 世羅郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34462-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 三原市、尾道市、府中市、三次市、東広島市 です。",
+    "en": "It shares land borders with Mihara, Onomichi, Fuchu, Miyoshi, Higashihiroshima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "34545": [
+  {
+   "id": "34545-site-Q3077314",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "帝釈峡",
+    "en": "Taishaku Valley"
+   },
+   "text": {
+    "ja": "帝釈峡は国の名勝に指定されています。",
+    "en": "Taishaku Valley is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077314"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077314"
+  },
+  {
+   "id": "34545-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約382.89 km²で、広島県の23市町村中10番目の広さです。",
+    "en": "Jinsekikogen covers about 382.89 km², ranking 10 of 23 in Hiroshima Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34545-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "神石郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 神石郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "34545-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 井原市、高梁市、福山市、府中市、庄原市 です。",
+    "en": "It shares land borders with Ibara, Takahashi, Fukuyama, Fuchu, Shobara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

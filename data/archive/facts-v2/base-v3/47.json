@@ -1,0 +1,4501 @@
+{
+ "47201": [
+  {
+   "id": "47201-site-Q907052",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "首里城",
+    "en": "Shuri Castle"
+   },
+   "text": {
+    "ja": "首里城（博物館）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Shuri Castle, a museum, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q907052"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164241"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q907052"
+  },
+  {
+   "id": "47201-site-Q1186324",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "玉陵",
+    "en": "Tamaudun"
+   },
+   "text": {
+    "ja": "玉陵（廟）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Tamaudun, a mausoleum, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1186324"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206883"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q1186324"
+  },
+  {
+   "id": "47201-site-Q3133545",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "識名園",
+    "en": "Shikina-en"
+   },
+   "text": {
+    "ja": "識名園（回遊式庭園）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Shikina-en, a Japanese strolling garden, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3133545"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139884"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q3133545"
+  },
+  {
+   "id": "47201-site-Q107047030",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "琉球国王尚家関係資料",
+    "en": "Ryukyu King Sho Family Related Documents"
+   },
+   "text": {
+    "ja": "琉球国王尚家関係資料（歴史資料）は国宝に指定されています。",
+    "en": "Ryukyu King Sho Family Related Documents, a historical materials, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107047030"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10718"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q107047030"
+  },
+  {
+   "id": "47201-site-Q10927533",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "円覚寺",
+    "en": "Enkaku-ji"
+   },
+   "text": {
+    "ja": "円覚寺（廃寺）は国の史跡に指定されています。",
+    "en": "Enkaku-ji, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3026"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10927533"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192282"
+    }
+   ],
+   "period": {
+    "ja": "1494年",
+    "en": "1494"
+   },
+   "verification": "official",
+   "qid": "Q10927533"
+  },
+  {
+   "id": "47201-site-Q11519653",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "末吉宮",
+    "en": "Sueyoshi-gū"
+   },
+   "text": {
+    "ja": "末吉宮（神社）は国の史跡に指定されています。",
+    "en": "Sueyoshi-gū, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3028"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11519653"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139854"
+    }
+   ],
+   "period": {
+    "ja": "1450年",
+    "en": "1450"
+   },
+   "verification": "official",
+   "qid": "Q11519653"
+  },
+  {
+   "id": "47201-site-Q3511683",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "崇元寺",
+    "en": "Sōgen-ji"
+   },
+   "text": {
+    "ja": "崇元寺（廃寺）は国の重要文化財です。",
+    "en": "Sōgen-ji, a former Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3511683"
+   },
+   "period": {
+    "ja": "1477年",
+    "en": "1477"
+   },
+   "verification": "wikidata",
+   "qid": "Q3511683"
+  },
+  {
+   "id": "47201-site-Q11379638",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "伊江御殿墓",
+    "en": "Ie Udun tomb"
+   },
+   "text": {
+    "ja": "伊江御殿墓（墓）は国の重要文化財です。",
+    "en": "Ie Udun tomb, a tomb, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3673"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11379638"
+    }
+   ],
+   "period": {
+    "ja": "1999年指定",
+    "en": "designated 1999"
+   },
+   "verification": "official",
+   "qid": "Q11379638"
+  },
+  {
+   "id": "47201-site-Q11442513",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "天女橋",
+    "en": "Tennyo Bridge"
+   },
+   "text": {
+    "ja": "天女橋（人道橋）は国の重要文化財です。",
+    "en": "Tennyo Bridge, a footbridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3644"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11442513"
+    }
+   ],
+   "period": {
+    "ja": "1972年指定",
+    "en": "designated 1972"
+   },
+   "verification": "official",
+   "qid": "Q11442513"
+  },
+  {
+   "id": "47201-born-Q775422",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "我那覇和樹",
+    "en": "Kazuki Ganaha"
+   },
+   "text": {
+    "ja": "我那覇和樹（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuki Ganaha (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q775422"
+   },
+   "verification": "wikidata",
+   "qid": "Q775422"
+  },
+  {
+   "id": "47201-born-Q266676",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "安室奈美恵",
+    "en": "Namie Amuro"
+   },
+   "text": {
+    "ja": "安室奈美恵（俳優・歌手、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Namie Amuro (actor, singer, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q266676"
+   },
+   "verification": "wikidata",
+   "qid": "Q266676"
+  },
+  {
+   "id": "47201-born-Q11672742",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "髙良亮子",
+    "en": "Ryoko Takara"
+   },
+   "text": {
+    "ja": "髙良亮子（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Ryoko Takara (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11672742"
+   },
+   "verification": "wikidata",
+   "qid": "Q11672742"
+  },
+  {
+   "id": "47201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.63 km²で、沖縄県の41市町村中15番目の広さです。",
+    "en": "Naha covers about 41.63 km², ranking 15 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浦添市、豊見城市、西原町、南風原町 です。",
+    "en": "It shares land borders with Urasoe, Tomigusuku, Nishihara, Haebaru."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47205": [
+  {
+   "id": "47205-site-Q128031614",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大山貝塚",
+    "en": "Ōyama Shell Mound"
+   },
+   "text": {
+    "ja": "大山貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Ōyama Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3024"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q128031614"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q128031614"
+  },
+  {
+   "id": "47205-born-Q64747450",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "野澤大志ブランドン",
+    "en": "Taishi Brandon Nozawa"
+   },
+   "text": {
+    "ja": "野澤大志ブランドン（サッカー選手、2002年生まれ）の出生地です。",
+    "en": "Birthplace of Taishi Brandon Nozawa (association football player, b. 2002)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q64747450"
+   },
+   "verification": "wikidata",
+   "qid": "Q64747450"
+  },
+  {
+   "id": "47205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.88 km²で、沖縄県の41市町村中26番目の広さです。",
+    "en": "Ginowan covers about 19.88 km², ranking 26 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浦添市、北谷町、北中城村、中城村、西原町 です。",
+    "en": "It shares land borders with Urasoe, Chatan, Kitanakagusuku, Nakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47207": [
+  {
+   "id": "47207-site-Q11415548",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "名蔵アンパル",
+    "en": "Nagura Anparu"
+   },
+   "text": {
+    "ja": "名蔵アンパルはラムサール条約の登録湿地です。",
+    "en": "Nagura Anparu is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11415548"
+   },
+   "verification": "wikidata",
+   "qid": "Q11415548"
+  },
+  {
+   "id": "47207-site-Q4521182",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "於茂登岳",
+    "en": "Mount Omoto"
+   },
+   "text": {
+    "ja": "於茂登岳は国の名勝に指定されています。",
+    "en": "Mount Omoto is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521182"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521182"
+  },
+  {
+   "id": "47207-site-Q2654598",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "川平湾",
+    "en": "Kabira Bay"
+   },
+   "text": {
+    "ja": "川平湾は国の名勝に指定されています。",
+    "en": "Kabira Bay is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2654598"
+   },
+   "verification": "wikidata",
+   "qid": "Q2654598"
+  },
+  {
+   "id": "47207-site-Q7498236",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "白保竿根田原洞穴遺跡",
+    "en": "Shiraho Saonetabaru Cave Ruins"
+   },
+   "text": {
+    "ja": "白保竿根田原洞穴遺跡（洞窟）は国の史跡に指定されています。",
+    "en": "Shiraho Saonetabaru Cave Ruins, a cave, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7498236"
+   },
+   "verification": "wikidata",
+   "qid": "Q7498236"
+  },
+  {
+   "id": "47207-site-Q11333899",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "フルスト原遺跡",
+    "en": "Furusutobaru Castle"
+   },
+   "text": {
+    "ja": "フルスト原遺跡（日本の城跡）は国の史跡に指定されています。",
+    "en": "Furusutobaru Castle, a castle ruin in Japan, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3059"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11333899"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11333899"
+  },
+  {
+   "id": "47207-site-Q11537060",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桃林寺",
+    "en": "Tōrin-ji Temple"
+   },
+   "text": {
+    "ja": "桃林寺（仏教寺院）は国の重要文化財です。",
+    "en": "Tōrin-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11537060"
+   },
+   "period": {
+    "ja": "1614年",
+    "en": "1614"
+   },
+   "verification": "wikidata",
+   "qid": "Q11537060"
+  },
+  {
+   "id": "47207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約230.17 km²で、沖縄県の41市町村中2番目の広さです。",
+    "en": "Ishigaki covers about 230.17 km², ranking 2 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47207-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Ishigaki shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,215もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,215 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47208": [
+  {
+   "id": "47208-site-Q2037226",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浦添ようどれ",
+    "en": "Urasoe yōdore"
+   },
+   "text": {
+    "ja": "浦添ようどれ（廟）は国の史跡に指定されています。",
+    "en": "Urasoe yōdore, a mausoleum, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2037226"
+   },
+   "verification": "wikidata",
+   "qid": "Q2037226"
+  },
+  {
+   "id": "47208-site-Q2968342",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "浦添城",
+    "en": "Urasoe Castle"
+   },
+   "text": {
+    "ja": "浦添城（グスク）は国の史跡に指定されています。",
+    "en": "Urasoe Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3067"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2968342"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206923"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2968342"
+  },
+  {
+   "id": "47208-site-Q5358307",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "国立劇場おきなわ",
+    "en": "National Theatre Okinawa"
+   },
+   "text": {
+    "ja": "国立劇場おきなわ（国立劇場）があります。",
+    "en": "Home to National Theatre Okinawa (national theatre)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5358307"
+   },
+   "verification": "wikidata",
+   "qid": "Q5358307"
+  },
+  {
+   "id": "47208-site-Q11558303",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "浦添市美術館",
+    "en": "Urasoe Art Museum"
+   },
+   "text": {
+    "ja": "浦添市美術館（美術館）があります。",
+    "en": "Home to Urasoe Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11558303"
+   },
+   "verification": "wikidata",
+   "qid": "Q11558303"
+  },
+  {
+   "id": "47208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.52 km²で、沖縄県の41市町村中27番目の広さです。",
+    "en": "Urasoe covers about 19.52 km², ranking 27 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那覇市、宜野湾市、西原町 です。",
+    "en": "It shares land borders with Naha, Ginowan, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47209": [
+  {
+   "id": "47209-site-Q17226861",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "ひんぷんガジュマル",
+    "en": "Hinpun Banyan Tree"
+   },
+   "text": {
+    "ja": "ひんぷんガジュマルは国の天然記念物に指定されています。",
+    "en": "Hinpun Banyan Tree is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3070"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17226861"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17226861"
+  },
+  {
+   "id": "47209-site-Q4521260",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八重岳",
+    "en": "Mount Yae"
+   },
+   "text": {
+    "ja": "八重岳（山）があります。",
+    "en": "Home to Mount Yae (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521260"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521260"
+  },
+  {
+   "id": "47209-site-Q4518632",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "屋我地島",
+    "en": "Yagaji Island"
+   },
+   "text": {
+    "ja": "屋我地島（島）があります。",
+    "en": "Home to Yagaji Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518632"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518632"
+  },
+  {
+   "id": "47209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約211.66 km²で、沖縄県の41市町村中3番目の広さです。",
+    "en": "Nago covers about 211.66 km², ranking 3 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47209-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は434もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 434 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大宜味村、東村、今帰仁村、本部町、恩納村、宜野座村 です。",
+    "en": "It shares land borders with Ogimi, Higashi, Nakijin, Motobu, Onna, Ginoza."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47210": [
+  {
+   "id": "47210-site-Q11393737",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "具志川城",
+    "en": "Gushikawa Castle"
+   },
+   "text": {
+    "ja": "具志川城（軍事基地）は国の史跡に指定されています。",
+    "en": "Gushikawa Castle, a military base, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3032"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11393737"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11393737"
+  },
+  {
+   "id": "47210-site-Q794334",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄戦跡国定公園",
+    "en": "Okinawa Senseki Quasi-National Park"
+   },
+   "text": {
+    "ja": "沖縄戦跡国定公園（国定公園）があります。",
+    "en": "Home to Okinawa Senseki Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q794334"
+   },
+   "verification": "wikidata",
+   "qid": "Q794334"
+  },
+  {
+   "id": "47210-site-Q986790",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄海岸国定公園",
+    "en": "Okinawa Kaigan Quasi-National Park"
+   },
+   "text": {
+    "ja": "沖縄海岸国定公園（国定公園）があります。",
+    "en": "Home to Okinawa Kaigan Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q986790"
+   },
+   "verification": "wikidata",
+   "qid": "Q986790"
+  },
+  {
+   "id": "47210-site-Q1619050",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ひめゆり平和祈念資料館",
+    "en": "Himeyuri Peace Museum"
+   },
+   "text": {
+    "ja": "ひめゆり平和祈念資料館（平和博物館）があります。",
+    "en": "Home to Himeyuri Peace Museum (peace museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1619050"
+   },
+   "verification": "wikidata",
+   "qid": "Q1619050"
+  },
+  {
+   "id": "47210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.79 km²で、沖縄県の41市町村中14番目の広さです。",
+    "en": "Itoman covers about 46.79 km², ranking 14 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は75もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 75 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊見城市、八重瀬町 です。",
+    "en": "It shares land borders with Tomigusuku, Yaese."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47211": [
+  {
+   "id": "47211-site-Q7082016",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄県総合運動公園陸上競技場",
+    "en": "Okinawa Athletic Stadium"
+   },
+   "text": {
+    "ja": "沖縄県総合運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Okinawa Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7082016"
+   },
+   "verification": "wikidata",
+   "qid": "Q7082016"
+  },
+  {
+   "id": "47211-born-Q44606",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "GACKT",
+    "en": "GACKT"
+   },
+   "text": {
+    "ja": "GACKT（俳優・作曲家、1973年生まれ）の出生地です。",
+    "en": "Birthplace of GACKT (actor, composer, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q44606"
+   },
+   "verification": "wikidata",
+   "qid": "Q44606"
+  },
+  {
+   "id": "47211-born-Q265218",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "タムリン・トミタ",
+    "en": "Tamlyn Tomita"
+   },
+   "text": {
+    "ja": "タムリン・トミタ（テレビ俳優・映画俳優、1966年生まれ）の出生地です。",
+    "en": "Birthplace of Tamlyn Tomita (television actor, film actor, b. 1966)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q265218"
+   },
+   "verification": "wikidata",
+   "qid": "Q265218"
+  },
+  {
+   "id": "47211-born-Q913132",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "ブライアン・ティー",
+    "en": null
+   },
+   "text": {
+    "ja": "ブライアン・ティー（脚本家・俳優、1977年生まれ）の出生地です。",
+    "en": "Birthplace of ブライアン・ティー (screenwriter, actor, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q913132"
+   },
+   "verification": "wikidata",
+   "qid": "Q913132"
+  },
+  {
+   "id": "47211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.93 km²で、沖縄県の41市町村中13番目の広さです。",
+    "en": "Okinawa covers about 49.93 km², ranking 13 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは うるま市、恩納村、読谷村、嘉手納町、北谷町、北中城村 です。",
+    "en": "It shares land borders with Uruma, Onna, Yomitan, Kadena, Chatan, Kitanakagusuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47212": [
+  {
+   "id": "47212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.41 km²で、沖縄県の41市町村中28番目の広さです。",
+    "en": "Tomigusuku covers about 19.41 km², ranking 28 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那覇市、糸満市、南風原町、八重瀬町 です。",
+    "en": "It shares land borders with Naha, Itoman, Haebaru, Yaese."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47213": [
+  {
+   "id": "47213-site-Q2471589",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "勝連城",
+    "en": "Katsuren Castle"
+   },
+   "text": {
+    "ja": "勝連城（グスク）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Katsuren Castle, a gusuku, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2471589"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140047"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2471589"
+  },
+  {
+   "id": "47213-site-Q30926451",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "安慶名城",
+    "en": "Agena Castle"
+   },
+   "text": {
+    "ja": "安慶名城（グスク）は国の史跡に指定されています。",
+    "en": "Agena Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3020"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30926451"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203186"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30926451"
+  },
+  {
+   "id": "47213-site-Q17049642",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊波貝塚",
+    "en": "Iha Shell Mound"
+   },
+   "text": {
+    "ja": "伊波貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Iha Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3018"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17049642"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139844"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17049642"
+  },
+  {
+   "id": "47213-site-Q11378487",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "仲原遺跡",
+    "en": "Nakabaru Site"
+   },
+   "text": {
+    "ja": "仲原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nakabaru Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3065"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11378487"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164281"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11378487"
+  },
+  {
+   "id": "47213-site-Q4518728",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "平安座島",
+    "en": "Henza Island"
+   },
+   "text": {
+    "ja": "平安座島（島）があります。",
+    "en": "Home to Henza Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518728"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518728"
+  },
+  {
+   "id": "47213-site-Q11361898",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "与勝半島",
+    "en": "Katsuren Peninsula"
+   },
+   "text": {
+    "ja": "与勝半島（半島）があります。",
+    "en": "Home to Katsuren Peninsula (peninsula)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361898"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361898"
+  },
+  {
+   "id": "47213-site-Q4518364",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "津堅島",
+    "en": "Tsuken Island"
+   },
+   "text": {
+    "ja": "津堅島（島）があります。",
+    "en": "Home to Tsuken Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518364"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518364"
+  },
+  {
+   "id": "47213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約87.39 km²で、沖縄県の41市町村中6番目の広さです。",
+    "en": "Uruma covers about 87.39 km², ranking 6 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47213-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は920もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 920 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沖縄市、恩納村、金武町 です。",
+    "en": "It shares land borders with Okinawa, Onna, Kin."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47214": [
+  {
+   "id": "47214-site-Q11361955",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "与那覇湾",
+    "en": "Yonaha Bay"
+   },
+   "text": {
+    "ja": "与那覇湾はラムサール条約の登録湿地です。",
+    "en": "Yonaha Bay is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11361955"
+   },
+   "verification": "wikidata",
+   "qid": "Q11361955"
+  },
+  {
+   "id": "47214-site-Q5753922",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "東平安名岬",
+    "en": "Higashi-hennazaki"
+   },
+   "text": {
+    "ja": "東平安名岬は国の名勝に指定されています。",
+    "en": "Higashi-hennazaki is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003524"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q5753922"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q5753922"
+  },
+  {
+   "id": "47214-site-Q11391796",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "八重干瀬",
+    "en": "Yabiji"
+   },
+   "text": {
+    "ja": "八重干瀬は国の名勝に指定されています。",
+    "en": "Yabiji is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003790"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11391796"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11391796"
+  },
+  {
+   "id": "47214-site-Q11433407",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "大和井",
+    "en": "Yamato Gā"
+   },
+   "text": {
+    "ja": "大和井（井戸）は国の史跡に指定されています。",
+    "en": "Yamato Gā, a water well, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3068"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11433407"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11433407"
+  },
+  {
+   "id": "47214-site-Q7121452",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "パーントゥ",
+    "en": "Paantu"
+   },
+   "text": {
+    "ja": "パーントゥが行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Paantu is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7121452"
+   },
+   "verification": "wikidata",
+   "qid": "Q7121452"
+  },
+  {
+   "id": "47214-site-Q700946",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "宮古島",
+    "en": "Miyako Island"
+   },
+   "text": {
+    "ja": "宮古島（島）があります。",
+    "en": "Home to Miyako Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q700946"
+   },
+   "verification": "wikidata",
+   "qid": "Q700946"
+  },
+  {
+   "id": "47214-site-Q10947551",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "うえのドイツ文化村",
+    "en": "Ueno German Culture Village"
+   },
+   "text": {
+    "ja": "うえのドイツ文化村（テーマ・パーク）があります。",
+    "en": "Home to Ueno German Culture Village (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10947551"
+   },
+   "verification": "wikidata",
+   "qid": "Q10947551"
+  },
+  {
+   "id": "47214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約204.79 km²で、沖縄県の41市町村中4番目の広さです。",
+    "en": "Miyakojima covers about 204.79 km², ranking 4 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47214-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Miyakojima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は738もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 738 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47215": [
+  {
+   "id": "47215-site-Q3087076",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "斎場御嶽",
+    "en": "Sefa-utaki"
+   },
+   "text": {
+    "ja": "斎場御嶽（御嶽）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Sefa-utaki, an utaki, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3087076"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173585"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q3087076"
+  },
+  {
+   "id": "47215-site-Q15622697",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "島添大里城",
+    "en": "Ōzato Castle"
+   },
+   "text": {
+    "ja": "島添大里城（グスク）は国の史跡に指定されています。",
+    "en": "Ōzato Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15622697"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003752"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/174434"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q15622697"
+  },
+  {
+   "id": "47215-site-Q11572469",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "玉城城",
+    "en": "Tamagusuku Castle"
+   },
+   "text": {
+    "ja": "玉城城（軍事基地）は国の史跡に指定されています。",
+    "en": "Tamagusuku Castle, a military base, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3066"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11572469"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192322"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11572469"
+  },
+  {
+   "id": "47215-site-Q11383189",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "佐敷城",
+    "en": "Sashiki Castle"
+   },
+   "text": {
+    "ja": "佐敷城（軍事基地）は国の史跡に指定されています。",
+    "en": "Sashiki Castle, a military base, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003826"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11383189"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/232551"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11383189"
+  },
+  {
+   "id": "47215-site-Q4518835",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "久高島",
+    "en": "Kudaka Island"
+   },
+   "text": {
+    "ja": "久高島（島）があります。",
+    "en": "Home to Kudaka Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518835"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518835"
+  },
+  {
+   "id": "47215-site-Q4518882",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "奥武島",
+    "en": "Ou Island"
+   },
+   "text": {
+    "ja": "奥武島（島）があります。",
+    "en": "Home to Ou Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518882"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518882"
+  },
+  {
+   "id": "47215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約50.15 km²で、沖縄県の41市町村中12番目の広さです。",
+    "en": "Nanjo covers about 50.15 km², ranking 12 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は90もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 90 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 与那原町、南風原町、八重瀬町 です。",
+    "en": "It shares land borders with Yonabaru, Haebaru, Yaese."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47301": [
+  {
+   "id": "47301-site-Q11449049",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇佐浜遺跡",
+    "en": "Uzahama Site"
+   },
+   "text": {
+    "ja": "宇佐浜遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Uzahama Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3016"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11449049"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192272"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11449049"
+  },
+  {
+   "id": "47301-site-Q4521100",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "与那覇岳",
+    "en": "Mount Yonaha"
+   },
+   "text": {
+    "ja": "与那覇岳（山）があります。",
+    "en": "Home to Mount Yonaha (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521100"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521100"
+  },
+  {
+   "id": "47301-site-Q4521065",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "辺戸岬",
+    "en": "Cape Hedo"
+   },
+   "text": {
+    "ja": "辺戸岬（岬）があります。",
+    "en": "Home to Cape Hedo (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521065"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521065"
+  },
+  {
+   "id": "47301-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約195.63 km²で、沖縄県の41市町村中5番目の広さです。",
+    "en": "Kunigami covers about 195.63 km², ranking 5 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47301-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は314もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 314 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47301-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：大宜味村、東村、今帰仁村、本部町、恩納村 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Ogimi, Higashi, Nakijin, Motobu, Onna and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47301-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大宜味村、東村 です。",
+    "en": "It shares land borders with Ogimi, Higashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47302": [
+  {
+   "id": "47302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約63.89 km²で、沖縄県の41市町村中9番目の広さです。",
+    "en": "Ogimi covers about 63.89 km², ranking 9 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、東村、今帰仁村、本部町、恩納村 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Higashi, Nakijin, Motobu, Onna and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、国頭村、東村 です。",
+    "en": "It shares land borders with Nago, Kunigami, Higashi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47303": [
+  {
+   "id": "47303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約82.08 km²で、沖縄県の41市町村中7番目の広さです。",
+    "en": "Higashi covers about 82.08 km², ranking 7 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47303-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は110もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 110 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、今帰仁村、本部町、恩納村 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Nakijin, Motobu, Onna and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、国頭村、大宜味村 です。",
+    "en": "It shares land borders with Nago, Kunigami, Ogimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47306": [
+  {
+   "id": "47306-site-Q508866",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "今帰仁城",
+    "en": "Nakijin Castle"
+   },
+   "text": {
+    "ja": "今帰仁城（グスク）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Nakijin Castle, a gusuku, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q508866"
+   },
+   "verification": "wikidata",
+   "qid": "Q508866"
+  },
+  {
+   "id": "47306-site-Q4518163",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "古宇利島",
+    "en": "Kouri Island"
+   },
+   "text": {
+    "ja": "古宇利島（島）があります。",
+    "en": "Home to Kouri Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4518163"
+   },
+   "verification": "wikidata",
+   "qid": "Q4518163"
+  },
+  {
+   "id": "47306-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約40.1 km²で、沖縄県の41市町村中16番目の広さです。",
+    "en": "Nakijin covers about 40.1 km², ranking 16 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47306-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は28もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 28 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47306-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、本部町、恩納村 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Motobu, Onna and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47306-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、本部町 です。",
+    "en": "It shares land borders with Nago, Motobu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47308": [
+  {
+   "id": "47308-site-Q11428719",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "塩川",
+    "en": "Shio River"
+   },
+   "text": {
+    "ja": "塩川は国の天然記念物に指定されています。",
+    "en": "Shio River is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3040"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11428719"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11428719"
+  },
+  {
+   "id": "47308-site-Q1445750",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄美ら海水族館",
+    "en": "Okinawa Churaumi Aquarium"
+   },
+   "text": {
+    "ja": "沖縄美ら海水族館（水族館）があります。",
+    "en": "Home to Okinawa Churaumi Aquarium (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1445750"
+   },
+   "verification": "wikidata",
+   "qid": "Q1445750"
+  },
+  {
+   "id": "47308-site-Q700331",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "水納島",
+    "en": "Minnajima"
+   },
+   "text": {
+    "ja": "水納島（島）があります。",
+    "en": "Home to Minnajima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q700331"
+   },
+   "verification": "wikidata",
+   "qid": "Q700331"
+  },
+  {
+   "id": "47308-site-Q4521260",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八重岳",
+    "en": "Mount Yae"
+   },
+   "text": {
+    "ja": "八重岳（山）があります。",
+    "en": "Home to Mount Yae (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521260"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521260"
+  },
+  {
+   "id": "47308-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約54.58 km²で、沖縄県の41市町村中10番目の広さです。",
+    "en": "Motobu covers about 54.58 km², ranking 10 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47308-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は92もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 92 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47308-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、今帰仁村、恩納村 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Nakijin, Onna and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47308-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、今帰仁村 です。",
+    "en": "It shares land borders with Nago, Nakijin."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47311": [
+  {
+   "id": "47311-site-Q11378561",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "仲泊遺跡",
+    "en": "Nakadomari"
+   },
+   "text": {
+    "ja": "仲泊遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nakadomari, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3056"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11378561"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11378561"
+  },
+  {
+   "id": "47311-site-Q16903903",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "山田城",
+    "en": "Yamada Castle"
+   },
+   "text": {
+    "ja": "山田城（グスク）は国の史跡に指定されています。",
+    "en": "Yamada Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003594"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q16903903"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q16903903"
+  },
+  {
+   "id": "47311-site-Q16896199",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "恩納岳",
+    "en": "Mount Onna"
+   },
+   "text": {
+    "ja": "恩納岳（山）があります。",
+    "en": "Home to Mount Onna (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16896199"
+   },
+   "verification": "wikidata",
+   "qid": "Q16896199"
+  },
+  {
+   "id": "47311-site-Q11353838",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "万座毛",
+    "en": "Cape Manzamo"
+   },
+   "text": {
+    "ja": "万座毛（崖）があります。",
+    "en": "Home to Cape Manzamo (cliff)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11353838"
+   },
+   "verification": "wikidata",
+   "qid": "Q11353838"
+  },
+  {
+   "id": "47311-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約51.01 km²で、沖縄県の41市町村中11番目の広さです。",
+    "en": "Onna covers about 51.01 km², ranking 11 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47311-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は146もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 146 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47311-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、今帰仁村、本部町 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Nakijin, Motobu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47311-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、沖縄市、うるま市、宜野座村、金武町、読谷村 です。",
+    "en": "It shares land borders with Nago, Okinawa, Uruma, Ginoza, Kin, Yomitan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47313": [
+  {
+   "id": "47313-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.44 km²で、沖縄県の41市町村中19番目の広さです。",
+    "en": "Ginoza covers about 31.44 km², ranking 19 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47313-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は46もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 46 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47313-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、今帰仁村、本部町 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Nakijin, Motobu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47313-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名護市、恩納村、金武町 です。",
+    "en": "It shares land borders with Nago, Onna, Kin."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47314": [
+  {
+   "id": "47314-site-Q16896199",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "恩納岳",
+    "en": "Mount Onna"
+   },
+   "text": {
+    "ja": "恩納岳（山）があります。",
+    "en": "Home to Mount Onna (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q16896199"
+   },
+   "verification": "wikidata",
+   "qid": "Q16896199"
+  },
+  {
+   "id": "47314-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.09 km²で、沖縄県の41市町村中17番目の広さです。",
+    "en": "Kin covers about 38.09 km², ranking 17 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47314-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は79もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 79 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47314-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、今帰仁村、本部町 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Nakijin, Motobu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47314-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは うるま市、恩納村、宜野座村 です。",
+    "en": "It shares land borders with Uruma, Onna, Ginoza."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47315": [
+  {
+   "id": "47315-site-Q328533",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊江島",
+    "en": "Iejima"
+   },
+   "text": {
+    "ja": "伊江島（島）があります。",
+    "en": "Home to Iejima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q328533"
+   },
+   "verification": "wikidata",
+   "qid": "Q328533"
+  },
+  {
+   "id": "47315-site-Q4521310",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "城山",
+    "en": "Mount Gusuku"
+   },
+   "text": {
+    "ja": "城山（山）があります。",
+    "en": "Home to Mount Gusuku (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4521310"
+   },
+   "verification": "wikidata",
+   "qid": "Q4521310"
+  },
+  {
+   "id": "47315-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.79 km²で、沖縄県の41市町村中23番目の広さです。",
+    "en": "Ie covers about 22.79 km², ranking 23 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47315-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Ie shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47315-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "国頭郡に属しています（同じ郡：国頭村、大宜味村、東村、今帰仁村、本部町 ほか3）。",
+    "en": "It belongs to 国頭郡 district, together with Kunigami, Ogimi, Higashi, Nakijin, Motobu and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47324": [
+  {
+   "id": "47324-site-Q2338956",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "座喜味城",
+    "en": "Zakimi Castle"
+   },
+   "text": {
+    "ja": "座喜味城（グスク）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Zakimi Castle, a gusuku, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2338956"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173575"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q2338956"
+  },
+  {
+   "id": "47324-site-Q104804193",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "木綿原遺跡",
+    "en": "Momenbaru Site"
+   },
+   "text": {
+    "ja": "木綿原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Momenbaru Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3061"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104804193"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140087"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104804193"
+  },
+  {
+   "id": "47324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.43 km²で、沖縄県の41市町村中18番目の広さです。",
+    "en": "Yomitan covers about 35.43 km², ranking 18 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47324-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は42もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 42 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：嘉手納町、北谷町、北中城村、中城村、西原町）。",
+    "en": "It belongs to 中頭郡 district, together with Kadena, Chatan, Kitanakagusuku, Nakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沖縄市、恩納村、嘉手納町 です。",
+    "en": "It shares land borders with Okinawa, Onna, Kadena."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47325": [
+  {
+   "id": "47325-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.18 km²で、沖縄県の41市町村中34番目の広さです。",
+    "en": "Kadena covers about 15.18 km², ranking 34 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47325-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：読谷村、北谷町、北中城村、中城村、西原町）。",
+    "en": "It belongs to 中頭郡 district, together with Yomitan, Chatan, Kitanakagusuku, Nakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47325-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 沖縄市、読谷村、北谷町 です。",
+    "en": "It shares land borders with Okinawa, Yomitan, Chatan."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47326": [
+  {
+   "id": "47326-site-Q65248639",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "伊礼原遺跡",
+    "en": "Ireibaru Site"
+   },
+   "text": {
+    "ja": "伊礼原遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ireibaru Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003665"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q65248639"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/147317"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q65248639"
+  },
+  {
+   "id": "47326-site-Q109363823",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "北谷城",
+    "en": "Chatan Castle"
+   },
+   "text": {
+    "ja": "北谷城（グスク）は国の史跡に指定されています。",
+    "en": "Chatan Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004121"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109363823"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/551335"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109363823"
+  },
+  {
+   "id": "47326-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.97 km²で、沖縄県の41市町村中35番目の広さです。",
+    "en": "Chatan covers about 13.97 km², ranking 35 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47326-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：読谷村、嘉手納町、北中城村、中城村、西原町）。",
+    "en": "It belongs to 中頭郡 district, together with Yomitan, Kadena, Kitanakagusuku, Nakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47326-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宜野湾市、沖縄市、嘉手納町、北中城村 です。",
+    "en": "It shares land borders with Ginowan, Okinawa, Kadena, Kitanakagusuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47327": [
+  {
+   "id": "47327-site-Q1013209",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中城城",
+    "en": "Nakagusuku Castle"
+   },
+   "text": {
+    "ja": "中城城（山城）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Nakagusuku Castle, a hill castle, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1013209"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217969"
+    }
+   ],
+   "period": {
+    "ja": "1400年",
+    "en": "1400"
+   },
+   "verification": "wikidata",
+   "qid": "Q1013209"
+  },
+  {
+   "id": "47327-site-Q11618979",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "荻堂貝塚",
+    "en": "Ogidō Shell Mound"
+   },
+   "text": {
+    "ja": "荻堂貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Ogidō Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3022"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11618979"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162738"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11618979"
+  },
+  {
+   "id": "47327-site-Q11365521",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "中村家住宅",
+    "en": "Nakamura House"
+   },
+   "text": {
+    "ja": "中村家住宅（歴史的家屋の博物館）は国の重要文化財です。",
+    "en": "Nakamura House, a historic house museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11365521"
+   },
+   "verification": "wikidata",
+   "qid": "Q11365521"
+  },
+  {
+   "id": "47327-site-Q7082016",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄県総合運動公園陸上競技場",
+    "en": "Okinawa Athletic Stadium"
+   },
+   "text": {
+    "ja": "沖縄県総合運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Okinawa Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7082016"
+   },
+   "verification": "wikidata",
+   "qid": "Q7082016"
+  },
+  {
+   "id": "47327-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.59 km²で、沖縄県の41市町村中37番目の広さです。",
+    "en": "Kitanakagusuku covers about 11.59 km², ranking 37 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47327-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：読谷村、嘉手納町、北谷町、中城村、西原町）。",
+    "en": "It belongs to 中頭郡 district, together with Yomitan, Kadena, Chatan, Nakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47327-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宜野湾市、沖縄市、北谷町、中城村 です。",
+    "en": "It shares land borders with Ginowan, Okinawa, Chatan, Nakagusuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47328": [
+  {
+   "id": "47328-site-Q1013209",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中城城",
+    "en": "Nakagusuku Castle"
+   },
+   "text": {
+    "ja": "中城城（山城）は、世界遺産「琉球王国のグスク及び関連遺産群」の構成資産です。",
+    "en": "Nakagusuku Castle, a hill castle, is a component of the UNESCO World Heritage Site “Gusuku Sites and Related Properties of the Kingdom of Ryukyu”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1013209"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/217969"
+    }
+   ],
+   "period": {
+    "ja": "1400年",
+    "en": "1400"
+   },
+   "verification": "wikidata",
+   "qid": "Q1013209"
+  },
+  {
+   "id": "47328-site-Q109357923",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "中城ハンタ道",
+    "en": "Nakagusuku Hanta Road"
+   },
+   "text": {
+    "ja": "中城ハンタ道は国の史跡に指定されています。",
+    "en": "Nakagusuku Hanta Road is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003900"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109357923"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/286880"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109357923"
+  },
+  {
+   "id": "47328-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.59 km²で、沖縄県の41市町村中32番目の広さです。",
+    "en": "Nakagusuku covers about 15.59 km², ranking 32 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47328-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：読谷村、嘉手納町、北谷町、北中城村、西原町）。",
+    "en": "It belongs to 中頭郡 district, together with Yomitan, Kadena, Chatan, Kitanakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47328-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 宜野湾市、北中城村、西原町 です。",
+    "en": "It shares land borders with Ginowan, Kitanakagusuku, Nishihara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47329": [
+  {
+   "id": "47329-site-Q56346970",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "内間御殿",
+    "en": "Uchima Udun"
+   },
+   "text": {
+    "ja": "内間御殿（御嶽）は国の史跡に指定されています。",
+    "en": "Uchima Udun, an utaki, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003707"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q56346970"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/147144"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q56346970"
+  },
+  {
+   "id": "47329-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.97 km²で、沖縄県の41市町村中31番目の広さです。",
+    "en": "Nishihara covers about 15.97 km², ranking 31 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47329-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "中頭郡に属しています（同じ郡：読谷村、嘉手納町、北谷町、北中城村、中城村）。",
+    "en": "It belongs to 中頭郡 district, together with Yomitan, Kadena, Chatan, Kitanakagusuku, Nakagusuku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47329-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那覇市、宜野湾市、浦添市、中城村、与那原町、南風原町 です。",
+    "en": "It shares land borders with Naha, Ginowan, Urasoe, Nakagusuku, Yonabaru, Haebaru."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47348": [
+  {
+   "id": "47348-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約5.2 km²で、沖縄県の41市町村中40番目の広さです。",
+    "en": "Yonabaru covers about 5.2 km², ranking 40 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47348-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：南風原町、渡嘉敷村、座間味村、粟国村、渡名喜村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Haebaru, Tokashiki, Zamami, Aguni, Tonaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47348-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南城市、西原町、南風原町 です。",
+    "en": "It shares land borders with Nanjo, Nishihara, Haebaru."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47350": [
+  {
+   "id": "47350-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.8 km²で、沖縄県の41市町村中38番目の広さです。",
+    "en": "Haebaru covers about 10.8 km², ranking 38 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47350-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、渡嘉敷村、座間味村、粟国村、渡名喜村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Tokashiki, Zamami, Aguni, Tonaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47350-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 那覇市、豊見城市、南城市、西原町、与那原町、八重瀬町 です。",
+    "en": "It shares land borders with Naha, Tomigusuku, Nanjo, Nishihara, Yonabaru, Yaese."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47353": [
+  {
+   "id": "47353-site-Q198422",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "慶良間諸島",
+    "en": "Kerama Islands"
+   },
+   "text": {
+    "ja": "慶良間諸島はラムサール条約の登録湿地です。",
+    "en": "Kerama Islands is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q198422"
+   },
+   "verification": "wikidata",
+   "qid": "Q198422"
+  },
+  {
+   "id": "47353-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約19.3 km²で、沖縄県の41市町村中29番目の広さです。",
+    "en": "Tokashiki covers about 19.3 km², ranking 29 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47353-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Tokashiki shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47353-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は192もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 192 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47353-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、座間味村、粟国村、渡名喜村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Zamami, Aguni, Tonaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47354": [
+  {
+   "id": "47354-site-Q198422",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "慶良間諸島",
+    "en": "Kerama Islands"
+   },
+   "text": {
+    "ja": "慶良間諸島はラムサール条約の登録湿地です。",
+    "en": "Kerama Islands is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q198422"
+   },
+   "verification": "wikidata",
+   "qid": "Q198422"
+  },
+  {
+   "id": "47354-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.8 km²で、沖縄県の41市町村中30番目の広さです。",
+    "en": "Zamami covers about 16.8 km², ranking 30 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47354-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Zamami shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47354-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は257もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 257 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47354-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、粟国村、渡名喜村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Aguni, Tonaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47355": [
+  {
+   "id": "47355-site-Q398636",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "粟国島",
+    "en": "Aguni Island"
+   },
+   "text": {
+    "ja": "粟国島（島）があります。",
+    "en": "Home to Aguni Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q398636"
+   },
+   "verification": "wikidata",
+   "qid": "Q398636"
+  },
+  {
+   "id": "47355-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約7.68 km²で、沖縄県の41市町村中39番目の広さです。",
+    "en": "Aguni covers about 7.68 km², ranking 39 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47355-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Aguni shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47355-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、渡名喜村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Tonaki and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47356": [
+  {
+   "id": "47356-site-Q1803811",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "渡名喜島",
+    "en": "Tonaki Island"
+   },
+   "text": {
+    "ja": "渡名喜島は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tonaki Island is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1803811"
+   },
+   "verification": "wikidata",
+   "qid": "Q1803811"
+  },
+  {
+   "id": "47356-site-Q1532472",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入砂島",
+    "en": "Irisuna-jima"
+   },
+   "text": {
+    "ja": "入砂島（島）があります。",
+    "en": "Home to Irisuna-jima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1532472"
+   },
+   "verification": "wikidata",
+   "qid": "Q1532472"
+  },
+  {
+   "id": "47356-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "沖縄県の41市町村の中で最も狭い自治体です（約3.89 km²）。",
+    "en": "Tonaki is the smallest of the 41 municipalities of Okinawa Prefecture by area (about 3.89 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47356-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Tonaki shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47356-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は29もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 29 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47356-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47357": [
+  {
+   "id": "47357-site-Q1204188",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "南大東島",
+    "en": "Minamidaitō Island"
+   },
+   "text": {
+    "ja": "南大東島（島）があります。",
+    "en": "Home to Minamidaitō Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1204188"
+   },
+   "verification": "wikidata",
+   "qid": "Q1204188"
+  },
+  {
+   "id": "47357-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.65 km²で、沖縄県の41市町村中20番目の広さです。",
+    "en": "Minamidaito covers about 30.65 km², ranking 20 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47357-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Minamidaito shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47357-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47358": [
+  {
+   "id": "47358-site-Q109362343",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "北大東島のリン鉱山",
+    "en": "Kitadaitō phosphate mine"
+   },
+   "text": {
+    "ja": "北大東島のリン鉱山（廃鉱山）は国の史跡に指定されています。",
+    "en": "Kitadaitō phosphate mine, an abandoned mine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003973"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q109362343"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q109362343"
+  },
+  {
+   "id": "47358-site-Q1111504",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "北大東島",
+    "en": "Kitadaitō Island"
+   },
+   "text": {
+    "ja": "北大東島（島）があります。",
+    "en": "Home to Kitadaitō Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1111504"
+   },
+   "verification": "wikidata",
+   "qid": "Q1111504"
+  },
+  {
+   "id": "47358-site-Q139502",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖大東島",
+    "en": "Oki Daitō Island"
+   },
+   "text": {
+    "ja": "沖大東島（無人島）があります。",
+    "en": "Home to Oki Daitō Island (uninhabited island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q139502"
+   },
+   "verification": "wikidata",
+   "qid": "Q139502"
+  },
+  {
+   "id": "47358-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.12 km²で、沖縄県の41市町村中36番目の広さです。",
+    "en": "Kitadaito covers about 13.12 km², ranking 36 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47358-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Kitadaito shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47358-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は60もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 60 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47358-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47359": [
+  {
+   "id": "47359-site-Q390937",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊平屋伊是名諸島",
+    "en": "Iheya-Izena Islands"
+   },
+   "text": {
+    "ja": "伊平屋伊是名諸島（島嶼群）があります。",
+    "en": "Home to Iheya-Izena Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q390937"
+   },
+   "verification": "wikidata",
+   "qid": "Q390937"
+  },
+  {
+   "id": "47359-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.92 km²で、沖縄県の41市町村中25番目の広さです。",
+    "en": "Iheya covers about 21.92 km², ranking 25 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47359-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Iheya shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47359-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は47もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 47 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47359-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47360": [
+  {
+   "id": "47360-site-Q28224529",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "伊是名玉陵",
+    "en": "Izena Tamaudun"
+   },
+   "text": {
+    "ja": "伊是名玉陵（王陵）は国の重要文化財です。",
+    "en": "Izena Tamaudun, a royal tomb, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005026"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28224529"
+    }
+   ],
+   "period": {
+    "ja": "2017年指定",
+    "en": "designated 2017"
+   },
+   "verification": "official",
+   "qid": "Q28224529"
+  },
+  {
+   "id": "47360-site-Q390937",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "伊平屋伊是名諸島",
+    "en": "Iheya-Izena Islands"
+   },
+   "text": {
+    "ja": "伊平屋伊是名諸島（島嶼群）があります。",
+    "en": "Home to Iheya-Izena Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q390937"
+   },
+   "verification": "wikidata",
+   "qid": "Q390937"
+  },
+  {
+   "id": "47360-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.49 km²で、沖縄県の41市町村中33番目の広さです。",
+    "en": "Izena covers about 15.49 km², ranking 33 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47360-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Izena shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47360-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は49もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 49 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47360-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47361": [
+  {
+   "id": "47361-site-Q247515",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "久米島",
+    "en": "Kume Island"
+   },
+   "text": {
+    "ja": "久米島はラムサール条約の登録湿地です。",
+    "en": "Kume Island is a wetland of international importance listed under the Ramsar Convention."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q247515"
+   },
+   "verification": "wikidata",
+   "qid": "Q247515"
+  },
+  {
+   "id": "47361-site-Q20043998",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "具志川城",
+    "en": "Gushikawa Castle"
+   },
+   "text": {
+    "ja": "具志川城（軍事基地）は国の史跡に指定されています。",
+    "en": "Gushikawa Castle, a military base, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3057"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q20043998"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/206913"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q20043998"
+  },
+  {
+   "id": "47361-site-Q28154202",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "畳石",
+    "en": "Tatami-ishi"
+   },
+   "text": {
+    "ja": "畳石は国の天然記念物に指定されています。",
+    "en": "Tatami-ishi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003847"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q28154202"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q28154202"
+  },
+  {
+   "id": "47361-site-Q30926468",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宇江城城",
+    "en": "Uegusuku Castle"
+   },
+   "text": {
+    "ja": "宇江城城（グスク）は国の史跡に指定されています。",
+    "en": "Uegusuku Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003648"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q30926468"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/140627"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q30926468"
+  },
+  {
+   "id": "47361-site-Q20894739",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "上江洲家住宅",
+    "en": "Uezu House"
+   },
+   "text": {
+    "ja": "上江洲家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Uezu House, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20894739"
+   },
+   "verification": "wikidata",
+   "qid": "Q20894739"
+  },
+  {
+   "id": "47361-site-Q250462",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "硫黄鳥島",
+    "en": "Iōtorishima"
+   },
+   "text": {
+    "ja": "硫黄鳥島（火山島）があります。",
+    "en": "Home to Iōtorishima (volcanic island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q250462"
+   },
+   "verification": "wikidata",
+   "qid": "Q250462"
+  },
+  {
+   "id": "47361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約63.91 km²で、沖縄県の41市町村中8番目の広さです。",
+    "en": "Kumejima covers about 63.91 km², ranking 8 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47361-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Kumejima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47361-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は132もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 132 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47362": [
+  {
+   "id": "47362-site-Q794334",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄戦跡国定公園",
+    "en": "Okinawa Senseki Quasi-National Park"
+   },
+   "text": {
+    "ja": "沖縄戦跡国定公園（国定公園）があります。",
+    "en": "Home to Okinawa Senseki Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q794334"
+   },
+   "verification": "wikidata",
+   "qid": "Q794334"
+  },
+  {
+   "id": "47362-site-Q986790",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "沖縄海岸国定公園",
+    "en": "Okinawa Kaigan Quasi-National Park"
+   },
+   "text": {
+    "ja": "沖縄海岸国定公園（国定公園）があります。",
+    "en": "Home to Okinawa Kaigan Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q986790"
+   },
+   "verification": "wikidata",
+   "qid": "Q986790"
+  },
+  {
+   "id": "47362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.08 km²で、沖縄県の41市町村中22番目の広さです。",
+    "en": "Yaese covers about 27.08 km², ranking 22 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47362-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は48もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 48 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "島尻郡に属しています（同じ郡：与那原町、南風原町、渡嘉敷村、座間味村、粟国村 ほか6）。",
+    "en": "It belongs to 島尻郡 district, together with Yonabaru, Haebaru, Tokashiki, Zamami, Aguni and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸満市、豊見城市、南城市、南風原町 です。",
+    "en": "It shares land borders with Itoman, Tomigusuku, Nanjo, Haebaru."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47375": [
+  {
+   "id": "47375-site-Q700885",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "多良間島",
+    "en": "Tarama Island"
+   },
+   "text": {
+    "ja": "多良間島（島）があります。",
+    "en": "Home to Tarama Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q700885"
+   },
+   "verification": "wikidata",
+   "qid": "Q700885"
+  },
+  {
+   "id": "47375-site-Q709813",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "水納島",
+    "en": "Minna Island"
+   },
+   "text": {
+    "ja": "水納島（島）があります。",
+    "en": "Home to Minna Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q709813"
+   },
+   "verification": "wikidata",
+   "qid": "Q709813"
+  },
+  {
+   "id": "47375-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.09 km²で、沖縄県の41市町村中24番目の広さです。",
+    "en": "Tarama covers about 22.09 km², ranking 24 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47375-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Tarama shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47375-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "宮古郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 宮古郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47381": [
+  {
+   "id": "47381-site-Q432124",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "西表島",
+    "en": "Iriomote Island"
+   },
+   "text": {
+    "ja": "西表島（島）は、世界遺産「奄美大島、徳之島、沖縄島北部及び西表島」の構成資産です。",
+    "en": "Iriomote Island, an island, is a component of the UNESCO World Heritage Site “Amami-Ōshima Island, Tokunoshima Island, northern part of Okinawa Island, and Iriomote Island”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q432124"
+   },
+   "verification": "wikidata",
+   "qid": "Q432124"
+  },
+  {
+   "id": "47381-site-Q474560",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "竹富島",
+    "en": "Taketomi Island"
+   },
+   "text": {
+    "ja": "竹富島は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Taketomi Island is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q474560"
+   },
+   "verification": "wikidata",
+   "qid": "Q474560"
+  },
+  {
+   "id": "47381-site-Q11361159",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "下田原城",
+    "en": "Shimotabaru Castle"
+   },
+   "text": {
+    "ja": "下田原城（グスク）は国の史跡に指定されています。",
+    "en": "Shimotabaru Castle, a gusuku, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3366"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11361159"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11361159"
+  },
+  {
+   "id": "47381-site-Q703967",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "西表石垣国立公園",
+    "en": "Iriomote-Ishigaki National Park"
+   },
+   "text": {
+    "ja": "西表石垣国立公園（日本の国立公園）があります。",
+    "en": "Home to Iriomote-Ishigaki National Park (national park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q703967"
+   },
+   "verification": "wikidata",
+   "qid": "Q703967"
+  },
+  {
+   "id": "47381-site-Q697600",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "波照間島",
+    "en": "Hateruma Island"
+   },
+   "text": {
+    "ja": "波照間島（島）があります。",
+    "en": "Home to Hateruma Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q697600"
+   },
+   "verification": "wikidata",
+   "qid": "Q697600"
+  },
+  {
+   "id": "47381-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "沖縄県の41市町村の中で最も広い自治体です（約335.89 km²）。",
+    "en": "Taketomi is the largest of the 41 municipalities of Okinawa Prefecture by area (about 335.89 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47381-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Taketomi shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47381-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は169もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 169 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47381-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八重山郡に属しています（同じ郡：与那国町）。",
+    "en": "It belongs to 八重山郡 district, together with Yonaguni."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "47382": [
+  {
+   "id": "47382-site-Q18337414",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "ティンダバナ",
+    "en": "Tindabana"
+   },
+   "text": {
+    "ja": "ティンダバナは国の名勝に指定されています。",
+    "en": "Tindabana is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18337414"
+   },
+   "verification": "wikidata",
+   "qid": "Q18337414"
+  },
+  {
+   "id": "47382-site-Q220701",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "与那国島",
+    "en": "Yonaguni"
+   },
+   "text": {
+    "ja": "与那国島（島）があります。",
+    "en": "Home to Yonaguni (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q220701"
+   },
+   "verification": "wikidata",
+   "qid": "Q220701"
+  },
+  {
+   "id": "47382-site-Q995511",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "与那国島海底地形",
+    "en": "Yonaguni Monument"
+   },
+   "text": {
+    "ja": "与那国島海底地形（岩塊）があります。",
+    "en": "Home to Yonaguni Monument (rock formation)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q995511"
+   },
+   "verification": "wikidata",
+   "qid": "Q995511"
+  },
+  {
+   "id": "47382-site-Q5034876",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "西崎",
+    "en": "Cape Irizaki"
+   },
+   "text": {
+    "ja": "西崎（岬）があります。",
+    "en": "Home to Cape Irizaki (cape)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5034876"
+   },
+   "verification": "wikidata",
+   "qid": "Q5034876"
+  },
+  {
+   "id": "47382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約29.03 km²で、沖縄県の41市町村中21番目の広さです。",
+    "en": "Yonaguni covers about 29.03 km², ranking 21 of 41 in Okinawa Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47382-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Yonaguni shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47382-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は428もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 428 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "47382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "八重山郡に属しています（同じ郡：竹富町）。",
+    "en": "It belongs to 八重山郡 district, together with Taketomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

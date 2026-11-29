@@ -1,0 +1,2698 @@
+{
+ "42201": [
+  {
+   "id": "42201-site-Q285468",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "端島",
+    "en": "Hashima Island"
+   },
+   "text": {
+    "ja": "端島（島）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Hashima Island, an island, is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q285468"
+   },
+   "verification": "wikidata",
+   "qid": "Q285468"
+  },
+  {
+   "id": "42201-site-Q430626",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大浦天主堂",
+    "en": "Ōura Church"
+   },
+   "text": {
+    "ja": "大浦天主堂（カトリック教会の建築物）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Ōura Church, a Catholic church building, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q430626"
+   },
+   "period": {
+    "ja": "1933年指定",
+    "en": "designated 1933"
+   },
+   "verification": "wikidata",
+   "qid": "Q430626"
+  },
+  {
+   "id": "42201-site-Q63465",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "グラバー園",
+    "en": "Glover Garden"
+   },
+   "text": {
+    "ja": "グラバー園（博物館）は、世界遺産「明治日本の産業革命遺産 製鉄・鉄鋼、造船、石炭産業」の構成資産です。",
+    "en": "Glover Garden, a museum, is a component of the UNESCO World Heritage Site “Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63465"
+   },
+   "verification": "wikidata",
+   "qid": "Q63465"
+  },
+  {
+   "id": "42201-site-Q63208g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "崇福寺",
+    "en": "Sōfuku-ji Temple"
+   },
+   "text": {
+    "ja": "崇福寺には国宝に指定されたものが2件あります（崇福寺第一峰門、崇福寺大雄宝殿）。",
+    "en": "Sōfuku-ji Temple holds 2 designated National Treasures of Japan, including Daiippōmon, Sofukuji, Daiyūhōden, Sofukuji."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63208"
+   },
+   "period": {
+    "ja": "1629年",
+    "en": "1629"
+   },
+   "verification": "wikidata",
+   "qid": "Q63208"
+  },
+  {
+   "id": "42201-site-Q11407762",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "南山手",
+    "en": "Minami-Yamate"
+   },
+   "text": {
+    "ja": "南山手は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Minami-Yamate is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/36"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11407762"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192183"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11407762"
+  },
+  {
+   "id": "42201-site-Q113576865",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "樺島のオオウナギ生息地",
+    "en": "Kabashima no ounagi seisokuchi"
+   },
+   "text": {
+    "ja": "樺島のオオウナギ生息地は国の天然記念物に指定されています。",
+    "en": "Kabashima no ounagi seisokuchi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2741"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113576865"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192032"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q113576865"
+  },
+  {
+   "id": "42201-site-Q11675391",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鳴滝塾",
+    "en": "Narutaki-juku"
+   },
+   "text": {
+    "ja": "鳴滝塾は国の史跡に指定されています。",
+    "en": "Narutaki-juku is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11675391"
+   },
+   "verification": "wikidata",
+   "qid": "Q11675391"
+  },
+  {
+   "id": "42201-site-Q11511149",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧長崎英国領事館",
+    "en": "Former British Consulate, Nagasaki"
+   },
+   "text": {
+    "ja": "旧長崎英国領事館（在外公館庁舎）は国の重要文化財です。",
+    "en": "Former British Consulate, Nagasaki, a chancery, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511149"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511149"
+  },
+  {
+   "id": "42201-site-Q1099077",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "長崎原爆資料館",
+    "en": "Nagasaki Atomic Bomb Museum"
+   },
+   "text": {
+    "ja": "長崎原爆資料館（軍事博物館）があります。",
+    "en": "Home to Nagasaki Atomic Bomb Museum (military museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1099077"
+   },
+   "verification": "wikidata",
+   "qid": "Q1099077"
+  },
+  {
+   "id": "42201-born-Q272855",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "カズオ・イシグロ",
+    "en": "Kazuo Ishiguro"
+   },
+   "text": {
+    "ja": "カズオ・イシグロ（脚本家・著作家、1954年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuo Ishiguro (screenwriter, writer, b. 1954)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q272855"
+   },
+   "verification": "wikidata",
+   "qid": "Q272855"
+  },
+  {
+   "id": "42201-born-Q248141",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田麻也",
+    "en": "Maya Yoshida"
+   },
+   "text": {
+    "ja": "吉田麻也（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Maya Yoshida (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q248141"
+   },
+   "verification": "wikidata",
+   "qid": "Q248141"
+  },
+  {
+   "id": "42201-born-Q205967",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山村和也",
+    "en": "Kazuya Yamamura"
+   },
+   "text": {
+    "ja": "山村和也（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuya Yamamura (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q205967"
+   },
+   "verification": "wikidata",
+   "qid": "Q205967"
+  },
+  {
+   "id": "42201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約406.83 km²で、長崎県の21市町村中4番目の広さです。",
+    "en": "Nagasaki covers about 406.83 km², ranking 4 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42201-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は2,243もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 2,243 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 諫早市、西海市、長与町、時津町 です。",
+    "en": "It shares land borders with Isahaya, Saikai, Nagayo, Togitsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42202": [
+  {
+   "id": "42202-site-Q11678145",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "黒島",
+    "en": "Kuroshima"
+   },
+   "text": {
+    "ja": "黒島（島）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Kuroshima, an island, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11678145"
+   },
+   "verification": "wikidata",
+   "qid": "Q11678145"
+  },
+  {
+   "id": "42202-site-Q11678150",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "黒島天主堂",
+    "en": "Kuroshima Church"
+   },
+   "text": {
+    "ja": "黒島天主堂（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Kuroshima Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11678150"
+   },
+   "period": {
+    "ja": "1998年指定",
+    "en": "designated 1998"
+   },
+   "verification": "wikidata",
+   "qid": "Q11678150"
+  },
+  {
+   "id": "42202-site-Q11591408",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "福井洞窟",
+    "en": "Fukui Cave"
+   },
+   "text": {
+    "ja": "福井洞窟は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Fukui Cave is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2778"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11591408"
+    }
+   ],
+   "period": {
+    "ja": "2024年指定",
+    "en": "designated 2024"
+   },
+   "verification": "official",
+   "qid": "Q11591408"
+  },
+  {
+   "id": "42202-site-Q11554903",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "泉福寺洞窟",
+    "en": "Senpukuji Cave"
+   },
+   "text": {
+    "ja": "泉福寺洞窟（洞窟）は国の史跡に指定されています。",
+    "en": "Senpukuji Cave, a cave, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2788"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11554903"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11554903"
+  },
+  {
+   "id": "42202-site-Q140429382",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "丸出山砲台跡",
+    "en": "Marudeyama Battery"
+   },
+   "text": {
+    "ja": "丸出山砲台跡は文化庁の日本遺産に認定されています。",
+    "en": "Marudeyama Battery is recognised as Japan Heritage by the Agency for Cultural Affairs."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q140429382"
+   },
+   "verification": "wikidata",
+   "qid": "Q140429382"
+  },
+  {
+   "id": "42202-site-Q11629089",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西海橋",
+    "en": "Saikai Bridge"
+   },
+   "text": {
+    "ja": "西海橋（アーチ橋）は国の重要文化財です。",
+    "en": "Saikai Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005318"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11629089"
+    }
+   ],
+   "period": {
+    "ja": "2020年指定",
+    "en": "designated 2020"
+   },
+   "verification": "official",
+   "qid": "Q11629089"
+  },
+  {
+   "id": "42202-site-Q1191845",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ハウステンボス",
+    "en": "Huis Ten Bosch"
+   },
+   "text": {
+    "ja": "ハウステンボス（遊園地）があります。",
+    "en": "Home to Huis Ten Bosch (amusement park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191845"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191845"
+  },
+  {
+   "id": "42202-site-Q1043953",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "九十九島",
+    "en": "Kujūku Islands"
+   },
+   "text": {
+    "ja": "九十九島（島嶼群）があります。",
+    "en": "Home to Kujūku Islands (island group)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1043953"
+   },
+   "verification": "wikidata",
+   "qid": "Q1043953"
+  },
+  {
+   "id": "42202-site-Q11449014",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "宇久島",
+    "en": "Uku Island"
+   },
+   "text": {
+    "ja": "宇久島（島）があります。",
+    "en": "Home to Uku Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11449014"
+   },
+   "verification": "wikidata",
+   "qid": "Q11449014"
+  },
+  {
+   "id": "42202-born-Q380265",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村上龍",
+    "en": "Ryū Murakami"
+   },
+   "text": {
+    "ja": "村上龍（脚本家・著作家、1952年生まれ）の出生地です。",
+    "en": "Birthplace of Ryū Murakami (screenwriter, writer, b. 1952)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q380265"
+   },
+   "verification": "wikidata",
+   "qid": "Q380265"
+  },
+  {
+   "id": "42202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約427.17 km²で、長崎県の21市町村中2番目の広さです。",
+    "en": "Sasebo covers about 427.17 km², ranking 2 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は953もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 953 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊万里市、有田町、平戸市、松浦市、川棚町、波佐見町 ほか1 です。",
+    "en": "It shares land borders with Imari, Arita, Hirado, Matsuura, Kawatana, Hasami and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42203": [
+  {
+   "id": "42203-site-Q620860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雲仙岳",
+    "en": "Mount Unzen"
+   },
+   "text": {
+    "ja": "雲仙岳は国の特別名勝に指定されています。",
+    "en": "Mount Unzen is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2745"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q620860"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q620860"
+  },
+  {
+   "id": "42203-site-Q1322463",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "島原城",
+    "en": "Shimabara Castle"
+   },
+   "text": {
+    "ja": "島原城（日本の城）があります。",
+    "en": "Home to Shimabara Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1322463"
+   },
+   "period": {
+    "ja": "1618年",
+    "en": "1618"
+   },
+   "verification": "wikidata",
+   "qid": "Q1322463"
+  },
+  {
+   "id": "42203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約83.19 km²で、長崎県の21市町村中14番目の広さです。",
+    "en": "Shimabara covers about 83.19 km², ranking 14 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は54もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 54 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 雲仙市、南島原市 です。",
+    "en": "It shares land borders with Unzen, Minamishimabara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42204": [
+  {
+   "id": "42204-site-Q6958603",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "長崎県立総合運動公園陸上競技場",
+    "en": "Nagasaki Athletic Stadium"
+   },
+   "text": {
+    "ja": "長崎県立総合運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Nagasaki Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6958603"
+   },
+   "verification": "wikidata",
+   "qid": "Q6958603"
+  },
+  {
+   "id": "42204-site-Q1649855",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "諫早公園",
+    "en": "Isahaya Park"
+   },
+   "text": {
+    "ja": "諫早公園（公園）があります。",
+    "en": "Home to Isahaya Park (park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1649855"
+   },
+   "verification": "wikidata",
+   "qid": "Q1649855"
+  },
+  {
+   "id": "42204-site-Q11329427",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "多良岳",
+    "en": "Tara-dake"
+   },
+   "text": {
+    "ja": "多良岳（山）があります。",
+    "en": "Home to Tara-dake (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11329427"
+   },
+   "verification": "wikidata",
+   "qid": "Q11329427"
+  },
+  {
+   "id": "42204-born-Q738376",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "梅崎司",
+    "en": "Tsukasa Umesaki"
+   },
+   "text": {
+    "ja": "梅崎司（サッカー選手、1987年生まれ）の出生地です。",
+    "en": "Birthplace of Tsukasa Umesaki (association football player, b. 1987)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q738376"
+   },
+   "verification": "wikidata",
+   "qid": "Q738376"
+  },
+  {
+   "id": "42204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約342.74 km²で、長崎県の21市町村中5番目の広さです。",
+    "en": "Isahaya covers about 342.74 km², ranking 5 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42204-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は53もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 53 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 太良町、長崎市、大村市、雲仙市、長与町 です。",
+    "en": "It shares land borders with Tara, Nagasaki, Omura, Unzen, Nagayo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42205": [
+  {
+   "id": "42205-site-Q140329253",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "旧円融寺庭園",
+    "en": "Former Enyū-ji Temple Garden"
+   },
+   "text": {
+    "ja": "旧円融寺庭園は国の名勝に指定されています。",
+    "en": "Former Enyū-ji Temple Garden is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2776"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q140329253"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139837"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q140329253"
+  },
+  {
+   "id": "42205-site-Q1028562",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "玖島城",
+    "en": "Kushima Castle"
+   },
+   "text": {
+    "ja": "玖島城（日本の城）があります。",
+    "en": "Home to Kushima Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1028562"
+   },
+   "period": {
+    "ja": "1599年",
+    "en": "1599"
+   },
+   "verification": "wikidata",
+   "qid": "Q1028562"
+  },
+  {
+   "id": "42205-born-Q1936356",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "長岡半太郎",
+    "en": "Nagaoka Hantarō"
+   },
+   "text": {
+    "ja": "長岡半太郎（政治家・物理学者、1865年生まれ）の出生地です。",
+    "en": "Birthplace of Nagaoka Hantarō (politician, physicist, b. 1865)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1936356"
+   },
+   "verification": "wikidata",
+   "qid": "Q1936356"
+  },
+  {
+   "id": "42205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約127.08 km²で、長崎県の21市町村中13番目の広さです。",
+    "en": "Omura covers about 127.08 km², ranking 13 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿島市、嬉野市、太良町、諫早市、東彼杵町 です。",
+    "en": "It shares land borders with Kashima, Ureshino, Tara, Isahaya, Higashisonogi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42207": [
+  {
+   "id": "42207-site-Q11450944",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "安満岳",
+    "en": "Mount Yasuman"
+   },
+   "text": {
+    "ja": "安満岳（山）は、世界遺産の構成資産です。",
+    "en": "Mount Yasuman, a mountain, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11450944"
+   },
+   "verification": "wikidata",
+   "qid": "Q11450944"
+  },
+  {
+   "id": "42207-site-Q21653863",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "中江ノ島",
+    "en": "Nakaenoshima"
+   },
+   "text": {
+    "ja": "中江ノ島（無人島）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Nakaenoshima, an uninhabited island, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653863"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653863"
+  },
+  {
+   "id": "42207-site-Q21652749",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "春日集落",
+    "en": "Kasuga Village"
+   },
+   "text": {
+    "ja": "春日集落は、世界遺産の構成資産です。",
+    "en": "Kasuga Village is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21652749"
+   },
+   "verification": "wikidata",
+   "qid": "Q21652749"
+  },
+  {
+   "id": "42207-site-Q11434917",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大島村神浦",
+    "en": "Kōnoura"
+   },
+   "text": {
+    "ja": "大島村神浦は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kōnoura is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000086"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11434917"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/197050"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11434917"
+  },
+  {
+   "id": "42207-site-Q1019313",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "平戸島",
+    "en": "Hirado Island"
+   },
+   "text": {
+    "ja": "平戸島は国の重要文化的景観に選定されています。",
+    "en": "Hirado Island is designated an Important Cultural Landscape of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1019313"
+   },
+   "verification": "wikidata",
+   "qid": "Q1019313"
+  },
+  {
+   "id": "42207-site-Q126902601",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平戸オランダ商館",
+    "en": "Hirado Dutch Trading Post"
+   },
+   "text": {
+    "ja": "平戸オランダ商館は国の史跡に指定されています。",
+    "en": "Hirado Dutch Trading Post is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q126902601"
+   },
+   "verification": "wikidata",
+   "qid": "Q126902601"
+  },
+  {
+   "id": "42207-site-Q11678083",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "黒子島",
+    "en": "Kurokoshima"
+   },
+   "text": {
+    "ja": "黒子島は国の天然記念物に指定されています。",
+    "en": "Kurokoshima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11678083"
+   },
+   "verification": "wikidata",
+   "qid": "Q11678083"
+  },
+  {
+   "id": "42207-site-Q11576769",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "田平天主堂",
+    "en": "Tabira Catholic Church"
+   },
+   "text": {
+    "ja": "田平天主堂（カトリック教会の建築物）は国の重要文化財です。",
+    "en": "Tabira Catholic Church, a Catholic church building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3844"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11576769"
+    }
+   ],
+   "period": {
+    "ja": "2003年指定",
+    "en": "designated 2003"
+   },
+   "verification": "official",
+   "qid": "Q11576769"
+  },
+  {
+   "id": "42207-site-Q11484005",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "幸橋",
+    "en": "Saiwai Bridge"
+   },
+   "text": {
+    "ja": "幸橋（人道橋）は国の重要文化財です。",
+    "en": "Saiwai Bridge, a footbridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11484005"
+   },
+   "period": {
+    "ja": "1669年",
+    "en": "1669"
+   },
+   "verification": "wikidata",
+   "qid": "Q11484005"
+  },
+  {
+   "id": "42207-site-Q1191029",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "平戸城",
+    "en": "Hirado Castle"
+   },
+   "text": {
+    "ja": "平戸城（日本の城）があります。",
+    "en": "Home to Hirado Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1191029"
+   },
+   "period": {
+    "ja": "1718年",
+    "en": "1718"
+   },
+   "verification": "wikidata",
+   "qid": "Q1191029"
+  },
+  {
+   "id": "42207-born-Q2099212",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前川和也",
+    "en": "Kazuya Maekawa"
+   },
+   "text": {
+    "ja": "前川和也（サッカー選手、1968年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuya Maekawa (association football player, b. 1968)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2099212"
+   },
+   "verification": "wikidata",
+   "qid": "Q2099212"
+  },
+  {
+   "id": "42207-born-Q197615",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鄭成功",
+    "en": "Koxinga"
+   },
+   "text": {
+    "ja": "鄭成功（政治家・反乱者、1624年生まれ）の出生地です。",
+    "en": "Birthplace of Koxinga (politician, rebel, b. 1624)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q197615"
+   },
+   "verification": "wikidata",
+   "qid": "Q197615"
+  },
+  {
+   "id": "42207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約235.75 km²で、長崎県の21市町村中7番目の広さです。",
+    "en": "Hirado covers about 235.75 km², ranking 7 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42207-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は591もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 591 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐世保市、松浦市 です。",
+    "en": "It shares land borders with Sasebo, Matsuura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42208": [
+  {
+   "id": "42208-site-Q17226122",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鷹島神崎遺跡",
+    "en": "Takashima Kōzaki Site"
+   },
+   "text": {
+    "ja": "鷹島神崎遺跡（海底遺跡）は国の史跡に指定されています。",
+    "en": "Takashima Kōzaki Site, an underwater archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003771"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17226122"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17226122"
+  },
+  {
+   "id": "42208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約130.89 km²で、長崎県の21市町村中12番目の広さです。",
+    "en": "Matsuura covers about 130.89 km², ranking 12 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42208-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は200もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 200 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊万里市、佐世保市、平戸市 です。",
+    "en": "It shares land borders with Imari, Sasebo, Hirado."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42209": [
+  {
+   "id": "42209-site-Q11647684",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金田城",
+    "en": "Kaneda Castle"
+   },
+   "text": {
+    "ja": "金田城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Kaneda Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2782"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11647684"
+    }
+   ],
+   "period": {
+    "ja": "1982年指定",
+    "en": "designated 1982"
+   },
+   "verification": "official",
+   "qid": "Q11647684"
+  },
+  {
+   "id": "42209-site-Q10854965",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "金石城",
+    "en": "Kaneishi Castle"
+   },
+   "text": {
+    "ja": "金石城（日本の城）は国の史跡に指定されています。",
+    "en": "Kaneishi Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2790"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q10854965"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/164041"
+    }
+   ],
+   "period": {
+    "ja": "1528年",
+    "en": "1528"
+   },
+   "verification": "official",
+   "qid": "Q10854965"
+  },
+  {
+   "id": "42209-site-Q22119911",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "根曽古墳群",
+    "en": "Neso Kofun Cluster"
+   },
+   "text": {
+    "ja": "根曽古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Neso Kofun Cluster, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2773"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q22119911"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/139634"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q22119911"
+  },
+  {
+   "id": "42209-site-Q11560933",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "清水山城",
+    "en": "Shimizuyama Castle"
+   },
+   "text": {
+    "ja": "清水山城（日本の城）は国の史跡に指定されています。",
+    "en": "Shimizuyama Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11560933"
+   },
+   "verification": "wikidata",
+   "qid": "Q11560933"
+  },
+  {
+   "id": "42209-site-Q52051",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "対馬",
+    "en": "Tsushima Island"
+   },
+   "text": {
+    "ja": "対馬（島）があります。",
+    "en": "Home to Tsushima Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q52051"
+   },
+   "verification": "wikidata",
+   "qid": "Q52051"
+  },
+  {
+   "id": "42209-site-Q4812258",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅茅湾",
+    "en": "Asō Bay"
+   },
+   "text": {
+    "ja": "浅茅湾（湾）があります。",
+    "en": "Home to Asō Bay (bay)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4812258"
+   },
+   "verification": "wikidata",
+   "qid": "Q4812258"
+  },
+  {
+   "id": "42209-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "長崎県の21市町村の中で最も広い自治体です（約709.15 km²）。",
+    "en": "Tsushima is the largest of the 21 municipalities of Nagasaki Prefecture by area (about 709.15 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42209-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Tsushima shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42209-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は519もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 519 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42210": [
+  {
+   "id": "42210-site-Q11409340",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "原の辻遺跡",
+    "en": "Harunotsuji Site"
+   },
+   "text": {
+    "ja": "原の辻遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Harunotsuji Site is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2791"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11409340"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192082"
+    }
+   ],
+   "period": {
+    "ja": "2000年指定",
+    "en": "designated 2000"
+   },
+   "verification": "official",
+   "qid": "Q11409340"
+  },
+  {
+   "id": "42210-site-Q11400349",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "勝本城",
+    "en": "Katsumoto Castle"
+   },
+   "text": {
+    "ja": "勝本城（日本の城）は国の史跡に指定されています。",
+    "en": "Katsumoto Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3334"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11400349"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/163028"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11400349"
+  },
+  {
+   "id": "42210-site-Q494914",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "壱岐島",
+    "en": "Iki Island"
+   },
+   "text": {
+    "ja": "壱岐島（島）があります。",
+    "en": "Home to Iki Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q494914"
+   },
+   "verification": "wikidata",
+   "qid": "Q494914"
+  },
+  {
+   "id": "42210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約139.78 km²で、長崎県の21市町村中11番目の広さです。",
+    "en": "Iki covers about 139.78 km², ranking 11 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42210-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Iki shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42210-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,184もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,184 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42211": [
+  {
+   "id": "42211-site-Q5366860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "久賀島",
+    "en": "Hisaka Island"
+   },
+   "text": {
+    "ja": "久賀島（島）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Hisaka Island, an island, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5366860"
+   },
+   "verification": "wikidata",
+   "qid": "Q5366860"
+  },
+  {
+   "id": "42211-site-Q11550607",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "江上天主堂",
+    "en": "Egami Church"
+   },
+   "text": {
+    "ja": "江上天主堂（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Egami Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11550607"
+   },
+   "period": {
+    "ja": "2008年指定",
+    "en": "designated 2008"
+   },
+   "verification": "wikidata",
+   "qid": "Q11550607"
+  },
+  {
+   "id": "42211-site-Q11372679",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧五輪教会堂",
+    "en": "Former Gorin Church"
+   },
+   "text": {
+    "ja": "旧五輪教会堂（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Former Gorin Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11372679"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/196200"
+    }
+   ],
+   "period": {
+    "ja": "1999年指定",
+    "en": "designated 1999"
+   },
+   "verification": "wikidata",
+   "qid": "Q11372679"
+  },
+  {
+   "id": "42211-site-Q491950",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "男女群島",
+    "en": "Danjo Islands"
+   },
+   "text": {
+    "ja": "男女群島は国の天然記念物に指定されています。",
+    "en": "Danjo Islands is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2769"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q491950"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q491950"
+  },
+  {
+   "id": "42211-site-Q858292",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "福江島",
+    "en": "Fukue Island"
+   },
+   "text": {
+    "ja": "福江島（島）があります。",
+    "en": "Home to Fukue Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q858292"
+   },
+   "verification": "wikidata",
+   "qid": "Q858292"
+  },
+  {
+   "id": "42211-site-Q5366335",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "奈留島",
+    "en": "Naru Island"
+   },
+   "text": {
+    "ja": "奈留島（島）があります。",
+    "en": "Home to Naru Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5366335"
+   },
+   "verification": "wikidata",
+   "qid": "Q5366335"
+  },
+  {
+   "id": "42211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約421.31 km²で、長崎県の21市町村中3番目の広さです。",
+    "en": "Goto covers about 421.31 km², ranking 3 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42211-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Goto shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,674もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,674 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42212": [
+  {
+   "id": "42212-site-Q133514528",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "ホゲット石鍋製作遺跡",
+    "en": "Hogetto Stone Vessel Production Site"
+   },
+   "text": {
+    "ja": "ホゲット石鍋製作遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hogetto Stone Vessel Production Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2781"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q133514528"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/192072"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q133514528"
+  },
+  {
+   "id": "42212-site-Q11629089",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "西海橋",
+    "en": "Saikai Bridge"
+   },
+   "text": {
+    "ja": "西海橋（アーチ橋）は国の重要文化財です。",
+    "en": "Saikai Bridge, an arch bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11629089"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00005318"
+    }
+   ],
+   "period": {
+    "ja": "1955年",
+    "en": "1955"
+   },
+   "verification": "wikidata",
+   "qid": "Q11629089"
+  },
+  {
+   "id": "42212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約242.64 km²で、長崎県の21市町村中6番目の広さです。",
+    "en": "Saikai covers about 242.64 km², ranking 6 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は525もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 525 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長崎市 です。",
+    "en": "It shares land borders with Nagasaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42213": [
+  {
+   "id": "42213-site-Q620860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雲仙岳",
+    "en": "Mount Unzen"
+   },
+   "text": {
+    "ja": "雲仙岳は国の特別名勝に指定されています。",
+    "en": "Mount Unzen is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2745"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q620860"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q620860"
+  },
+  {
+   "id": "42213-site-Q11588689",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "神代小路",
+    "en": "Kōjirokūji"
+   },
+   "text": {
+    "ja": "神代小路は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kōjirokūji is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000071"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11588689"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188526"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11588689"
+  },
+  {
+   "id": "42213-site-Q11421366",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "国見神代小路歴史文化公園鍋島邸",
+    "en": "Kōjirokūji Nabeshima Family Residence"
+   },
+   "text": {
+    "ja": "国見神代小路歴史文化公園鍋島邸（歴史的家屋）は国の重要文化財です。",
+    "en": "Kōjirokūji Nabeshima Family Residence, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11421366"
+   },
+   "verification": "wikidata",
+   "qid": "Q11421366"
+  },
+  {
+   "id": "42213-born-Q982168",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "徳永悠平",
+    "en": "Yuhei Tokunaga"
+   },
+   "text": {
+    "ja": "徳永悠平（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Yuhei Tokunaga (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982168"
+   },
+   "verification": "wikidata",
+   "qid": "Q982168"
+  },
+  {
+   "id": "42213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.89 km²で、長崎県の21市町村中8番目の広さです。",
+    "en": "Unzen covers about 214.89 km², ranking 8 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島原市、諫早市、南島原市 です。",
+    "en": "It shares land borders with Shimabara, Isahaya, Minamishimabara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42214": [
+  {
+   "id": "42214-site-Q2498312",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "原城",
+    "en": "Hara Castle"
+   },
+   "text": {
+    "ja": "原城（日本の城）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Hara Castle, a Japanese castle, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2498312"
+   },
+   "period": {
+    "ja": "1496年",
+    "en": "1496"
+   },
+   "verification": "wikidata",
+   "qid": "Q2498312"
+  },
+  {
+   "id": "42214-site-Q620860",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "雲仙岳",
+    "en": "Mount Unzen"
+   },
+   "text": {
+    "ja": "雲仙岳は国の特別名勝に指定されています。",
+    "en": "Mount Unzen is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/2745"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q620860"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q620860"
+  },
+  {
+   "id": "42214-site-Q1026929",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "日野江城",
+    "en": "Hinoe Castle"
+   },
+   "text": {
+    "ja": "日野江城（日本の城）は国の史跡に指定されています。",
+    "en": "Hinoe Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1026929"
+   },
+   "period": {
+    "ja": "1210年",
+    "en": "1210"
+   },
+   "verification": "wikidata",
+   "qid": "Q1026929"
+  },
+  {
+   "id": "42214-born-Q1365312",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高木琢也",
+    "en": "Takuya Takagi"
+   },
+   "text": {
+    "ja": "高木琢也（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Takuya Takagi (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1365312"
+   },
+   "verification": "wikidata",
+   "qid": "Q1365312"
+  },
+  {
+   "id": "42214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約170.63 km²で、長崎県の21市町村中10番目の広さです。",
+    "en": "Minamishimabara covers about 170.63 km², ranking 10 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は66もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 66 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 島原市、雲仙市 です。",
+    "en": "It shares land borders with Shimabara, Unzen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42307": [
+  {
+   "id": "42307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約28.81 km²で、長崎県の21市町村中19番目の広さです。",
+    "en": "Nagayo covers about 28.81 km², ranking 19 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西彼杵郡に属しています（同じ郡：時津町）。",
+    "en": "It belongs to 西彼杵郡 district, together with Togitsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長崎市、諫早市、時津町 です。",
+    "en": "It shares land borders with Nagasaki, Isahaya, Togitsu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42308": [
+  {
+   "id": "42308-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "長崎県の21市町村の中で最も狭い自治体です（約21 km²）。",
+    "en": "Togitsu is the smallest of the 21 municipalities of Nagasaki Prefecture by area (about 21 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42308-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西彼杵郡に属しています（同じ郡：長与町）。",
+    "en": "It belongs to 西彼杵郡 district, together with Nagayo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42308-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長崎市、長与町 です。",
+    "en": "It shares land borders with Nagasaki, Nagayo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42321": [
+  {
+   "id": "42321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約74.49 km²で、長崎県の21市町村中15番目の広さです。",
+    "en": "Higashisonogi covers about 74.49 km², ranking 15 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東彼杵郡に属しています（同じ郡：川棚町、波佐見町）。",
+    "en": "It belongs to 東彼杵郡 district, together with Kawatana, Hasami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬉野市、大村市、川棚町 です。",
+    "en": "It shares land borders with Ureshino, Omura, Kawatana."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42322": [
+  {
+   "id": "42322-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約37.35 km²で、長崎県の21市町村中17番目の広さです。",
+    "en": "Kawatana covers about 37.35 km², ranking 17 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42322-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東彼杵郡に属しています（同じ郡：東彼杵町、波佐見町）。",
+    "en": "It belongs to 東彼杵郡 district, together with Higashisonogi, Hasami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42322-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬉野市、佐世保市、東彼杵町、波佐見町 です。",
+    "en": "It shares land borders with Ureshino, Sasebo, Higashisonogi, Hasami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42323": [
+  {
+   "id": "42323-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.15 km²で、長崎県の21市町村中16番目の広さです。",
+    "en": "Hasami covers about 56.15 km², ranking 16 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42323-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東彼杵郡に属しています（同じ郡：東彼杵町、川棚町）。",
+    "en": "It belongs to 東彼杵郡 district, together with Higashisonogi, Kawatana."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42323-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 武雄市、嬉野市、有田町、佐世保市、川棚町 です。",
+    "en": "It shares land borders with Takeo, Ureshino, Arita, Sasebo, Kawatana."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42383": [
+  {
+   "id": "42383-site-Q10856210",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "野崎島",
+    "en": "Nozaki Island"
+   },
+   "text": {
+    "ja": "野崎島（島）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Nozaki Island, an island, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856210"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856210"
+  },
+  {
+   "id": "42383-site-Q11646223",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧野首教会",
+    "en": "Former Nokubi Church"
+   },
+   "text": {
+    "ja": "旧野首教会（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Former Nokubi Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11646223"
+   },
+   "period": {
+    "ja": "1908年",
+    "en": "1908"
+   },
+   "verification": "wikidata",
+   "qid": "Q11646223"
+  },
+  {
+   "id": "42383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.57 km²で、長崎県の21市町村中20番目の広さです。",
+    "en": "Ojika covers about 25.57 km², ranking 20 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42383-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Ojika shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42383-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は220もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 220 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北松浦郡に属しています（同じ郡：佐々町）。",
+    "en": "It belongs to 北松浦郡 district, together with Saza."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42391": [
+  {
+   "id": "42391-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約32.35 km²で、長崎県の21市町村中18番目の広さです。",
+    "en": "Saza covers about 32.35 km², ranking 18 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42391-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北松浦郡に属しています（同じ郡：小値賀町）。",
+    "en": "It belongs to 北松浦郡 district, together with Ojika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42391-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 佐世保市 です。",
+    "en": "It shares land borders with Sasebo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "42411": [
+  {
+   "id": "42411-site-Q11664924",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "頭ヶ島天主堂",
+    "en": "Kashiragashima Church"
+   },
+   "text": {
+    "ja": "頭ヶ島天主堂（カトリック教会の建築物）は、世界遺産の構成資産です。",
+    "en": "Kashiragashima Church, a Catholic church building, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11664924"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/176952"
+    }
+   ],
+   "period": {
+    "ja": "2001年指定",
+    "en": "designated 2001"
+   },
+   "verification": "wikidata",
+   "qid": "Q11664924"
+  },
+  {
+   "id": "42411-site-Q11664922",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "頭ヶ島",
+    "en": "Kashiragashima"
+   },
+   "text": {
+    "ja": "頭ヶ島（島）は、世界遺産「長崎と天草地方の潜伏キリシタン関連遺産」の構成資産です。",
+    "en": "Kashiragashima, an island, is a component of the UNESCO World Heritage Site “Hidden Christian Sites in the Nagasaki Region”."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11664922"
+   },
+   "verification": "wikidata",
+   "qid": "Q11664922"
+  },
+  {
+   "id": "42411-site-Q135855553",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "奈良尾のアコウ",
+    "en": null
+   },
+   "text": {
+    "ja": "奈良尾のアコウは国の天然記念物に指定されています。",
+    "en": "奈良尾のアコウ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q135855553"
+   },
+   "more": [
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/173355"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q135855553"
+  },
+  {
+   "id": "42411-site-Q11662623",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "青砂ヶ浦天主堂",
+    "en": "Aosagaura Church"
+   },
+   "text": {
+    "ja": "青砂ヶ浦天主堂（カトリック教会の建築物）は国の重要文化財です。",
+    "en": "Aosagaura Church, a Catholic church building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3714"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11662623"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148911"
+    }
+   ],
+   "period": {
+    "ja": "2001年指定",
+    "en": "designated 2001"
+   },
+   "verification": "official",
+   "qid": "Q11662623"
+  },
+  {
+   "id": "42411-site-Q5366388",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "中通島",
+    "en": "Nakadōri Island"
+   },
+   "text": {
+    "ja": "中通島（島）があります。",
+    "en": "Home to Nakadōri Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5366388"
+   },
+   "verification": "wikidata",
+   "qid": "Q5366388"
+  },
+  {
+   "id": "42411-site-Q858061",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "若松島",
+    "en": "Wakamatsu Island"
+   },
+   "text": {
+    "ja": "若松島（島）があります。",
+    "en": "Home to Wakamatsu Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q858061"
+   },
+   "verification": "wikidata",
+   "qid": "Q858061"
+  },
+  {
+   "id": "42411-born-Q2422053",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "前田万葉",
+    "en": "Thomas Aquino Man’yō Maeda"
+   },
+   "text": {
+    "ja": "前田万葉（カトリック教会の司祭・司教、1949年生まれ）の出生地です。",
+    "en": "Birthplace of Thomas Aquino Man’yō Maeda (Catholic priest, Catholic bishop, b. 1949)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2422053"
+   },
+   "verification": "wikidata",
+   "qid": "Q2422053"
+  },
+  {
+   "id": "42411-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.59 km²で、長崎県の21市町村中9番目の広さです。",
+    "en": "Shinkamigoto covers about 214.59 km², ranking 9 of 21 in Nagasaki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42411-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Shinkamigoto shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42411-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は856もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 856 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "42411-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南松浦郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 南松浦郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

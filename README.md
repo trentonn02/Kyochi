@@ -82,5 +82,5 @@ Two topology-preserving levels are generated with mapshaper: ~250 m (national ov
 * **National statistics map** frames 122.8°E–146°E: 南鳥島 and 沖ノ鳥島 (both part of 小笠原村, coloured with it) are outside that frame; they appear in the Tokyo prefecture map insets.
 * **Areas** are computed from the N03 polygons (approximate), not the official 国土地理院 面積調.
 * **Readings** come from the R6.1.1 総務省 list; one glyph variant is noted (`data/readings-overrides.json`: 檮原町/梼原町). Long-vowel ー display is a pronunciation aid and is approximate across morpheme boundaries.
-* **Facts**: 10,810 facts. Dataset facts (area rank, islands, 郡, neighbours, wards) are derived from N03; Wikidata facts (population, people born there, notable places, twin cities, highest point) link to their Wikidata item and are labelled as community-sourced. No hand-written facts were added — `data/facts-curated.json` is the place for verified ones (with source URLs). 7 units have only dataset facts.
+* **Facts**: editable JSON in `data/facts/` compiled by `npm run data:facts` into `public/data/facts.json`; each fact has a category, priority and source. CSV/Excel datasets can be imported with `scripts/import-facts.mjs`. See `data/facts/README.md`.
 * English names come from Wikidata labels (1,917 units) with Hepburn fallback (8).

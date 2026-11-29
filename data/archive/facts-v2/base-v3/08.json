@@ -1,0 +1,2757 @@
+{
+ "08201": [
+  {
+   "id": "08201-site-Q107044861",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "韴霊剣",
+    "en": "Futsu no Mitama no Tsurugi"
+   },
+   "text": {
+    "ja": "韴霊剣（直刀）は国宝に指定されています。",
+    "en": "Futsu no Mitama no Tsurugi, a chokutō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/467"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044861"
+    }
+   ],
+   "period": {
+    "ja": "1917年指定",
+    "en": "designated 1917"
+   },
+   "verification": "official",
+   "qid": "Q107044861"
+  },
+  {
+   "id": "08201-site-Q71952",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "偕楽園",
+    "en": "Kairaku-en"
+   },
+   "text": {
+    "ja": "偕楽園（大名庭園）は国の史跡に指定されています。",
+    "en": "Kairaku-en, a daimyō garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/426"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q71952"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q71952"
+  },
+  {
+   "id": "08201-site-Q848997",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "水戸城",
+    "en": "Mito Castle"
+   },
+   "text": {
+    "ja": "水戸城（日本の城）があります。",
+    "en": "Home to Mito Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q848997"
+   },
+   "period": {
+    "ja": "1190年",
+    "en": "1190"
+   },
+   "verification": "wikidata",
+   "qid": "Q848997"
+  },
+  {
+   "id": "08201-site-Q3530470",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "常磐神社",
+    "en": "Tokiwa Shrine"
+   },
+   "text": {
+    "ja": "常磐神社（神社）があります。",
+    "en": "Home to Tokiwa Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3530470"
+   },
+   "period": {
+    "ja": "1874年",
+    "en": "1874"
+   },
+   "verification": "wikidata",
+   "qid": "Q3530470"
+  },
+  {
+   "id": "08201-site-Q11548615",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "水戸市立競技場",
+    "en": "K's denki Stadium Mito"
+   },
+   "text": {
+    "ja": "水戸市立競技場（スタジアム）があります。",
+    "en": "Home to K's denki Stadium Mito (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11548615"
+   },
+   "verification": "wikidata",
+   "qid": "Q11548615"
+  },
+  {
+   "id": "08201-born-Q509079",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大津祐樹",
+    "en": "Yuki Otsu"
+   },
+   "text": {
+    "ja": "大津祐樹（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Yuki Otsu (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q509079"
+   },
+   "verification": "wikidata",
+   "qid": "Q509079"
+  },
+  {
+   "id": "08201-born-Q62085431",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "上田綺世",
+    "en": "Ayase Ueda"
+   },
+   "text": {
+    "ja": "上田綺世（サッカー選手、1998年生まれ）の出生地です。",
+    "en": "Birthplace of Ayase Ueda (association football player, b. 1998)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q62085431"
+   },
+   "verification": "wikidata",
+   "qid": "Q62085431"
+  },
+  {
+   "id": "08201-born-Q187698",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "栗田健男",
+    "en": "Takeo Kurita"
+   },
+   "text": {
+    "ja": "栗田健男（士官、1889年生まれ）の出生地です。",
+    "en": "Birthplace of Takeo Kurita (military officer, b. 1889)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q187698"
+   },
+   "verification": "wikidata",
+   "qid": "Q187698"
+  },
+  {
+   "id": "08201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約217.57 km²で、茨城県の44市町村中8番目の広さです。",
+    "en": "Mito covers about 217.57 km², ranking 8 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 笠間市、ひたちなか市、那珂市、茨城町、大洗町、城里町 です。",
+    "en": "It shares land borders with Kasama, Hitachinaka, Naka, Ibaraki, Oarai, Shirosato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08202": [
+  {
+   "id": "08202-site-Q11510099",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "日立風流物",
+    "en": "Hitachi Fūryūmono"
+   },
+   "text": {
+    "ja": "日立風流物が行われます。ユネスコ無形文化遺産にも登録されています。",
+    "en": "Hitachi Fūryūmono is held here. It is inscribed on UNESCO’s Intangible Cultural Heritage list."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11510099"
+   },
+   "verification": "wikidata",
+   "qid": "Q11510099"
+  },
+  {
+   "id": "08202-site-Q123539743",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "いぶき山イブキ樹叢",
+    "en": null
+   },
+   "text": {
+    "ja": "いぶき山イブキ樹叢は国の天然記念物に指定されています。",
+    "en": "いぶき山イブキ樹叢 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123539743"
+   },
+   "verification": "wikidata",
+   "qid": "Q123539743"
+  },
+  {
+   "id": "08202-born-Q240205",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鈴木隆行",
+    "en": "Takayuki Suzuki"
+   },
+   "text": {
+    "ja": "鈴木隆行（サッカー解説者・サッカー選手、1976年生まれ）の出生地です。",
+    "en": "Birthplace of Takayuki Suzuki (soccer commentator, association football player, b. 1976)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q240205"
+   },
+   "verification": "wikidata",
+   "qid": "Q240205"
+  },
+  {
+   "id": "08202-born-Q2373160",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鎌田光夫",
+    "en": "Mitsuo Kamata"
+   },
+   "text": {
+    "ja": "鎌田光夫（サッカー指導者・サッカー選手、1937年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsuo Kamata (association football coach, association football player, b. 1937)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2373160"
+   },
+   "verification": "wikidata",
+   "qid": "Q2373160"
+  },
+  {
+   "id": "08202-born-Q2381480",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮本征勝",
+    "en": "Masakatsu Miyamoto"
+   },
+   "text": {
+    "ja": "宮本征勝（サッカー指導者・サッカー選手、1938年生まれ）の出生地です。",
+    "en": "Birthplace of Masakatsu Miyamoto (association football coach, association football player, b. 1938)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2381480"
+   },
+   "verification": "wikidata",
+   "qid": "Q2381480"
+  },
+  {
+   "id": "08202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約226.17 km²で、茨城県の44市町村中6番目の広さです。",
+    "en": "Hitachi covers about 226.17 km², ranking 6 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08202-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は32もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 32 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常陸太田市、高萩市、那珂市、東海村 です。",
+    "en": "It shares land borders with Hitachiota, Takahagi, Naka, Tokai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08203": [
+  {
+   "id": "08203-site-Q107044858",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "筑州住行弘",
+    "en": null
+   },
+   "text": {
+    "ja": "筑州住行弘（伝統工芸品）は国宝に指定されています。",
+    "en": "筑州住行弘, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/503"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107044858"
+    }
+   ],
+   "period": {
+    "ja": "1941年指定",
+    "en": "designated 1941"
+   },
+   "verification": "official",
+   "qid": "Q107044858"
+  },
+  {
+   "id": "08203-site-Q104816413",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上高津貝塚",
+    "en": "Kamitakatsu Shell Mound"
+   },
+   "text": {
+    "ja": "上高津貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Kamitakatsu Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/446"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q104816413"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q104816413"
+  },
+  {
+   "id": "08203-site-Q11423731",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "土浦城",
+    "en": "Tsuchiura Castle"
+   },
+   "text": {
+    "ja": "土浦城（日本の城）があります。",
+    "en": "Home to Tsuchiura Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11423731"
+   },
+   "verification": "wikidata",
+   "qid": "Q11423731"
+  },
+  {
+   "id": "08203-born-Q234094",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "栗山千明",
+    "en": "Chiaki Kuriyama"
+   },
+   "text": {
+    "ja": "栗山千明（俳優・ヌードモデル、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Chiaki Kuriyama (actor, nude model, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q234094"
+   },
+   "verification": "wikidata",
+   "qid": "Q234094"
+  },
+  {
+   "id": "08203-born-Q1342961",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三浦春馬",
+    "en": "Haruma Miura"
+   },
+   "text": {
+    "ja": "三浦春馬（俳優・歌手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Haruma Miura (actor, singer, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1342961"
+   },
+   "verification": "wikidata",
+   "qid": "Q1342961"
+  },
+  {
+   "id": "08203-born-Q862834",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "カレン・ロバート",
+    "en": "Robert Cullen"
+   },
+   "text": {
+    "ja": "カレン・ロバート（脚本家・サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Robert Cullen (screenwriter, association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q862834"
+   },
+   "verification": "wikidata",
+   "qid": "Q862834"
+  },
+  {
+   "id": "08203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.15 km²で、茨城県の44市町村中23番目の広さです。",
+    "en": "Tsuchiura covers about 123.15 km², ranking 23 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 石岡市、牛久市、つくば市、かすみがうら市、阿見町 です。",
+    "en": "It shares land borders with Ishioka, Ushiku, Tsukuba, Kasumigaura, Ami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08204": [
+  {
+   "id": "08204-site-Q11511153",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "旧飛田家住宅",
+    "en": "Former Tobita Family Residence"
+   },
+   "text": {
+    "ja": "旧飛田家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Former Tobita Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11511153"
+   },
+   "verification": "wikidata",
+   "qid": "Q11511153"
+  },
+  {
+   "id": "08204-born-Q275690",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒津勝",
+    "en": "Masaru Kurotsu"
+   },
+   "text": {
+    "ja": "黒津勝（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Masaru Kurotsu (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275690"
+   },
+   "verification": "wikidata",
+   "qid": "Q275690"
+  },
+  {
+   "id": "08204-born-Q1254753",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "木澤正徳",
+    "en": "Masanori Kizawa"
+   },
+   "text": {
+    "ja": "木澤正徳（サッカー選手、1969年生まれ）の出生地です。",
+    "en": "Birthplace of Masanori Kizawa (association football player, b. 1969)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1254753"
+   },
+   "verification": "wikidata",
+   "qid": "Q1254753"
+  },
+  {
+   "id": "08204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.84 km²で、茨城県の44市町村中21番目の広さです。",
+    "en": "Koga covers about 123.84 km², ranking 21 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 結城市、坂東市、八千代町、五霞町、境町、栃木市 ほか4 です。",
+    "en": "It shares land borders with Yuki, Bando, Yachiyo, Goka, Sakai, Tochigi and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08205": [
+  {
+   "id": "08205-site-Q11481685",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "常陸国分寺",
+    "en": "Hitachi Kokubunji Temple"
+   },
+   "text": {
+    "ja": "常陸国分寺は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Hitachi Kokubunji Temple is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/427"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11481685"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/204853"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11481685"
+  },
+  {
+   "id": "08205-site-Q18338980",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "常陸国府",
+    "en": "Hitachi Kokufu"
+   },
+   "text": {
+    "ja": "常陸国府（国府）は国の史跡に指定されています。",
+    "en": "Hitachi Kokufu, a kokufu, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003680"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q18338980"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/199552"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q18338980"
+  },
+  {
+   "id": "08205-born-Q600217",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "浅野いにお",
+    "en": "Inio Asano"
+   },
+   "text": {
+    "ja": "浅野いにお（日本の漫画家・イラストレーター、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Inio Asano (mangaka, illustrator, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q600217"
+   },
+   "verification": "wikidata",
+   "qid": "Q600217"
+  },
+  {
+   "id": "08205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約215.97 km²で、茨城県の44市町村中9番目の広さです。",
+    "en": "Ishioka covers about 215.97 km², ranking 9 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土浦市、笠間市、つくば市、かすみがうら市、桜川市、小美玉市 です。",
+    "en": "It shares land borders with Tsuchiura, Kasama, Tsukuba, Kasumigaura, Sakuragawa, Omitama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08207": [
+  {
+   "id": "08207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約65.9 km²で、茨城県の44市町村中35番目の広さです。",
+    "en": "Yuki covers about 65.9 km², ranking 35 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、筑西市、八千代町、小山市 です。",
+    "en": "It shares land borders with Koga, Chikusei, Yachiyo, Oyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08208": [
+  {
+   "id": "08208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約78.76 km²で、茨城県の44市町村中30番目の広さです。",
+    "en": "Ryugasaki covers about 78.76 km², ranking 30 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 取手市、牛久市、つくば市、稲敷市、つくばみらい市、河内町 ほか1 です。",
+    "en": "It shares land borders with Toride, Ushiku, Tsukuba, Inashiki, Tsukubamirai, Kawachi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08210": [
+  {
+   "id": "08210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約81.04 km²で、茨城県の44市町村中28番目の広さです。",
+    "en": "Shimotsuma covers about 81.04 km², ranking 28 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常総市、つくば市、筑西市、八千代町 です。",
+    "en": "It shares land borders with Joso, Tsukuba, Chikusei, Yachiyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08211": [
+  {
+   "id": "08211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.89 km²で、茨城県の44市町村中20番目の広さです。",
+    "en": "Joso covers about 123.89 km², ranking 20 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下妻市、つくば市、守谷市、坂東市、つくばみらい市、八千代町 ほか1 です。",
+    "en": "It shares land borders with Shimotsuma, Tsukuba, Moriya, Bando, Tsukubamirai, Yachiyo and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08212": [
+  {
+   "id": "08212-site-Q11627901",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "西山荘",
+    "en": "Seizansō"
+   },
+   "text": {
+    "ja": "西山荘（庭園）は国の史跡に指定されています。",
+    "en": "Seizansō, a garden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003935"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11627901"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/255165"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11627901"
+  },
+  {
+   "id": "08212-site-Q11573978",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "瑞龍山",
+    "en": "Zuiryūsan"
+   },
+   "text": {
+    "ja": "瑞龍山（墓地）は国の史跡に指定されています。",
+    "en": "Zuiryūsan, a cemetery, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003539"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11573978"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11573978"
+  },
+  {
+   "id": "08212-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "茨城県の44市町村の中で最も広い自治体です（約372.71 km²）。",
+    "en": "Hitachiota is the largest of the 44 municipalities of Ibaraki Prefecture by area (about 372.71 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 矢祭町、塙町、日立市、高萩市、常陸大宮市、那珂市 ほか1 です。",
+    "en": "It shares land borders with Yamatsuri, Hanawa, Hitachi, Takahagi, Hitachiomiya, Naka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08214": [
+  {
+   "id": "08214-site-Q123434781",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "安良川の爺スギ",
+    "en": null
+   },
+   "text": {
+    "ja": "安良川の爺スギは国の天然記念物に指定されています。",
+    "en": "安良川の爺スギ is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q123434781"
+   },
+   "verification": "wikidata",
+   "qid": "Q123434781"
+  },
+  {
+   "id": "08214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約193.92 km²で、茨城県の44市町村中13番目の広さです。",
+    "en": "Takahagi covers about 193.92 km², ranking 13 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 塙町、日立市、常陸太田市、北茨城市 です。",
+    "en": "It shares land borders with Hanawa, Hitachi, Hitachiota, Kitaibaraki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08215": [
+  {
+   "id": "08215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約187.14 km²で、茨城県の44市町村中14番目の広さです。",
+    "en": "Kitaibaraki covers about 187.14 km², ranking 14 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は25もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 25 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは いわき市、塙町、鮫川村、高萩市 です。",
+    "en": "It shares land borders with Iwaki, Hanawa, Samegawa, Takahagi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08216": [
+  {
+   "id": "08216-site-Q704876",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "笠間稲荷神社",
+    "en": "Kasama Inari Shrine"
+   },
+   "text": {
+    "ja": "笠間稲荷神社（稲荷神社）は国の重要文化財です。",
+    "en": "Kasama Inari Shrine, an Inari shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q704876"
+   },
+   "period": {
+    "ja": "651年",
+    "en": "651"
+   },
+   "verification": "wikidata",
+   "qid": "Q704876"
+  },
+  {
+   "id": "08216-site-Q2827917",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "合氣神社",
+    "en": "Iwama Dōjō"
+   },
+   "text": {
+    "ja": "合氣神社（神社）があります。",
+    "en": "Home to Iwama Dōjō (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2827917"
+   },
+   "period": {
+    "ja": "1962年",
+    "en": "1962"
+   },
+   "verification": "wikidata",
+   "qid": "Q2827917"
+  },
+  {
+   "id": "08216-site-Q11599983",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "笠間城",
+    "en": "Kasama Castle"
+   },
+   "text": {
+    "ja": "笠間城（日本の城）があります。",
+    "en": "Home to Kasama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11599983"
+   },
+   "period": {
+    "ja": "1219年",
+    "en": "1219"
+   },
+   "verification": "wikidata",
+   "qid": "Q11599983"
+  },
+  {
+   "id": "08216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約240.88 km²で、茨城県の44市町村中5番目の広さです。",
+    "en": "Kasama covers about 240.88 km², ranking 5 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市、石岡市、桜川市、小美玉市、茨城町、城里町 ほか1 です。",
+    "en": "It shares land borders with Mito, Ishioka, Sakuragawa, Omitama, Ibaraki, Shirosato and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08217": [
+  {
+   "id": "08217-born-Q3300606",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "飯田真輝",
+    "en": "Masaki Iida"
+   },
+   "text": {
+    "ja": "飯田真輝（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Masaki Iida (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3300606"
+   },
+   "verification": "wikidata",
+   "qid": "Q3300606"
+  },
+  {
+   "id": "08217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.09 km²で、茨城県の44市町村中33番目の広さです。",
+    "en": "Toride covers about 70.09 km², ranking 33 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 龍ケ崎市、守谷市、つくばみらい市、利根町、柏市、我孫子市 です。",
+    "en": "It shares land borders with Ryugasaki, Moriya, Tsukubamirai, Tone, Kashiwa, Abiko."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08219": [
+  {
+   "id": "08219-born-Q63989023",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "細谷真大",
+    "en": "Mao Hosoya"
+   },
+   "text": {
+    "ja": "細谷真大（サッカー選手、2001年生まれ）の出生地です。",
+    "en": "Birthplace of Mao Hosoya (association football player, b. 2001)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63989023"
+   },
+   "verification": "wikidata",
+   "qid": "Q63989023"
+  },
+  {
+   "id": "08219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約59.04 km²で、茨城県の44市町村中37番目の広さです。",
+    "en": "Ushiku covers about 59.04 km², ranking 37 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土浦市、龍ケ崎市、つくば市、稲敷市、阿見町 です。",
+    "en": "It shares land borders with Tsuchiura, Ryugasaki, Tsukuba, Inashiki, Ami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08220": [
+  {
+   "id": "08220-site-Q2986578",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "国土地理院",
+    "en": "Geospatial Information Authority of Japan"
+   },
+   "text": {
+    "ja": "国土地理院（火山観測所）があります。",
+    "en": "Home to Geospatial Information Authority of Japan (volcano observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2986578"
+   },
+   "verification": "wikidata",
+   "qid": "Q2986578"
+  },
+  {
+   "id": "08220-site-Q11424135",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "地図と測量の科学館",
+    "en": "Science Museum of Map and Survey"
+   },
+   "text": {
+    "ja": "地図と測量の科学館（科学館）があります。",
+    "en": "Home to Science Museum of Map and Survey (science museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11424135"
+   },
+   "verification": "wikidata",
+   "qid": "Q11424135"
+  },
+  {
+   "id": "08220-site-Q11424701",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "地質標本館",
+    "en": "Geological Museum"
+   },
+   "text": {
+    "ja": "地質標本館（地質学博物館）があります。",
+    "en": "Home to Geological Museum (geological museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11424701"
+   },
+   "verification": "wikidata",
+   "qid": "Q11424701"
+  },
+  {
+   "id": "08220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約284.3 km²で、茨城県の44市町村中4番目の広さです。",
+    "en": "Tsukuba covers about 284.3 km², ranking 4 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土浦市、石岡市、龍ケ崎市、下妻市、常総市、牛久市 ほか3 です。",
+    "en": "It shares land borders with Tsuchiura, Ishioka, Ryugasaki, Shimotsuma, Joso, Ushiku and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08221": [
+  {
+   "id": "08221-site-Q11625282",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "虎塚古墳",
+    "en": "Torazuka Kofun"
+   },
+   "text": {
+    "ja": "虎塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Torazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/444"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11625282"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11625282"
+  },
+  {
+   "id": "08221-site-Q104721035",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "馬渡埴輪製作遺跡",
+    "en": "Mawatari Haniwa Production Ruins"
+   },
+   "text": {
+    "ja": "馬渡埴輪製作遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mawatari Haniwa Production Ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104721035"
+   },
+   "verification": "wikidata",
+   "qid": "Q104721035"
+  },
+  {
+   "id": "08221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約101.22 km²で、茨城県の44市町村中26番目の広さです。",
+    "en": "Hitachinaka covers about 101.22 km², ranking 26 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市、那珂市、東海村 です。",
+    "en": "It shares land borders with Mito, Naka, Tokai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08222": [
+  {
+   "id": "08222-site-Q706499",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鹿島神宮",
+    "en": "Kashima Jingū"
+   },
+   "text": {
+    "ja": "鹿島神宮（神社）は国の史跡に指定されています。",
+    "en": "Kashima Jingū, a Shinto shrine, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q706499"
+   },
+   "verification": "wikidata",
+   "qid": "Q706499"
+  },
+  {
+   "id": "08222-born-Q713990",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "曽ヶ端準",
+    "en": "Hitoshi Sogahata"
+   },
+   "text": {
+    "ja": "曽ヶ端準（サッカー選手、1979年生まれ）の出生地です。",
+    "en": "Birthplace of Hitoshi Sogahata (association football player, b. 1979)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q713990"
+   },
+   "verification": "wikidata",
+   "qid": "Q713990"
+  },
+  {
+   "id": "08222-born-Q11460457",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小川志保",
+    "en": "Shiho Ogawa"
+   },
+   "text": {
+    "ja": "小川志保（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Shiho Ogawa (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11460457"
+   },
+   "verification": "wikidata",
+   "qid": "Q11460457"
+  },
+  {
+   "id": "08222-born-Q275814",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "佐々木竜太",
+    "en": "Ryuta Sasaki"
+   },
+   "text": {
+    "ja": "佐々木竜太（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Ryuta Sasaki (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275814"
+   },
+   "verification": "wikidata",
+   "qid": "Q275814"
+  },
+  {
+   "id": "08222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約106.27 km²で、茨城県の44市町村中25番目の広さです。",
+    "en": "Kashima covers about 106.27 km², ranking 25 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 潮来市、神栖市、行方市、鉾田市 です。",
+    "en": "It shares land borders with Itako, Kamisu, Namegata, Hokota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08223": [
+  {
+   "id": "08223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71.55 km²で、茨城県の44市町村中31番目の広さです。",
+    "en": "Itako covers about 71.55 km², ranking 31 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿嶋市、稲敷市、神栖市、行方市、香取市 です。",
+    "en": "It shares land borders with Kashima, Inashiki, Kamisu, Namegata, Katori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08224": [
+  {
+   "id": "08224-born-Q209994",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "澤昌克",
+    "en": "Masakatsu Sawa"
+   },
+   "text": {
+    "ja": "澤昌克（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Masakatsu Sawa (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q209994"
+   },
+   "verification": "wikidata",
+   "qid": "Q209994"
+  },
+  {
+   "id": "08224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約35.79 km²で、茨城県の44市町村中41番目の広さです。",
+    "en": "Moriya covers about 35.79 km², ranking 41 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常総市、取手市、つくばみらい市、野田市、柏市 です。",
+    "en": "It shares land borders with Joso, Toride, Tsukubamirai, Noda, Kashiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08225": [
+  {
+   "id": "08225-site-Q106616193",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "泉坂下遺跡",
+    "en": "Izumisakashita Site"
+   },
+   "text": {
+    "ja": "泉坂下遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Izumisakashita Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003991"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q106616193"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/439796"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q106616193"
+  },
+  {
+   "id": "08225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約349.13 km²で、茨城県の44市町村中2番目の広さです。",
+    "en": "Hitachiomiya covers about 349.13 km², ranking 2 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常陸太田市、那珂市、城里町、大子町、那須烏山市、茂木町 ほか1 です。",
+    "en": "It shares land borders with Hitachiota, Naka, Shirosato, Daigo, Nasukarasuyama, Motegi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08226": [
+  {
+   "id": "08226-site-Q6373992",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "笠松運動公園陸上競技場",
+    "en": "Kasamatsu Stadium"
+   },
+   "text": {
+    "ja": "笠松運動公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Kasamatsu Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6373992"
+   },
+   "verification": "wikidata",
+   "qid": "Q6373992"
+  },
+  {
+   "id": "08226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約98.01 km²で、茨城県の44市町村中27番目の広さです。",
+    "en": "Naka covers about 98.01 km², ranking 27 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市、日立市、常陸太田市、ひたちなか市、常陸大宮市、城里町 ほか1 です。",
+    "en": "It shares land borders with Mito, Hitachi, Hitachiota, Hitachinaka, Hitachiomiya, Shirosato and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08227": [
+  {
+   "id": "08227-site-Q106796962",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "新治廃寺跡",
+    "en": "Niihari temple ruins"
+   },
+   "text": {
+    "ja": "新治廃寺跡（廃寺）は国の史跡に指定されています。",
+    "en": "Niihari temple ruins, a former Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q106796962"
+   },
+   "verification": "wikidata",
+   "qid": "Q106796962"
+  },
+  {
+   "id": "08227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約205.72 km²で、茨城県の44市町村中12番目の広さです。",
+    "en": "Chikusei covers about 205.72 km², ranking 12 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 結城市、下妻市、つくば市、桜川市、八千代町、小山市 ほか1 です。",
+    "en": "It shares land borders with Yuki, Shimotsuma, Tsukuba, Sakuragawa, Yachiyo, Oyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08228": [
+  {
+   "id": "08228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.28 km²で、茨城県の44市町村中22番目の広さです。",
+    "en": "Bando covers about 123.28 km², ranking 22 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、常総市、八千代町、境町、野田市 です。",
+    "en": "It shares land borders with Koga, Joso, Yachiyo, Sakai, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08229": [
+  {
+   "id": "08229-site-Q106491231",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "広畑貝塚",
+    "en": "Hirohata Shell Mound"
+   },
+   "text": {
+    "ja": "広畑貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Hirohata Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q106491231"
+   },
+   "verification": "wikidata",
+   "qid": "Q106491231"
+  },
+  {
+   "id": "08229-site-Q11542406",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "横利根閘門",
+    "en": "Yokotone Lock"
+   },
+   "text": {
+    "ja": "横利根閘門（閘門）は国の重要文化財です。",
+    "en": "Yokotone Lock, a lock, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/3676"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11542406"
+    }
+   ],
+   "period": {
+    "ja": "2000年指定",
+    "en": "designated 2000"
+   },
+   "verification": "official",
+   "qid": "Q11542406"
+  },
+  {
+   "id": "08229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約206.24 km²で、茨城県の44市町村中11番目の広さです。",
+    "en": "Inashiki covers about 206.24 km², ranking 11 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 龍ケ崎市、牛久市、潮来市、行方市、美浦村、阿見町 ほか3 です。",
+    "en": "It shares land borders with Ryugasaki, Ushiku, Itako, Namegata, Miho, Ami and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08230": [
+  {
+   "id": "08230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約156.92 km²で、茨城県の44市町村中17番目の広さです。",
+    "en": "Kasumigaura covers about 156.92 km², ranking 17 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土浦市、石岡市、行方市、小美玉市、美浦村、阿見町 です。",
+    "en": "It shares land borders with Tsuchiura, Ishioka, Namegata, Omitama, Miho, Ami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08231": [
+  {
+   "id": "08231-site-Q97213036",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桜川市真壁",
+    "en": "Makabe"
+   },
+   "text": {
+    "ja": "桜川市真壁は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Makabe is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000090"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q97213036"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/144867"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q97213036"
+  },
+  {
+   "id": "08231-site-Q11582937",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "真壁城",
+    "en": "Makabe Castle"
+   },
+   "text": {
+    "ja": "真壁城（日本の城）は国の史跡に指定されています。",
+    "en": "Makabe Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11582937"
+   },
+   "period": {
+    "ja": "1172年",
+    "en": "1172"
+   },
+   "verification": "wikidata",
+   "qid": "Q11582937"
+  },
+  {
+   "id": "08231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約180.43 km²で、茨城県の44市町村中15番目の広さです。",
+    "en": "Sakuragawa covers about 180.43 km², ranking 15 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08231-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 石岡市、笠間市、つくば市、筑西市、真岡市、益子町 ほか1 です。",
+    "en": "It shares land borders with Ishioka, Kasama, Tsukuba, Chikusei, Mooka, Mashiko and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08232": [
+  {
+   "id": "08232-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約147.28 km²で、茨城県の44市町村中18番目の広さです。",
+    "en": "Kamisu covers about 147.28 km², ranking 18 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08232-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿嶋市、潮来市、銚子市、香取市、東庄町 です。",
+    "en": "It shares land borders with Kashima, Itako, Choshi, Katori, Tonosho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08233": [
+  {
+   "id": "08233-born-Q3080516",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小澤英明",
+    "en": "Hideaki Ozawa"
+   },
+   "text": {
+    "ja": "小澤英明（サッカー選手、1974年生まれ）の出生地です。",
+    "en": "Birthplace of Hideaki Ozawa (association football player, b. 1974)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3080516"
+   },
+   "verification": "wikidata",
+   "qid": "Q3080516"
+  },
+  {
+   "id": "08233-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約222.94 km²で、茨城県の44市町村中7番目の広さです。",
+    "en": "Namegata covers about 222.94 km², ranking 7 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08233-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿嶋市、潮来市、稲敷市、かすみがうら市、鉾田市、小美玉市 ほか1 です。",
+    "en": "It shares land borders with Kashima, Itako, Inashiki, Kasumigaura, Hokota, Omitama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08234": [
+  {
+   "id": "08234-born-Q2463351",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "浅野哲也",
+    "en": "Tetsuya Asano"
+   },
+   "text": {
+    "ja": "浅野哲也（サッカー指導者・サッカー選手、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Tetsuya Asano (association football coach, association football player, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2463351"
+   },
+   "verification": "wikidata",
+   "qid": "Q2463351"
+  },
+  {
+   "id": "08234-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約208.03 km²で、茨城県の44市町村中10番目の広さです。",
+    "en": "Hokota covers about 208.03 km², ranking 10 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08234-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鹿嶋市、行方市、小美玉市、茨城町 です。",
+    "en": "It shares land borders with Kashima, Namegata, Omitama, Ibaraki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08235": [
+  {
+   "id": "08235-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.32 km²で、茨城県の44市町村中29番目の広さです。",
+    "en": "Tsukubamirai covers about 79.32 km², ranking 29 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08235-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 龍ケ崎市、常総市、取手市、つくば市、守谷市 です。",
+    "en": "It shares land borders with Ryugasaki, Joso, Toride, Tsukuba, Moriya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08236": [
+  {
+   "id": "08236-born-Q11374280",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "京川舞",
+    "en": "Mai Kyokawa"
+   },
+   "text": {
+    "ja": "京川舞（サッカー選手、1993年生まれ）の出生地です。",
+    "en": "Birthplace of Mai Kyokawa (association football player, b. 1993)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11374280"
+   },
+   "verification": "wikidata",
+   "qid": "Q11374280"
+  },
+  {
+   "id": "08236-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約145.03 km²で、茨城県の44市町村中19番目の広さです。",
+    "en": "Omitama covers about 145.03 km², ranking 19 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08236-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 石岡市、笠間市、かすみがうら市、行方市、鉾田市、茨城町 です。",
+    "en": "It shares land borders with Ishioka, Kasama, Kasumigaura, Namegata, Hokota, Ibaraki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08302": [
+  {
+   "id": "08302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約122 km²で、茨城県の44市町村中24番目の広さです。",
+    "en": "Ibaraki covers about 122 km², ranking 24 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東茨城郡に属しています（同じ郡：大洗町、城里町）。",
+    "en": "It belongs to 東茨城郡 district, together with Oarai, Shirosato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市、笠間市、鉾田市、小美玉市 です。",
+    "en": "It shares land borders with Mito, Kasama, Hokota, Omitama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08309": [
+  {
+   "id": "08309-site-Q60990014",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "磯浜古墳群",
+    "en": "Isohama Kofun Cluster"
+   },
+   "text": {
+    "ja": "磯浜古墳群（円墳）は国の史跡に指定されています。",
+    "en": "Isohama Kofun Cluster, a circular kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60990014"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004091"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q60990014"
+  },
+  {
+   "id": "08309-site-Q11437230",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "大洗磯前神社",
+    "en": "Ōarai Isosaki Shrine"
+   },
+   "text": {
+    "ja": "大洗磯前神社（神社）があります。",
+    "en": "Home to Ōarai Isosaki Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11437230"
+   },
+   "period": {
+    "ja": "856年",
+    "en": "856"
+   },
+   "verification": "wikidata",
+   "qid": "Q11437230"
+  },
+  {
+   "id": "08309-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約23.94 km²で、茨城県の44市町村中43番目の広さです。",
+    "en": "Oarai covers about 23.94 km², ranking 43 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08309-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は99もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 99 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08309-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東茨城郡に属しています（同じ郡：茨城町、城里町）。",
+    "en": "It belongs to 東茨城郡 district, together with Ibaraki, Shirosato."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08309-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市 です。",
+    "en": "It shares land borders with Mito."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08310": [
+  {
+   "id": "08310-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約162.13 km²で、茨城県の44市町村中16番目の広さです。",
+    "en": "Shirosato covers about 162.13 km², ranking 16 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08310-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東茨城郡に属しています（同じ郡：茨城町、大洗町）。",
+    "en": "It belongs to 東茨城郡 district, together with Ibaraki, Oarai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08310-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 水戸市、笠間市、常陸大宮市、那珂市、茂木町 です。",
+    "en": "It shares land borders with Mito, Kasama, Hitachiomiya, Naka, Motegi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08341": [
+  {
+   "id": "08341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.09 km²で、茨城県の44市町村中40番目の広さです。",
+    "en": "Tokai covers about 38.09 km², ranking 40 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "那珂郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 那珂郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 日立市、ひたちなか市、那珂市 です。",
+    "en": "It shares land borders with Hitachi, Hitachinaka, Naka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08364": [
+  {
+   "id": "08364-site-Q37321",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "袋田の滝",
+    "en": "Fukuroda Falls"
+   },
+   "text": {
+    "ja": "袋田の滝（滝）があります。",
+    "en": "Home to Fukuroda Falls (waterfall)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q37321"
+   },
+   "verification": "wikidata",
+   "qid": "Q37321"
+  },
+  {
+   "id": "08364-site-Q11391524",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "八溝山",
+    "en": "Mount Yamizo"
+   },
+   "text": {
+    "ja": "八溝山（山）があります。",
+    "en": "Home to Mount Yamizo (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11391524"
+   },
+   "verification": "wikidata",
+   "qid": "Q11391524"
+  },
+  {
+   "id": "08364-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約326.39 km²で、茨城県の44市町村中3番目の広さです。",
+    "en": "Daigo covers about 326.39 km², ranking 3 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08364-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "久慈郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 久慈郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08364-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 棚倉町、矢祭町、常陸太田市、常陸大宮市、大田原市、那珂川町 です。",
+    "en": "It shares land borders with Tanagura, Yamatsuri, Hitachiota, Hitachiomiya, Otawara, Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08442": [
+  {
+   "id": "08442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.75 km²で、茨城県の44市町村中34番目の広さです。",
+    "en": "Miho covers about 66.75 km², ranking 34 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "稲敷郡に属しています（同じ郡：阿見町、河内町）。",
+    "en": "It belongs to 稲敷郡 district, together with Ami, Kawachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 稲敷市、かすみがうら市、行方市、阿見町 です。",
+    "en": "It shares land borders with Inashiki, Kasumigaura, Namegata, Ami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08443": [
+  {
+   "id": "08443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約71.54 km²で、茨城県の44市町村中32番目の広さです。",
+    "en": "Ami covers about 71.54 km², ranking 32 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "稲敷郡に属しています（同じ郡：美浦村、河内町）。",
+    "en": "It belongs to 稲敷郡 district, together with Miho, Kawachi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 土浦市、牛久市、稲敷市、かすみがうら市、美浦村 です。",
+    "en": "It shares land borders with Tsuchiura, Ushiku, Inashiki, Kasumigaura, Miho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08447": [
+  {
+   "id": "08447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約44.39 km²で、茨城県の44市町村中39番目の広さです。",
+    "en": "Kawachi covers about 44.39 km², ranking 39 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "稲敷郡に属しています（同じ郡：美浦村、阿見町）。",
+    "en": "It belongs to 稲敷郡 district, together with Miho, Ami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 龍ケ崎市、稲敷市、利根町、成田市、栄町、神崎町 です。",
+    "en": "It shares land borders with Ryugasaki, Inashiki, Tone, Narita, Sakae, Kozaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08521": [
+  {
+   "id": "08521-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約59.11 km²で、茨城県の44市町村中36番目の広さです。",
+    "en": "Yachiyo covers about 59.11 km², ranking 36 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08521-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "結城郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 結城郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08521-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、結城市、下妻市、常総市、筑西市、坂東市 です。",
+    "en": "It shares land borders with Koga, Yuki, Shimotsuma, Joso, Chikusei, Bando."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08542": [
+  {
+   "id": "08542-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "茨城県の44市町村の中で最も狭い自治体です（約23.15 km²）。",
+    "en": "Goka is the smallest of the 44 municipalities of Ibaraki Prefecture by area (about 23.15 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08542-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "猿島郡に属しています（同じ郡：境町）。",
+    "en": "It belongs to 猿島郡 district, together with Sakai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08542-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、境町、久喜市、幸手市、野田市 です。",
+    "en": "It shares land borders with Koga, Sakai, Kuki, Satte, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08546": [
+  {
+   "id": "08546-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.69 km²で、茨城県の44市町村中38番目の広さです。",
+    "en": "Sakai covers about 46.69 km², ranking 38 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08546-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "猿島郡に属しています（同じ郡：五霞町）。",
+    "en": "It belongs to 猿島郡 district, together with Goka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08546-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 古河市、坂東市、五霞町、野田市 です。",
+    "en": "It shares land borders with Koga, Bando, Goka, Noda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "08564": [
+  {
+   "id": "08564-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約24.91 km²で、茨城県の44市町村中42番目の広さです。",
+    "en": "Tone covers about 24.91 km², ranking 42 of 44 in Ibaraki Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08564-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北相馬郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北相馬郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "08564-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 龍ケ崎市、取手市、河内町、我孫子市、印西市、栄町 です。",
+    "en": "It shares land borders with Ryugasaki, Toride, Kawachi, Abiko, Inzai, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,4604 @@
+{
+ "23100": [
+  {
+   "id": "23100-site-Q648629",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "名古屋城",
+    "en": "Nagoya Castle"
+   },
+   "text": {
+    "ja": "名古屋城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Nagoya Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1422"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q648629"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161398"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q648629"
+  },
+  {
+   "id": "23100-site-Q107045473",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "初音の調度",
+    "en": "Hatsune Furnishings"
+   },
+   "text": {
+    "ja": "初音の調度（嫁荷）は国宝に指定されています。",
+    "en": "Hatsune Furnishings, a dowry, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/538"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045473"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q107045473"
+  },
+  {
+   "id": "23100-site-Q85880250",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "後藤藤四郎",
+    "en": "Gotō-Tōshirō"
+   },
+   "text": {
+    "ja": "後藤藤四郎（短刀）は国宝に指定されています。",
+    "en": "Gotō-Tōshirō, a tantō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/435"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85880250"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q85880250"
+  },
+  {
+   "id": "23100-site-Q107045477",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "太刀〈銘正恒／〉",
+    "en": null
+   },
+   "text": {
+    "ja": "太刀〈銘正恒／〉（伝統工芸品）は国宝に指定されています。",
+    "en": "太刀〈銘正恒／〉, a traditional handicraft of Japan, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/439"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107045477"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q107045477"
+  },
+  {
+   "id": "23100-site-Q2300454",
+   "category": "festival",
+   "priority": 2,
+   "title": {
+    "ja": "世界コスプレサミット",
+    "en": "World Cosplay Summit"
+   },
+   "text": {
+    "ja": "世界コスプレサミットが行われます。",
+    "en": "World Cosplay Summit is held here."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2300454"
+   },
+   "verification": "wikidata",
+   "qid": "Q2300454"
+  },
+  {
+   "id": "23100-site-Q11491064",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志段味古墳群",
+    "en": "Shidami Kofun group"
+   },
+   "text": {
+    "ja": "志段味古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Shidami Kofun group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1458"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11491064"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11491064"
+  },
+  {
+   "id": "23100-site-Q3295344",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "東山動植物園",
+    "en": "Higashiyama Zoo and Botanical Gardens"
+   },
+   "text": {
+    "ja": "東山動植物園（植物園）は国の重要文化財です。",
+    "en": "Higashiyama Zoo and Botanical Gardens, a botanical garden, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3295344"
+   },
+   "verification": "wikidata",
+   "qid": "Q3295344"
+  },
+  {
+   "id": "23100-site-Q872824",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "カトリック名古屋教区",
+    "en": "Roman Catholic Diocese of Nagoya"
+   },
+   "text": {
+    "ja": "カトリック名古屋教区（カトリック教会の教区）があります。",
+    "en": "Home to Roman Catholic Diocese of Nagoya (Diocese of the Catholic Church)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q872824"
+   },
+   "period": {
+    "ja": "1922年",
+    "en": "1922"
+   },
+   "verification": "wikidata",
+   "qid": "Q872824"
+  },
+  {
+   "id": "23100-site-Q1080130",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "堀川",
+    "en": "Hori River"
+   },
+   "text": {
+    "ja": "堀川（川）があります。",
+    "en": "Home to Hori River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1080130"
+   },
+   "verification": "wikidata",
+   "qid": "Q1080130"
+  },
+  {
+   "id": "23100-site-Q3342235",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "覚王山日泰寺",
+    "en": "Nittai-ji Temple"
+   },
+   "text": {
+    "ja": "覚王山日泰寺（仏教寺院）があります。",
+    "en": "Home to Nittai-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3342235"
+   },
+   "period": {
+    "ja": "1904年",
+    "en": "1904"
+   },
+   "verification": "wikidata",
+   "qid": "Q3342235"
+  },
+  {
+   "id": "23100-born-Q202168",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "益川敏英",
+    "en": "Toshihide Maskawa"
+   },
+   "text": {
+    "ja": "益川敏英（教授・物理学者、1940年生まれ）の出生地です。",
+    "en": "Birthplace of Toshihide Maskawa (professor, physicist, b. 1940)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q202168"
+   },
+   "verification": "wikidata",
+   "qid": "Q202168"
+  },
+  {
+   "id": "23100-born-Q202164",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小林誠",
+    "en": "Makoto Kobayashi"
+   },
+   "text": {
+    "ja": "小林誠（物理学者・理論物理学者、1944年生まれ）の出生地です。",
+    "en": "Birthplace of Makoto Kobayashi (physicist, theoretical physicist, b. 1944)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q202164"
+   },
+   "verification": "wikidata",
+   "qid": "Q202164"
+  },
+  {
+   "id": "23100-born-Q108602",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "利根川進",
+    "en": "Susumu Tonegawa"
+   },
+   "text": {
+    "ja": "利根川進（科学者・医師、1939年生まれ）の出生地です。",
+    "en": "Birthplace of Susumu Tonegawa (scientist, physician, b. 1939)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q108602"
+   },
+   "verification": "wikidata",
+   "qid": "Q108602"
+  },
+  {
+   "id": "23100-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約327.18 km²で、愛知県の54市町村中4番目の広さです。",
+    "en": "Nagoya covers about 327.18 km², ranking 4 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23100-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 瀬戸市、春日井市、東海市、大府市、尾張旭市、豊明市 ほか10 です。",
+    "en": "It shares land borders with Seto, Kasugai, Tokai, Obu, Owariasahi, Toyoake and 10 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23101": [
+  {
+   "id": "23101-site-Q3295344",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "東山動植物園",
+    "en": "Higashiyama Zoo and Botanical Gardens"
+   },
+   "text": {
+    "ja": "東山動植物園（植物園）は国の重要文化財です。",
+    "en": "Higashiyama Zoo and Botanical Gardens, a botanical garden, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3295344"
+   },
+   "verification": "wikidata",
+   "qid": "Q3295344"
+  },
+  {
+   "id": "23101-site-Q3342235",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "覚王山日泰寺",
+    "en": "Nittai-ji Temple"
+   },
+   "text": {
+    "ja": "覚王山日泰寺（仏教寺院）があります。",
+    "en": "Home to Nittai-ji Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3342235"
+   },
+   "period": {
+    "ja": "1904年",
+    "en": "1904"
+   },
+   "verification": "wikidata",
+   "qid": "Q3342235"
+  },
+  {
+   "id": "23101-site-Q5754149",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "東山スカイタワー",
+    "en": "Higashiyama Sky Tower"
+   },
+   "text": {
+    "ja": "東山スカイタワー（超高層建築物）があります。",
+    "en": "Home to Higashiyama Sky Tower (skyscraper)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5754149"
+   },
+   "period": {
+    "ja": "1989年",
+    "en": "1989"
+   },
+   "verification": "wikidata",
+   "qid": "Q5754149"
+  },
+  {
+   "id": "23101-site-Q846681",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "末森城",
+    "en": "Suemori Castle"
+   },
+   "text": {
+    "ja": "末森城（日本の城）があります。",
+    "en": "Home to Suemori Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q846681"
+   },
+   "period": {
+    "ja": "1548年",
+    "en": "1548"
+   },
+   "verification": "wikidata",
+   "qid": "Q846681"
+  },
+  {
+   "id": "23101-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市東区、名古屋市中区、名古屋市昭和区、名古屋市守山区、名古屋市名東区、名古屋市天白区 です。",
+    "en": "It shares land borders with Higashi, Naka, Showa, Moriyama, Meito, Tenpaku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23102": [
+  {
+   "id": "23102-site-Q85882295",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "物吉貞宗",
+    "en": null
+   },
+   "text": {
+    "ja": "物吉貞宗（脇差）は国の重要文化財です。",
+    "en": "物吉貞宗, a wakizashi, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/6483"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q85882295"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/209769"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q85882295"
+  },
+  {
+   "id": "23102-site-Q3077236",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "徳川美術館",
+    "en": "Tokugawa Art Museum"
+   },
+   "text": {
+    "ja": "徳川美術館（美術館）があります。",
+    "en": "Home to Tokugawa Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3077236"
+   },
+   "verification": "wikidata",
+   "qid": "Q3077236"
+  },
+  {
+   "id": "23102-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市北区、名古屋市中区、名古屋市守山区 です。",
+    "en": "It shares land borders with Chikusa, Kita, Naka, Moriyama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23103": [
+  {
+   "id": "23103-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市東区、名古屋市西区、名古屋市中区、名古屋市守山区、春日井市、北名古屋市 ほか1 です。",
+    "en": "It shares land borders with Higashi, Nishi, Naka, Moriyama, Kasugai, Kitanagoya and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23104": [
+  {
+   "id": "23104-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市北区、名古屋市中村区、名古屋市中区、清須市、北名古屋市 です。",
+    "en": "It shares land borders with Kita, Nakamura, Naka, Kiyosu, Kitanagoya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23105": [
+  {
+   "id": "23105-site-Q283773",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "Pokémon The Park 2005",
+    "en": "PokéPark"
+   },
+   "text": {
+    "ja": "Pokémon The Park 2005（テーマ・パーク）があります。",
+    "en": "Home to PokéPark (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q283773"
+   },
+   "verification": "wikidata",
+   "qid": "Q283773"
+  },
+  {
+   "id": "23105-born-Q187550",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "豊臣秀吉",
+    "en": "Toyotomi Hideyoshi"
+   },
+   "text": {
+    "ja": "豊臣秀吉（政治家・大名、1537年生まれ）の出生地です。",
+    "en": "Birthplace of Toyotomi Hideyoshi (politician, daimyo, b. 1537)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q187550"
+   },
+   "verification": "wikidata",
+   "qid": "Q187550"
+  },
+  {
+   "id": "23105-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市西区、名古屋市中区、名古屋市中川区、清須市、あま市、大治町 です。",
+    "en": "It shares land borders with Nishi, Naka, Nakagawa, Kiyosu, Ama, Oharu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23106": [
+  {
+   "id": "23106-site-Q648629",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "名古屋城",
+    "en": "Nagoya Castle"
+   },
+   "text": {
+    "ja": "名古屋城は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Nagoya Castle is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1422"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q648629"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/161398"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q648629"
+  },
+  {
+   "id": "23106-site-Q111363679",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "名古屋城のカヤ",
+    "en": "Japanese Nutmeg of Nagoya Castle"
+   },
+   "text": {
+    "ja": "名古屋城のカヤは国の天然記念物に指定されています。",
+    "en": "Japanese Nutmeg of Nagoya Castle is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1421"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q111363679"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q111363679"
+  },
+  {
+   "id": "23106-site-Q283373",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "名古屋テレビ塔",
+    "en": "Nagoya TV Tower"
+   },
+   "text": {
+    "ja": "名古屋テレビ塔（テレビ塔）があります。",
+    "en": "Home to Nagoya TV Tower (television tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q283373"
+   },
+   "period": {
+    "ja": "1953年",
+    "en": "1953"
+   },
+   "verification": "wikidata",
+   "qid": "Q283373"
+  },
+  {
+   "id": "23106-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市東区、名古屋市北区、名古屋市西区、名古屋市中村区、名古屋市昭和区 ほか2 です。",
+    "en": "It shares land borders with Chikusa, Higashi, Kita, Nishi, Nakamura, Showa and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23107": [
+  {
+   "id": "23107-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市中区、名古屋市瑞穂区、名古屋市熱田区、名古屋市天白区 です。",
+    "en": "It shares land borders with Chikusa, Naka, Mizuho, Atsuta, Tenpaku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23108": [
+  {
+   "id": "23108-site-Q1190418",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "名古屋市瑞穂公園陸上競技場",
+    "en": "Mizuho Athletic Stadium"
+   },
+   "text": {
+    "ja": "名古屋市瑞穂公園陸上競技場（スタジアム）があります。",
+    "en": "Home to Mizuho Athletic Stadium (stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1190418"
+   },
+   "verification": "wikidata",
+   "qid": "Q1190418"
+  },
+  {
+   "id": "23108-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市昭和区、名古屋市熱田区、名古屋市南区、名古屋市天白区 です。",
+    "en": "It shares land borders with Showa, Atsuta, Minami, Tenpaku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23109": [
+  {
+   "id": "23109-born-Q242800",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "源頼朝",
+    "en": "Minamoto no Yoritomo"
+   },
+   "text": {
+    "ja": "源頼朝（政治家・都市計画家、1147年生まれ）の出生地です。",
+    "en": "Birthplace of Minamoto no Yoritomo (politician, urban planner, b. 1147)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242800"
+   },
+   "verification": "wikidata",
+   "qid": "Q242800"
+  },
+  {
+   "id": "23109-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市中区、名古屋市昭和区、名古屋市瑞穂区、名古屋市中川区、名古屋市港区、名古屋市南区 です。",
+    "en": "It shares land borders with Naka, Showa, Mizuho, Nakagawa, Minato, Minami."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23110": [
+  {
+   "id": "23110-site-Q2859467",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "荒子観音",
+    "en": "Arako Kannon Temple"
+   },
+   "text": {
+    "ja": "荒子観音（仏教寺院）があります。",
+    "en": "Home to Arako Kannon Temple (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2859467"
+   },
+   "verification": "wikidata",
+   "qid": "Q2859467"
+  },
+  {
+   "id": "23110-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市中村区、名古屋市中区、名古屋市熱田区、名古屋市港区、あま市、大治町 ほか1 です。",
+    "en": "It shares land borders with Nakamura, Naka, Atsuta, Minato, Ama, Oharu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23111": [
+  {
+   "id": "23111-site-Q7231211",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "名古屋港水族館",
+    "en": "Port of Nagoya Public Aquarium"
+   },
+   "text": {
+    "ja": "名古屋港水族館（水族館）があります。",
+    "en": "Home to Port of Nagoya Public Aquarium (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7231211"
+   },
+   "verification": "wikidata",
+   "qid": "Q7231211"
+  },
+  {
+   "id": "23111-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市熱田区、名古屋市中川区、名古屋市南区、東海市、蟹江町、飛島村 です。",
+    "en": "It shares land borders with Atsuta, Nakagawa, Minami, Tokai, Kanie, Tobishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23112": [
+  {
+   "id": "23112-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市瑞穂区、名古屋市熱田区、名古屋市港区、名古屋市緑区、名古屋市天白区、東海市 です。",
+    "en": "It shares land borders with Mizuho, Atsuta, Minato, Midori, Tenpaku, Tokai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23113": [
+  {
+   "id": "23113-site-Q11491064",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志段味古墳群",
+    "en": "Shidami Kofun group"
+   },
+   "text": {
+    "ja": "志段味古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Shidami Kofun group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1458"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11491064"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11491064"
+  },
+  {
+   "id": "23113-site-Q11679274",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "龍泉寺",
+    "en": "Ryūsen-ji Temple"
+   },
+   "text": {
+    "ja": "龍泉寺（仏教寺院）は国の重要文化財です。",
+    "en": "Ryūsen-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11679274"
+   },
+   "verification": "wikidata",
+   "qid": "Q11679274"
+  },
+  {
+   "id": "23113-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市東区、名古屋市北区、名古屋市名東区、瀬戸市、春日井市 ほか2 です。",
+    "en": "It shares land borders with Chikusa, Higashi, Kita, Meito, Seto, Kasugai and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23114": [
+  {
+   "id": "23114-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市南区、名古屋市天白区、東海市、大府市、豊明市、日進市 ほか1 です。",
+    "en": "It shares land borders with Minami, Tenpaku, Tokai, Obu, Toyoake, Nisshin and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23115": [
+  {
+   "id": "23115-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市守山区、名古屋市天白区、日進市、長久手市 です。",
+    "en": "It shares land borders with Chikusa, Moriyama, Tenpaku, Nisshin, Nagakute."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23116": [
+  {
+   "id": "23116-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市千種区、名古屋市昭和区、名古屋市瑞穂区、名古屋市南区、名古屋市緑区、名古屋市名東区 ほか1 です。",
+    "en": "It shares land borders with Chikusa, Showa, Mizuho, Minami, Midori, Meito and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23201": [
+  {
+   "id": "23201-site-Q757798",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "渥美半島",
+    "en": "Atsumi Peninsula"
+   },
+   "text": {
+    "ja": "渥美半島（半島）があります。",
+    "en": "Home to Atsumi Peninsula (peninsula)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q757798"
+   },
+   "verification": "wikidata",
+   "qid": "Q757798"
+  },
+  {
+   "id": "23201-site-Q849190",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "吉田城",
+    "en": "Yoshida Castle"
+   },
+   "text": {
+    "ja": "吉田城（日本の城）があります。",
+    "en": "Home to Yoshida Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q849190"
+   },
+   "period": {
+    "ja": "1505年",
+    "en": "1505"
+   },
+   "verification": "wikidata",
+   "qid": "Q849190"
+  },
+  {
+   "id": "23201-born-Q155773",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小柴昌俊",
+    "en": "Masatoshi Koshiba"
+   },
+   "text": {
+    "ja": "小柴昌俊（教授・物理学者、1926年生まれ）の出生地です。",
+    "en": "Birthplace of Masatoshi Koshiba (professor, physicist, b. 1926)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q155773"
+   },
+   "verification": "wikidata",
+   "qid": "Q155773"
+  },
+  {
+   "id": "23201-born-Q11356427",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "三浦弦太",
+    "en": "Genta Miura"
+   },
+   "text": {
+    "ja": "三浦弦太（サッカー選手、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Genta Miura (association football player, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11356427"
+   },
+   "verification": "wikidata",
+   "qid": "Q11356427"
+  },
+  {
+   "id": "23201-born-Q273652",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "喜多郎",
+    "en": "Kitarō"
+   },
+   "text": {
+    "ja": "喜多郎（作曲家・音楽プロデューサー、1953年生まれ）の出生地です。",
+    "en": "Birthplace of Kitarō (composer, record producer, b. 1953)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q273652"
+   },
+   "verification": "wikidata",
+   "qid": "Q273652"
+  },
+  {
+   "id": "23201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約262.67 km²で、愛知県の54市町村中6番目の広さです。",
+    "en": "Toyohashi covers about 262.67 km², ranking 6 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市浜名区、湖西市、豊川市、新城市 です。",
+    "en": "It shares land borders with Hamana, Kosai, Toyokawa, Shinshiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23202": [
+  {
+   "id": "23202-site-Q11436517",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大樹寺",
+    "en": "Daiju-ji Temple"
+   },
+   "text": {
+    "ja": "大樹寺（仏教寺院）は国の重要文化財です。",
+    "en": "Daiju-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11436517"
+   },
+   "period": {
+    "ja": "1475年",
+    "en": "1475"
+   },
+   "verification": "wikidata",
+   "qid": "Q11436517"
+  },
+  {
+   "id": "23202-site-Q11472924",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧額田郡公会堂及物産陳列所",
+    "en": "Okazaki City Kyodokan"
+   },
+   "text": {
+    "ja": "旧額田郡公会堂及物産陳列所（建築物）は国の重要文化財です。",
+    "en": "Okazaki City Kyodokan, a building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11472924"
+   },
+   "verification": "wikidata",
+   "qid": "Q11472924"
+  },
+  {
+   "id": "23202-site-Q1013445",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "岡崎城",
+    "en": "Okazaki Castle"
+   },
+   "text": {
+    "ja": "岡崎城（日本の城）があります。",
+    "en": "Home to Okazaki Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1013445"
+   },
+   "period": {
+    "ja": "1455年",
+    "en": "1455"
+   },
+   "verification": "wikidata",
+   "qid": "Q1013445"
+  },
+  {
+   "id": "23202-site-Q211532",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "本宮山",
+    "en": "Mount Hongu"
+   },
+   "text": {
+    "ja": "本宮山（山）があります。",
+    "en": "Home to Mount Hongu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211532"
+   },
+   "verification": "wikidata",
+   "qid": "Q211532"
+  },
+  {
+   "id": "23202-born-Q310605",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮市亮",
+    "en": "Ryo Miyaichi"
+   },
+   "text": {
+    "ja": "宮市亮（サッカー選手、1992年生まれ）の出生地です。",
+    "en": "Birthplace of Ryo Miyaichi (association football player, b. 1992)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q310605"
+   },
+   "verification": "wikidata",
+   "qid": "Q310605"
+  },
+  {
+   "id": "23202-born-Q171302",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中嶋一貴",
+    "en": "Kazuki Nakajima"
+   },
+   "text": {
+    "ja": "中嶋一貴（カーレーサー・F1ドライバー、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuki Nakajima (racing automobile driver, Formula One driver, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q171302"
+   },
+   "verification": "wikidata",
+   "qid": "Q171302"
+  },
+  {
+   "id": "23202-born-Q173221",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中嶋悟",
+    "en": "Satoru Nakajima"
+   },
+   "text": {
+    "ja": "中嶋悟（カーレーサー・F1ドライバー、1953年生まれ）の出生地です。",
+    "en": "Birthplace of Satoru Nakajima (racing automobile driver, Formula One driver, b. 1953)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q173221"
+   },
+   "verification": "wikidata",
+   "qid": "Q173221"
+  },
+  {
+   "id": "23202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約388.1 km²で、愛知県の54市町村中3番目の広さです。",
+    "en": "Okazaki covers about 388.1 km², ranking 3 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊川市、豊田市、安城市、西尾市、蒲郡市、新城市 ほか1 です。",
+    "en": "It shares land borders with Toyokawa, Toyota, Anjo, Nishio, Gamagori, Shinshiro and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23203": [
+  {
+   "id": "23203-site-Q705916",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "真清田神社",
+    "en": "Masumida Shrine"
+   },
+   "text": {
+    "ja": "真清田神社（神社）があります。",
+    "en": "Home to Masumida Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705916"
+   },
+   "verification": "wikidata",
+   "qid": "Q705916"
+  },
+  {
+   "id": "23203-born-Q641241",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青山直晃",
+    "en": "Naoaki Aoyama"
+   },
+   "text": {
+    "ja": "青山直晃（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Naoaki Aoyama (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q641241"
+   },
+   "verification": "wikidata",
+   "qid": "Q641241"
+  },
+  {
+   "id": "23203-born-Q50025",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "戸松遥",
+    "en": "Haruka Tomatsu"
+   },
+   "text": {
+    "ja": "戸松遥（俳優・日本の声優、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Haruka Tomatsu (actor, seiyū, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q50025"
+   },
+   "verification": "wikidata",
+   "qid": "Q50025"
+  },
+  {
+   "id": "23203-born-Q18210941",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "日比野菜緒",
+    "en": "Nao Hibino"
+   },
+   "text": {
+    "ja": "日比野菜緒（テニス選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Nao Hibino (tennis player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18210941"
+   },
+   "verification": "wikidata",
+   "qid": "Q18210941"
+  },
+  {
+   "id": "23203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約114.08 km²で、愛知県の54市町村中12番目の広さです。",
+    "en": "Ichinomiya covers about 114.08 km², ranking 12 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 羽島市、各務原市、岐南町、笠松町、江南市、稲沢市 ほか3 です。",
+    "en": "It shares land borders with Hashima, Kakamigahara, Ginan, Kasamatsu, Konan, Inazawa and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23204": [
+  {
+   "id": "23204-site-Q11491064",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "志段味古墳群",
+    "en": "Shidami Kofun group"
+   },
+   "text": {
+    "ja": "志段味古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Shidami Kofun group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11491064"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1458"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11491064"
+  },
+  {
+   "id": "23204-site-Q85774857",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小長曽陶器窯跡",
+    "en": "Konagasō Pottery Kiln ruins"
+   },
+   "text": {
+    "ja": "小長曽陶器窯跡（遺跡）は国の史跡に指定されています。",
+    "en": "Konagasō Pottery Kiln ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q85774857"
+   },
+   "verification": "wikidata",
+   "qid": "Q85774857"
+  },
+  {
+   "id": "23204-site-Q4696582",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "愛知県陶磁美術館",
+    "en": "Aichi Prefectural Ceramic Museum"
+   },
+   "text": {
+    "ja": "愛知県陶磁美術館（都道府県立博物館）があります。",
+    "en": "Home to Aichi Prefectural Ceramic Museum (prefectural museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4696582"
+   },
+   "verification": "wikidata",
+   "qid": "Q4696582"
+  },
+  {
+   "id": "23204-born-Q919924",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "川本泰三",
+    "en": "Taizo Kawamoto"
+   },
+   "text": {
+    "ja": "川本泰三（サッカー指導者・サッカー選手、1914年生まれ）の出生地です。",
+    "en": "Birthplace of Taizo Kawamoto (association football coach, association football player, b. 1914)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q919924"
+   },
+   "verification": "wikidata",
+   "qid": "Q919924"
+  },
+  {
+   "id": "23204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約111.66 km²で、愛知県の54市町村中13番目の広さです。",
+    "en": "Seto covers about 111.66 km², ranking 13 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多治見市、土岐市、名古屋市守山区、春日井市、豊田市、尾張旭市 ほか1 です。",
+    "en": "It shares land borders with Tajimi, Toki, Moriyama, Kasugai, Toyota, Owariasahi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23205": [
+  {
+   "id": "23205-site-Q11510903",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧中埜家住宅",
+    "en": "Former Nakanoke family residence"
+   },
+   "text": {
+    "ja": "旧中埜家住宅（家屋）は国の重要文化財です。",
+    "en": "Former Nakanoke family residence, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1225"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11510903"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/155765"
+    }
+   ],
+   "period": {
+    "ja": "1976年指定",
+    "en": "designated 1976"
+   },
+   "verification": "official",
+   "qid": "Q11510903"
+  },
+  {
+   "id": "23205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.53 km²で、愛知県の54市町村中25番目の広さです。",
+    "en": "Handa covers about 47.53 km², ranking 25 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常滑市、阿久比町 です。",
+    "en": "It shares land borders with Tokoname, Agui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23206": [
+  {
+   "id": "23206-site-Q11417036",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "味美二子山古墳",
+    "en": "Ajiyoshi Futagoyama Kofun"
+   },
+   "text": {
+    "ja": "味美二子山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ajiyoshi Futagoyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1430"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11417036"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11417036"
+  },
+  {
+   "id": "23206-site-Q532489",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "上条城",
+    "en": "Jōjō Castle"
+   },
+   "text": {
+    "ja": "上条城（日本の城）があります。",
+    "en": "Home to Jōjō Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q532489"
+   },
+   "period": {
+    "ja": "1218年",
+    "en": "1218"
+   },
+   "verification": "wikidata",
+   "qid": "Q532489"
+  },
+  {
+   "id": "23206-born-Q2194619",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "伊藤翔",
+    "en": "Shō Itō"
+   },
+   "text": {
+    "ja": "伊藤翔（サッカー選手、1988年生まれ）の出生地です。",
+    "en": "Birthplace of Shō Itō (association football player, b. 1988)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2194619"
+   },
+   "verification": "wikidata",
+   "qid": "Q2194619"
+  },
+  {
+   "id": "23206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約92.99 km²で、愛知県の54市町村中14番目の広さです。",
+    "en": "Kasugai covers about 92.99 km², ranking 14 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多治見市、名古屋市北区、名古屋市守山区、瀬戸市、犬山市、小牧市 ほか1 です。",
+    "en": "It shares land borders with Tajimi, Kita, Moriyama, Seto, Inuyama, Komaki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23207": [
+  {
+   "id": "23207-site-Q11356193",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "三河国分尼寺",
+    "en": "Mikawa Kokubun-niji"
+   },
+   "text": {
+    "ja": "三河国分尼寺（国分尼寺）は国の史跡に指定されています。",
+    "en": "Mikawa Kokubun-niji, a provincial nunnery, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1405"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11356193"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162881"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11356193"
+  },
+  {
+   "id": "23207-site-Q211532",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "本宮山",
+    "en": "Mount Hongu"
+   },
+   "text": {
+    "ja": "本宮山（山）があります。",
+    "en": "Home to Mount Hongu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211532"
+   },
+   "verification": "wikidata",
+   "qid": "Q211532"
+  },
+  {
+   "id": "23207-site-Q3080596",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "豊川稲荷",
+    "en": "Toyokawa Inari"
+   },
+   "text": {
+    "ja": "豊川稲荷（仏教寺院）があります。",
+    "en": "Home to Toyokawa Inari (Buddhist temple)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3080596"
+   },
+   "period": {
+    "ja": "1442年",
+    "en": "1442"
+   },
+   "verification": "wikidata",
+   "qid": "Q3080596"
+  },
+  {
+   "id": "23207-site-Q3530344",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "砥鹿神社",
+    "en": "Toga Shrine"
+   },
+   "text": {
+    "ja": "砥鹿神社（神社）があります。",
+    "en": "Home to Toga Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3530344"
+   },
+   "period": {
+    "ja": "701年",
+    "en": "701"
+   },
+   "verification": "wikidata",
+   "qid": "Q3530344"
+  },
+  {
+   "id": "23207-born-Q50073536",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "菅原由勢",
+    "en": "Yukinari Sugawara"
+   },
+   "text": {
+    "ja": "菅原由勢（サッカー選手、2000年生まれ）の出生地です。",
+    "en": "Birthplace of Yukinari Sugawara (association football player, b. 2000)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q50073536"
+   },
+   "verification": "wikidata",
+   "qid": "Q50073536"
+  },
+  {
+   "id": "23207-born-Q719498",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "近藤岳登",
+    "en": "Gakuto Kondo"
+   },
+   "text": {
+    "ja": "近藤岳登（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Gakuto Kondo (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q719498"
+   },
+   "verification": "wikidata",
+   "qid": "Q719498"
+  },
+  {
+   "id": "23207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約161.52 km²で、愛知県の54市町村中9番目の広さです。",
+    "en": "Toyokawa covers about 161.52 km², ranking 9 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊橋市、岡崎市、蒲郡市、新城市 です。",
+    "en": "It shares land borders with Toyohashi, Okazaki, Gamagori, Shinshiro."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23208": [
+  {
+   "id": "23208-site-Q705136",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "津島神社",
+    "en": "Tsushima Shrine"
+   },
+   "text": {
+    "ja": "津島神社（神社）があります。",
+    "en": "Home to Tsushima Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q705136"
+   },
+   "period": {
+    "ja": "540年",
+    "en": "540"
+   },
+   "verification": "wikidata",
+   "qid": "Q705136"
+  },
+  {
+   "id": "23208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.14 km²で、愛知県の54市町村中38番目の広さです。",
+    "en": "Tsushima covers about 25.14 km², ranking 38 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 愛西市、あま市、蟹江町 です。",
+    "en": "It shares land borders with Aisai, Ama, Kanie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23209": [
+  {
+   "id": "23209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約36.77 km²で、愛知県の54市町村中30番目の広さです。",
+    "en": "Hekinan covers about 36.77 km², ranking 30 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 安城市、西尾市、高浜市 です。",
+    "en": "It shares land borders with Anjo, Nishio, Takahama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23210": [
+  {
+   "id": "23210-born-Q2538169",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田光範",
+    "en": "Mitsunori Yoshida"
+   },
+   "text": {
+    "ja": "吉田光範（サッカー選手、1962年生まれ）の出生地です。",
+    "en": "Birthplace of Mitsunori Yoshida (association football player, b. 1962)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2538169"
+   },
+   "verification": "wikidata",
+   "qid": "Q2538169"
+  },
+  {
+   "id": "23210-born-Q2207066",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "今藤幸治",
+    "en": "Koji Kondo"
+   },
+   "text": {
+    "ja": "今藤幸治（サッカー選手、1972年生まれ）の出生地です。",
+    "en": "Birthplace of Koji Kondo (association football player, b. 1972)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2207066"
+   },
+   "verification": "wikidata",
+   "qid": "Q2207066"
+  },
+  {
+   "id": "23210-born-Q24865939",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大南拓磨",
+    "en": "Takuma Ominami"
+   },
+   "text": {
+    "ja": "大南拓磨（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Takuma Ominami (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24865939"
+   },
+   "verification": "wikidata",
+   "qid": "Q24865939"
+  },
+  {
+   "id": "23210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約50.51 km²で、愛知県の54市町村中23番目の広さです。",
+    "en": "Kariya covers about 50.51 km², ranking 23 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 豊田市、安城市、大府市、知立市、高浜市、豊明市 ほか3 です。",
+    "en": "It shares land borders with Toyota, Anjo, Obu, Chiryu, Takahama, Toyoake and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23211": [
+  {
+   "id": "23211-site-Q60988166",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧鈴木家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "旧鈴木家住宅（歴史的家屋）は国の重要文化財です。",
+    "en": "旧鈴木家住宅, a historic house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60988166"
+   },
+   "verification": "wikidata",
+   "qid": "Q60988166"
+  },
+  {
+   "id": "23211-site-Q4461630",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "豊田市美術館",
+    "en": "Toyota Municipal Museum of Art"
+   },
+   "text": {
+    "ja": "豊田市美術館（美術館）があります。",
+    "en": "Home to Toyota Municipal Museum of Art (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4461630"
+   },
+   "verification": "wikidata",
+   "qid": "Q4461630"
+  },
+  {
+   "id": "23211-site-Q3435644",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "矢作ダム",
+    "en": "Yahagi Dam"
+   },
+   "text": {
+    "ja": "矢作ダム（アーチ式コンクリートダム）があります。",
+    "en": "Home to Yahagi Dam (arch dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3435644"
+   },
+   "period": {
+    "ja": "1962年",
+    "en": "1962"
+   },
+   "verification": "wikidata",
+   "qid": "Q3435644"
+  },
+  {
+   "id": "23211-site-Q125906525",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "豊田市博物館",
+    "en": "Toyota City Museum"
+   },
+   "text": {
+    "ja": "豊田市博物館（博物館）があります。",
+    "en": "Home to Toyota City Museum (museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q125906525"
+   },
+   "verification": "wikidata",
+   "qid": "Q125906525"
+  },
+  {
+   "id": "23211-born-Q57888061",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小島亨介",
+    "en": "Ryosuke Kojima"
+   },
+   "text": {
+    "ja": "小島亨介（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Ryosuke Kojima (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q57888061"
+   },
+   "verification": "wikidata",
+   "qid": "Q57888061"
+  },
+  {
+   "id": "23211-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "愛知県の54市町村の中で最も広い自治体です（約920.41 km²）。",
+    "en": "Toyota is the largest of the 54 municipalities of Aichi Prefecture by area (about 920.41 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 根羽村、瑞浪市、恵那市、土岐市、岡崎市、瀬戸市 ほか8 です。",
+    "en": "It shares land borders with Neba, Mizunami, Ena, Toki, Okazaki, Seto and 8 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23212": [
+  {
+   "id": "23212-site-Q27355637",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "二子古墳",
+    "en": "Futago Kofun"
+   },
+   "text": {
+    "ja": "二子古墳（古墳）は国の史跡に指定されています。",
+    "en": "Futago Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1409"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q27355637"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q27355637"
+  },
+  {
+   "id": "23212-site-Q11520829",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本證寺",
+    "en": "Honshō-ji Temple"
+   },
+   "text": {
+    "ja": "本證寺（仏教寺院）は国の史跡に指定されています。",
+    "en": "Honshō-ji Temple, a Buddhist temple, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11520829"
+   },
+   "period": {
+    "ja": "1206年",
+    "en": "1206"
+   },
+   "verification": "wikidata",
+   "qid": "Q11520829"
+  },
+  {
+   "id": "23212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約86.25 km²で、愛知県の54市町村中15番目の広さです。",
+    "en": "Anjo covers about 86.25 km², ranking 15 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡崎市、碧南市、刈谷市、豊田市、西尾市、知立市 ほか1 です。",
+    "en": "It shares land borders with Okazaki, Hekinan, Kariya, Toyota, Nishio, Chiryu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23213": [
+  {
+   "id": "23213-site-Q11647847",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金蓮寺",
+    "en": "Konren-ji Temple"
+   },
+   "text": {
+    "ja": "金蓮寺（仏教寺院）は国宝に指定されています。",
+    "en": "Konren-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11647847"
+   },
+   "verification": "wikidata",
+   "qid": "Q11647847"
+  },
+  {
+   "id": "23213-site-Q107020357",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "金蓮寺弥陀堂",
+    "en": null
+   },
+   "text": {
+    "ja": "金蓮寺弥陀堂（阿弥陀堂）は国宝に指定されています。",
+    "en": "金蓮寺弥陀堂, an Amida-dō, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1277"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020357"
+    }
+   ],
+   "period": {
+    "ja": "1920年指定",
+    "en": "designated 1920"
+   },
+   "verification": "official",
+   "qid": "Q107020357"
+  },
+  {
+   "id": "23213-site-Q24867326",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "正法寺古墳",
+    "en": "Shōbōji Kofun"
+   },
+   "text": {
+    "ja": "正法寺古墳（古墳）は国の史跡に指定されています。",
+    "en": "Shōbōji Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24867326"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1429"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q24867326"
+  },
+  {
+   "id": "23213-site-Q2970141",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "西尾城",
+    "en": "Nishio Castle"
+   },
+   "text": {
+    "ja": "西尾城（日本の城）があります。",
+    "en": "Home to Nishio Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2970141"
+   },
+   "period": {
+    "ja": "1585年",
+    "en": "1585"
+   },
+   "verification": "wikidata",
+   "qid": "Q2970141"
+  },
+  {
+   "id": "23213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約161.6 km²で、愛知県の54市町村中8番目の広さです。",
+    "en": "Nishio covers about 161.6 km², ranking 8 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23213-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は159もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 159 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡崎市、碧南市、安城市、蒲郡市、幸田町 です。",
+    "en": "It shares land borders with Okazaki, Hekinan, Anjo, Gamagori, Kota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23214": [
+  {
+   "id": "23214-site-Q10856419",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "竹島",
+    "en": "Takeshima"
+   },
+   "text": {
+    "ja": "竹島は国の天然記念物に指定されています。",
+    "en": "Takeshima is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856419"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856419"
+  },
+  {
+   "id": "23214-site-Q113643715",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大嶋ナメクジウオ生息地",
+    "en": "Oshima namekujiuo seisokuchi"
+   },
+   "text": {
+    "ja": "大嶋ナメクジウオ生息地は国の天然記念物に指定されています。",
+    "en": "Oshima namekujiuo seisokuchi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1441"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q113643715"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/201866"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q113643715"
+  },
+  {
+   "id": "23214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.09 km²で、愛知県の54市町村中20番目の広さです。",
+    "en": "Gamagori covers about 57.09 km², ranking 20 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23214-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は33もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 33 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡崎市、豊川市、西尾市、幸田町 です。",
+    "en": "It shares land borders with Okazaki, Toyokawa, Nishio, Kota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23215": [
+  {
+   "id": "23215-site-Q1155484",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "犬山城",
+    "en": "Inuyama Castle"
+   },
+   "text": {
+    "ja": "犬山城（日本の城）は国宝に指定されています。",
+    "en": "Inuyama Castle, a Japanese castle, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1155484"
+   },
+   "period": {
+    "ja": "1469年",
+    "en": "1469"
+   },
+   "verification": "wikidata",
+   "qid": "Q1155484"
+  },
+  {
+   "id": "23215-site-Q4924573",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "如庵",
+    "en": "Jo-an"
+   },
+   "text": {
+    "ja": "如庵（茶室）は国宝に指定されています。",
+    "en": "Jo-an, a chashitsu, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1240"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q4924573"
+    }
+   ],
+   "period": {
+    "ja": "1936年指定",
+    "en": "designated 1936"
+   },
+   "verification": "official",
+   "qid": "Q4924573"
+  },
+  {
+   "id": "23215-site-Q107020356",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "犬山城天守",
+    "en": "Inuyama Castle Keep Tower"
+   },
+   "text": {
+    "ja": "犬山城天守（現存天守）は国宝に指定されています。",
+    "en": "Inuyama Castle Keep Tower, a remaining original tenshu, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/1239"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020356"
+    }
+   ],
+   "period": {
+    "ja": "1935年指定",
+    "en": "designated 1935"
+   },
+   "verification": "official",
+   "qid": "Q107020356"
+  },
+  {
+   "id": "23215-site-Q11661131",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "青塚古墳",
+    "en": "Aotsuka Kofun"
+   },
+   "text": {
+    "ja": "青塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Aotsuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1461"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11661131"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11661131"
+  },
+  {
+   "id": "23215-site-Q11523913",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "東之宮古墳",
+    "en": "Higashinomiya Kofun"
+   },
+   "text": {
+    "ja": "東之宮古墳（古墳）は国の史跡に指定されています。",
+    "en": "Higashinomiya Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1459"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11523913"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11523913"
+  },
+  {
+   "id": "23215-site-Q135732",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大縣神社",
+    "en": "Ōagata Shrine"
+   },
+   "text": {
+    "ja": "大縣神社（神社）は国の重要文化財です。",
+    "en": "Ōagata Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q135732"
+   },
+   "verification": "wikidata",
+   "qid": "Q135732"
+  },
+  {
+   "id": "23215-site-Q3274671",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧品川燈台",
+    "en": "Shinagawa Lighthouse"
+   },
+   "text": {
+    "ja": "旧品川燈台（灯台）は国の重要文化財です。",
+    "en": "Shinagawa Lighthouse, a lighthouse, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3274671"
+   },
+   "period": {
+    "ja": "1870年",
+    "en": "1870"
+   },
+   "verification": "wikidata",
+   "qid": "Q3274671"
+  },
+  {
+   "id": "23215-site-Q985290",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "博物館明治村",
+    "en": "Museum Meiji-mura"
+   },
+   "text": {
+    "ja": "博物館明治村（野外博物館）があります。",
+    "en": "Home to Museum Meiji-mura (open-air museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q985290"
+   },
+   "verification": "wikidata",
+   "qid": "Q985290"
+  },
+  {
+   "id": "23215-site-Q927013",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入鹿池",
+    "en": "Lake Iruka"
+   },
+   "text": {
+    "ja": "入鹿池（湖）があります。",
+    "en": "Home to Lake Iruka (lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q927013"
+   },
+   "verification": "wikidata",
+   "qid": "Q927013"
+  },
+  {
+   "id": "23215-site-Q730020",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飛騨木曽川国定公園",
+    "en": "Hida-Kisogawa Quasi-National Park"
+   },
+   "text": {
+    "ja": "飛騨木曽川国定公園（国定公園）があります。",
+    "en": "Home to Hida-Kisogawa Quasi-National Park (quasi-national park of Japan)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q730020"
+   },
+   "verification": "wikidata",
+   "qid": "Q730020"
+  },
+  {
+   "id": "23215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.07 km²で、愛知県の54市町村中17番目の広さです。",
+    "en": "Inuyama covers about 75.07 km², ranking 17 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 多治見市、各務原市、可児市、坂祝町、春日井市、小牧市 ほか2 です。",
+    "en": "It shares land borders with Tajimi, Kakamigahara, Kani, Sakahogi, Kasugai, Komaki and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23216": [
+  {
+   "id": "23216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.03 km²で、愛知県の54市町村中22番目の広さです。",
+    "en": "Tokoname covers about 56.03 km², ranking 22 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 半田市、知多市、阿久比町、美浜町、武豊町 です。",
+    "en": "It shares land borders with Handa, Chita, Agui, Mihama, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23217": [
+  {
+   "id": "23217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約30.26 km²で、愛知県の54市町村中35番目の広さです。",
+    "en": "Konan covers about 30.26 km², ranking 35 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 各務原市、一宮市、小牧市、岩倉市、大口町、扶桑町 です。",
+    "en": "It shares land borders with Kakamigahara, Ichinomiya, Komaki, Iwakura, Oguchi, Fuso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23219": [
+  {
+   "id": "23219-site-Q2969495",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "小牧山",
+    "en": "Mount Komaki"
+   },
+   "text": {
+    "ja": "小牧山（山）は国の史跡に指定されています。",
+    "en": "Mount Komaki, a mountain, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1408"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q2969495"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q2969495"
+  },
+  {
+   "id": "23219-site-Q60581",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "田縣神社",
+    "en": "Tagata Shrine"
+   },
+   "text": {
+    "ja": "田縣神社（神社）があります。",
+    "en": "Home to Tagata Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60581"
+   },
+   "verification": "wikidata",
+   "qid": "Q60581"
+  },
+  {
+   "id": "23219-site-Q1920251",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "メナード美術館",
+    "en": "Menard Art Museum"
+   },
+   "text": {
+    "ja": "メナード美術館（美術館）があります。",
+    "en": "Home to Menard Art Museum (art museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1920251"
+   },
+   "verification": "wikidata",
+   "qid": "Q1920251"
+  },
+  {
+   "id": "23219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約62.95 km²で、愛知県の54市町村中19番目の広さです。",
+    "en": "Komaki covers about 62.95 km², ranking 19 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 春日井市、犬山市、江南市、岩倉市、北名古屋市、豊山町 ほか1 です。",
+    "en": "It shares land borders with Kasugai, Inuyama, Konan, Iwakura, Kitanagoya, Toyoyama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23220": [
+  {
+   "id": "23220-site-Q7555649",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "SOLAÉ",
+    "en": "Solae"
+   },
+   "text": {
+    "ja": "SOLAÉ（エレベーター試験塔）があります。",
+    "en": "Home to Solae (elevator test tower)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7555649"
+   },
+   "verification": "wikidata",
+   "qid": "Q7555649"
+  },
+  {
+   "id": "23220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.53 km²で、愛知県の54市町村中16番目の広さです。",
+    "en": "Inazawa covers about 79.53 km², ranking 16 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 羽島市、海津市、一宮市、愛西市、清須市、あま市 です。",
+    "en": "It shares land borders with Hashima, Kaizu, Ichinomiya, Aisai, Kiyosu, Ama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23221": [
+  {
+   "id": "23221-site-Q961882",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "長篠城",
+    "en": "Nagashino Castle"
+   },
+   "text": {
+    "ja": "長篠城（日本の城）は国の史跡に指定されています。",
+    "en": "Nagashino Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q961882"
+   },
+   "period": {
+    "ja": "1508年",
+    "en": "1508"
+   },
+   "verification": "wikidata",
+   "qid": "Q961882"
+  },
+  {
+   "id": "23221-site-Q11675274",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "鳳来寺山",
+    "en": "Mount Horaiji"
+   },
+   "text": {
+    "ja": "鳳来寺山は国の名勝に指定されています。",
+    "en": "Mount Horaiji is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1419"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11675274"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11675274"
+  },
+  {
+   "id": "23221-site-Q11675275",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "鳳来寺",
+    "en": "Hōrai-ji Temple"
+   },
+   "text": {
+    "ja": "鳳来寺（仏教寺院）は国の重要文化財です。",
+    "en": "Hōrai-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11675275"
+   },
+   "period": {
+    "ja": "702年",
+    "en": "702"
+   },
+   "verification": "wikidata",
+   "qid": "Q11675275"
+  },
+  {
+   "id": "23221-site-Q11675284",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "鳳来山東照宮",
+    "en": "Hōraisan Tōshō-gū"
+   },
+   "text": {
+    "ja": "鳳来山東照宮（東照宮）は国の重要文化財です。",
+    "en": "Hōraisan Tōshō-gū, a Tōshō-gū, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11675284"
+   },
+   "verification": "wikidata",
+   "qid": "Q11675284"
+  },
+  {
+   "id": "23221-site-Q211532",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "本宮山",
+    "en": "Mount Hongu"
+   },
+   "text": {
+    "ja": "本宮山（山）があります。",
+    "en": "Home to Mount Hongu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q211532"
+   },
+   "verification": "wikidata",
+   "qid": "Q211532"
+  },
+  {
+   "id": "23221-site-Q849200",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "野田城",
+    "en": "Noda Castle"
+   },
+   "text": {
+    "ja": "野田城（日本の城）があります。",
+    "en": "Home to Noda Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q849200"
+   },
+   "period": {
+    "ja": "1508年",
+    "en": "1508"
+   },
+   "verification": "wikidata",
+   "qid": "Q849200"
+  },
+  {
+   "id": "23221-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約500.39 km²で、愛知県の54市町村中2番目の広さです。",
+    "en": "Shinshiro covers about 500.39 km², ranking 2 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23221-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市浜名区、浜松市天竜区、豊橋市、岡崎市、豊川市、豊田市 ほか2 です。",
+    "en": "It shares land borders with Hamana, Tenryu, Toyohashi, Okazaki, Toyokawa, Toyota and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23222": [
+  {
+   "id": "23222-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.52 km²で、愛知県の54市町村中28番目の広さです。",
+    "en": "Tokai covers about 43.52 km², ranking 28 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23222-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市港区、名古屋市南区、名古屋市緑区、大府市、知多市、東浦町 です。",
+    "en": "It shares land borders with Minato, Minami, Midori, Obu, Chita, Higashiura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23223": [
+  {
+   "id": "23223-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約33.74 km²で、愛知県の54市町村中32番目の広さです。",
+    "en": "Obu covers about 33.74 km², ranking 32 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23223-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市緑区、刈谷市、東海市、豊明市、東浦町 です。",
+    "en": "It shares land borders with Midori, Kariya, Tokai, Toyoake, Higashiura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23224": [
+  {
+   "id": "23224-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46 km²で、愛知県の54市町村中27番目の広さです。",
+    "en": "Chita covers about 46 km², ranking 27 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23224-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常滑市、東海市、阿久比町、東浦町 です。",
+    "en": "It shares land borders with Tokoname, Tokai, Agui, Higashiura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23225": [
+  {
+   "id": "23225-site-Q11584639",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "知立神社",
+    "en": "Chiryū Shrine"
+   },
+   "text": {
+    "ja": "知立神社（神社）は国の重要文化財です。",
+    "en": "Chiryū Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11584639"
+   },
+   "verification": "wikidata",
+   "qid": "Q11584639"
+  },
+  {
+   "id": "23225-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約16.35 km²で、愛知県の54市町村中47番目の広さです。",
+    "en": "Chiryu covers about 16.35 km², ranking 47 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23225-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 刈谷市、豊田市、安城市 です。",
+    "en": "It shares land borders with Kariya, Toyota, Anjo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23226": [
+  {
+   "id": "23226-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.07 km²で、愛知県の54市町村中43番目の広さです。",
+    "en": "Owariasahi covers about 21.07 km², ranking 43 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23226-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市守山区、瀬戸市、長久手市 です。",
+    "en": "It shares land borders with Moriyama, Seto, Nagakute."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23227": [
+  {
+   "id": "23227-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.14 km²で、愛知県の54市町村中49番目の広さです。",
+    "en": "Takahama covers about 13.14 km², ranking 49 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23227-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 碧南市、刈谷市、安城市、東浦町 です。",
+    "en": "It shares land borders with Hekinan, Kariya, Anjo, Higashiura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23228": [
+  {
+   "id": "23228-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約10.49 km²で、愛知県の54市町村中52番目の広さです。",
+    "en": "Iwakura covers about 10.49 km², ranking 52 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23228-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 一宮市、江南市、小牧市、北名古屋市 です。",
+    "en": "It shares land borders with Ichinomiya, Konan, Komaki, Kitanagoya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23229": [
+  {
+   "id": "23229-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約23.29 km²で、愛知県の54市町村中40番目の広さです。",
+    "en": "Toyoake covers about 23.29 km², ranking 40 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23229-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市緑区、刈谷市、大府市、東郷町 です。",
+    "en": "It shares land borders with Midori, Kariya, Obu, Togo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23230": [
+  {
+   "id": "23230-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.99 km²で、愛知県の54市町村中31番目の広さです。",
+    "en": "Nisshin covers about 34.99 km², ranking 31 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23230-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市緑区、名古屋市名東区、名古屋市天白区、豊田市、みよし市、長久手市 ほか1 です。",
+    "en": "It shares land borders with Midori, Meito, Tenpaku, Toyota, Miyoshi, Nagakute and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23231": [
+  {
+   "id": "23231-site-Q11414220",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "吉胡貝塚",
+    "en": "Yoshigo Shell Mound"
+   },
+   "text": {
+    "ja": "吉胡貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Yoshigo Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1445"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11414220"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210380"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11414220"
+  },
+  {
+   "id": "23231-site-Q757798",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "渥美半島",
+    "en": "Atsumi Peninsula"
+   },
+   "text": {
+    "ja": "渥美半島（半島）があります。",
+    "en": "Home to Atsumi Peninsula (peninsula)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q757798"
+   },
+   "verification": "wikidata",
+   "qid": "Q757798"
+  },
+  {
+   "id": "23231-site-Q10856432",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "田原城",
+    "en": "Tahara Castle"
+   },
+   "text": {
+    "ja": "田原城（日本の城）があります。",
+    "en": "Home to Tahara Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856432"
+   },
+   "period": {
+    "ja": "1480年",
+    "en": "1480"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856432"
+  },
+  {
+   "id": "23231-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約191.57 km²で、愛知県の54市町村中7番目の広さです。",
+    "en": "Tahara covers about 191.57 km², ranking 7 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23231-noLandNeighbors-island",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "他のどの市区町村とも陸地で接していない、海に囲まれた自治体です。",
+    "en": "Tahara shares no land border with any other municipality — it is entirely surrounded by sea."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23231-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は642もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 642 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23232": [
+  {
+   "id": "23232-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.83 km²で、愛知県の54市町村中18番目の広さです。",
+    "en": "Aisai covers about 66.83 km², ranking 18 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23232-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海津市、津島市、稲沢市、弥富市、あま市、蟹江町 ほか1 です。",
+    "en": "It shares land borders with Kaizu, Tsushima, Inazawa, Yatomi, Ama, Kanie and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23233": [
+  {
+   "id": "23233-site-Q132755226",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "貝殻山貝塚",
+    "en": "Kaigarayama Shell Mound"
+   },
+   "text": {
+    "ja": "貝殻山貝塚（貝塚）は国の史跡に指定されています。",
+    "en": "Kaigarayama Shell Mound, a Shell midden, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1456"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132755226"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/162931"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q132755226"
+  },
+  {
+   "id": "23233-site-Q1357421",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "清洲城",
+    "en": "Kiyosu Castle"
+   },
+   "text": {
+    "ja": "清洲城（日本の城）があります。",
+    "en": "Home to Kiyosu Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1357421"
+   },
+   "period": {
+    "ja": "1394年",
+    "en": "1394"
+   },
+   "verification": "wikidata",
+   "qid": "Q1357421"
+  },
+  {
+   "id": "23233-born-Q208582",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "鳥山明",
+    "en": "Akira Toriyama"
+   },
+   "text": {
+    "ja": "鳥山明（脚本家・著作家、1955年生まれ）の出生地です。",
+    "en": "Birthplace of Akira Toriyama (screenwriter, writer, b. 1955)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q208582"
+   },
+   "verification": "wikidata",
+   "qid": "Q208582"
+  },
+  {
+   "id": "23233-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約17.39 km²で、愛知県の54市町村中46番目の広さです。",
+    "en": "Kiyosu covers about 17.39 km², ranking 46 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23233-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市西区、名古屋市中村区、一宮市、稲沢市、北名古屋市、あま市 です。",
+    "en": "It shares land borders with Nishi, Nakamura, Ichinomiya, Inazawa, Kitanagoya, Ama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23234": [
+  {
+   "id": "23234-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.41 km²で、愛知県の54市町村中44番目の広さです。",
+    "en": "Kitanagoya covers about 18.41 km², ranking 44 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23234-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市北区、名古屋市西区、一宮市、小牧市、岩倉市、清須市 ほか1 です。",
+    "en": "It shares land borders with Kita, Nishi, Ichinomiya, Komaki, Iwakura, Kiyosu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23235": [
+  {
+   "id": "23235-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約49.24 km²で、愛知県の54市町村中24番目の広さです。",
+    "en": "Yatomi covers about 49.24 km², ranking 24 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23235-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 愛西市、蟹江町、飛島村、桑名市、木曽岬町 です。",
+    "en": "It shares land borders with Aisai, Kanie, Tobishima, Kuwana, Kisosaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23236": [
+  {
+   "id": "23236-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約32.27 km²で、愛知県の54市町村中33番目の広さです。",
+    "en": "Miyoshi covers about 32.27 km², ranking 33 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23236-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 刈谷市、豊田市、日進市、東郷町 です。",
+    "en": "It shares land borders with Kariya, Toyota, Nisshin, Togo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23237": [
+  {
+   "id": "23237-born-Q55281978",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "加納虹輝",
+    "en": "Koki Kano"
+   },
+   "text": {
+    "ja": "加納虹輝（フェンシング選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Koki Kano (fencer, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55281978"
+   },
+   "verification": "wikidata",
+   "qid": "Q55281978"
+  },
+  {
+   "id": "23237-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約27.55 km²で、愛知県の54市町村中36番目の広さです。",
+    "en": "Ama covers about 27.55 km², ranking 36 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23237-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市中村区、名古屋市中川区、津島市、稲沢市、愛西市、清須市 ほか2 です。",
+    "en": "It shares land borders with Nakamura, Nakagawa, Tsushima, Inazawa, Aisai, Kiyosu and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23238": [
+  {
+   "id": "23238-site-Q7830749",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "トヨタ博物館",
+    "en": "Toyota Automobile Museum"
+   },
+   "text": {
+    "ja": "トヨタ博物館（自動車博物館）があります。",
+    "en": "Home to Toyota Automobile Museum (automobile museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7830749"
+   },
+   "verification": "wikidata",
+   "qid": "Q7830749"
+  },
+  {
+   "id": "23238-site-Q97125735",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ジブリパーク",
+    "en": "Ghibli Park"
+   },
+   "text": {
+    "ja": "ジブリパーク（テーマ・パーク）があります。",
+    "en": "Home to Ghibli Park (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q97125735"
+   },
+   "verification": "wikidata",
+   "qid": "Q97125735"
+  },
+  {
+   "id": "23238-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約21.61 km²で、愛知県の54市町村中42番目の広さです。",
+    "en": "Nagakute covers about 21.61 km², ranking 42 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23238-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市守山区、名古屋市名東区、瀬戸市、豊田市、尾張旭市、日進市 です。",
+    "en": "It shares land borders with Moriyama, Meito, Seto, Toyota, Owariasahi, Nisshin."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23302": [
+  {
+   "id": "23302-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約18.07 km²で、愛知県の54市町村中45番目の広さです。",
+    "en": "Togo covers about 18.07 km², ranking 45 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23302-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "愛知郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 愛知郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23302-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市緑区、刈谷市、豊明市、日進市、みよし市 です。",
+    "en": "It shares land borders with Midori, Kariya, Toyoake, Nisshin, Miyoshi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23342": [
+  {
+   "id": "23342-born-Q600",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "イチロー",
+    "en": "Ichiro Suzuki"
+   },
+   "text": {
+    "ja": "イチロー（プロ野球選手・野球選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Ichiro Suzuki (professional baseball player, baseball player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q600"
+   },
+   "verification": "wikidata",
+   "qid": "Q600"
+  },
+  {
+   "id": "23342-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "愛知県の54市町村の中で最も狭い自治体です（約6.2 km²）。",
+    "en": "Toyoyama is the smallest of the 54 municipalities of Aichi Prefecture by area (about 6.2 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23342-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "西春日井郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 西春日井郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23342-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市北区、春日井市、小牧市、北名古屋市 です。",
+    "en": "It shares land borders with Kita, Kasugai, Komaki, Kitanagoya."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23361": [
+  {
+   "id": "23361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約13.64 km²で、愛知県の54市町村中48番目の広さです。",
+    "en": "Oguchi covers about 13.64 km², ranking 48 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "丹羽郡に属しています（同じ郡：扶桑町）。",
+    "en": "It belongs to 丹羽郡 district, together with Fuso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 犬山市、江南市、小牧市、扶桑町 です。",
+    "en": "It shares land borders with Inuyama, Konan, Komaki, Fuso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23362": [
+  {
+   "id": "23362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.21 km²で、愛知県の54市町村中50番目の広さです。",
+    "en": "Fuso covers about 11.21 km², ranking 50 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "丹羽郡に属しています（同じ郡：大口町）。",
+    "en": "It belongs to 丹羽郡 district, together with Oguchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 各務原市、犬山市、江南市、大口町 です。",
+    "en": "It shares land borders with Kakamigahara, Inuyama, Konan, Oguchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23424": [
+  {
+   "id": "23424-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約6.6 km²で、愛知県の54市町村中53番目の広さです。",
+    "en": "Oharu covers about 6.6 km², ranking 53 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23424-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：蟹江町、飛島村）。",
+    "en": "It belongs to 海部郡 district, together with Kanie, Tobishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23424-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市中村区、名古屋市中川区、あま市 です。",
+    "en": "It shares land borders with Nakamura, Nakagawa, Ama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23425": [
+  {
+   "id": "23425-born-Q358502",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "黒川紀章",
+    "en": "Kisho Kurokawa"
+   },
+   "text": {
+    "ja": "黒川紀章（建築家・実業家、1934年生まれ）の出生地です。",
+    "en": "Birthplace of Kisho Kurokawa (architect, businessperson, b. 1934)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q358502"
+   },
+   "verification": "wikidata",
+   "qid": "Q358502"
+  },
+  {
+   "id": "23425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約11.12 km²で、愛知県の54市町村中51番目の広さです。",
+    "en": "Kanie covers about 11.12 km², ranking 51 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：大治町、飛島村）。",
+    "en": "It belongs to 海部郡 district, together with Oharu, Tobishima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市中川区、名古屋市港区、津島市、愛西市、弥富市、あま市 ほか1 です。",
+    "en": "It shares land borders with Nakagawa, Minato, Tsushima, Aisai, Yatomi, Ama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23427": [
+  {
+   "id": "23427-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.48 km²で、愛知県の54市町村中41番目の広さです。",
+    "en": "Tobishima covers about 22.48 km², ranking 41 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23427-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "海部郡に属しています（同じ郡：大治町、蟹江町）。",
+    "en": "It belongs to 海部郡 district, together with Oharu, Kanie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23427-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 名古屋市港区、弥富市、蟹江町 です。",
+    "en": "It shares land borders with Minato, Yatomi, Kanie."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23441": [
+  {
+   "id": "23441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約23.86 km²で、愛知県の54市町村中39番目の広さです。",
+    "en": "Agui covers about 23.86 km², ranking 39 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "知多郡に属しています（同じ郡：東浦町、南知多町、美浜町、武豊町）。",
+    "en": "It belongs to 知多郡 district, together with Higashiura, Minamichita, Mihama, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 半田市、常滑市、知多市、東浦町 です。",
+    "en": "It shares land borders with Handa, Tokoname, Chita, Higashiura."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23442": [
+  {
+   "id": "23442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約31.22 km²で、愛知県の54市町村中34番目の広さです。",
+    "en": "Higashiura covers about 31.22 km², ranking 34 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "知多郡に属しています（同じ郡：阿久比町、南知多町、美浜町、武豊町）。",
+    "en": "It belongs to 知多郡 district, together with Agui, Minamichita, Mihama, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 刈谷市、東海市、大府市、知多市、高浜市、阿久比町 です。",
+    "en": "It shares land borders with Kariya, Tokai, Obu, Chita, Takahama, Agui."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23445": [
+  {
+   "id": "23445-site-Q63092005",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "内田佐七家住宅",
+    "en": "Uchida Sashichi's House"
+   },
+   "text": {
+    "ja": "内田佐七家住宅（家屋）は国の重要文化財です。",
+    "en": "Uchida Sashichi's House, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q63092005"
+   },
+   "verification": "wikidata",
+   "qid": "Q63092005"
+  },
+  {
+   "id": "23445-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.32 km²で、愛知県の54市町村中29番目の広さです。",
+    "en": "Minamichita covers about 38.32 km², ranking 29 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23445-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は96もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 96 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23445-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "知多郡に属しています（同じ郡：阿久比町、東浦町、美浜町、武豊町）。",
+    "en": "It belongs to 知多郡 district, together with Agui, Higashiura, Mihama, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23445-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 美浜町 です。",
+    "en": "It shares land borders with Mihama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23446": [
+  {
+   "id": "23446-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約46.31 km²で、愛知県の54市町村中26番目の広さです。",
+    "en": "Mihama covers about 46.31 km², ranking 26 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23446-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "知多郡に属しています（同じ郡：阿久比町、東浦町、南知多町、武豊町）。",
+    "en": "It belongs to 知多郡 district, together with Agui, Higashiura, Minamichita, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23446-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常滑市、南知多町、武豊町 です。",
+    "en": "It shares land borders with Tokoname, Minamichita, Taketoyo."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23447": [
+  {
+   "id": "23447-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約26.44 km²で、愛知県の54市町村中37番目の広さです。",
+    "en": "Taketoyo covers about 26.44 km², ranking 37 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23447-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "知多郡に属しています（同じ郡：阿久比町、東浦町、南知多町、美浜町）。",
+    "en": "It belongs to 知多郡 district, together with Agui, Higashiura, Minamichita, Mihama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23447-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 常滑市、美浜町 です。",
+    "en": "It shares land borders with Tokoname, Mihama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23501": [
+  {
+   "id": "23501-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.85 km²で、愛知県の54市町村中21番目の広さです。",
+    "en": "Kota covers about 56.85 km², ranking 21 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23501-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "額田郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 額田郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23501-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡崎市、西尾市、蒲郡市 です。",
+    "en": "It shares land borders with Okazaki, Nishio, Gamagori."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23561": [
+  {
+   "id": "23561-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約274.57 km²で、愛知県の54市町村中5番目の広さです。",
+    "en": "Shitara covers about 274.57 km², ranking 5 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23561-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北設楽郡に属しています（同じ郡：東栄町、豊根村）。",
+    "en": "It belongs to 北設楽郡 district, together with Toei, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23561-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 根羽村、豊田市、新城市、東栄町、豊根村 です。",
+    "en": "It shares land borders with Neba, Toyota, Shinshiro, Toei, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23562": [
+  {
+   "id": "23562-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.66 km²で、愛知県の54市町村中11番目の広さです。",
+    "en": "Toei covers about 123.66 km², ranking 11 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23562-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北設楽郡に属しています（同じ郡：設楽町、豊根村）。",
+    "en": "It belongs to 北設楽郡 district, together with Shitara, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23562-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 浜松市天竜区、新城市、設楽町、豊根村 です。",
+    "en": "It shares land borders with Tenryu, Shinshiro, Shitara, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "23563": [
+  {
+   "id": "23563-site-Q1141896",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "佐久間ダム",
+    "en": "Sakuma Dam"
+   },
+   "text": {
+    "ja": "佐久間ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Sakuma Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1141896"
+   },
+   "period": {
+    "ja": "1956年",
+    "en": "1956"
+   },
+   "verification": "wikidata",
+   "qid": "Q1141896"
+  },
+  {
+   "id": "23563-site-Q5088374",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "茶臼山",
+    "en": "Chausuyama"
+   },
+   "text": {
+    "ja": "茶臼山（山）があります。",
+    "en": "Home to Chausuyama (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5088374"
+   },
+   "verification": "wikidata",
+   "qid": "Q5088374"
+  },
+  {
+   "id": "23563-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約156.24 km²で、愛知県の54市町村中10番目の広さです。",
+    "en": "Toyone covers about 156.24 km², ranking 10 of 54 in Aichi Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23563-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北設楽郡に属しています（同じ郡：設楽町、東栄町）。",
+    "en": "It belongs to 北設楽郡 district, together with Shitara, Toei."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "23563-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿南町、根羽村、売木村、天龍村、浜松市天竜区、設楽町 ほか1 です。",
+    "en": "It shares land borders with Anan, Neba, Urugi, Tenryu, Tenryu, Shitara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,2843 @@
+{
+ "24201": [
+  {
+   "id": "24201-site-Q107017546g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "本山専修寺",
+    "en": "Honzan Senju-ji Temple"
+   },
+   "text": {
+    "ja": "本山専修寺には国宝に指定されたものが2件あります（専修寺如来堂、専修寺御影堂）。",
+    "en": "Honzan Senju-ji Temple holds 2 designated National Treasures of Japan, including 専修寺如来堂, 専修寺御影堂."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107017546"
+   },
+   "period": {
+    "ja": "1500年",
+    "en": "1500"
+   },
+   "verification": "wikidata",
+   "qid": "Q107017546"
+  },
+  {
+   "id": "24201-site-Q119240522",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "椋本の大ムク",
+    "en": "Mukumoto no Omuku"
+   },
+   "text": {
+    "ja": "椋本の大ムクは国の天然記念物に指定されています。",
+    "en": "Mukumoto no Omuku is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1510"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q119240522"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q119240522"
+  },
+  {
+   "id": "24201-site-Q140363346",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "北畠氏館跡庭園",
+    "en": "Kitabatake Gardens"
+   },
+   "text": {
+    "ja": "北畠氏館跡庭園は国の名勝に指定されています。",
+    "en": "Kitabatake Gardens is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q140363346"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1515"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q140363346"
+  },
+  {
+   "id": "24201-site-Q2381333",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "津城",
+    "en": "Tsu Castle"
+   },
+   "text": {
+    "ja": "津城（日本の城）があります。",
+    "en": "Home to Tsu Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2381333"
+   },
+   "period": {
+    "ja": "1558年",
+    "en": "1558"
+   },
+   "verification": "wikidata",
+   "qid": "Q2381333"
+  },
+  {
+   "id": "24201-site-Q11403863",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "北畠神社",
+    "en": "Kitabatake Shrine"
+   },
+   "text": {
+    "ja": "北畠神社（神社）があります。",
+    "en": "Home to Kitabatake Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11403863"
+   },
+   "period": {
+    "ja": "1643年",
+    "en": "1643"
+   },
+   "verification": "wikidata",
+   "qid": "Q11403863"
+  },
+  {
+   "id": "24201-born-Q982113",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "金崎夢生",
+    "en": "Mū Kanazaki"
+   },
+   "text": {
+    "ja": "金崎夢生（サッカー選手、1989年生まれ）の出生地です。",
+    "en": "Birthplace of Mū Kanazaki (association football player, b. 1989)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982113"
+   },
+   "verification": "wikidata",
+   "qid": "Q982113"
+  },
+  {
+   "id": "24201-born-Q230985",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "吉田沙保里",
+    "en": "Saori Yoshida"
+   },
+   "text": {
+    "ja": "吉田沙保里（レスリングコーチ・アマチュアレスラー、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Saori Yoshida (wrestling coach, amateur wrestler, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q230985"
+   },
+   "verification": "wikidata",
+   "qid": "Q230985"
+  },
+  {
+   "id": "24201-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "三重県の29市町村の中で最も広い自治体です（約712.88 km²）。",
+    "en": "Tsu is the largest of the 29 municipalities of Mie Prefecture by area (about 712.88 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松阪市、鈴鹿市、名張市、亀山市、伊賀市、曽爾村 ほか1 です。",
+    "en": "It shares land borders with Matsusaka, Suzuka, Nabari, Kameyama, Iga, Soni and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24202": [
+  {
+   "id": "24202-born-Q2538178",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "阪倉裕二",
+    "en": "Yuji Sakakura"
+   },
+   "text": {
+    "ja": "阪倉裕二（サッカー選手・サッカー指導者、1967年生まれ）の出生地です。",
+    "en": "Birthplace of Yuji Sakakura (association football player, association football coach, b. 1967)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2538178"
+   },
+   "verification": "wikidata",
+   "qid": "Q2538178"
+  },
+  {
+   "id": "24202-born-Q246817",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "江川重光",
+    "en": "Shigemitsu Egawa"
+   },
+   "text": {
+    "ja": "江川重光（サッカー選手・サッカー指導者、1966年生まれ）の出生地です。",
+    "en": "Birthplace of Shigemitsu Egawa (association football player, association football coach, b. 1966)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q246817"
+   },
+   "verification": "wikidata",
+   "qid": "Q246817"
+  },
+  {
+   "id": "24202-born-Q276105",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "村上和弘",
+    "en": "Kazuhiro Murakami"
+   },
+   "text": {
+    "ja": "村上和弘（サッカー選手、1981年生まれ）の出生地です。",
+    "en": "Birthplace of Kazuhiro Murakami (association football player, b. 1981)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q276105"
+   },
+   "verification": "wikidata",
+   "qid": "Q276105"
+  },
+  {
+   "id": "24202-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約206.98 km²で、三重県の29市町村中11番目の広さです。",
+    "en": "Yokkaichi covers about 206.98 km², ranking 11 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 桑名市、鈴鹿市、いなべ市、東員町、菰野町、朝日町 ほか2 です。",
+    "en": "It shares land borders with Kuwana, Suzuka, Inabe, Toin, Komono, Asahi and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24203": [
+  {
+   "id": "24203-site-Q687168",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "伊勢神宮",
+    "en": "Ise Jingū"
+   },
+   "text": {
+    "ja": "伊勢神宮（神社）は国宝に指定されています。",
+    "en": "Ise Jingū, a Shinto shrine, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q687168"
+   },
+   "period": {
+    "ja": "-000年",
+    "en": "-000"
+   },
+   "verification": "wikidata",
+   "qid": "Q687168"
+  },
+  {
+   "id": "24203-site-Q11659486",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "離宮院跡",
+    "en": "Rikyū-in"
+   },
+   "text": {
+    "ja": "離宮院跡（離宮）は国の史跡に指定されています。",
+    "en": "Rikyū-in, a detached palace, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1499"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11659486"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11659486"
+  },
+  {
+   "id": "24203-site-Q21653850",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "豊宮崎文庫",
+    "en": "Toyomiyazaki Bunko"
+   },
+   "text": {
+    "ja": "豊宮崎文庫（文庫）は国の史跡に指定されています。",
+    "en": "Toyomiyazaki Bunko, a bunko, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q21653850"
+   },
+   "verification": "wikidata",
+   "qid": "Q21653850"
+  },
+  {
+   "id": "24203-site-Q108006750",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "林崎文庫",
+    "en": "Hayashizaki Bunko"
+   },
+   "text": {
+    "ja": "林崎文庫（文庫）は国の史跡に指定されています。",
+    "en": "Hayashizaki Bunko, a bunko, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q108006750"
+   },
+   "verification": "wikidata",
+   "qid": "Q108006750"
+  },
+  {
+   "id": "24203-site-Q3198670",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "金剛證寺",
+    "en": "Kongōshō-ji Temple"
+   },
+   "text": {
+    "ja": "金剛證寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kongōshō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3198670"
+   },
+   "period": {
+    "ja": "825年",
+    "en": "825"
+   },
+   "verification": "wikidata",
+   "qid": "Q3198670"
+  },
+  {
+   "id": "24203-site-Q56258989",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "賓日館",
+    "en": "Hinjitsukan"
+   },
+   "text": {
+    "ja": "賓日館（歴史的建造物）は国の重要文化財です。",
+    "en": "Hinjitsukan, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q56258989"
+   },
+   "period": {
+    "ja": "1887年",
+    "en": "1887"
+   },
+   "verification": "wikidata",
+   "qid": "Q56258989"
+  },
+  {
+   "id": "24203-site-Q64969614",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "二見興玉神社",
+    "en": "Futami Okitama Shrine"
+   },
+   "text": {
+    "ja": "二見興玉神社（神社）があります。",
+    "en": "Home to Futami Okitama Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q64969614"
+   },
+   "verification": "wikidata",
+   "qid": "Q64969614"
+  },
+  {
+   "id": "24203-born-Q178713",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "高畑勲",
+    "en": "Isao Takahata"
+   },
+   "text": {
+    "ja": "高畑勲（脚本家・アニメーター、1935年生まれ）の出生地です。",
+    "en": "Birthplace of Isao Takahata (screenwriter, animator, b. 1935)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q178713"
+   },
+   "verification": "wikidata",
+   "qid": "Q178713"
+  },
+  {
+   "id": "24203-born-Q600968",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "水本裕貴",
+    "en": "Hiroki Mizumoto"
+   },
+   "text": {
+    "ja": "水本裕貴（サッカー選手、1985年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroki Mizumoto (association football player, b. 1985)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q600968"
+   },
+   "verification": "wikidata",
+   "qid": "Q600968"
+  },
+  {
+   "id": "24203-born-Q55397",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "市川崑",
+    "en": "Kon Ichikawa"
+   },
+   "text": {
+    "ja": "市川崑（脚本家・アニメーター、1915年生まれ）の出生地です。",
+    "en": "Birthplace of Kon Ichikawa (screenwriter, animator, b. 1915)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55397"
+   },
+   "verification": "wikidata",
+   "qid": "Q55397"
+  },
+  {
+   "id": "24203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約208.88 km²で、三重県の29市町村中10番目の広さです。",
+    "en": "Ise covers about 208.88 km², ranking 10 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24203-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は37もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 37 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 鳥羽市、志摩市、明和町、玉城町、度会町、南伊勢町 です。",
+    "en": "It shares land borders with Toba, Shima, Meiwa, Tamaki, Watarai, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24204": [
+  {
+   "id": "24204-site-Q132681594",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "三重県宝塚１号墳出土埴輪",
+    "en": "Haniwa from Takarazuka Kofun No. 1, Mie Prefecture"
+   },
+   "text": {
+    "ja": "三重県宝塚１号墳出土埴輪（埴輪）は国宝に指定されています。",
+    "en": "Haniwa from Takarazuka Kofun No. 1, Mie Prefecture, a haniwa, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/00011238"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q132681594"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/158928"
+    }
+   ],
+   "period": {
+    "ja": "2006年指定",
+    "en": "designated 2006"
+   },
+   "verification": "official",
+   "qid": "Q132681594"
+  },
+  {
+   "id": "24204-site-Q11520162",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "本居宣長旧宅",
+    "en": "Motoori Norinaga's former residence"
+   },
+   "text": {
+    "ja": "本居宣長旧宅は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Motoori Norinaga's former residence is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1491"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11520162"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216669"
+    }
+   ],
+   "period": {
+    "ja": "1953年指定",
+    "en": "designated 1953"
+   },
+   "verification": "official",
+   "qid": "Q11520162"
+  },
+  {
+   "id": "24204-site-Q1010226",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松坂城",
+    "en": "Matsusaka Castle"
+   },
+   "text": {
+    "ja": "松坂城（日本の城）は国の史跡に指定されています。",
+    "en": "Matsusaka Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1010226"
+   },
+   "period": {
+    "ja": "1588年",
+    "en": "1588"
+   },
+   "verification": "wikidata",
+   "qid": "Q1010226"
+  },
+  {
+   "id": "24204-site-Q1107060",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "宝塚古墳",
+    "en": "Takarazuka Kofun"
+   },
+   "text": {
+    "ja": "宝塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Takarazuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1505"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1107060"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190992"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1107060"
+  },
+  {
+   "id": "24204-site-Q18054959",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "来迎寺",
+    "en": "Raigō-ji Temple"
+   },
+   "text": {
+    "ja": "来迎寺（仏教寺院）は国の重要文化財です。",
+    "en": "Raigō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18054959"
+   },
+   "period": {
+    "ja": "1600年",
+    "en": "1600"
+   },
+   "verification": "wikidata",
+   "qid": "Q18054959"
+  },
+  {
+   "id": "24204-site-Q11488892",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "御城番屋敷",
+    "en": "Castle Guard Residences"
+   },
+   "text": {
+    "ja": "御城番屋敷（武家屋敷）は国の重要文化財です。",
+    "en": "Castle Guard Residences, a buke yashiki, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11488892"
+   },
+   "verification": "wikidata",
+   "qid": "Q11488892"
+  },
+  {
+   "id": "24204-site-Q6922333",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "明神岳",
+    "en": "Mount Myojin"
+   },
+   "text": {
+    "ja": "明神岳（山）があります。",
+    "en": "Home to Mount Myojin (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922333"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922333"
+  },
+  {
+   "id": "24204-site-Q6924017",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高見山",
+    "en": "Mount Takami"
+   },
+   "text": {
+    "ja": "高見山（山）があります。",
+    "en": "Home to Mount Takami (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924017"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924017"
+  },
+  {
+   "id": "24204-site-Q6921201",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "桧塚奥峰",
+    "en": "Mount Hinokizukaokumine"
+   },
+   "text": {
+    "ja": "桧塚奥峰（山）があります。",
+    "en": "Home to Mount Hinokizukaokumine (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921201"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921201"
+  },
+  {
+   "id": "24204-born-Q384647",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "本居宣長",
+    "en": "Motoori Norinaga"
+   },
+   "text": {
+    "ja": "本居宣長（著作家・詩人、1730年生まれ）の出生地です。",
+    "en": "Birthplace of Motoori Norinaga (writer, poet, b. 1730)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q384647"
+   },
+   "verification": "wikidata",
+   "qid": "Q384647"
+  },
+  {
+   "id": "24204-born-Q763659",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "船谷圭祐",
+    "en": "Keisuke Funatani"
+   },
+   "text": {
+    "ja": "船谷圭祐（サッカー選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Keisuke Funatani (association football player, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q763659"
+   },
+   "verification": "wikidata",
+   "qid": "Q763659"
+  },
+  {
+   "id": "24204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約625.09 km²で、三重県の29市町村中2番目の広さです。",
+    "en": "Matsusaka covers about 625.09 km², ranking 2 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、多気町、明和町、大台町、御杖村、川上村 ほか1 です。",
+    "en": "It shares land borders with Tsu, Taki, Meiwa, Odai, Mitsue, Kawakami and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24205": [
+  {
+   "id": "24205-site-Q137883892",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "多度のイヌナシ自生地",
+    "en": "Category:Natural habitat of Pyrus calleryana in Tado"
+   },
+   "text": {
+    "ja": "多度のイヌナシ自生地は国の天然記念物に指定されています。",
+    "en": "Category:Natural habitat of Pyrus calleryana in Tado is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00003690"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q137883892"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/199562"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q137883892"
+  },
+  {
+   "id": "24205-site-Q2496699",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "ナガシマスパーランド",
+    "en": "Nagashima Spa Land"
+   },
+   "text": {
+    "ja": "ナガシマスパーランド（テーマ・パーク）があります。",
+    "en": "Home to Nagashima Spa Land (theme park)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2496699"
+   },
+   "verification": "wikidata",
+   "qid": "Q2496699"
+  },
+  {
+   "id": "24205-site-Q10855542",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "桑名城",
+    "en": "Kuwana Castle"
+   },
+   "text": {
+    "ja": "桑名城（日本の城）があります。",
+    "en": "Home to Kuwana Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10855542"
+   },
+   "period": {
+    "ja": "1601年",
+    "en": "1601"
+   },
+   "verification": "wikidata",
+   "qid": "Q10855542"
+  },
+  {
+   "id": "24205-site-Q116140",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "多度大社",
+    "en": "Tado Taisha"
+   },
+   "text": {
+    "ja": "多度大社（神社）があります。",
+    "en": "Home to Tado Taisha (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q116140"
+   },
+   "verification": "wikidata",
+   "qid": "Q116140"
+  },
+  {
+   "id": "24205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約136.97 km²で、三重県の29市町村中16番目の広さです。",
+    "en": "Kuwana covers about 136.97 km², ranking 16 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 海津市、愛西市、弥富市、四日市市、いなべ市、木曽岬町 ほか3 です。",
+    "en": "It shares land borders with Kaizu, Aisai, Yatomi, Yokkaichi, Inabe, Kisosaki and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24207": [
+  {
+   "id": "24207-site-Q11630612",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "観音寺 (鈴鹿市寺家)",
+    "en": "Kannon-ji Temple"
+   },
+   "text": {
+    "ja": "観音寺 (鈴鹿市寺家)は国の天然記念物に指定されています。",
+    "en": "Kannon-ji Temple is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630612"
+   },
+   "verification": "wikidata",
+   "qid": "Q11630612"
+  },
+  {
+   "id": "24207-site-Q108281221",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "王塚古墳",
+    "en": "Ōzuka Kofun"
+   },
+   "text": {
+    "ja": "王塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Ōzuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1528"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q108281221"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q108281221"
+  },
+  {
+   "id": "24207-site-Q3541617",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "椿大神社",
+    "en": "Tsubaki Grand Shrine"
+   },
+   "text": {
+    "ja": "椿大神社（神社）があります。",
+    "en": "Home to Tsubaki Grand Shrine (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3541617"
+   },
+   "verification": "wikidata",
+   "qid": "Q3541617"
+  },
+  {
+   "id": "24207-born-Q616173",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "中西永輔",
+    "en": "Eisuke Nakanishi"
+   },
+   "text": {
+    "ja": "中西永輔（サッカー選手、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Eisuke Nakanishi (association football player, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q616173"
+   },
+   "verification": "wikidata",
+   "qid": "Q616173"
+  },
+  {
+   "id": "24207-born-Q1975330",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小倉隆史",
+    "en": "Takafumi Ogura"
+   },
+   "text": {
+    "ja": "小倉隆史（サッカー選手・サッカー指導者、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Takafumi Ogura (association football player, association football coach, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1975330"
+   },
+   "verification": "wikidata",
+   "qid": "Q1975330"
+  },
+  {
+   "id": "24207-born-Q24875979",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "森島司",
+    "en": "Tsukasa Morishima"
+   },
+   "text": {
+    "ja": "森島司（サッカー選手、1997年生まれ）の出生地です。",
+    "en": "Birthplace of Tsukasa Morishima (association football player, b. 1997)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q24875979"
+   },
+   "verification": "wikidata",
+   "qid": "Q24875979"
+  },
+  {
+   "id": "24207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約194.91 km²で、三重県の29市町村中12番目の広さです。",
+    "en": "Suzuka covers about 194.91 km², ranking 12 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、四日市市、亀山市、甲賀市 です。",
+    "en": "It shares land borders with Tsu, Yokkaichi, Kameyama, Koka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24208": [
+  {
+   "id": "24208-site-Q5765603",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "比奈知ダム",
+    "en": "Hinachi Dam"
+   },
+   "text": {
+    "ja": "比奈知ダム（ダム）があります。",
+    "en": "Home to Hinachi Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5765603"
+   },
+   "period": {
+    "ja": "1972年",
+    "en": "1972"
+   },
+   "verification": "wikidata",
+   "qid": "Q5765603"
+  },
+  {
+   "id": "24208-site-Q7501470",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "青蓮寺ダム",
+    "en": "Shorenji Dam"
+   },
+   "text": {
+    "ja": "青蓮寺ダム（ダム）があります。",
+    "en": "Home to Shorenji Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7501470"
+   },
+   "period": {
+    "ja": "1964年",
+    "en": "1964"
+   },
+   "verification": "wikidata",
+   "qid": "Q7501470"
+  },
+  {
+   "id": "24208-born-Q1091933",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "山口蛍",
+    "en": "Hotaru Yamaguchi"
+   },
+   "text": {
+    "ja": "山口蛍（サッカー選手、1990年生まれ）の出生地です。",
+    "en": "Birthplace of Hotaru Yamaguchi (association football player, b. 1990)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1091933"
+   },
+   "verification": "wikidata",
+   "qid": "Q1091933"
+  },
+  {
+   "id": "24208-born-Q347412",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "江戸川乱歩",
+    "en": "Edogawa Ranpo"
+   },
+   "text": {
+    "ja": "江戸川乱歩（脚本家・著作家、1894年生まれ）の出生地です。",
+    "en": "Birthplace of Edogawa Ranpo (screenwriter, writer, b. 1894)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q347412"
+   },
+   "verification": "wikidata",
+   "qid": "Q347412"
+  },
+  {
+   "id": "24208-born-Q50383767",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "那須麻衣子",
+    "en": "Maiko Nasu"
+   },
+   "text": {
+    "ja": "那須麻衣子（サッカー選手、1984年生まれ）の出生地です。",
+    "en": "Birthplace of Maiko Nasu (association football player, b. 1984)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q50383767"
+   },
+   "verification": "wikidata",
+   "qid": "Q50383767"
+  },
+  {
+   "id": "24208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約130.09 km²で、三重県の29市町村中18番目の広さです。",
+    "en": "Nabari covers about 130.09 km², ranking 18 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、伊賀市、宇陀市、山添村、曽爾村 です。",
+    "en": "It shares land borders with Tsu, Iga, Uda, Yamazoe, Soni."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24209": [
+  {
+   "id": "24209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約193.2 km²で、三重県の29市町村中13番目の広さです。",
+    "en": "Owase covers about 193.2 km², ranking 13 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24209-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は560もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 560 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、紀北町、上北山村 です。",
+    "en": "It shares land borders with Kumano, Kihoku, Kamikitayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24210": [
+  {
+   "id": "24210-site-Q3033351",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "関宿",
+    "en": "Seki-juku"
+   },
+   "text": {
+    "ja": "関宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Seki-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/14"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3033351"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/149521"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3033351"
+  },
+  {
+   "id": "24210-site-Q11127531",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鈴鹿関",
+    "en": "Suzuka no Seki"
+   },
+   "text": {
+    "ja": "鈴鹿関（関所）は国の史跡に指定されています。",
+    "en": "Suzuka no Seki, a sekisho, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00004114"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11127531"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/540488"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11127531"
+  },
+  {
+   "id": "24210-site-Q105142505",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "野村一里塚",
+    "en": "Nomura Ichirizuka"
+   },
+   "text": {
+    "ja": "野村一里塚（一里塚）は国の史跡に指定されています。",
+    "en": "Nomura Ichirizuka, an Ichirizuka, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q105142505"
+   },
+   "verification": "wikidata",
+   "qid": "Q105142505"
+  },
+  {
+   "id": "24210-site-Q846676",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "亀山城",
+    "en": "Kameyama Castle"
+   },
+   "text": {
+    "ja": "亀山城（日本の城）があります。",
+    "en": "Home to Kameyama Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q846676"
+   },
+   "period": {
+    "ja": "1590年",
+    "en": "1590"
+   },
+   "verification": "wikidata",
+   "qid": "Q846676"
+  },
+  {
+   "id": "24210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約191.48 km²で、三重県の29市町村中14番目の広さです。",
+    "en": "Kameyama covers about 191.48 km², ranking 14 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、鈴鹿市、伊賀市、甲賀市 です。",
+    "en": "It shares land borders with Tsu, Suzuka, Iga, Koka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24211": [
+  {
+   "id": "24211-site-Q2018422",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "神島",
+    "en": "Kami-shima"
+   },
+   "text": {
+    "ja": "神島（島）があります。",
+    "en": "Home to Kami-shima (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2018422"
+   },
+   "verification": "wikidata",
+   "qid": "Q2018422"
+  },
+  {
+   "id": "24211-site-Q1073067",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "鳥羽水族館",
+    "en": "Toba Aquarium"
+   },
+   "text": {
+    "ja": "鳥羽水族館（水族館）があります。",
+    "en": "Home to Toba Aquarium (public aquarium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1073067"
+   },
+   "verification": "wikidata",
+   "qid": "Q1073067"
+  },
+  {
+   "id": "24211-site-Q6849883",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "ミキモト真珠島",
+    "en": "Mikimoto Pearl Island"
+   },
+   "text": {
+    "ja": "ミキモト真珠島（島）があります。",
+    "en": "Home to Mikimoto Pearl Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6849883"
+   },
+   "verification": "wikidata",
+   "qid": "Q6849883"
+  },
+  {
+   "id": "24211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約107.6 km²で、三重県の29市町村中19番目の広さです。",
+    "en": "Toba covers about 107.6 km², ranking 19 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24211-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,008もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,008 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、志摩市 です。",
+    "en": "It shares land borders with Ise, Shima."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24212": [
+  {
+   "id": "24212-site-Q11615617",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "花窟神社",
+    "en": "Hananoiwaya Shrine"
+   },
+   "text": {
+    "ja": "花窟神社（神社）は、世界遺産の構成資産です。",
+    "en": "Hananoiwaya Shrine, a Shinto shrine, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11615617"
+   },
+   "verification": "wikidata",
+   "qid": "Q11615617"
+  },
+  {
+   "id": "24212-site-Q11673387",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "鬼ヶ城",
+    "en": "Onigajō"
+   },
+   "text": {
+    "ja": "鬼ヶ城（沿岸地形）は、世界遺産の構成資産です。",
+    "en": "Onigajō, a coastal landform, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11673387"
+   },
+   "verification": "wikidata",
+   "qid": "Q11673387"
+  },
+  {
+   "id": "24212-site-Q11572199",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "獅子岩",
+    "en": "Shishi Iwa"
+   },
+   "text": {
+    "ja": "獅子岩（狛犬）は、世界遺産の構成資産です。",
+    "en": "Shishi Iwa, a komainu, is a component of the UNESCO World Heritage Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11572199"
+   },
+   "verification": "wikidata",
+   "qid": "Q11572199"
+  },
+  {
+   "id": "24212-site-Q11566281",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "瀞八丁",
+    "en": "Doro-Hatchō"
+   },
+   "text": {
+    "ja": "瀞八丁は国の特別名勝に指定されています。",
+    "en": "Doro-Hatchō is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11566281"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/3080"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/203246"
+    }
+   ],
+   "verification": "wikidata",
+   "qid": "Q11566281"
+  },
+  {
+   "id": "24212-site-Q11353682",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "七色ダム",
+    "en": "Nanairo Dam"
+   },
+   "text": {
+    "ja": "七色ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Nanairo Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11353682"
+   },
+   "verification": "wikidata",
+   "qid": "Q11353682"
+  },
+  {
+   "id": "24212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約374.3 km²で、三重県の29市町村中4番目の広さです。",
+    "en": "Kumano covers about 374.3 km², ranking 4 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24212-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は155もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 155 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 尾鷲市、御浜町、紀宝町、十津川村、下北山村、上北山村 ほか2 です。",
+    "en": "It shares land borders with Owase, Mihama, Kiho, Totsukawa, Shimokitayama, Kamikitayama and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24214": [
+  {
+   "id": "24214-born-Q1440114",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "和波智広",
+    "en": "Tomohiro Wanami"
+   },
+   "text": {
+    "ja": "和波智広（サッカー選手、1980年生まれ）の出生地です。",
+    "en": "Birthplace of Tomohiro Wanami (association football player, b. 1980)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1440114"
+   },
+   "verification": "wikidata",
+   "qid": "Q1440114"
+  },
+  {
+   "id": "24214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約220.22 km²で、三重県の29市町村中9番目の広さです。",
+    "en": "Inabe covers about 220.22 km², ranking 9 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大垣市、海津市、養老町、四日市市、桑名市、東員町 ほか3 です。",
+    "en": "It shares land borders with Ogaki, Kaizu, Yoro, Yokkaichi, Kuwana, Toin and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24215": [
+  {
+   "id": "24215-site-Q2879577",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "英虞湾",
+    "en": "Ago Bay"
+   },
+   "text": {
+    "ja": "英虞湾（湾）があります。",
+    "en": "Home to Ago Bay (bay)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2879577"
+   },
+   "verification": "wikidata",
+   "qid": "Q2879577"
+  },
+  {
+   "id": "24215-site-Q11590897",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "神路ダム",
+    "en": "Kamiji Dam"
+   },
+   "text": {
+    "ja": "神路ダム（アースダム）があります。",
+    "en": "Home to Kamiji Dam (earth-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11590897"
+   },
+   "period": {
+    "ja": "1974年",
+    "en": "1974"
+   },
+   "verification": "wikidata",
+   "qid": "Q11590897"
+  },
+  {
+   "id": "24215-site-Q6143668",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "賢島",
+    "en": "Kashiko Island"
+   },
+   "text": {
+    "ja": "賢島（島）があります。",
+    "en": "Home to Kashiko Island (island)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6143668"
+   },
+   "verification": "wikidata",
+   "qid": "Q6143668"
+  },
+  {
+   "id": "24215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約179.37 km²で、三重県の29市町村中15番目の広さです。",
+    "en": "Shima covers about 179.37 km², ranking 15 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24215-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は2,038もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 2,038 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、鳥羽市、南伊勢町 です。",
+    "en": "It shares land borders with Ise, Toba, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24216": [
+  {
+   "id": "24216-site-Q1333693",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上野城",
+    "en": "Iga Ueno Castle"
+   },
+   "text": {
+    "ja": "上野城（日本の城）は国の史跡に指定されています。",
+    "en": "Iga Ueno Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1333693"
+   },
+   "period": {
+    "ja": "1585年",
+    "en": "1585"
+   },
+   "verification": "wikidata",
+   "qid": "Q1333693"
+  },
+  {
+   "id": "24216-site-Q11386399",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "俳聖殿",
+    "en": "Haiseiden"
+   },
+   "text": {
+    "ja": "俳聖殿（歴史的建造物）は国の重要文化財です。",
+    "en": "Haiseiden, a historic building, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11386399"
+   },
+   "period": {
+    "ja": "1942年",
+    "en": "1942"
+   },
+   "verification": "wikidata",
+   "qid": "Q11386399"
+  },
+  {
+   "id": "24216-site-Q11630573",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "観菩提寺",
+    "en": "Kanbodai-ji Temple"
+   },
+   "text": {
+    "ja": "観菩提寺（仏教寺院）は国の重要文化財です。",
+    "en": "Kanbodai-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11630573"
+   },
+   "verification": "wikidata",
+   "qid": "Q11630573"
+  },
+  {
+   "id": "24216-site-Q3746236",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木津川",
+    "en": "Kizu River"
+   },
+   "text": {
+    "ja": "木津川（川）があります。",
+    "en": "Home to Kizu River (river)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3746236"
+   },
+   "verification": "wikidata",
+   "qid": "Q3746236"
+  },
+  {
+   "id": "24216-site-Q4306401",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "伊賀流忍者博物館",
+    "en": "Ninja Museum of Igaryu"
+   },
+   "text": {
+    "ja": "伊賀流忍者博物館（軍事博物館）があります。",
+    "en": "Home to Ninja Museum of Igaryu (military museum)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4306401"
+   },
+   "verification": "wikidata",
+   "qid": "Q4306401"
+  },
+  {
+   "id": "24216-born-Q11454346",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "宮﨑有香",
+    "en": "Yuka Miyazaki"
+   },
+   "text": {
+    "ja": "宮﨑有香（サッカー選手、1983年生まれ）の出生地です。",
+    "en": "Birthplace of Yuka Miyazaki (association football player, b. 1983)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11454346"
+   },
+   "verification": "wikidata",
+   "qid": "Q11454346"
+  },
+  {
+   "id": "24216-born-Q47582288",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "町野修斗",
+    "en": "Shuto Machino"
+   },
+   "text": {
+    "ja": "町野修斗（サッカー選手、1999年生まれ）の出生地です。",
+    "en": "Birthplace of Shuto Machino (association football player, b. 1999)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q47582288"
+   },
+   "verification": "wikidata",
+   "qid": "Q47582288"
+  },
+  {
+   "id": "24216-born-Q11436627",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "大橋浩司",
+    "en": "Hiroshi Ohashi"
+   },
+   "text": {
+    "ja": "大橋浩司（教員・サッカー選手、1959年生まれ）の出生地です。",
+    "en": "Birthplace of Hiroshi Ohashi (teacher, association football player, b. 1959)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11436627"
+   },
+   "verification": "wikidata",
+   "qid": "Q11436627"
+  },
+  {
+   "id": "24216-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約559.55 km²で、三重県の29市町村中3番目の広さです。",
+    "en": "Iga covers about 559.55 km², ranking 3 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24216-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 津市、名張市、亀山市、甲賀市、南山城村、奈良市 ほか1 です。",
+    "en": "It shares land borders with Tsu, Nabari, Kameyama, Koka, Minamiyamashiro, Nara and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24303": [
+  {
+   "id": "24303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約15.92 km²で、三重県の29市町村中27番目の広さです。",
+    "en": "Kisosaki covers about 15.92 km², ranking 27 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "桑名郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 桑名郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 弥富市、桑名市 です。",
+    "en": "It shares land borders with Yatomi, Kuwana."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24324": [
+  {
+   "id": "24324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約22.74 km²で、三重県の29市町村中26番目の広さです。",
+    "en": "Toin covers about 22.74 km², ranking 26 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "員弁郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 員弁郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四日市市、桑名市、いなべ市 です。",
+    "en": "It shares land borders with Yokkaichi, Kuwana, Inabe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24341": [
+  {
+   "id": "24341-born-Q11557367",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "浅野拓磨",
+    "en": "Takuma Asano"
+   },
+   "text": {
+    "ja": "浅野拓磨（サッカー選手、1994年生まれ）の出生地です。",
+    "en": "Birthplace of Takuma Asano (association football player, b. 1994)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11557367"
+   },
+   "verification": "wikidata",
+   "qid": "Q11557367"
+  },
+  {
+   "id": "24341-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約107.37 km²で、三重県の29市町村中20番目の広さです。",
+    "en": "Komono covers about 107.37 km², ranking 20 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24341-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三重郡に属しています（同じ郡：朝日町、川越町）。",
+    "en": "It belongs to 三重郡 district, together with Asahi, Kawagoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24341-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四日市市、いなべ市、甲賀市、東近江市 です。",
+    "en": "It shares land borders with Yokkaichi, Inabe, Koka, Higashiomi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24343": [
+  {
+   "id": "24343-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "三重県の29市町村の中で最も狭い自治体です（約6 km²）。",
+    "en": "Asahi is the smallest of the 29 municipalities of Mie Prefecture by area (about 6 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24343-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三重郡に属しています（同じ郡：菰野町、川越町）。",
+    "en": "It belongs to 三重郡 district, together with Komono, Kawagoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24343-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四日市市、桑名市、川越町 です。",
+    "en": "It shares land borders with Yokkaichi, Kuwana, Kawagoe."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24344": [
+  {
+   "id": "24344-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約8.74 km²で、三重県の29市町村中28番目の広さです。",
+    "en": "Kawagoe covers about 8.74 km², ranking 28 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24344-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "三重郡に属しています（同じ郡：菰野町、朝日町）。",
+    "en": "It belongs to 三重郡 district, together with Komono, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24344-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 四日市市、桑名市、朝日町 です。",
+    "en": "It shares land borders with Yokkaichi, Kuwana, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24441": [
+  {
+   "id": "24441-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約103.31 km²で、三重県の29市町村中21番目の広さです。",
+    "en": "Taki covers about 103.31 km², ranking 21 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24441-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多気郡に属しています（同じ郡：明和町、大台町）。",
+    "en": "It belongs to 多気郡 district, together with Meiwa, Odai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24441-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松阪市、明和町、大台町、玉城町、度会町 です。",
+    "en": "It shares land borders with Matsusaka, Meiwa, Odai, Tamaki, Watarai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24442": [
+  {
+   "id": "24442-site-Q3135853",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "斎宮跡",
+    "en": "Ruins of Saikū"
+   },
+   "text": {
+    "ja": "斎宮跡（遺跡）は国の史跡に指定されています。",
+    "en": "Ruins of Saikū, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3135853"
+   },
+   "verification": "wikidata",
+   "qid": "Q3135853"
+  },
+  {
+   "id": "24442-site-Q104816420",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "水池土器製作遺跡",
+    "en": "Mizu-ike Pottery Site"
+   },
+   "text": {
+    "ja": "水池土器製作遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Mizu-ike Pottery Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q104816420"
+   },
+   "verification": "wikidata",
+   "qid": "Q104816420"
+  },
+  {
+   "id": "24442-site-Q119853907",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "斎宮のハナショウブ群落",
+    "en": null
+   },
+   "text": {
+    "ja": "斎宮のハナショウブ群落は国の天然記念物に指定されています。",
+    "en": "斎宮のハナショウブ群落 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q119853907"
+   },
+   "verification": "wikidata",
+   "qid": "Q119853907"
+  },
+  {
+   "id": "24442-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.16 km²で、三重県の29市町村中24番目の広さです。",
+    "en": "Meiwa covers about 41.16 km², ranking 24 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24442-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多気郡に属しています（同じ郡：多気町、大台町）。",
+    "en": "It belongs to 多気郡 district, together with Taki, Odai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24442-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、松阪市、多気町、玉城町 です。",
+    "en": "It shares land borders with Ise, Matsusaka, Taki, Tamaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24443": [
+  {
+   "id": "24443-site-Q11435955",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "大杉谷",
+    "en": "Ōsugidani"
+   },
+   "text": {
+    "ja": "大杉谷は国の天然記念物に指定されています。",
+    "en": "Ōsugidani is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1529"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11435955"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11435955"
+  },
+  {
+   "id": "24443-site-Q3139461",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "大台ヶ原山",
+    "en": "Mount Ōdaigahara"
+   },
+   "text": {
+    "ja": "大台ヶ原山（山）があります。",
+    "en": "Home to Mount Ōdaigahara (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3139461"
+   },
+   "verification": "wikidata",
+   "qid": "Q3139461"
+  },
+  {
+   "id": "24443-site-Q11454654",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "宮川ダム",
+    "en": "Miyagawa Dam"
+   },
+   "text": {
+    "ja": "宮川ダム（ダム）があります。",
+    "en": "Home to Miyagawa Dam (dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11454654"
+   },
+   "period": {
+    "ja": "1951年",
+    "en": "1951"
+   },
+   "verification": "wikidata",
+   "qid": "Q11454654"
+  },
+  {
+   "id": "24443-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約363.75 km²で、三重県の29市町村中5番目の広さです。",
+    "en": "Odai covers about 363.75 km², ranking 5 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24443-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "多気郡に属しています（同じ郡：多気町、明和町）。",
+    "en": "It belongs to 多気郡 district, together with Taki, Meiwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24443-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松阪市、多気町、度会町、大紀町、紀北町、上北山村 ほか1 です。",
+    "en": "It shares land borders with Matsusaka, Taki, Watarai, Taiki, Kihoku, Kamikitayama and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24461": [
+  {
+   "id": "24461-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.01 km²で、三重県の29市町村中25番目の広さです。",
+    "en": "Tamaki covers about 41.01 km², ranking 25 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24461-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "度会郡に属しています（同じ郡：度会町、大紀町、南伊勢町）。",
+    "en": "It belongs to 度会郡 district, together with Watarai, Taiki, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24461-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、多気町、明和町、度会町 です。",
+    "en": "It shares land borders with Ise, Taki, Meiwa, Watarai."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24470": [
+  {
+   "id": "24470-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約135.31 km²で、三重県の29市町村中17番目の広さです。",
+    "en": "Watarai covers about 135.31 km², ranking 17 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24470-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "度会郡に属しています（同じ郡：玉城町、大紀町、南伊勢町）。",
+    "en": "It belongs to 度会郡 district, together with Tamaki, Taiki, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24470-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、多気町、大台町、玉城町、大紀町、南伊勢町 です。",
+    "en": "It shares land borders with Ise, Taki, Odai, Tamaki, Taiki, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24471": [
+  {
+   "id": "24471-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約233.89 km²で、三重県の29市町村中8番目の広さです。",
+    "en": "Taiki covers about 233.89 km², ranking 8 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24471-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は324もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 324 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24471-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "度会郡に属しています（同じ郡：玉城町、度会町、南伊勢町）。",
+    "en": "It belongs to 度会郡 district, together with Tamaki, Watarai, Minamiise."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24471-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大台町、度会町、南伊勢町、紀北町 です。",
+    "en": "It shares land borders with Odai, Watarai, Minamiise, Kihoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24472": [
+  {
+   "id": "24472-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約242.49 km²で、三重県の29市町村中7番目の広さです。",
+    "en": "Minamiise covers about 242.49 km², ranking 7 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24472-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,974もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,974 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24472-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "度会郡に属しています（同じ郡：玉城町、度会町、大紀町）。",
+    "en": "It belongs to 度会郡 district, together with Tamaki, Watarai, Taiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24472-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊勢市、志摩市、度会町、大紀町 です。",
+    "en": "It shares land borders with Ise, Shima, Watarai, Taiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24543": [
+  {
+   "id": "24543-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約257.18 km²で、三重県の29市町村中6番目の広さです。",
+    "en": "Kihoku covers about 257.18 km², ranking 6 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24543-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は1,381もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 1,381 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24543-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北牟婁郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 北牟婁郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24543-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 尾鷲市、大台町、大紀町、上北山村 です。",
+    "en": "It shares land borders with Owase, Odai, Taiki, Kamikitayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24561": [
+  {
+   "id": "24561-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約88.35 km²で、三重県の29市町村中22番目の広さです。",
+    "en": "Mihama covers about 88.35 km², ranking 22 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24561-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南牟婁郡に属しています（同じ郡：紀宝町）。",
+    "en": "It belongs to 南牟婁郡 district, together with Kiho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24561-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、紀宝町 です。",
+    "en": "It shares land borders with Kumano, Kiho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "24562": [
+  {
+   "id": "24562-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約79.82 km²で、三重県の29市町村中23番目の広さです。",
+    "en": "Kiho covers about 79.82 km², ranking 23 of 29 in Mie Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24562-parts-parts",
+   "category": "geography",
+   "priority": 1,
+   "text": {
+    "ja": "区域は20もの離れた陸地（島や岩礁を含む）から成ります。",
+    "en": "Its territory is split into 20 separate pieces of land, counting islands and rocks."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24562-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南牟婁郡に属しています（同じ郡：御浜町）。",
+    "en": "It belongs to 南牟婁郡 district, together with Mihama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "24562-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 熊野市、御浜町、新宮市 です。",
+    "en": "It shares land borders with Kumano, Mihama, Shingu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}

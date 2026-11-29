@@ -1,0 +1,6005 @@
+{
+ "20201": [
+  {
+   "id": "20201-site-Q189640",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "善光寺",
+    "en": "Zenkō-ji Temple"
+   },
+   "text": {
+    "ja": "善光寺（仏教寺院）は国宝に指定されています。",
+    "en": "Zenkō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q189640"
+   },
+   "period": {
+    "ja": "644年",
+    "en": "644"
+   },
+   "verification": "wikidata",
+   "qid": "Q189640"
+  },
+  {
+   "id": "20201-site-Q107020341",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "善光寺本堂",
+    "en": "Main Hall, Zenkoji"
+   },
+   "text": {
+    "ja": "善光寺本堂（本堂）は国宝に指定されています。",
+    "en": "Main Hall, Zenkoji, a main hall, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/907"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020341"
+    }
+   ],
+   "period": {
+    "ja": "1908年指定",
+    "en": "designated 1908"
+   },
+   "verification": "official",
+   "qid": "Q107020341"
+  },
+  {
+   "id": "20201-site-Q11104236",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松代城",
+    "en": "Matsushiro Castle"
+   },
+   "text": {
+    "ja": "松代城（日本の城）は国の史跡に指定されています。",
+    "en": "Matsushiro Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11104236"
+   },
+   "period": {
+    "ja": "1560年",
+    "en": "1560"
+   },
+   "verification": "wikidata",
+   "qid": "Q11104236"
+  },
+  {
+   "id": "20201-site-Q11500020",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "文武学校",
+    "en": "Matsushiro Literary and Military School"
+   },
+   "text": {
+    "ja": "文武学校は国の史跡に指定されています。",
+    "en": "Matsushiro Literary and Military School is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11500020"
+   },
+   "period": {
+    "ja": "1854年",
+    "en": "1854"
+   },
+   "verification": "wikidata",
+   "qid": "Q11500020"
+  },
+  {
+   "id": "20201-site-Q17222794",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "川柳将軍塚古墳",
+    "en": "Senryū Shōgunzuka Kofun"
+   },
+   "text": {
+    "ja": "川柳将軍塚古墳（古墳）は国の史跡に指定されています。",
+    "en": "Senryū Shōgunzuka Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1195"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17222794"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216469"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q17222794"
+  },
+  {
+   "id": "20201-site-Q11580499",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "白髯神社",
+    "en": "Shirahige Shrine"
+   },
+   "text": {
+    "ja": "白髯神社（神社）は国の重要文化財です。",
+    "en": "Shirahige Shrine, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11580499"
+   },
+   "period": {
+    "ja": "685年",
+    "en": "685"
+   },
+   "verification": "wikidata",
+   "qid": "Q11580499"
+  },
+  {
+   "id": "20201-site-Q981819",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "長野オリンピックスタジアム",
+    "en": "Nagano Olympic Stadium"
+   },
+   "text": {
+    "ja": "長野オリンピックスタジアム（オリンピック・スタジアム）があります。",
+    "en": "Home to Nagano Olympic Stadium (Olympic stadium)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q981819"
+   },
+   "verification": "wikidata",
+   "qid": "Q981819"
+  },
+  {
+   "id": "20201-site-Q11669119",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "高妻山",
+    "en": "Mount Takatsuma"
+   },
+   "text": {
+    "ja": "高妻山（山）があります。",
+    "en": "Home to Mount Takatsuma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11669119"
+   },
+   "verification": "wikidata",
+   "qid": "Q11669119"
+  },
+  {
+   "id": "20201-site-Q11496659",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "戸隠山",
+    "en": "Mount Togakushi"
+   },
+   "text": {
+    "ja": "戸隠山（山）があります。",
+    "en": "Home to Mount Togakushi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11496659"
+   },
+   "verification": "wikidata",
+   "qid": "Q11496659"
+  },
+  {
+   "id": "20201-born-Q731575",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "青沼英二",
+    "en": "Eiji Aonuma"
+   },
+   "text": {
+    "ja": "青沼英二（コンピュータゲームプロデューサー・ゲーム開発者、1963年生まれ）の出生地です。",
+    "en": "Birthplace of Eiji Aonuma (video game producer, video game developer, b. 1963)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q731575"
+   },
+   "verification": "wikidata",
+   "qid": "Q731575"
+  },
+  {
+   "id": "20201-born-Q471137",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "真島ヒロ",
+    "en": "Hiro Mashima"
+   },
+   "text": {
+    "ja": "真島ヒロ（日本の漫画家・芸術家、1977年生まれ）の出生地です。",
+    "en": "Birthplace of Hiro Mashima (mangaka, artist, b. 1977)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q471137"
+   },
+   "verification": "wikidata",
+   "qid": "Q471137"
+  },
+  {
+   "id": "20201-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約836.44 km²で、長野県の77市町村中2番目の広さです。",
+    "en": "Nagano covers about 836.44 km², ranking 2 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20201-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 妙高市、上田市、須坂市、中野市、大町市、千曲市 ほか8 です。",
+    "en": "It shares land borders with Myoko, Ueda, Suzaka, Nakano, Omachi, Chikuma and 8 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20202": [
+  {
+   "id": "20202-site-Q739612g",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "松本城",
+    "en": "Matsumoto Castle"
+   },
+   "text": {
+    "ja": "松本城には国宝に指定されたものが5件あります（松本城渡櫓、松本城乾小天守、松本城月見櫓など）。",
+    "en": "Matsumoto Castle holds 5 designated National Treasures of Japan, including Watariyagura, Inui Kotenshu, Tsukimi Yagura."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q739612"
+   },
+   "period": {
+    "ja": "1504年",
+    "en": "1504"
+   },
+   "verification": "wikidata",
+   "qid": "Q739612"
+  },
+  {
+   "id": "20202-site-Q716411",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧開智学校",
+    "en": "Former Kaichi School"
+   },
+   "text": {
+    "ja": "旧開智学校（博物館）は国宝に指定されています。",
+    "en": "Former Kaichi School, a museum, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q716411"
+   },
+   "period": {
+    "ja": "1873年",
+    "en": "1873"
+   },
+   "verification": "wikidata",
+   "qid": "Q716411"
+  },
+  {
+   "id": "20202-site-Q1048234",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "上高地",
+    "en": "Kamikōchi"
+   },
+   "text": {
+    "ja": "上高地は国の特別名勝に指定されています。",
+    "en": "Kamikōchi is a Special Place of Scenic Beauty, the highest rank of Japan's protected scenic places."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1165"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1048234"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/216439"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q1048234"
+  },
+  {
+   "id": "20202-site-Q107020340",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "旧開智学校校舎",
+    "en": "Former Kaichi School Building"
+   },
+   "text": {
+    "ja": "旧開智学校校舎は国宝に指定されています。",
+    "en": "Former Kaichi School Building is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/926"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020340"
+    }
+   ],
+   "period": {
+    "ja": "1961年指定",
+    "en": "designated 1961"
+   },
+   "verification": "official",
+   "qid": "Q107020340"
+  },
+  {
+   "id": "20202-site-Q11487361",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "弘法山古墳",
+    "en": "Kōbōyama Kofun"
+   },
+   "text": {
+    "ja": "弘法山古墳（古墳）は国の史跡に指定されています。",
+    "en": "Kōbōyama Kofun, a kofun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1193"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11487361"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/138547"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11487361"
+  },
+  {
+   "id": "20202-site-Q11570076",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "牛伏川フランス式階段工",
+    "en": "Ushibuse River French-style Stepped Dam"
+   },
+   "text": {
+    "ja": "牛伏川フランス式階段工（ダム）は国の重要文化財です。",
+    "en": "Ushibuse River French-style Stepped Dam, a dam, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004573"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11570076"
+    }
+   ],
+   "period": {
+    "ja": "2012年指定",
+    "en": "designated 2012"
+   },
+   "verification": "official",
+   "qid": "Q11570076"
+  },
+  {
+   "id": "20202-site-Q11667869",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "馬場家住宅",
+    "en": "Baba Family Residence"
+   },
+   "text": {
+    "ja": "馬場家住宅（日本の古民家）は国の重要文化財です。",
+    "en": "Baba Family Residence, a kominka, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11667869"
+   },
+   "verification": "wikidata",
+   "qid": "Q11667869"
+  },
+  {
+   "id": "20202-site-Q656026",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "穂高岳",
+    "en": "Hotaka Mountains"
+   },
+   "text": {
+    "ja": "穂高岳（山）があります。",
+    "en": "Home to Hotaka Mountains (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q656026"
+   },
+   "verification": "wikidata",
+   "qid": "Q656026"
+  },
+  {
+   "id": "20202-site-Q2592686",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "槍ヶ岳",
+    "en": "Mount Yari"
+   },
+   "text": {
+    "ja": "槍ヶ岳（山）があります。",
+    "en": "Home to Mount Yari (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2592686"
+   },
+   "verification": "wikidata",
+   "qid": "Q2592686"
+  },
+  {
+   "id": "20202-born-Q231121",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "草間彌生",
+    "en": "Yayoi Kusama"
+   },
+   "text": {
+    "ja": "草間彌生（写真家・詩人、1929年生まれ）の出生地です。",
+    "en": "Birthplace of Yayoi Kusama (photographer, poet, b. 1929)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q231121"
+   },
+   "verification": "wikidata",
+   "qid": "Q231121"
+  },
+  {
+   "id": "20202-born-Q982139",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "田中隼磨",
+    "en": "Hayuma Tanaka"
+   },
+   "text": {
+    "ja": "田中隼磨（サッカー選手、1982年生まれ）の出生地です。",
+    "en": "Birthplace of Hayuma Tanaka (association football player, b. 1982)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q982139"
+   },
+   "verification": "wikidata",
+   "qid": "Q982139"
+  },
+  {
+   "id": "20202-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "長野県の77市町村の中で最も広い自治体です（約980.47 km²）。",
+    "en": "Matsumoto is the largest of the 77 municipalities of Nagano Prefecture by area (about 980.47 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20202-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "穂高岳",
+    "en": "Hotaka Mountains"
+   },
+   "text": {
+    "ja": "域内の最高地点は穂高岳（標高3,190 m）です。",
+    "en": "Its highest point is Hotaka Mountains, at 3,190 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q656026"
+   },
+   "verification": "wikidata",
+   "qid": "Q656026"
+  },
+  {
+   "id": "20202-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上田市、岡谷市、大町市、塩尻市、安曇野市、青木村 ほか8 です。",
+    "en": "It shares land borders with Ueda, Okaya, Omachi, Shiojiri, Azumino, Aoki and 8 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20203": [
+  {
+   "id": "20203-site-Q2852419",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "安楽寺",
+    "en": "Anraku-ji Temple"
+   },
+   "text": {
+    "ja": "安楽寺（仏教寺院）は国宝に指定されています。",
+    "en": "Anraku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2852419"
+   },
+   "verification": "wikidata",
+   "qid": "Q2852419"
+  },
+  {
+   "id": "20203-site-Q107020339",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "安楽寺八角三重塔",
+    "en": "Octagonal Three-storied Pagoda, Anraku-ji Temple"
+   },
+   "text": {
+    "ja": "安楽寺八角三重塔（仏教寺院）は国宝に指定されています。",
+    "en": "Octagonal Three-storied Pagoda, Anraku-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/933"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020339"
+    }
+   ],
+   "period": {
+    "ja": "1898年指定",
+    "en": "designated 1898"
+   },
+   "verification": "official",
+   "qid": "Q107020339"
+  },
+  {
+   "id": "20203-site-Q2968344",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "上田城",
+    "en": "Ueda Castle"
+   },
+   "text": {
+    "ja": "上田城（日本の城）は国の史跡に指定されています。",
+    "en": "Ueda Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2968344"
+   },
+   "period": {
+    "ja": "1583年",
+    "en": "1583"
+   },
+   "verification": "wikidata",
+   "qid": "Q2968344"
+  },
+  {
+   "id": "20203-site-Q65071526",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "鳥羽山洞窟",
+    "en": "Tobayama Cave"
+   },
+   "text": {
+    "ja": "鳥羽山洞窟（遺跡）は国の史跡に指定されています。",
+    "en": "Tobayama Cave, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q65071526"
+   },
+   "verification": "wikidata",
+   "qid": "Q65071526"
+  },
+  {
+   "id": "20203-site-Q113163045",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "四阿山の的岩",
+    "en": "Azumayasan no Matoiwa"
+   },
+   "text": {
+    "ja": "四阿山の的岩は国の天然記念物に指定されています。",
+    "en": "Azumayasan no Matoiwa is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q113163045"
+   },
+   "verification": "wikidata",
+   "qid": "Q113163045"
+  },
+  {
+   "id": "20203-site-Q112958179",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "西内のシダレグリ自生地",
+    "en": null
+   },
+   "text": {
+    "ja": "西内のシダレグリ自生地は国の天然記念物に指定されています。",
+    "en": "西内のシダレグリ自生地 is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1156"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q112958179"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q112958179"
+  },
+  {
+   "id": "20203-site-Q3695435",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "四阿山",
+    "en": "Mount Azumaya"
+   },
+   "text": {
+    "ja": "四阿山（成層火山）があります。",
+    "en": "Home to Mount Azumaya (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695435"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695435"
+  },
+  {
+   "id": "20203-site-Q11536252",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "根子岳",
+    "en": "Mount Neko"
+   },
+   "text": {
+    "ja": "根子岳（山）があります。",
+    "en": "Home to Mount Neko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536252"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536252"
+  },
+  {
+   "id": "20203-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約553.14 km²で、長野県の77市町村中6番目の広さです。",
+    "en": "Ueda covers about 553.14 km², ranking 6 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20203-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、長野市、松本市、須坂市、千曲市、東御市 ほか5 です。",
+    "en": "It shares land borders with Tsumagoi, Nagano, Matsumoto, Suzaka, Chikuma, Tomi and 5 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20204": [
+  {
+   "id": "20204-site-Q65073421",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "梨久保遺跡",
+    "en": "Nashikubo Site"
+   },
+   "text": {
+    "ja": "梨久保遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Nashikubo Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1201"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q65073421"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/172085"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q65073421"
+  },
+  {
+   "id": "20204-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約84.53 km²で、長野県の77市町村中48番目の広さです。",
+    "en": "Okaya covers about 84.53 km², ranking 48 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20204-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、諏訪市、塩尻市、下諏訪町、辰野町 です。",
+    "en": "It shares land borders with Matsumoto, Suwa, Shiojiri, Shimosuwa, Tatsuno."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20205": [
+  {
+   "id": "20205-site-Q11443338",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "天竜峡",
+    "en": "Tenryū-kyō"
+   },
+   "text": {
+    "ja": "天竜峡は国の名勝に指定されています。",
+    "en": "Tenryū-kyō is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1171"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11443338"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11443338"
+  },
+  {
+   "id": "20205-site-Q3595684",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "聖岳",
+    "en": "Mount Hijiri"
+   },
+   "text": {
+    "ja": "聖岳（山）があります。",
+    "en": "Home to Mount Hijiri (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3595684"
+   },
+   "verification": "wikidata",
+   "qid": "Q3595684"
+  },
+  {
+   "id": "20205-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約660.12 km²で、長野県の77市町村中4番目の広さです。",
+    "en": "Iida covers about 660.12 km², ranking 4 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20205-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯島町、松川町、高森町、阿智村、下條村、天龍村 ほか9 です。",
+    "en": "It shares land borders with Iijima, Matsukawa, Takamori, Achi, Shimojo, Tenryu and 9 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20206": [
+  {
+   "id": "20206-site-Q17212214",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "楽焼白片身変茶碗",
+    "en": "Fujisan"
+   },
+   "text": {
+    "ja": "楽焼白片身変茶碗（楽焼）は国宝に指定されています。",
+    "en": "Fujisan, a raku ware, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/362"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q17212214"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q17212214"
+  },
+  {
+   "id": "20206-site-Q218813",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "諏訪大社",
+    "en": "Suwa taisha"
+   },
+   "text": {
+    "ja": "諏訪大社（神社）は国の重要文化財です。",
+    "en": "Suwa taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q218813"
+   },
+   "verification": "wikidata",
+   "qid": "Q218813"
+  },
+  {
+   "id": "20206-site-Q11569541",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "片倉館",
+    "en": "Katakurakan"
+   },
+   "text": {
+    "ja": "片倉館（共同浴場）は国の重要文化財です。",
+    "en": "Katakurakan, a communal bath, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11569541"
+   },
+   "verification": "wikidata",
+   "qid": "Q11569541"
+  },
+  {
+   "id": "20206-site-Q10856395",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "高島城",
+    "en": "Takashima Castle"
+   },
+   "text": {
+    "ja": "高島城（日本の城）があります。",
+    "en": "Home to Takashima Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856395"
+   },
+   "period": {
+    "ja": "1592年",
+    "en": "1592"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856395"
+  },
+  {
+   "id": "20206-site-Q3698846",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "御柱祭",
+    "en": "Onbashira"
+   },
+   "text": {
+    "ja": "御柱祭（神社）があります。",
+    "en": "Home to Onbashira (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3698846"
+   },
+   "verification": "wikidata",
+   "qid": "Q3698846"
+  },
+  {
+   "id": "20206-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.86 km²で、長野県の77市町村中39番目の広さです。",
+    "en": "Suwa covers about 109.86 km², ranking 39 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20206-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡谷市、伊那市、茅野市、長和町、下諏訪町、辰野町 ほか1 です。",
+    "en": "It shares land borders with Okaya, Ina, Chino, Nagawa, Shimosuwa, Tatsuno and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20207": [
+  {
+   "id": "20207-site-Q3695435",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "四阿山",
+    "en": "Mount Azumaya"
+   },
+   "text": {
+    "ja": "四阿山（成層火山）があります。",
+    "en": "Home to Mount Azumaya (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695435"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695435"
+  },
+  {
+   "id": "20207-site-Q11536252",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "根子岳",
+    "en": "Mount Neko"
+   },
+   "text": {
+    "ja": "根子岳（山）があります。",
+    "en": "Home to Mount Neko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536252"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536252"
+  },
+  {
+   "id": "20207-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約149.96 km²で、長野県の77市町村中29番目の広さです。",
+    "en": "Suzaka covers about 149.96 km², ranking 29 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20207-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、長野市、上田市、小布施町、高山村 です。",
+    "en": "It shares land borders with Tsumagoi, Nagano, Ueda, Obuse, Takayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20208": [
+  {
+   "id": "20208-site-Q1197137",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "小諸城",
+    "en": "Komoro Castle"
+   },
+   "text": {
+    "ja": "小諸城（日本の城）は国の重要文化財です。",
+    "en": "Komoro Castle, a Japanese castle, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1197137"
+   },
+   "period": {
+    "ja": "1487年",
+    "en": "1487"
+   },
+   "verification": "wikidata",
+   "qid": "Q1197137"
+  },
+  {
+   "id": "20208-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約98.75 km²で、長野県の77市町村中43番目の広さです。",
+    "en": "Komoro covers about 98.75 km², ranking 43 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20208-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、佐久市、東御市、御代田町 です。",
+    "en": "It shares land borders with Tsumagoi, Saku, Tomi, Miyota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20209": [
+  {
+   "id": "20209-site-Q11672954",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高遠城",
+    "en": "Takatō Castle"
+   },
+   "text": {
+    "ja": "高遠城（日本の城）は国の史跡に指定されています。",
+    "en": "Takatō Castle, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11672954"
+   },
+   "verification": "wikidata",
+   "qid": "Q11672954"
+  },
+  {
+   "id": "20209-site-Q20045035",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "進徳館",
+    "en": "Shintokukan"
+   },
+   "text": {
+    "ja": "進徳館は国の史跡に指定されています。",
+    "en": "Shintokukan is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q20045035"
+   },
+   "verification": "wikidata",
+   "qid": "Q20045035"
+  },
+  {
+   "id": "20209-site-Q3695444",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "塩見岳",
+    "en": "Mount Shiomi"
+   },
+   "text": {
+    "ja": "塩見岳（山）があります。",
+    "en": "Home to Mount Shiomi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695444"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695444"
+  },
+  {
+   "id": "20209-site-Q3695490",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "仙丈ヶ岳",
+    "en": "Mount Senjō"
+   },
+   "text": {
+    "ja": "仙丈ヶ岳（山）があります。",
+    "en": "Home to Mount Senjō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695490"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695490"
+  },
+  {
+   "id": "20209-site-Q3695507",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲斐駒ヶ岳",
+    "en": "Mount Kaikoma"
+   },
+   "text": {
+    "ja": "甲斐駒ヶ岳（山）があります。",
+    "en": "Home to Mount Kaikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695507"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695507"
+  },
+  {
+   "id": "20209-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約669.35 km²で、長野県の77市町村中3番目の広さです。",
+    "en": "Ina covers about 669.35 km², ranking 3 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20209-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 南アルプス市、北杜市、諏訪市、駒ヶ根市、茅野市、塩尻市 ほか7 です。",
+    "en": "It shares land borders with Minami-Alps, Hokuto, Suwa, Komagane, Chino, Shiojiri and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20210": [
+  {
+   "id": "20210-site-Q11388300",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "光前寺",
+    "en": "Kōzen-ji Temple"
+   },
+   "text": {
+    "ja": "光前寺は国の名勝に指定されています。",
+    "en": "Kōzen-ji Temple is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11388300"
+   },
+   "period": {
+    "ja": "860年",
+    "en": "860"
+   },
+   "verification": "wikidata",
+   "qid": "Q11388300"
+  },
+  {
+   "id": "20210-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約169.03 km²で、長野県の77市町村中26番目の広さです。",
+    "en": "Komagane covers about 169.03 km², ranking 26 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20210-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊那市、飯島町、中川村、宮田村、大鹿村、上松町 ほか1 です。",
+    "en": "It shares land borders with Ina, Iijima, Nakagawa, Miyada, Oshika, Agematsu and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20211": [
+  {
+   "id": "20211-site-Q11670695",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "高梨氏館",
+    "en": "Takanashi clan fortified residence"
+   },
+   "text": {
+    "ja": "高梨氏館（日本の城）は国の史跡に指定されています。",
+    "en": "Takanashi clan fortified residence, a Japanese castle, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11670695"
+   },
+   "verification": "wikidata",
+   "qid": "Q11670695"
+  },
+  {
+   "id": "20211-born-Q275900",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "久石譲",
+    "en": "Joe Hisaishi"
+   },
+   "text": {
+    "ja": "久石譲（作曲家・歌手、1950年生まれ）の出生地です。",
+    "en": "Birthplace of Joe Hisaishi (composer, singer, b. 1950)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q275900"
+   },
+   "verification": "wikidata",
+   "qid": "Q275900"
+  },
+  {
+   "id": "20211-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.4 km²で、長野県の77市町村中38番目の広さです。",
+    "en": "Nakano covers about 112.4 km², ranking 38 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20211-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、飯山市、小布施町、高山村、山ノ内町、木島平村 ほか1 です。",
+    "en": "It shares land borders with Nagano, Iiyama, Obuse, Takayama, Yamanouchi, Kijimadaira and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20212": [
+  {
+   "id": "20212-site-Q3342145g",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "仁科神明宮",
+    "en": "Nishina Shinmei Shrine"
+   },
+   "text": {
+    "ja": "仁科神明宮には国宝に指定されたものが2件あります（仁科神明宮中門、仁科神明宮本殿）。",
+    "en": "Nishina Shinmei Shrine holds 2 designated National Treasures of Japan, including 仁科神明宮中門, 仁科神明宮本殿."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3342145"
+   },
+   "verification": "wikidata",
+   "qid": "Q3342145"
+  },
+  {
+   "id": "20212-site-Q2592686",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "槍ヶ岳",
+    "en": "Mount Yari"
+   },
+   "text": {
+    "ja": "槍ヶ岳（山）があります。",
+    "en": "Home to Mount Yari (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2592686"
+   },
+   "verification": "wikidata",
+   "qid": "Q2592686"
+  },
+  {
+   "id": "20212-site-Q3070212",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木崎湖",
+    "en": "Lake Kizaki"
+   },
+   "text": {
+    "ja": "木崎湖（構造湖）があります。",
+    "en": "Home to Lake Kizaki (tectonic lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3070212"
+   },
+   "verification": "wikidata",
+   "qid": "Q3070212"
+  },
+  {
+   "id": "20212-site-Q11676291",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "鷲羽岳",
+    "en": "Mount Washiba"
+   },
+   "text": {
+    "ja": "鷲羽岳（山）があります。",
+    "en": "Home to Mount Washiba (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11676291"
+   },
+   "verification": "wikidata",
+   "qid": "Q11676291"
+  },
+  {
+   "id": "20212-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約566.26 km²で、長野県の77市町村中5番目の広さです。",
+    "en": "Omachi covers about 566.26 km², ranking 5 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20212-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 富山市、黒部市、立山町、長野市、松本市、安曇野市 ほか6 です。",
+    "en": "It shares land borders with Toyama, Kurobe, Tateyama, Nagano, Matsumoto, Azumino and 6 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20213": [
+  {
+   "id": "20213-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約202.77 km²で、長野県の77市町村中21番目の広さです。",
+    "en": "Iiyama covers about 202.77 km², ranking 21 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20213-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 妙高市、上越市、中野市、木島平村、野沢温泉村、信濃町 ほか1 です。",
+    "en": "It shares land borders with Myoko, Joetsu, Nakano, Kijimadaira, Nozawaonsen, Shinano and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20214": [
+  {
+   "id": "20214-site-Q11464777",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "尖石・与助尾根遺跡",
+    "en": "Togariishi, Yosukeone Ruins"
+   },
+   "text": {
+    "ja": "尖石・与助尾根遺跡は国の特別史跡です。特別史跡は史跡の中でも特に学術上の価値が高いものだけが指定されます。",
+    "en": "Togariishi, Yosukeone Ruins is a Special Historic Site — the top tier of Japan's nationally protected historic sites."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1178"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11464777"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190762"
+    }
+   ],
+   "period": {
+    "ja": "1952年指定",
+    "en": "designated 1952"
+   },
+   "verification": "official",
+   "qid": "Q11464777"
+  },
+  {
+   "id": "20214-site-Q218813",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "諏訪大社",
+    "en": "Suwa taisha"
+   },
+   "text": {
+    "ja": "諏訪大社（神社）は国の重要文化財です。",
+    "en": "Suwa taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q218813"
+   },
+   "verification": "wikidata",
+   "qid": "Q218813"
+  },
+  {
+   "id": "20214-site-Q717453",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "蓼科山",
+    "en": "Mount Tateshina"
+   },
+   "text": {
+    "ja": "蓼科山（火山）があります。",
+    "en": "Home to Mount Tateshina (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q717453"
+   },
+   "verification": "wikidata",
+   "qid": "Q717453"
+  },
+  {
+   "id": "20214-site-Q6924077",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天狗岳",
+    "en": "Mount Tengu"
+   },
+   "text": {
+    "ja": "天狗岳（山）があります。",
+    "en": "Home to Mount Tengu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924077"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924077"
+  },
+  {
+   "id": "20214-site-Q6924704",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "北横岳",
+    "en": "Mount Kitayoko"
+   },
+   "text": {
+    "ja": "北横岳（山）があります。",
+    "en": "Home to Mount Kitayoko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924704"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924704"
+  },
+  {
+   "id": "20214-born-Q253853",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "小平奈緒",
+    "en": "Nao Kodaira"
+   },
+   "text": {
+    "ja": "小平奈緒（スピードスケート選手、1986年生まれ）の出生地です。",
+    "en": "Birthplace of Nao Kodaira (speed skater, b. 1986)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q253853"
+   },
+   "verification": "wikidata",
+   "qid": "Q253853"
+  },
+  {
+   "id": "20214-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約267.65 km²で、長野県の77市町村中14番目の広さです。",
+    "en": "Chino covers about 267.65 km², ranking 14 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20214-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 諏訪市、伊那市、佐久市、小海町、南牧村、佐久穂町 ほか4 です。",
+    "en": "It shares land borders with Suwa, Ina, Saku, Koumi, Minamimaki, Sakuho and 4 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20215": [
+  {
+   "id": "20215-site-Q3336018",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "奈良井宿",
+    "en": "Narai-juku"
+   },
+   "text": {
+    "ja": "奈良井宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Narai-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/11"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q3336018"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/148018"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q3336018"
+  },
+  {
+   "id": "20215-site-Q11518569",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "木曽平沢",
+    "en": "Kiso-Hirasawa"
+   },
+   "text": {
+    "ja": "木曽平沢は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Kiso-Hirasawa is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000078"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11518569"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/177622"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11518569"
+  },
+  {
+   "id": "20215-site-Q11482118",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "平出遺跡",
+    "en": "Hiraide ruins"
+   },
+   "text": {
+    "ja": "平出遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Hiraide ruins, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1181"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11482118"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11482118"
+  },
+  {
+   "id": "20215-site-Q140412066",
+   "category": "landmark",
+   "priority": 2,
+   "title": {
+    "ja": "上問屋史料館",
+    "en": "Kamitoiya Museum"
+   },
+   "text": {
+    "ja": "上問屋史料館（歴史博物館）は国の重要文化財です。",
+    "en": "Kamitoiya Museum, a history museum, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004231"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q140412066"
+    }
+   ],
+   "period": {
+    "ja": "2007年指定",
+    "en": "designated 2007"
+   },
+   "verification": "official",
+   "qid": "Q140412066"
+  },
+  {
+   "id": "20215-born-Q52133654",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "出口クリスタ",
+    "en": "Christa Deguchi"
+   },
+   "text": {
+    "ja": "出口クリスタ（柔道家、1995年生まれ）の出生地です。",
+    "en": "Birthplace of Christa Deguchi (judoka, b. 1995)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q52133654"
+   },
+   "verification": "wikidata",
+   "qid": "Q52133654"
+  },
+  {
+   "id": "20215-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約291.33 km²で、長野県の77市町村中11番目の広さです。",
+    "en": "Shiojiri covers about 291.33 km², ranking 11 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20215-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、岡谷市、伊那市、辰野町、南箕輪村、木祖村 ほか2 です。",
+    "en": "It shares land borders with Matsumoto, Okaya, Ina, Tatsuno, Minamiminowa, Kiso and 2 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20217": [
+  {
+   "id": "20217-site-Q112630328",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "岩村田ヒカリゴケ産地",
+    "en": "Iwamurada Hikarigoke Sanchi"
+   },
+   "text": {
+    "ja": "岩村田ヒカリゴケ産地は国の天然記念物に指定されています。",
+    "en": "Iwamurada Hikarigoke Sanchi is a nationally designated Natural Monument."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q112630328"
+   },
+   "verification": "wikidata",
+   "qid": "Q112630328"
+  },
+  {
+   "id": "20217-site-Q10856353",
+   "category": "history",
+   "priority": 1,
+   "title": {
+    "ja": "龍岡城",
+    "en": "Tatsuoka Castle"
+   },
+   "text": {
+    "ja": "龍岡城（日本の城）があります。",
+    "en": "Home to Tatsuoka Castle (Japanese castle)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q10856353"
+   },
+   "period": {
+    "ja": "1867年",
+    "en": "1867"
+   },
+   "verification": "wikidata",
+   "qid": "Q10856353"
+  },
+  {
+   "id": "20217-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約424.37 km²で、長野県の77市町村中8番目の広さです。",
+    "en": "Saku covers about 424.37 km², ranking 8 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20217-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 下仁田町、南牧村、小諸市、茅野市、東御市、佐久穂町 ほか3 です。",
+    "en": "It shares land borders with Shimonita, Nanmoku, Komoro, Chino, Tomi, Sakuho and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20218": [
+  {
+   "id": "20218-site-Q11596867",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "稲荷山宿",
+    "en": "Inariyama-juku"
+   },
+   "text": {
+    "ja": "稲荷山宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Inariyama-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/00000113"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11596867"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/235501"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11596867"
+  },
+  {
+   "id": "20218-site-Q6912108",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "埴科古墳群",
+    "en": "Hanishina Kofun group"
+   },
+   "text": {
+    "ja": "埴科古墳群（古墳群）は国の史跡に指定されています。",
+    "en": "Hanishina Kofun group, a kofungun, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1190"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q6912108"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q6912108"
+  },
+  {
+   "id": "20218-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約120.02 km²で、長野県の77市町村中35番目の広さです。",
+    "en": "Chikuma covers about 120.02 km², ranking 35 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20218-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、上田市、麻績村、筑北村、坂城町 です。",
+    "en": "It shares land borders with Nagano, Ueda, Omi, Chikuhoku, Sakaki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20219": [
+  {
+   "id": "20219-site-Q11559352",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "海野宿",
+    "en": "Unno-juku"
+   },
+   "text": {
+    "ja": "海野宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Unno-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/9"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11559352"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/188466"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11559352"
+  },
+  {
+   "id": "20219-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約112.6 km²で、長野県の77市町村中37番目の広さです。",
+    "en": "Tomi covers about 112.6 km², ranking 37 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20219-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、上田市、小諸市、佐久市、立科町 です。",
+    "en": "It shares land borders with Tsumagoi, Ueda, Komoro, Saku, Tateshina."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20220": [
+  {
+   "id": "20220-site-Q11529608",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "松尾寺",
+    "en": "Matsuo-ji Temple"
+   },
+   "text": {
+    "ja": "松尾寺（仏教寺院）は国の重要文化財です。",
+    "en": "Matsuo-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11529608"
+   },
+   "period": {
+    "ja": "651年",
+    "en": "651"
+   },
+   "verification": "wikidata",
+   "qid": "Q11529608"
+  },
+  {
+   "id": "20220-site-Q3695503",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "常念岳",
+    "en": "Mount Jōnen"
+   },
+   "text": {
+    "ja": "常念岳（山）があります。",
+    "en": "Home to Mount Jōnen (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695503"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695503"
+  },
+  {
+   "id": "20220-site-Q11625804",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "蝶ヶ岳",
+    "en": "Mount Chō"
+   },
+   "text": {
+    "ja": "蝶ヶ岳（山）があります。",
+    "en": "Home to Mount Chō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11625804"
+   },
+   "verification": "wikidata",
+   "qid": "Q11625804"
+  },
+  {
+   "id": "20220-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約332.45 km²で、長野県の77市町村中9番目の広さです。",
+    "en": "Azumino covers about 332.45 km², ranking 9 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20220-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、大町市、生坂村、筑北村、池田町、松川村 です。",
+    "en": "It shares land borders with Matsumoto, Omachi, Ikusaka, Chikuhoku, Ikeda, Matsukawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20303": [
+  {
+   "id": "20303-site-Q6924077",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "天狗岳",
+    "en": "Mount Tengu"
+   },
+   "text": {
+    "ja": "天狗岳（山）があります。",
+    "en": "Home to Mount Tengu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924077"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924077"
+  },
+  {
+   "id": "20303-site-Q6922466",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "乳",
+    "en": "Mount Nyū"
+   },
+   "text": {
+    "ja": "乳（山）があります。",
+    "en": "Home to Mount Nyū (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922466"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922466"
+  },
+  {
+   "id": "20303-born-Q335080",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "新海誠",
+    "en": "Makoto Shinkai"
+   },
+   "text": {
+    "ja": "新海誠（著作家・脚本家、1973年生まれ）の出生地です。",
+    "en": "Birthplace of Makoto Shinkai (writer, screenwriter, b. 1973)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q335080"
+   },
+   "verification": "wikidata",
+   "qid": "Q335080"
+  },
+  {
+   "id": "20303-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約113.86 km²で、長野県の77市町村中36番目の広さです。",
+    "en": "Koumi covers about 113.86 km², ranking 36 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20303-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：川上村、南牧村、南相木村、北相木村、佐久穂町）。",
+    "en": "It belongs to 南佐久郡 district, together with Kawakami, Minamimaki, Minamiaiki, Kitaaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20303-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 茅野市、南牧村、南相木村、北相木村、佐久穂町 です。",
+    "en": "It shares land borders with Chino, Minamimaki, Minamiaiki, Kitaaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20304": [
+  {
+   "id": "20304-site-Q6921689",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "金峰山",
+    "en": "Mount Kinpu"
+   },
+   "text": {
+    "ja": "金峰山（山）があります。",
+    "en": "Home to Mount Kinpu (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6921689"
+   },
+   "verification": "wikidata",
+   "qid": "Q6921689"
+  },
+  {
+   "id": "20304-site-Q11577943",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "甲武信ヶ岳",
+    "en": "Mount Kobushi"
+   },
+   "text": {
+    "ja": "甲武信ヶ岳（山）があります。",
+    "en": "Home to Mount Kobushi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11577943"
+   },
+   "verification": "wikidata",
+   "qid": "Q11577943"
+  },
+  {
+   "id": "20304-site-Q11355124",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三宝山",
+    "en": "Mount Sanpō"
+   },
+   "text": {
+    "ja": "三宝山（山）があります。",
+    "en": "Home to Mount Sanpō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11355124"
+   },
+   "verification": "wikidata",
+   "qid": "Q11355124"
+  },
+  {
+   "id": "20304-born-Q5975489",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "油井亀美也",
+    "en": "Kimiya Yui"
+   },
+   "text": {
+    "ja": "油井亀美也（宇宙飛行士・航空自衛官、1970年生まれ）の出生地です。",
+    "en": "Birthplace of Kimiya Yui (astronaut, Air Self-defense Official, b. 1970)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5975489"
+   },
+   "verification": "wikidata",
+   "qid": "Q5975489"
+  },
+  {
+   "id": "20304-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約210.05 km²で、長野県の77市町村中20番目の広さです。",
+    "en": "Kawakami covers about 210.05 km², ranking 20 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20304-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：小海町、南牧村、南相木村、北相木村、佐久穂町）。",
+    "en": "It belongs to 南佐久郡 district, together with Koumi, Minamimaki, Minamiaiki, Kitaaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20304-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上野村、秩父市、甲府市、山梨市、北杜市、南牧村 ほか1 です。",
+    "en": "It shares land borders with Ueno, Chichibu, Kofu, Yamanashi, Hokuto, Minamimaki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20305": [
+  {
+   "id": "20305-site-Q1994765",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "野辺山宇宙電波観測所",
+    "en": "Nobeyama radio observatory"
+   },
+   "text": {
+    "ja": "野辺山宇宙電波観測所（天文台）があります。",
+    "en": "Home to Nobeyama radio observatory (astronomical observatory)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1994765"
+   },
+   "verification": "wikidata",
+   "qid": "Q1994765"
+  },
+  {
+   "id": "20305-site-Q8528744",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "根石岳",
+    "en": "Mount Neishi"
+   },
+   "text": {
+    "ja": "根石岳（山）があります。",
+    "en": "Home to Mount Neishi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8528744"
+   },
+   "verification": "wikidata",
+   "qid": "Q8528744"
+  },
+  {
+   "id": "20305-site-Q5101559",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "硫黄岳",
+    "en": "Mount Iō"
+   },
+   "text": {
+    "ja": "硫黄岳（山）があります。",
+    "en": "Home to Mount Iō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5101559"
+   },
+   "verification": "wikidata",
+   "qid": "Q5101559"
+  },
+  {
+   "id": "20305-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約133.37 km²で、長野県の77市町村中33番目の広さです。",
+    "en": "Minamimaki covers about 133.37 km², ranking 33 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20305-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：小海町、川上村、南相木村、北相木村、佐久穂町）。",
+    "en": "It belongs to 南佐久郡 district, together with Koumi, Kawakami, Minamiaiki, Kitaaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20305-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北杜市、茅野市、小海町、川上村、南相木村 です。",
+    "en": "It shares land borders with Hokuto, Chino, Koumi, Kawakami, Minamiaiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20306": [
+  {
+   "id": "20306-site-Q3321999",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御座山",
+    "en": "Mount Ogura"
+   },
+   "text": {
+    "ja": "御座山（山）があります。",
+    "en": "Home to Mount Ogura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321999"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321999"
+  },
+  {
+   "id": "20306-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.19 km²で、長野県の77市町村中58番目の広さです。",
+    "en": "Minamiaiki covers about 66.19 km², ranking 58 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20306-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：小海町、川上村、南牧村、北相木村、佐久穂町）。",
+    "en": "It belongs to 南佐久郡 district, together with Koumi, Kawakami, Minamimaki, Kitaaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20306-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上野村、小海町、川上村、南牧村、北相木村 です。",
+    "en": "It shares land borders with Ueno, Koumi, Kawakami, Minamimaki, Kitaaiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20307": [
+  {
+   "id": "20307-site-Q3321999",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御座山",
+    "en": "Mount Ogura"
+   },
+   "text": {
+    "ja": "御座山（山）があります。",
+    "en": "Home to Mount Ogura (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3321999"
+   },
+   "verification": "wikidata",
+   "qid": "Q3321999"
+  },
+  {
+   "id": "20307-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約56.44 km²で、長野県の77市町村中64番目の広さです。",
+    "en": "Kitaaiki covers about 56.44 km², ranking 64 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20307-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：小海町、川上村、南牧村、南相木村、佐久穂町）。",
+    "en": "It belongs to 南佐久郡 district, together with Koumi, Kawakami, Minamimaki, Minamiaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20307-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上野村、小海町、南相木村、佐久穂町 です。",
+    "en": "It shares land borders with Ueno, Koumi, Minamiaiki, Sakuho."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20309": [
+  {
+   "id": "20309-site-Q6924704",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "北横岳",
+    "en": "Mount Kitayoko"
+   },
+   "text": {
+    "ja": "北横岳（山）があります。",
+    "en": "Home to Mount Kitayoko (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6924704"
+   },
+   "verification": "wikidata",
+   "qid": "Q6924704"
+  },
+  {
+   "id": "20309-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約189.12 km²で、長野県の77市町村中22番目の広さです。",
+    "en": "Sakuho covers about 189.12 km², ranking 22 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20309-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "南佐久郡に属しています（同じ郡：小海町、川上村、南牧村、南相木村、北相木村）。",
+    "en": "It belongs to 南佐久郡 district, together with Koumi, Kawakami, Minamimaki, Minamiaiki, Kitaaiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20309-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上野村、南牧村、茅野市、佐久市、小海町、北相木村 です。",
+    "en": "It shares land borders with Ueno, Nanmoku, Chino, Saku, Koumi, Kitaaiki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20321": [
+  {
+   "id": "20321-site-Q11587749",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "碓氷第三橋梁",
+    "en": "Usui Bridge No. 3"
+   },
+   "text": {
+    "ja": "碓氷第三橋梁（人道橋）は国の重要文化財です。",
+    "en": "Usui Bridge No. 3, a footbridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11587749"
+   },
+   "period": {
+    "ja": "1893年",
+    "en": "1893"
+   },
+   "verification": "wikidata",
+   "qid": "Q11587749"
+  },
+  {
+   "id": "20321-site-Q242730",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅間山",
+    "en": "Mount Asama"
+   },
+   "text": {
+    "ja": "浅間山（成層火山）があります。",
+    "en": "Home to Mount Asama (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242730"
+   },
+   "verification": "wikidata",
+   "qid": "Q242730"
+  },
+  {
+   "id": "20321-site-Q847860",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "碓氷峠",
+    "en": "Usui Pass"
+   },
+   "text": {
+    "ja": "碓氷峠（峠）があります。",
+    "en": "Home to Usui Pass (mountain pass)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q847860"
+   },
+   "verification": "wikidata",
+   "qid": "Q847860"
+  },
+  {
+   "id": "20321-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約156.34 km²で、長野県の77市町村中28番目の広さです。",
+    "en": "Karuizawa covers about 156.34 km², ranking 28 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20321-highest-hp",
+   "category": "geography",
+   "priority": 1,
+   "title": {
+    "ja": "浅間山",
+    "en": "Mount Asama"
+   },
+   "text": {
+    "ja": "域内の最高地点は浅間山（標高2,568 m）です。",
+    "en": "Its highest point is Mount Asama, at 2,568 m."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242730"
+   },
+   "verification": "wikidata",
+   "qid": "Q242730"
+  },
+  {
+   "id": "20321-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北佐久郡に属しています（同じ郡：御代田町、立科町）。",
+    "en": "It belongs to 北佐久郡 district, together with Miyota, Tateshina."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20321-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 高崎市、安中市、下仁田町、長野原町、嬬恋村、佐久市 ほか1 です。",
+    "en": "It shares land borders with Takasaki, Annaka, Shimonita, Naganohara, Tsumagoi, Saku and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20323": [
+  {
+   "id": "20323-site-Q242730",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "浅間山",
+    "en": "Mount Asama"
+   },
+   "text": {
+    "ja": "浅間山（成層火山）があります。",
+    "en": "Home to Mount Asama (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q242730"
+   },
+   "verification": "wikidata",
+   "qid": "Q242730"
+  },
+  {
+   "id": "20323-site-Q8060602",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "湯川ダム",
+    "en": "Yukawa Dam"
+   },
+   "text": {
+    "ja": "湯川ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Yukawa Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8060602"
+   },
+   "period": {
+    "ja": "1977年",
+    "en": "1977"
+   },
+   "verification": "wikidata",
+   "qid": "Q8060602"
+  },
+  {
+   "id": "20323-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.91 km²で、長野県の77市町村中60番目の広さです。",
+    "en": "Miyota covers about 58.91 km², ranking 60 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20323-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北佐久郡に属しています（同じ郡：軽井沢町、立科町）。",
+    "en": "It belongs to 北佐久郡 district, together with Karuizawa, Tateshina."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20323-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、小諸市、佐久市、軽井沢町 です。",
+    "en": "It shares land borders with Tsumagoi, Komoro, Saku, Karuizawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20324": [
+  {
+   "id": "20324-site-Q717453",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "蓼科山",
+    "en": "Mount Tateshina"
+   },
+   "text": {
+    "ja": "蓼科山（火山）があります。",
+    "en": "Home to Mount Tateshina (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q717453"
+   },
+   "verification": "wikidata",
+   "qid": "Q717453"
+  },
+  {
+   "id": "20324-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67 km²で、長野県の77市町村中56番目の広さです。",
+    "en": "Tateshina covers about 67 km², ranking 56 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20324-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北佐久郡に属しています（同じ郡：軽井沢町、御代田町）。",
+    "en": "It belongs to 北佐久郡 district, together with Karuizawa, Miyota."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20324-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上田市、茅野市、佐久市、東御市、長和町 です。",
+    "en": "It shares land borders with Ueda, Chino, Saku, Tomi, Nagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20349": [
+  {
+   "id": "20349-site-Q11437203",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大法寺",
+    "en": "Daihō-ji Temple"
+   },
+   "text": {
+    "ja": "大法寺（仏教寺院）は国宝に指定されています。",
+    "en": "Daihō-ji Temple, a Buddhist temple, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11437203"
+   },
+   "verification": "wikidata",
+   "qid": "Q11437203"
+  },
+  {
+   "id": "20349-site-Q107020342",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "大法寺三重塔",
+    "en": null
+   },
+   "text": {
+    "ja": "大法寺三重塔（三重塔）は国宝に指定されています。",
+    "en": "大法寺三重塔, a three-storied pagoda, is designated a National Treasure of Japan."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/979"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q107020342"
+    }
+   ],
+   "period": {
+    "ja": "1899年指定",
+    "en": "designated 1899"
+   },
+   "verification": "official",
+   "qid": "Q107020342"
+  },
+  {
+   "id": "20349-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約57.22 km²で、長野県の77市町村中63番目の広さです。",
+    "en": "Aoki covers about 57.22 km², ranking 63 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20349-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "小県郡に属しています（同じ郡：長和町）。",
+    "en": "It belongs to 小県郡 district, together with Nagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20349-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、上田市、筑北村 です。",
+    "en": "It shares land borders with Matsumoto, Ueda, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20350": [
+  {
+   "id": "20350-site-Q6920410",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "殿城山",
+    "en": "Mount Denjō"
+   },
+   "text": {
+    "ja": "殿城山（山）があります。",
+    "en": "Home to Mount Denjō (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6920410"
+   },
+   "verification": "wikidata",
+   "qid": "Q6920410"
+  },
+  {
+   "id": "20350-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約184.23 km²で、長野県の77市町村中23番目の広さです。",
+    "en": "Nagawa covers about 184.23 km², ranking 23 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20350-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "小県郡に属しています（同じ郡：青木村）。",
+    "en": "It belongs to 小県郡 district, together with Aoki."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20350-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、上田市、諏訪市、茅野市、立科町、下諏訪町 です。",
+    "en": "It shares land borders with Matsumoto, Ueda, Suwa, Chino, Tateshina, Shimosuwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20361": [
+  {
+   "id": "20361-site-Q218813",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "諏訪大社",
+    "en": "Suwa taisha"
+   },
+   "text": {
+    "ja": "諏訪大社（神社）は国の重要文化財です。",
+    "en": "Suwa taisha, a Shinto shrine, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q218813"
+   },
+   "verification": "wikidata",
+   "qid": "Q218813"
+  },
+  {
+   "id": "20361-site-Q3698846",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "御柱祭",
+    "en": "Onbashira"
+   },
+   "text": {
+    "ja": "御柱祭（神社）があります。",
+    "en": "Home to Onbashira (Shinto shrine)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3698846"
+   },
+   "verification": "wikidata",
+   "qid": "Q3698846"
+  },
+  {
+   "id": "20361-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約67.01 km²で、長野県の77市町村中55番目の広さです。",
+    "en": "Shimosuwa covers about 67.01 km², ranking 55 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20361-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "諏訪郡に属しています（同じ郡：富士見町、原村）。",
+    "en": "It belongs to 諏訪郡 district, together with Fujimi, Hara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20361-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、岡谷市、諏訪市、長和町 です。",
+    "en": "It shares land borders with Matsumoto, Okaya, Suwa, Nagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20362": [
+  {
+   "id": "20362-site-Q11373552",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "井戸尻遺跡",
+    "en": "Idojiri Site"
+   },
+   "text": {
+    "ja": "井戸尻遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Idojiri Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1186"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11373552"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/210190"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11373552"
+  },
+  {
+   "id": "20362-site-Q11389007",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "入笠山",
+    "en": "Mount Nyūkasa"
+   },
+   "text": {
+    "ja": "入笠山（山）があります。",
+    "en": "Home to Mount Nyūkasa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11389007"
+   },
+   "verification": "wikidata",
+   "qid": "Q11389007"
+  },
+  {
+   "id": "20362-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約144.73 km²で、長野県の77市町村中31番目の広さです。",
+    "en": "Fujimi covers about 144.73 km², ranking 31 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20362-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "諏訪郡に属しています（同じ郡：下諏訪町、原村）。",
+    "en": "It belongs to 諏訪郡 district, together with Shimosuwa, Hara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20362-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北杜市、伊那市、茅野市、原村 です。",
+    "en": "It shares land borders with Hokuto, Ina, Chino, Hara."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20363": [
+  {
+   "id": "20363-site-Q11657196",
+   "category": "history",
+   "priority": 2,
+   "title": {
+    "ja": "阿久遺跡",
+    "en": "Akyū Site"
+   },
+   "text": {
+    "ja": "阿久遺跡（遺跡）は国の史跡に指定されています。",
+    "en": "Akyū Site, an archaeological site, is a nationally designated Historic Site."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1198"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11657196"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/190782"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11657196"
+  },
+  {
+   "id": "20363-born-Q177059",
+   "category": "people",
+   "priority": 2,
+   "title": {
+    "ja": "白隠慧鶴",
+    "en": "Hakuin Ekaku"
+   },
+   "text": {
+    "ja": "白隠慧鶴（著作家・修道士、1685年生まれ）の出生地です。",
+    "en": "Birthplace of Hakuin Ekaku (writer, monk, b. 1685)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q177059"
+   },
+   "verification": "wikidata",
+   "qid": "Q177059"
+  },
+  {
+   "id": "20363-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.17 km²で、長野県の77市町村中70番目の広さです。",
+    "en": "Hara covers about 43.17 km², ranking 70 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20363-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "諏訪郡に属しています（同じ郡：下諏訪町、富士見町）。",
+    "en": "It belongs to 諏訪郡 district, together with Shimosuwa, Fujimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20363-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 北杜市、茅野市、富士見町 です。",
+    "en": "It shares land borders with Hokuto, Chino, Fujimi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20382": [
+  {
+   "id": "20382-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約169.09 km²で、長野県の77市町村中25番目の広さです。",
+    "en": "Tatsuno covers about 169.09 km², ranking 25 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20382-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：箕輪町、飯島町、南箕輪村、中川村、宮田村）。",
+    "en": "It belongs to 上伊那郡 district, together with Minowa, Iijima, Minamiminowa, Nakagawa, Miyada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20382-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 岡谷市、諏訪市、塩尻市、箕輪町、南箕輪村 です。",
+    "en": "It shares land borders with Okaya, Suwa, Shiojiri, Minowa, Minamiminowa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20383": [
+  {
+   "id": "20383-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約86.09 km²で、長野県の77市町村中47番目の広さです。",
+    "en": "Minowa covers about 86.09 km², ranking 47 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20383-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：辰野町、飯島町、南箕輪村、中川村、宮田村）。",
+    "en": "It belongs to 上伊那郡 district, together with Tatsuno, Iijima, Minamiminowa, Nakagawa, Miyada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20383-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 諏訪市、伊那市、辰野町、南箕輪村 です。",
+    "en": "It shares land borders with Suwa, Ina, Tatsuno, Minamiminowa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20384": [
+  {
+   "id": "20384-site-Q6922202",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "南駒ヶ岳",
+    "en": "Mount Minamikoma"
+   },
+   "text": {
+    "ja": "南駒ヶ岳（山）があります。",
+    "en": "Home to Mount Minamikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922202"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922202"
+  },
+  {
+   "id": "20384-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約87.15 km²で、長野県の77市町村中46番目の広さです。",
+    "en": "Iijima covers about 87.15 km², ranking 46 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20384-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：辰野町、箕輪町、南箕輪村、中川村、宮田村）。",
+    "en": "It belongs to 上伊那郡 district, together with Tatsuno, Minowa, Minamiminowa, Nakagawa, Miyada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20384-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、駒ヶ根市、中川村、松川町、大桑村 です。",
+    "en": "It shares land borders with Iida, Komagane, Nakagawa, Matsukawa, Okuwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20385": [
+  {
+   "id": "20385-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約41.08 km²で、長野県の77市町村中71番目の広さです。",
+    "en": "Minamiminowa covers about 41.08 km², ranking 71 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20385-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：辰野町、箕輪町、飯島町、中川村、宮田村）。",
+    "en": "It belongs to 上伊那郡 district, together with Tatsuno, Minowa, Iijima, Nakagawa, Miyada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20385-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊那市、塩尻市、辰野町、箕輪町 です。",
+    "en": "It shares land borders with Ina, Shiojiri, Tatsuno, Minowa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20386": [
+  {
+   "id": "20386-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約77.21 km²で、長野県の77市町村中50番目の広さです。",
+    "en": "Nakagawa covers about 77.21 km², ranking 50 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20386-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：辰野町、箕輪町、飯島町、南箕輪村、宮田村）。",
+    "en": "It belongs to 上伊那郡 district, together with Tatsuno, Minowa, Iijima, Minamiminowa, Miyada."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20386-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 駒ヶ根市、飯島町、松川町、大鹿村 です。",
+    "en": "It shares land borders with Komagane, Iijima, Matsukawa, Oshika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20388": [
+  {
+   "id": "20388-site-Q3695791",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木曽駒ヶ岳",
+    "en": "Mount Kisokoma"
+   },
+   "text": {
+    "ja": "木曽駒ヶ岳（山）があります。",
+    "en": "Home to Mount Kisokoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695791"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695791"
+  },
+  {
+   "id": "20388-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約51.8 km²で、長野県の77市町村中66番目の広さです。",
+    "en": "Miyada covers about 51.8 km², ranking 66 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20388-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上伊那郡に属しています（同じ郡：辰野町、箕輪町、飯島町、南箕輪村、中川村）。",
+    "en": "It belongs to 上伊那郡 district, together with Tatsuno, Minowa, Iijima, Minamiminowa, Nakagawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20388-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 伊那市、駒ヶ根市、上松町、木曽町 です。",
+    "en": "It shares land borders with Ina, Komagane, Agematsu, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20402": [
+  {
+   "id": "20402-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約72.95 km²で、長野県の77市町村中53番目の広さです。",
+    "en": "Matsukawa covers about 72.95 km², ranking 53 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20402-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：高森町、阿南町、阿智村、平谷村、根羽村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Takamori, Anan, Achi, Hiraya, Neba and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20402-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、飯島町、中川村、高森町、豊丘村、大鹿村 です。",
+    "en": "It shares land borders with Iida, Iijima, Nakagawa, Takamori, Toyooka, Oshika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20403": [
+  {
+   "id": "20403-site-Q110209819",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "竹ノ内家住宅",
+    "en": null
+   },
+   "text": {
+    "ja": "竹ノ内家住宅（家屋）は国の重要文化財です。",
+    "en": "竹ノ内家住宅, a house, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q110209819"
+   },
+   "verification": "wikidata",
+   "qid": "Q110209819"
+  },
+  {
+   "id": "20403-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約45.46 km²で、長野県の77市町村中68番目の広さです。",
+    "en": "Takamori covers about 45.46 km², ranking 68 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20403-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、阿南町、阿智村、平谷村、根羽村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Anan, Achi, Hiraya, Neba and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20403-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、松川町、喬木村、豊丘村 です。",
+    "en": "It shares land borders with Iida, Matsukawa, Takagi, Toyooka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20404": [
+  {
+   "id": "20404-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約123.34 km²で、長野県の77市町村中34番目の広さです。",
+    "en": "Anan covers about 123.34 km², ranking 34 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20404-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿智村、平谷村、根羽村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Achi, Hiraya, Neba and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20404-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿智村、平谷村、下條村、売木村、天龍村、泰阜村 ほか1 です。",
+    "en": "It shares land borders with Achi, Hiraya, Shimojo, Urugi, Tenryu, Yasuoka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20407": [
+  {
+   "id": "20407-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約214.9 km²で、長野県の77市町村中19番目の広さです。",
+    "en": "Achi covers about 214.9 km², ranking 19 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20407-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、平谷村、根羽村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Hiraya, Neba and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20407-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、阿南町、平谷村、下條村、南木曽町、中津川市 です。",
+    "en": "It shares land borders with Iida, Anan, Hiraya, Shimojo, Nagiso, Nakatsugawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20409": [
+  {
+   "id": "20409-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約77.54 km²で、長野県の77市町村中49番目の広さです。",
+    "en": "Hiraya covers about 77.54 km², ranking 49 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20409-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、根羽村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Neba and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20409-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿南町、阿智村、根羽村、売木村、中津川市、恵那市 です。",
+    "en": "It shares land borders with Anan, Achi, Neba, Urugi, Nakatsugawa, Ena."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20410": [
+  {
+   "id": "20410-site-Q5088374",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "茶臼山",
+    "en": "Chausuyama"
+   },
+   "text": {
+    "ja": "茶臼山（山）があります。",
+    "en": "Home to Chausuyama (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5088374"
+   },
+   "verification": "wikidata",
+   "qid": "Q5088374"
+  },
+  {
+   "id": "20410-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約90.17 km²で、長野県の77市町村中45番目の広さです。",
+    "en": "Neba covers about 90.17 km², ranking 45 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20410-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20410-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 平谷村、売木村、恵那市、豊田市、設楽町、豊根村 です。",
+    "en": "It shares land borders with Hiraya, Urugi, Ena, Toyota, Shitara, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20411": [
+  {
+   "id": "20411-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約38.21 km²で、長野県の77市町村中74番目の広さです。",
+    "en": "Shimojo covers about 38.21 km², ranking 74 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20411-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20411-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、阿南町、阿智村、泰阜村 です。",
+    "en": "It shares land borders with Iida, Anan, Achi, Yasuoka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20412": [
+  {
+   "id": "20412-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約43.53 km²で、長野県の77市町村中69番目の広さです。",
+    "en": "Urugi covers about 43.53 km², ranking 69 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20412-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20412-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 阿南町、平谷村、根羽村、豊根村 です。",
+    "en": "It shares land borders with Anan, Hiraya, Neba, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20413": [
+  {
+   "id": "20413-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約109.68 km²で、長野県の77市町村中40番目の広さです。",
+    "en": "Tenryu covers about 109.68 km², ranking 40 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20413-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20413-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、阿南町、泰阜村、浜松市天竜区、豊根村 です。",
+    "en": "It shares land borders with Iida, Anan, Yasuoka, Tenryu, Toyone."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20414": [
+  {
+   "id": "20414-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約64.73 km²で、長野県の77市町村中59番目の広さです。",
+    "en": "Yasuoka covers about 64.73 km², ranking 59 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20414-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20414-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、阿南町、下條村、天龍村 です。",
+    "en": "It shares land borders with Iida, Anan, Shimojo, Tenryu."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20415": [
+  {
+   "id": "20415-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約66.76 km²で、長野県の77市町村中57番目の広さです。",
+    "en": "Takagi covers about 66.76 km², ranking 57 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20415-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20415-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、高森町、豊丘村 です。",
+    "en": "It shares land borders with Iida, Takamori, Toyooka."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20416": [
+  {
+   "id": "20416-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約76.96 km²で、長野県の77市町村中51番目の広さです。",
+    "en": "Toyooka covers about 76.96 km², ranking 51 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20416-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20416-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、松川町、高森町、喬木村、大鹿村 です。",
+    "en": "It shares land borders with Iida, Matsukawa, Takamori, Takagi, Oshika."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20417": [
+  {
+   "id": "20417-site-Q3695513",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "赤石岳",
+    "en": "Mount Akaishi"
+   },
+   "text": {
+    "ja": "赤石岳（山）があります。",
+    "en": "Home to Mount Akaishi (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695513"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695513"
+  },
+  {
+   "id": "20417-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約248.82 km²で、長野県の77市町村中16番目の広さです。",
+    "en": "Oshika covers about 248.82 km², ranking 16 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20417-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下伊那郡に属しています（同じ郡：松川町、高森町、阿南町、阿智村、平谷村 ほか7）。",
+    "en": "It belongs to 下伊那郡 district, together with Matsukawa, Takamori, Anan, Achi, Hiraya and 7 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20417-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、伊那市、駒ヶ根市、中川村、松川町、豊丘村 ほか1 です。",
+    "en": "It shares land borders with Iida, Ina, Komagane, Nakagawa, Matsukawa, Toyooka and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20422": [
+  {
+   "id": "20422-site-Q11457580",
+   "category": "nature",
+   "priority": 2,
+   "title": {
+    "ja": "寝覚の床",
+    "en": "Nezame-no-toko"
+   },
+   "text": {
+    "ja": "寝覚の床は国の名勝に指定されています。",
+    "en": "Nezame-no-toko is a nationally designated Place of Scenic Beauty."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/1162"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11457580"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11457580"
+  },
+  {
+   "id": "20422-site-Q3695791",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木曽駒ヶ岳",
+    "en": "Mount Kisokoma"
+   },
+   "text": {
+    "ja": "木曽駒ヶ岳（山）があります。",
+    "en": "Home to Mount Kisokoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695791"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695791"
+  },
+  {
+   "id": "20422-site-Q6923468",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三ノ沢岳",
+    "en": "Mount Sannosawa"
+   },
+   "text": {
+    "ja": "三ノ沢岳（山）があります。",
+    "en": "Home to Mount Sannosawa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923468"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923468"
+  },
+  {
+   "id": "20422-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約168.78 km²で、長野県の77市町村中27番目の広さです。",
+    "en": "Agematsu covers about 168.78 km², ranking 27 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20422-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：南木曽町、木祖村、王滝村、大桑村、木曽町）。",
+    "en": "It belongs to 木曽郡 district, together with Nagiso, Kiso, Otaki, Okuwa, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20422-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 駒ヶ根市、宮田村、王滝村、大桑村、木曽町 です。",
+    "en": "It shares land borders with Komagane, Miyada, Otaki, Okuwa, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20423": [
+  {
+   "id": "20423-site-Q1079904",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "妻籠宿",
+    "en": "Tsumago-juku"
+   },
+   "text": {
+    "ja": "妻籠宿は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Tsumago-juku is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/10"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q1079904"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125327"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q1079904"
+  },
+  {
+   "id": "20423-site-Q11536966",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "桃介橋",
+    "en": "Momosuke Bridge"
+   },
+   "text": {
+    "ja": "桃介橋（吊橋）は国の重要文化財です。",
+    "en": "Momosuke Bridge, a suspension bridge, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11536966"
+   },
+   "more": [
+    {
+     "name": "文化庁 国指定文化財等データベース",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/102/00004055"
+    }
+   ],
+   "period": {
+    "ja": "1922年",
+    "en": "1922"
+   },
+   "verification": "wikidata",
+   "qid": "Q11536966"
+  },
+  {
+   "id": "20423-site-Q8047643",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "山口ダム",
+    "en": "Yamaguchi Dam"
+   },
+   "text": {
+    "ja": "山口ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Yamaguchi Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8047643"
+   },
+   "verification": "wikidata",
+   "qid": "Q8047643"
+  },
+  {
+   "id": "20423-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約216.4 km²で、長野県の77市町村中18番目の広さです。",
+    "en": "Nagiso covers about 216.4 km², ranking 18 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20423-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：上松町、木祖村、王滝村、大桑村、木曽町）。",
+    "en": "It belongs to 木曽郡 district, together with Agematsu, Kiso, Otaki, Okuwa, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20423-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、阿智村、大桑村、中津川市 です。",
+    "en": "It shares land borders with Iida, Achi, Okuwa, Nakatsugawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20425": [
+  {
+   "id": "20425-site-Q6875867",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "味噌川ダム",
+    "en": "Misogawa Dam"
+   },
+   "text": {
+    "ja": "味噌川ダム（ロックフィルダム）があります。",
+    "en": "Home to Misogawa Dam (rock-fill dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6875867"
+   },
+   "period": {
+    "ja": "1996年",
+    "en": "1996"
+   },
+   "verification": "wikidata",
+   "qid": "Q6875867"
+  },
+  {
+   "id": "20425-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約140.79 km²で、長野県の77市町村中32番目の広さです。",
+    "en": "Kiso covers about 140.79 km², ranking 32 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20425-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：上松町、南木曽町、王滝村、大桑村、木曽町）。",
+    "en": "It belongs to 木曽郡 district, together with Agematsu, Nagiso, Otaki, Okuwa, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20425-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、塩尻市、木曽町、朝日村 です。",
+    "en": "It shares land borders with Matsumoto, Shiojiri, Kiso, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20429": [
+  {
+   "id": "20429-site-Q1754806",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御嶽山",
+    "en": "Mount Ontake"
+   },
+   "text": {
+    "ja": "御嶽山（火山）があります。",
+    "en": "Home to Mount Ontake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1754806"
+   },
+   "verification": "wikidata",
+   "qid": "Q1754806"
+  },
+  {
+   "id": "20429-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約311.48 km²で、長野県の77市町村中10番目の広さです。",
+    "en": "Otaki covers about 311.48 km², ranking 10 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20429-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：上松町、南木曽町、木祖村、大桑村、木曽町）。",
+    "en": "It belongs to 木曽郡 district, together with Agematsu, Nagiso, Kiso, Okuwa, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20429-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上松町、大桑村、木曽町、中津川市、下呂市 です。",
+    "en": "It shares land borders with Agematsu, Okuwa, Kiso, Nakatsugawa, Gero."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20430": [
+  {
+   "id": "20430-site-Q11452169",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "定勝寺",
+    "en": "Jōshō-ji Temple"
+   },
+   "text": {
+    "ja": "定勝寺（仏教寺院）は国の重要文化財です。",
+    "en": "Jōshō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11452169"
+   },
+   "period": {
+    "ja": "1380年",
+    "en": "1380"
+   },
+   "verification": "wikidata",
+   "qid": "Q11452169"
+  },
+  {
+   "id": "20430-site-Q6923468",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "三ノ沢岳",
+    "en": "Mount Sannosawa"
+   },
+   "text": {
+    "ja": "三ノ沢岳（山）があります。",
+    "en": "Home to Mount Sannosawa (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6923468"
+   },
+   "verification": "wikidata",
+   "qid": "Q6923468"
+  },
+  {
+   "id": "20430-site-Q6922202",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "南駒ヶ岳",
+    "en": "Mount Minamikoma"
+   },
+   "text": {
+    "ja": "南駒ヶ岳（山）があります。",
+    "en": "Home to Mount Minamikoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6922202"
+   },
+   "verification": "wikidata",
+   "qid": "Q6922202"
+  },
+  {
+   "id": "20430-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約234.97 km²で、長野県の77市町村中17番目の広さです。",
+    "en": "Okuwa covers about 234.97 km², ranking 17 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20430-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：上松町、南木曽町、木祖村、王滝村、木曽町）。",
+    "en": "It belongs to 木曽郡 district, together with Agematsu, Nagiso, Kiso, Otaki, Kiso."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20430-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯田市、駒ヶ根市、飯島町、上松町、南木曽町、王滝村 ほか1 です。",
+    "en": "It shares land borders with Iida, Komagane, Iijima, Agematsu, Nagiso, Otaki and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20432": [
+  {
+   "id": "20432-site-Q1754806",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "御嶽山",
+    "en": "Mount Ontake"
+   },
+   "text": {
+    "ja": "御嶽山（火山）があります。",
+    "en": "Home to Mount Ontake (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1754806"
+   },
+   "verification": "wikidata",
+   "qid": "Q1754806"
+  },
+  {
+   "id": "20432-site-Q3695791",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "木曽駒ヶ岳",
+    "en": "Mount Kisokoma"
+   },
+   "text": {
+    "ja": "木曽駒ヶ岳（山）があります。",
+    "en": "Home to Mount Kisokoma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695791"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695791"
+  },
+  {
+   "id": "20432-site-Q6416824",
+   "category": "architecture",
+   "priority": 1,
+   "title": {
+    "ja": "木曽ダム",
+    "en": "Kiso Dam"
+   },
+   "text": {
+    "ja": "木曽ダム（重力式コンクリートダム）があります。",
+    "en": "Home to Kiso Dam (gravity dam)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q6416824"
+   },
+   "period": {
+    "ja": "1968年",
+    "en": "1968"
+   },
+   "verification": "wikidata",
+   "qid": "Q6416824"
+  },
+  {
+   "id": "20432-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約477.03 km²で、長野県の77市町村中7番目の広さです。",
+    "en": "Kiso covers about 477.03 km², ranking 7 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20432-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "木曽郡に属しています（同じ郡：上松町、南木曽町、木祖村、王滝村、大桑村）。",
+    "en": "It belongs to 木曽郡 district, together with Agematsu, Nagiso, Kiso, Otaki, Okuwa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20432-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、伊那市、塩尻市、宮田村、上松町、木祖村 ほか3 です。",
+    "en": "It shares land borders with Matsumoto, Ina, Shiojiri, Miyada, Agematsu, Kiso and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20446": [
+  {
+   "id": "20446-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約34.45 km²で、長野県の77市町村中75番目の広さです。",
+    "en": "Omi covers about 34.45 km², ranking 75 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20446-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東筑摩郡に属しています（同じ郡：生坂村、山形村、朝日村、筑北村）。",
+    "en": "It belongs to 東筑摩郡 district, together with Ikusaka, Yamagata, Asahi, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20446-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、千曲市、筑北村 です。",
+    "en": "It shares land borders with Nagano, Chikuma, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20448": [
+  {
+   "id": "20448-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約39.13 km²で、長野県の77市町村中73番目の広さです。",
+    "en": "Ikusaka covers about 39.13 km², ranking 73 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20448-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東筑摩郡に属しています（同じ郡：麻績村、山形村、朝日村、筑北村）。",
+    "en": "It belongs to 東筑摩郡 district, together with Omi, Yamagata, Asahi, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20448-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、大町市、安曇野市、筑北村、池田町 です。",
+    "en": "It shares land borders with Nagano, Omachi, Azumino, Chikuhoku, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20450": [
+  {
+   "id": "20450-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約25.03 km²で、長野県の77市町村中76番目の広さです。",
+    "en": "Yamagata covers about 25.03 km², ranking 76 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20450-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東筑摩郡に属しています（同じ郡：麻績村、生坂村、朝日村、筑北村）。",
+    "en": "It belongs to 東筑摩郡 district, together with Omi, Ikusaka, Asahi, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20450-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、朝日村 です。",
+    "en": "It shares land borders with Matsumoto, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20451": [
+  {
+   "id": "20451-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約70.76 km²で、長野県の77市町村中54番目の広さです。",
+    "en": "Asahi covers about 70.76 km², ranking 54 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20451-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東筑摩郡に属しています（同じ郡：麻績村、生坂村、山形村、筑北村）。",
+    "en": "It belongs to 東筑摩郡 district, together with Omi, Ikusaka, Yamagata, Chikuhoku."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20451-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、塩尻市、木祖村、山形村 です。",
+    "en": "It shares land borders with Matsumoto, Shiojiri, Kiso, Yamagata."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20452": [
+  {
+   "id": "20452-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.67 km²で、長野県の77市町村中41番目の広さです。",
+    "en": "Chikuhoku covers about 99.67 km², ranking 41 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20452-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "東筑摩郡に属しています（同じ郡：麻績村、生坂村、山形村、朝日村）。",
+    "en": "It belongs to 東筑摩郡 district, together with Omi, Ikusaka, Yamagata, Asahi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20452-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 松本市、上田市、千曲市、安曇野市、青木村、麻績村 ほか1 です。",
+    "en": "It shares land borders with Matsumoto, Ueda, Chikuma, Azumino, Aoki, Omi and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20481": [
+  {
+   "id": "20481-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約40.24 km²で、長野県の77市町村中72番目の広さです。",
+    "en": "Ikeda covers about 40.24 km², ranking 72 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20481-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北安曇郡に属しています（同じ郡：松川村、白馬村、小谷村）。",
+    "en": "It belongs to 北安曇郡 district, together with Matsukawa, Hakuba, Otari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20481-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大町市、安曇野市、生坂村、松川村 です。",
+    "en": "It shares land borders with Omachi, Azumino, Ikusaka, Matsukawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20482": [
+  {
+   "id": "20482-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約47.17 km²で、長野県の77市町村中67番目の広さです。",
+    "en": "Matsukawa covers about 47.17 km², ranking 67 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20482-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北安曇郡に属しています（同じ郡：池田町、白馬村、小谷村）。",
+    "en": "It belongs to 北安曇郡 district, together with Ikeda, Hakuba, Otari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20482-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 大町市、安曇野市、池田町 です。",
+    "en": "It shares land borders with Omachi, Azumino, Ikeda."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20485": [
+  {
+   "id": "20485-site-Q11662831",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "青鬼",
+    "en": "Aoni"
+   },
+   "text": {
+    "ja": "青鬼は国の重要伝統的建造物群保存地区に選定され、歴史的な町並みが保存されています。",
+    "en": "Aoni is a nationally designated Important Preservation District for Groups of Traditional Buildings, protecting its historic streetscape."
+   },
+   "source": {
+    "name": "文化庁 国指定文化財等データベース",
+    "url": "https://kunishitei.bunka.go.jp/heritage/detail/103/58"
+   },
+   "more": [
+    {
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/wiki/Q11662831"
+    },
+    {
+     "name": "文化遺産オンライン",
+     "url": "https://bunka.nii.ac.jp/heritages/detail/125174"
+    }
+   ],
+   "verification": "official",
+   "qid": "Q11662831"
+  },
+  {
+   "id": "20485-site-Q3695423",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "白馬岳",
+    "en": "Mount Shirouma"
+   },
+   "text": {
+    "ja": "白馬岳（山）があります。",
+    "en": "Home to Mount Shirouma (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3695423"
+   },
+   "verification": "wikidata",
+   "qid": "Q3695423"
+  },
+  {
+   "id": "20485-site-Q4251293",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "白馬八方尾根スキー場",
+    "en": "Hakuba Happoone Winter Resort"
+   },
+   "text": {
+    "ja": "白馬八方尾根スキー場（スキー場）があります。",
+    "en": "Home to Hakuba Happoone Winter Resort (ski resort)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4251293"
+   },
+   "verification": "wikidata",
+   "qid": "Q4251293"
+  },
+  {
+   "id": "20485-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約182.78 km²で、長野県の77市町村中24番目の広さです。",
+    "en": "Hakuba covers about 182.78 km², ranking 24 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20485-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北安曇郡に属しています（同じ郡：池田町、松川村、小谷村）。",
+    "en": "It belongs to 北安曇郡 district, together with Ikeda, Matsukawa, Otari."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20485-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸魚川市、黒部市、朝日町、長野市、大町市、小谷村 ほか1 です。",
+    "en": "It shares land borders with Itoigawa, Kurobe, Asahi, Nagano, Omachi, Otari and 1 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20486": [
+  {
+   "id": "20486-site-Q11659787",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "雨飾山",
+    "en": "Mount Amakazari"
+   },
+   "text": {
+    "ja": "雨飾山（山）があります。",
+    "en": "Home to Mount Amakazari (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11659787"
+   },
+   "verification": "wikidata",
+   "qid": "Q11659787"
+  },
+  {
+   "id": "20486-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約268.46 km²で、長野県の77市町村中13番目の広さです。",
+    "en": "Otari covers about 268.46 km², ranking 13 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20486-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "北安曇郡に属しています（同じ郡：池田町、松川村、白馬村）。",
+    "en": "It belongs to 北安曇郡 district, together with Ikeda, Matsukawa, Hakuba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20486-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 糸魚川市、妙高市、長野市、白馬村 です。",
+    "en": "It shares land borders with Itoigawa, Myoko, Nagano, Hakuba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20521": [
+  {
+   "id": "20521-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約53.75 km²で、長野県の77市町村中65番目の広さです。",
+    "en": "Sakaki covers about 53.75 km², ranking 65 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20521-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "埴科郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 埴科郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20521-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 上田市、千曲市 です。",
+    "en": "It shares land borders with Ueda, Chikuma."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20541": [
+  {
+   "id": "20541-site-Q60986799",
+   "category": "architecture",
+   "priority": 2,
+   "title": {
+    "ja": "浄光寺",
+    "en": "Jōkō-ji Temple"
+   },
+   "text": {
+    "ja": "浄光寺（仏教寺院）は国の重要文化財です。",
+    "en": "Jōkō-ji Temple, a Buddhist temple, is an Important Cultural Property of Japan."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q60986799"
+   },
+   "verification": "wikidata",
+   "qid": "Q60986799"
+  },
+  {
+   "id": "20541-area-rank",
+   "category": "record",
+   "priority": 1,
+   "text": {
+    "ja": "長野県の77市町村の中で最も狭い自治体です（約19.16 km²）。",
+    "en": "Obuse is the smallest of the 77 municipalities of Nagano Prefecture by area (about 19.16 km²)."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20541-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上高井郡に属しています（同じ郡：高山村）。",
+    "en": "It belongs to 上高井郡 district, together with Takayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20541-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、須坂市、中野市、高山村 です。",
+    "en": "It shares land borders with Nagano, Suzaka, Nakano, Takayama."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20543": [
+  {
+   "id": "20543-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約98.75 km²で、長野県の77市町村中44番目の広さです。",
+    "en": "Takayama covers about 98.75 km², ranking 44 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20543-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上高井郡に属しています（同じ郡：小布施町）。",
+    "en": "It belongs to 上高井郡 district, together with Obuse."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20543-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 嬬恋村、須坂市、中野市、小布施町、山ノ内町 です。",
+    "en": "It shares land borders with Tsumagoi, Suzaka, Nakano, Obuse, Yamanouchi."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20561": [
+  {
+   "id": "20561-site-Q5302436",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "地獄谷野猿公苑",
+    "en": "Jigokudani Monkey Park"
+   },
+   "text": {
+    "ja": "地獄谷野猿公苑（動物園）があります。",
+    "en": "Home to Jigokudani Monkey Park (zoo)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q5302436"
+   },
+   "verification": "wikidata",
+   "qid": "Q5302436"
+  },
+  {
+   "id": "20561-site-Q3742394",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "志賀山",
+    "en": "Mount Shiga"
+   },
+   "text": {
+    "ja": "志賀山（火山）があります。",
+    "en": "Home to Mount Shiga (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3742394"
+   },
+   "verification": "wikidata",
+   "qid": "Q3742394"
+  },
+  {
+   "id": "20561-site-Q4537383",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "焼額山",
+    "en": "Mount Yakebitai"
+   },
+   "text": {
+    "ja": "焼額山（山）があります。",
+    "en": "Home to Mount Yakebitai (mountain)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4537383"
+   },
+   "verification": "wikidata",
+   "qid": "Q4537383"
+  },
+  {
+   "id": "20561-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約266.41 km²で、長野県の77市町村中15番目の広さです。",
+    "en": "Yamanouchi covers about 266.41 km², ranking 15 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20561-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下高井郡に属しています（同じ郡：木島平村、野沢温泉村）。",
+    "en": "It belongs to 下高井郡 district, together with Kijimadaira, Nozawaonsen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20561-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中之条町、中野市、高山村、木島平村、栄村 です。",
+    "en": "It shares land borders with Nakanojo, Nakano, Takayama, Kijimadaira, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20562": [
+  {
+   "id": "20562-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約99.51 km²で、長野県の77市町村中42番目の広さです。",
+    "en": "Kijimadaira covers about 99.51 km², ranking 42 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20562-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下高井郡に属しています（同じ郡：山ノ内町、野沢温泉村）。",
+    "en": "It belongs to 下高井郡 district, together with Yamanouchi, Nozawaonsen."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20562-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中野市、飯山市、山ノ内町、野沢温泉村、栄村 です。",
+    "en": "It shares land borders with Nakano, Iiyama, Yamanouchi, Nozawaonsen, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20563": [
+  {
+   "id": "20563-site-Q7067399",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "野沢温泉スキー場",
+    "en": "Nozawa Onsen Snow Resort"
+   },
+   "text": {
+    "ja": "野沢温泉スキー場（スキー場）があります。",
+    "en": "Home to Nozawa Onsen Snow Resort (ski resort)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q7067399"
+   },
+   "verification": "wikidata",
+   "qid": "Q7067399"
+  },
+  {
+   "id": "20563-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.06 km²で、長野県の77市町村中62番目の広さです。",
+    "en": "Nozawaonsen covers about 58.06 km², ranking 62 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20563-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下高井郡に属しています（同じ郡：山ノ内町、木島平村）。",
+    "en": "It belongs to 下高井郡 district, together with Yamanouchi, Kijimadaira."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20563-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 飯山市、木島平村、栄村 です。",
+    "en": "It shares land borders with Iiyama, Kijimadaira, Sakae."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20583": [
+  {
+   "id": "20583-site-Q3070253",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "野尻湖",
+    "en": "Lake Nojiri"
+   },
+   "text": {
+    "ja": "野尻湖（湖）があります。",
+    "en": "Home to Lake Nojiri (lake)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3070253"
+   },
+   "verification": "wikidata",
+   "qid": "Q3070253"
+  },
+  {
+   "id": "20583-site-Q11666652",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飯縄山",
+    "en": "Mount Iizuna"
+   },
+   "text": {
+    "ja": "飯縄山（火山）があります。",
+    "en": "Home to Mount Iizuna (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666652"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666652"
+  },
+  {
+   "id": "20583-site-Q11678078",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "黒姫山",
+    "en": "Mount Kurohime"
+   },
+   "text": {
+    "ja": "黒姫山（火山）があります。",
+    "en": "Home to Mount Kurohime (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11678078"
+   },
+   "verification": "wikidata",
+   "qid": "Q11678078"
+  },
+  {
+   "id": "20583-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約149.58 km²で、長野県の77市町村中30番目の広さです。",
+    "en": "Shinano covers about 149.58 km², ranking 30 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20583-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上水内郡に属しています（同じ郡：小川村、飯綱町）。",
+    "en": "It belongs to 上水内郡 district, together with Ogawa, Iizuna."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20583-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 妙高市、長野市、飯山市、飯綱町 です。",
+    "en": "It shares land borders with Myoko, Nagano, Iiyama, Iizuna."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20588": [
+  {
+   "id": "20588-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約58.22 km²で、長野県の77市町村中61番目の広さです。",
+    "en": "Ogawa covers about 58.22 km², ranking 61 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20588-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上水内郡に属しています（同じ郡：信濃町、飯綱町）。",
+    "en": "It belongs to 上水内郡 district, together with Shinano, Iizuna."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20588-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、大町市、白馬村 です。",
+    "en": "It shares land borders with Nagano, Omachi, Hakuba."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20590": [
+  {
+   "id": "20590-site-Q11666652",
+   "category": "nature",
+   "priority": 1,
+   "title": {
+    "ja": "飯縄山",
+    "en": "Mount Iizuna"
+   },
+   "text": {
+    "ja": "飯縄山（火山）があります。",
+    "en": "Home to Mount Iizuna (volcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11666652"
+   },
+   "verification": "wikidata",
+   "qid": "Q11666652"
+  },
+  {
+   "id": "20590-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約75.14 km²で、長野県の77市町村中52番目の広さです。",
+    "en": "Iizuna covers about 75.14 km², ranking 52 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20590-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "上水内郡に属しています（同じ郡：信濃町、小川村）。",
+    "en": "It belongs to 上水内郡 district, together with Shinano, Ogawa."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20590-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 長野市、中野市、信濃町 です。",
+    "en": "It shares land borders with Nagano, Nakano, Shinano."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ],
+ "20602": [
+  {
+   "id": "20602-site-Q2345178",
+   "category": "landmark",
+   "priority": 1,
+   "title": {
+    "ja": "苗場山",
+    "en": "Mount Naeba"
+   },
+   "text": {
+    "ja": "苗場山（成層火山）があります。",
+    "en": "Home to Mount Naeba (stratovolcano)."
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2345178"
+   },
+   "verification": "wikidata",
+   "qid": "Q2345178"
+  },
+  {
+   "id": "20602-area-area",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "面積は約272.21 km²で、長野県の77市町村中12番目の広さです。",
+    "en": "Sakae covers about 272.21 km², ranking 12 of 77 in Nagano Prefecture."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20602-gun-gun",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "下水内郡に属しています（郡内で唯一の町村）。",
+    "en": "It belongs to 下水内郡 district, as its only town or village."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  },
+  {
+   "id": "20602-neighbors-nb",
+   "category": "statistics",
+   "priority": 0,
+   "text": {
+    "ja": "陸地で接しているのは 中之条町、十日町市、上越市、湯沢町、津南町、飯山市 ほか3 です。",
+    "en": "It shares land borders with Nakanojo, Tokamachi, Joetsu, Yuzawa, Tsunan, Iiyama and 3 more."
+   },
+   "source": {
+    "name": "国土数値情報 行政区域データ N03 (国土交通省)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+   },
+   "verification": "dataset"
+  }
+ ]
+}
