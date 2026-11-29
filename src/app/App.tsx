@@ -3,7 +3,8 @@ import { navigate, useApp, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
 import { StudyView } from '../views/StudyView';
-import { ProgressView } from '../views/ProgressView';
+import { StatsView } from '../views/StatsView';
+import { TravelLogView } from '../views/TravelLogView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
@@ -63,7 +64,8 @@ export function App() {
             <StudyView scopeParam={lastStudy.current.scope} active={route.name === 'study'} />
           </div>
         )}
-        {route.name === 'stats' && <ProgressView />}
+        {route.name === 'stats' && <StatsView />}
+        {route.name === 'travel' && <TravelLogView />}
         {route.name === 'settings' && <SettingsView />}
       </main>
     </div>
@@ -82,7 +84,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
     ['stats', t('navStats'), { name: 'stats' }],
     ['settings', t('navSettings'), { name: 'settings' }],
   ];
-  const active = route.name === 'pref' ? 'home' : route.name;
+  const active = route.name === 'pref' ? 'home' : route.name === 'travel' ? 'stats' : route.name;
   return (
     <header className={`nav${back ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>

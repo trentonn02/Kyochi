@@ -84,6 +84,7 @@ export type Route =
   | { name: 'pref'; code: string; unit?: string }
   | { name: 'study'; scope?: string }
   | { name: 'stats' }
+  | { name: 'travel' }
   | { name: 'settings' };
 
 export function parseHash(h: string): Route {
@@ -95,6 +96,8 @@ export function parseHash(h: string): Route {
       return { name: 'study', scope: parts[1] };
     case 'stats':
       return { name: 'stats' };
+    case 'travel':
+      return { name: 'travel' };
     case 'settings':
       return { name: 'settings' };
     default:

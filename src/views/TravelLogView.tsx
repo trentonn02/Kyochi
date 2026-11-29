@@ -1,7 +1,8 @@
 // Travel Log (旅行記録): a personal map of the places the user has lived in, stayed at, explored or passed
-// through, with a journal note per place. Shown inside the Progress tab; its data is independent of learning.
+// through, with a journal note per place. Opened from a small button on the Progress page (#/travel); its data
+// is independent of learning.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useApp, useT } from '../app/context';
+import { navigate, useApp, useT } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
 import { CanvasMap } from '../components/CanvasMap';
@@ -139,11 +140,28 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
     if (code) setDrawer(true);
   }, []);
 
+  // paintbrush: pick a color (status), then every municipality clicked gets it
+  const [brush, setBrush] = useState<Exclude<Mode, 'select'>>('lived');
+  const toggleBrush = () => {
+    play('tap');
+    setMode(mode === 'select' ? brush : 'select');
+  };
+  const pickBrush = (b: Exclude<Mode, 'select'>) => {
+    play('tap');
+    setBrush(b);
+    setMode(b);
+  };
   const onMapSelect = (code: string | null) => {
+    if (mode !== 'select') {
+      // painting: the sea does nothing, a municipality takes the brush color
+      if (!code) return;
+      if (mode === 'erase') setStatus(code, null);
+      else setStatus(code, mode);
+      setSelected(code);
+      return;
+    }
     if (!code) return select(null);
-    if (mode === 'erase') setStatus(code, null);
-    else if (mode !== 'select') setStatus(code, travel.get(code) === mode ? null : mode);
-    else play('select');
+    play('select');
     select(code);
   };
 
@@ -176,9 +194,16 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
       const el = e.target as HTMLElement;
       if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable)) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (e.key === 'Escape') return void select(null);
+      if (e.key === 'b' || e.key === 'B') return void toggleBrush();
+      if (e.key === 'Escape') return void (mode !== 'select' ? setMode('select') : select(null));
       if (e.key === 'ArrowRight') return void step(1);
       if (e.key === 'ArrowLeft') return void step(-1);
+      // with the brush: the keys choose its color
+      if (mode !== 'select') {
+        if (/^[1-4]$/.test(e.key)) pickBrush(TRAVEL_STATUSES[Number(e.key) - 1]);
+        else if (e.key === '0') pickBrush('erase');
+        return;
+      }
       if (!selected) return;
       if (/^[1-4]$/.test(e.key)) setStatus(selected, TRAVEL_STATUSES[Number(e.key) - 1]);
       else if (e.key === '0') setStatus(selected, null);
@@ -201,24 +226,30 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   return (
     <div className="travel-view enter">
       <div className="travel-bar">
+        <button className="back-link travel-back" onClick={() => (play('tap'), navigate({ name: 'stats' }))}>
+          ← {t('backToStats')}
+        </button>
         <ScopePicker scope={scope} onChange={(s) => setScope(s)} />
         <TravelSearch units={trackable} onPick={goTo} />
-        <div className="travel-mode" title={mode !== 'select' ? t('travelModeHint') : undefined}>
-          <span className="label-small">{t('travelClickMode')}</span>
-          <div className="seg small">
-            <button className={mode === 'select' ? 'on' : ''} onClick={() => setMode('select')}>
-              {t('travelSelectMode')}
-            </button>
-            {TRAVEL_STATUSES.map((s, i) => (
-              <button key={s} className={mode === s ? 'on' : ''} onClick={() => setMode(mode === s ? 'select' : s)} title={`${t(`travel_${s}`)} (${i + 1})`} aria-label={t(`travel_${s}`)}>
-                <i className="tv-dot" style={{ background: colors[s] }} />
-                <span className="tv-mode-label">{t(`travel_${s}`).replace(/ことある$/, '')}</span>
+        <div className={'travel-brush' + (mode !== 'select' ? ' on' : '')}>
+          <button className="brush-btn" aria-pressed={mode !== 'select'} onClick={() => toggleBrush()} title={`${t('travelBrush')} (B)`}>
+            <BrushIcon />
+            <span>{t('travelBrush')}</span>
+          </button>
+          {mode !== 'select' && (
+            <div className="brush-colors" role="radiogroup" aria-label={t('travelBrush')} title={t('travelBrushHint')}>
+              {TRAVEL_STATUSES.map((s, i) => (
+                <button key={s} role="radio" aria-checked={mode === s} className={mode === s ? 'on' : ''} style={{ '--sc': colors[s] } as React.CSSProperties} onClick={() => pickBrush(s)} title={`${t(`travel_${s}`)} (${i + 1})`}>
+                  <i />
+                  <span>{t(`travel_${s}`).replace(/ことある$/, '')}</span>
+                </button>
+              ))}
+              <button role="radio" aria-checked={mode === 'erase'} className={'erase' + (mode === 'erase' ? ' on' : '')} onClick={() => pickBrush('erase')} title={`${t('travelEraseMode')} (0)`}>
+                <EraserIcon />
+                <span>{t('travelEraseMode')}</span>
               </button>
-            ))}
-            <button className={mode === 'erase' ? 'on' : ''} onClick={() => setMode(mode === 'erase' ? 'select' : 'erase')}>
-              {t('travelEraseMode')}
-            </button>
-          </div>
+            </div>
+          )}
         </div>
         <TravelColorsButton />
       </div>
@@ -348,6 +379,23 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
         </aside>
       </div>
     </div>
+  );
+}
+
+function BrushIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M20.5 3.5 11 13" />
+      <path d="M11 13l-1.6-1.6a1 1 0 0 0-1.4 0C5.5 13.9 7.6 16 4 18.5c3.8 1.6 7.3.9 8.6-1.4a1 1 0 0 0-.1-1.2L11 13Z" />
+    </svg>
+  );
+}
+function EraserIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden>
+      <path d="m14.5 4 6 6-9.5 9.5H6L3 16.5a1.5 1.5 0 0 1 0-2.1L14.5 4Z" />
+      <path d="m9 9.5 6 6M11 19.5h9" />
+    </svg>
   );
 }
 

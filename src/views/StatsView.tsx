@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { useApp, useT, useProgressVersion } from '../app/context';
+import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
 import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
 import { CanvasMap } from '../components/CanvasMap';
@@ -228,6 +228,14 @@ export function StatsView() {
             </label>
           ))}
         </div>
+        {/* the personal travel log: a small side feature, opened from here */}
+        <button className="travel-open" onClick={() => (play('tap'), navigate({ name: 'travel' }))} title={t('progressTravel')} aria-label={t('progressTravel')}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
+            <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" />
+            <circle cx="12" cy="10" r="2.3" />
+          </svg>
+          <span>{t('progressTravel')}</span>
+        </button>
       </div>
 
       <div className="stats-dash">
