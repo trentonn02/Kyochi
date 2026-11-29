@@ -120,6 +120,9 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <Row label={t('includeNorthern')}>
             <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
           </Row>
+          <Row label={t('includeTokyoIslands')}>
+            <Toggle on={settings.includeTokyoIslands} onChange={(v) => set('includeTokyoIslands', v)} />
+          </Row>
           <p className="muted small">{t('categoriesNote')}</p>
         </Group>
         </Section>
@@ -184,17 +187,19 @@ export function SettingsView({ back }: { back?: Route | null }) {
               <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.borderStroke} disabled={!settings.borderLines} onChange={(e) => set('borderStroke', Number(e.target.value))} />
             </div>
           </div>
-          <div className="stroke-preview" aria-hidden>
-            <svg viewBox="0 0 220 70" width="220" height="70">
-              {settings.studyContext && <path className="sp-context" d="M0 58 C 60 48, 150 64, 220 53 L 220 70 L 0 70 Z" />}
-              {settings.studyContext && <path className="sp-context-line" d="M150 59 L 140 70" />}
-              <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 52 M60 31 L 55 5" />
-              <path className="sp-pref" d="M0 58 C 60 48, 150 64, 220 53" />
-            </svg>
+          <div className="outline-block">
+            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+              <span>{t('borderColor')}</span>
+              <input type="color" value={settings.borderColor} disabled={!settings.borderLines} onChange={(e) => set('borderColor', e.target.value)} />
+            </div>
+            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+              <span>{t('prefBorderColor')}</span>
+              <input type="color" value={settings.prefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('prefBorderColor', e.target.value)} />
+            </div>
           </div>
           <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity })}>
+          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor })}>
               {t('resetDefault')}
             </button>
           )}

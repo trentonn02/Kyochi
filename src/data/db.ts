@@ -1,6 +1,7 @@
 // Administrative entity database (in-memory indices over public/data/units.json).
 import type { Category, GeoDB, Prefecture, Region, Scope, Unit } from './types';
 import { categoryOf } from './types';
+import { islandCodes } from '../geo/islands';
 
 export class AtlasDB {
   readonly units: Unit[];
@@ -53,13 +54,15 @@ export class AtlasDB {
   }
 
   /** Learning units within a scope, filtered by enabled categories. */
-  learningUnits(scope: Scope, cats: Record<Category, boolean>, includeNorthern: boolean): Unit[] {
+  learningUnits(scope: Scope, cats: Record<Category, boolean>, includeNorthern: boolean, includeTokyoIslands = true): Unit[] {
     const prefs = new Set(this.prefsOfScope(scope));
+    const islands = includeTokyoIslands ? null : islandCodes(['13']);
     return this.units.filter((u) => {
       if (!prefs.has(u.pref)) return false;
       const c = categoryOf(u);
       if (!c || !cats[c]) return false;
       if (u.northern && !includeNorthern) return false;
+      if (islands?.has(u.code)) return false;
       return true;
     });
   }

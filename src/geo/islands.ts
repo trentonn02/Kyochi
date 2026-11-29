@@ -42,6 +42,24 @@ export function islandGroupOf(code: string): IslandGroup | null {
   return null;
 }
 
+/** latitude south of which Tokyo's land is island territory (伊豆大島 tops out at ~34.8°N; the mainland starts ~35.5°N) */
+const TOKYO_ISLANDS_LAT = 35.1;
+type Poly = number[][][];
+type Feat = { type: 'Feature'; properties: { code: string }; geometry: { type: 'Polygon'; coordinates: Poly } | { type: 'MultiPolygon'; coordinates: Poly[] } };
+/** Tokyo's outline without its remote islands (other features are returned unchanged). */
+export function mainlandOnly<F extends Feat>(f: F): F {
+  if (f.properties.code !== '13' || f.geometry.type !== 'MultiPolygon') return f;
+  const keep = f.geometry.coordinates.filter((poly) => poly[0].some(([, lat]) => lat > TOKYO_ISLANDS_LAT));
+  return { ...f, geometry: { type: 'MultiPolygon', coordinates: keep } };
+}
+/** A map geometry with Tokyo's remote islands removed (units, ward aggregates and the prefecture outline). */
+export function withoutTokyoIslands<G extends { units: Map<string, Feat>; aggregates: Map<string, Feat>; prefs: Map<string, Feat> }>(g: G): G {
+  const drop = islandCodes(['13']);
+  const units = new Map([...g.units].filter(([c]) => !drop.has(c)));
+  const prefs = new Map([...g.prefs].map(([c, f]) => [c, mainlandOnly(f)] as const));
+  return { ...g, units, prefs };
+}
+
 export function focusBoxOf(code: string): Box | null {
   for (const r of Object.values(REMOTE_ISLANDS)) if (r.focus[code]) return r.focus[code];
   return null;

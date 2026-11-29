@@ -450,7 +450,7 @@ select.select {
   cursor: grabbing;
 }
 .atlas-map .unit {
-  stroke: var(--map-stroke);
+  stroke: var(--border-c, #b9ae98);
   stroke-width: 0.6px;
   vector-effect: non-scaling-stroke;
   stroke-linejoin: round;
@@ -458,7 +458,7 @@ select.select {
   transition: fill 0.25s;
 }
 .atlas-map .unit.kind-city-ward {
-  stroke: color-mix(in srgb, var(--map-stroke) 70%, var(--card));
+  stroke: color-mix(in srgb, var(--border-c, #b9ae98) 70%, transparent);
   stroke-dasharray: 3 2;
 }
 .atlas-map .unit.kind-unassigned {
@@ -470,13 +470,13 @@ select.select {
 .atlas-map .aggregate-outline,
 .atlas-map .pref-outline {
   fill: none;
-  stroke: color-mix(in srgb, var(--map-stroke) 60%, var(--ink));
+  stroke: color-mix(in srgb, var(--border-c, #b9ae98) 45%, var(--border-pref-c, #5c574c));
   stroke-width: 1.2px;
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
 .atlas-map .pref-outline {
-  stroke: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
+  stroke: var(--border-pref-c, #5c574c);
   stroke-width: 1.6px;
 }
 /* Settings → outlines (width, on/off, opacity): apply to the study screen's map only */
@@ -499,7 +499,7 @@ select.select {
   fill-opacity: var(--context-o, 0.3);
   /* their own outlines: the prefecture-outline colour made ~30% lighter, at full strength from the default
      opacity (30%) up and fading out with the opacity below it */
-  stroke: color-mix(in srgb, color-mix(in srgb, var(--map-stroke) 35%, var(--ink)) 70%, #fff);
+  stroke: color-mix(in srgb, var(--border-pref-c, #5c574c) 70%, #fff);
   stroke-width: calc(1.6px * var(--border-k, 1));
   stroke-opacity: min(1, calc(var(--context-o, 0.3) / 0.3));
   stroke-linejoin: round;
@@ -582,11 +582,6 @@ select.select {
 /* aerial photo mode: the photos show through the municipality colours (strength = the setting) */
 .atlas-map.satellite .unit {
   fill-opacity: var(--sat-fill, 0.15);
-  stroke: color-mix(in srgb, var(--map-stroke) 40%, #fff);
-}
-.atlas-map.satellite .aggregate-outline,
-.atlas-map.satellite .pref-outline {
-  stroke: color-mix(in srgb, #fff 85%, transparent);
 }
 .atlas-map .satellite-tiles {
   pointer-events: none;

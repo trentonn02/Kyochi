@@ -23,6 +23,8 @@ export const MAX_IN_FLIGHT = 6;
 export interface PlannerSettings {
   categories: Record<Category, boolean>;
   includeNorthern: boolean;
+  /** Tokyo's remote islands (default: included) */
+  includeTokyoIslands?: boolean;
   /** default new places per day, per prefecture (-1 = no limit) */
   newPerDay: number;
   /** prefectures with their own review settings */
@@ -57,7 +59,7 @@ export class Planner {
   private rng: () => number;
 
   constructor(private db: AtlasDB, readonly scope: Scope, private settings: PlannerSettings, private cards: CardSource, seed = Date.now(), private order: Record<string, number> = {}) {
-    this.units = db.learningUnits(scope, settings.categories, settings.includeNorthern);
+    this.units = db.learningUnits(scope, settings.categories, settings.includeNorthern, settings.includeTokyoIslands ?? true);
     this.unitSet = new Set(this.units.map((u) => u.code));
     this.rng = mulberry32(seed);
   }

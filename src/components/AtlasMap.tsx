@@ -18,7 +18,7 @@ import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } f
 import 'd3-transition';
 import type { UnitGeometry, AreaFeature } from '../data/geometry';
 import { entityFeature } from '../data/geometry';
-import { REMOTE_ISLANDS, focusBoxOf, islandCodes } from '../geo/islands';
+import { REMOTE_ISLANDS, focusBoxOf, islandCodes, mainlandOnly, withoutTokyoIslands } from '../geo/islands';
 import { useApp } from '../app/context';
 import { layoutLabels, textWidth, type LabelInput, type PlacedLabel } from '../geo/labels';
 
@@ -152,9 +152,14 @@ export function AtlasMap(props: AtlasMapProps) {
   // stable keys: callers may pass fresh arrays every render
   const prefKey = props.prefCodes.join(',');
   const drawKey = props.drawCodes?.join(',') ?? '';
-  const drawCodes = useMemo(() => props.drawCodes ?? [...props.geometry.units.keys()], [drawKey, props.geometry]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Tokyo's remote islands can be switched off (Settings): then they are neither drawn nor clickable
+  const noIslands = !settings.includeTokyoIslands;
+  const geometry = useMemo(() => (noIslands && props.geometry.prefs.has('13') ? withoutTokyoIslands(props.geometry as any) as UnitGeometry : props.geometry), [noIslands, props.geometry]);
+  const context = useMemo(() => (noIslands && props.context?.has('13') ? new Map([...props.context].map(([c, f]) => [c, mainlandOnly(f as any) as AreaFeature] as const)) : props.context), [noIslands, props.context]);
+  const dropIslands = noIslands ? islandCodes(['13']) : null;
+  const drawCodes = useMemo(() => (props.drawCodes ?? [...geometry.units.keys()]).filter((c) => !dropIslands?.has(c)), [drawKey, geometry, noIslands]); // eslint-disable-line react-hooks/exhaustive-deps
   const prefList = useMemo(() => prefKey.split(','), [prefKey]);
-  const hasIslands = prefList.some((p) => REMOTE_ISLANDS[p]);
+  const hasIslands = prefList.some((p) => REMOTE_ISLANDS[p] && !(noIslands && p === '13'));
 
   // ---------- projection: the home view fits the mainland; the extent covers every island ----------
   const panel = useMemo<Panel | null>(() => {
@@ -289,7 +294,7 @@ export function AtlasMap(props: AtlasMapProps) {
         b = union(b, projBox(panel.proj, fb));
         continue;
       }
-      const feat = entityFeature(props.geometry, c);
+      const feat = entityFeature(geometry, c);
       if (!feat) continue;
       const [[x0, y0], [x1, y1]] = path.bounds(feat as any);
       if (isFinite(x0)) b = union(b, [x0, y0, x1, y1]);
@@ -382,12 +387,12 @@ export function AtlasMap(props: AtlasMapProps) {
         <g className="panel main">
           <g ref={mainRef} transform={tRef.current.toString()}>
             {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
-            {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} detail={detail} />}
-            <BaseLayer panel={panel} detail={detail} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
-            <HighlightLayer panel={panel} detail={detail} geometry={props.geometry} highlights={highlights} />
+            {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
+            <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
+            <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
           </g>
-          {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} scale={settings.mapLabelScale} />}
+          {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={geometry} scale={settings.mapLabelScale} />}
         </g>
       </svg>
       {satellite && (

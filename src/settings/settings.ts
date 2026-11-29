@@ -16,6 +16,8 @@ export interface Settings {
   defaultScope: Scope;
   categories: Record<Category, boolean>;
   includeNorthern: boolean;
+  /** Tokyo's remote islands (伊豆諸島・小笠原諸島): off = not quizzed and not drawn on the 2D maps */
+  includeTokyoIslands: boolean;
   newPerDay: number;
   desiredRetention: number;
   /** no longer used: sessions now run until nothing is due (Anki-style); kept so old settings files still load */
@@ -52,6 +54,9 @@ export interface Settings {
   borderStroke: number;
   /** study map: show the borders (municipalities and prefectures together) */
   borderLines: boolean;
+  /** 2D maps: border colours, independent of the theme */
+  borderColor: string;
+  prefBorderColor: string;
   /** study map: draw the surrounding prefectures darkened around the studied area */
   studyContext: boolean;
   /** how dark the surrounding prefectures are: 0 = invisible … 1 = black */
@@ -148,6 +153,7 @@ export const DEFAULT_SETTINGS: Settings = {
   defaultScope: { type: 'pref', code: '13' },
   categories: { city: true, town: true, village: true, specialWard: true, cityWard: true },
   includeNorthern: false,
+  includeTokyoIslands: true,
   newPerDay: 20,
   desiredRetention: 0.9,
   sessionSize: 20,
@@ -168,6 +174,8 @@ export const DEFAULT_SETTINGS: Settings = {
   savedMenuLooks: [],
   borderStroke: 1,
   borderLines: true,
+  borderColor: '#b9ae98',
+  prefBorderColor: '#5c574c',
   studyContext: false,
   contextOpacity: 0.3,
   satellite: false,

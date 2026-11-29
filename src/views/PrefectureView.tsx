@@ -7,6 +7,7 @@ import { UnitInfo } from '../components/UnitInfo';
 import { kindLabel } from '../components/labels';
 import type { Unit } from '../data/types';
 import { play } from '../sound/sound';
+import { islandCodes } from '../geo/islands';
 
 export function PrefectureView({ code, unit }: { code: string; unit?: string }) {
   const { db, settings } = useApp();
@@ -38,7 +39,8 @@ export function PrefectureView({ code, unit }: { code: string; unit?: string }) 
     },
     [db, settings.lang]
   );
-  const units = db.units.filter((u) => u.pref === code && u.kind !== 'unassigned');
+  const islands = settings.includeTokyoIslands ? null : islandCodes(['13']);
+  const units = db.units.filter((u) => u.pref === code && u.kind !== 'unassigned' && !islands?.has(u.code));
   const counts = countByKind(units);
   const hu = hover ? db.unit(hover.code) : null;
   const su = selected ? db.unit(selected) : null;
