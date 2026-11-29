@@ -542,6 +542,15 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
 
   // a remote island (Tokyo's 伊豆諸島 / 小笠原諸島) lies outside the mainland home view: zoom out to it
   const island = useMemo(() => islandGroupOf(target), [target]);
+  // was the previous question about a remote island? (then a mainland question must bring the view back home)
+  const lastIslandRef = useRef<{ target: string; island: boolean }>({ target, island: !!island });
+  const fromIsland = lastIslandRef.current.target !== target ? lastIslandRef.current.island : false;
+  useEffect(() => {
+    lastIslandRef.current = { target, island: !!island };
+  }, [target, island]);
+  // "what is this place called?" about an island: a ring marks which island is meant (they are tiny at the
+  // zoom that shows the whole chain)
+  const ring = useMemo(() => (island && item.kind === 'recognize' ? { lon: unit.label[0], lat: unit.label[1], rKm: Math.max(2, Math.sqrt(unit.areaKm2 / Math.PI) * 1.6) } : null), [island, item.kind, unit]);
   const focus = useMemo(() => {
     if (island) {
       // a locate question (and auto-zoom off) shows the mainland together with the whole island chain, so the
@@ -552,6 +561,9 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 2.5 };
       return { codes: [target], key: 'r' + target + phase.shownAt, maxZoom: 2.5 };
     }
+    // back from a remote island to a mainland question: return to the mainland (home) view
+    if (fromIsland && !(settings.reviewAutoZoom && (item.kind !== 'locate' || item.guided)))
+      return { codes: [] as string[], key: 'home' + target + phase.shownAt, maxZoom: 1 };
     // auto-zoom off (default): fit the prefecture/region once and then leave the view alone between
     // questions, so the map never zooms in by itself (the key only changes when the map's area changes)
     if (!settings.reviewAutoZoom) return { codes: [] as string[], key: 'all' + prefs.join(), maxZoom: 1 };
@@ -562,7 +574,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 5 };
     // recognition / intro: show the unit in its surroundings
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
-  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom, island]);
+  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom, island, fromIsland]);
 
   // When a new place is introduced, and after answering, only that place is named on the map (the other
   // names would give away later questions). A designated city is drawn as its wards, so its single label
@@ -604,6 +616,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       labelFor={labelFor}
       focus={focus}
       hint={answered ? null : hint}
+      ring={ring}
       minZoom={0.35}
       context={context}
       className={item.kind === 'locate' && !answered ? 'quiz-locate' : ''}

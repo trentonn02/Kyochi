@@ -555,6 +555,27 @@ select.select {
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
+/* ring marking which (tiny) island a question is about */
+.atlas-map .target-ring circle {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.atlas-map .target-ring .ring-halo {
+  stroke: #fff;
+  stroke-width: 5px;
+  stroke-opacity: 0.8;
+}
+.atlas-map .target-ring .ring-line {
+  stroke: var(--hl-target-stroke);
+  stroke-width: 2.4px;
+  animation: ring-pulse 1.8s ease-in-out infinite;
+}
+@keyframes ring-pulse {
+  50% {
+    stroke-opacity: 0.45;
+  }
+}
 .atlas-map .map-label {
   font-family: var(--serif-ja);
   fill: var(--ink-2);
