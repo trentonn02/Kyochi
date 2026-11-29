@@ -1262,7 +1262,6 @@
 }
 .heatmap-scroll {
   position: relative;
-  overflow-x: auto;
 }
 .heatmap svg {
   display: block;
@@ -1276,9 +1275,37 @@
   stroke: var(--ink-soft);
   stroke-width: 1.2;
 }
-/* coming days: scheduled reviews, drawn lighter than the days already studied */
-.heatmap rect.future {
-  fill-opacity: 0.5;
+/* coming days: grey, a little darker where reviews are scheduled */
+.heatmap {
+  --heat-due: color-mix(in srgb, var(--heat-0) 80%, var(--ink));
+}
+.heatmap-tip.left {
+  transform: translate(-12px, -110%);
+}
+.heatmap-tip.right {
+  transform: translate(calc(-100% + 12px), -110%);
+}
+/* heatmap palette swatches (Progress screen) */
+.heat-palettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 10px;
+}
+.heat-palettes button {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent);
+}
+.heat-palettes button.on {
+  border-color: var(--ink);
+}
+.heat-palettes button:hover:not(.on) {
+  border-color: var(--ink-faint);
 }
 .heatmap rect:hover {
   stroke: var(--ink-2);

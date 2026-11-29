@@ -82,6 +82,48 @@ const projBox = (proj: GeoProjection, b: Box): Box => {
   return [Math.min(p[0], q[0]), Math.min(p[1], q[1]), Math.max(p[0], q[0]), Math.max(p[1], q[1])];
 };
 
+/**
+ * Path generator at screen resolution: points closer than ~0.3 px (at the zoom level `detail`) are dropped and
+ * coordinates rounded. The detailed prefecture data has far more points than a screen can show, so this cuts the
+ * SVG several times over (Hokkaido: 4.4 M → 0.9 M characters) with no visible change; zooming in raises the detail.
+ */
+function screenPath(proj: GeoProjection, detail: number) {
+  const d2 = (0.3 / detail) ** 2;
+  const thin = (out: any) => {
+    let n = 0, lx = 0, ly = 0, line = false;
+    let pend: [number, number] | null = null;
+    return {
+      point(x: number, y: number) {
+        if (!line) return out.point(x, y);
+        if (n === 0 || (x - lx) * (x - lx) + (y - ly) * (y - ly) >= d2) {
+          out.point(x, y);
+          lx = x;
+          ly = y;
+          n++;
+          pend = null;
+        } else pend = [x, y];
+      },
+      lineStart() {
+        line = true;
+        n = 0;
+        pend = null;
+        out.lineStart();
+      },
+      lineEnd() {
+        if (pend) out.point(pend[0], pend[1]); // keep each ring's last point
+        line = false;
+        out.lineEnd();
+      },
+      polygonStart: () => out.polygonStart(),
+      polygonEnd: () => out.polygonEnd(),
+      sphere: () => out.sphere?.(),
+    };
+  };
+  return geoPath({ stream: (out: any) => proj.stream(thin(out)) } as any).digits(detail >= 16 ? 3 : detail >= 4 ? 2 : 1);
+}
+/** detail level for a zoom factor (re-drawn only when this changes) */
+const detailFor = (k: number) => (k < 2.5 ? 1 : k < 8 ? 4 : k < 24 ? 16 : 48);
+
 export function AtlasMap(props: AtlasMapProps) {
   const { db, settings } = useApp();
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -312,6 +354,7 @@ export function AtlasMap(props: AtlasMapProps) {
 
   if (!panel) return <div ref={wrapRef} className={'atlas-map ' + (props.className ?? '')} />;
   const showLabels = props.labels !== 'none' && !!props.labelFor;
+  const detail = detailFor(transform.k);
 
   return (
     <div ref={wrapRef} className={'atlas-map ' + (props.className ?? '')}>
@@ -333,9 +376,9 @@ export function AtlasMap(props: AtlasMapProps) {
         </defs>
         <g className="panel main">
           <g ref={mainRef} transform={tRef.current.toString()}>
-            {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} />}
-            <BaseLayer panel={panel} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
-            <HighlightLayer panel={panel} geometry={props.geometry} highlights={highlights} />
+            {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} detail={detail} />}
+            <BaseLayer panel={panel} detail={detail} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
+            <HighlightLayer panel={panel} detail={detail} geometry={props.geometry} highlights={highlights} />
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
           </g>
           {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} />}
@@ -359,8 +402,8 @@ export function AtlasMap(props: AtlasMapProps) {
 
 // ---------- layers ----------
 /** Darkened neighbouring prefectures around the studied area (context only: no hover, no clicks). */
-const ContextLayer = memo(function ContextLayer({ panel, context, exclude }: { panel: Panel; context: Map<string, AreaFeature>; exclude: string }) {
-  const path = useMemo(() => geoPath(panel.proj), [panel.proj]);
+const ContextLayer = memo(function ContextLayer({ panel, context, exclude, detail }: { panel: Panel; context: Map<string, AreaFeature>; exclude: string; detail: number }) {
+  const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);
   const paths = useMemo(() => {
     const skip = new Set(exclude.split(','));
     const out: { c: string; d: string }[] = [];
@@ -380,9 +423,9 @@ const ContextLayer = memo(function ContextLayer({ panel, context, exclude }: { p
   );
 });
 
-const BaseLayer = memo(function BaseLayer({ panel, geometry, fill, showWardBoundaries, outlineAlways }: { panel: Panel; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean; outlineAlways?: boolean }) {
+const BaseLayer = memo(function BaseLayer({ panel, detail, geometry, fill, showWardBoundaries, outlineAlways }: { panel: Panel; detail: number; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean; outlineAlways?: boolean }) {
   const { db } = useApp();
-  const path = useMemo(() => geoPath(panel.proj), [panel.proj]);
+  const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);
   const paths = useMemo(
     () =>
       panel.codes
@@ -431,8 +474,8 @@ function toneFor(code: string): string {
   return `var(--map-tone-${h % 4})`;
 }
 
-function HighlightLayer({ panel, geometry, highlights }: { panel: Panel; geometry: UnitGeometry; highlights: Highlight[] }) {
-  const path = useMemo(() => geoPath(panel.proj), [panel.proj]);
+function HighlightLayer({ panel, detail, geometry, highlights }: { panel: Panel; detail: number; geometry: UnitGeometry; highlights: Highlight[] }) {
+  const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);
   const order: HighlightKind[] = ['hover', 'reveal', 'selected', 'target', 'wrong', 'correct'];
   const sorted = [...highlights].sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind));
   return (

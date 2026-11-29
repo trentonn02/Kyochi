@@ -10,7 +10,7 @@ import { UnitInfo } from '../components/UnitInfo';
 import { UnitTooltip } from './PrefectureView';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { play } from '../sound/sound';
-import { Heatmap, useWidth } from '../components/Heatmap';
+import { Heatmap, HeatPalettePicker, useWidth } from '../components/Heatmap';
 import {
   activitySeries,
   difficultyFromLogs,
@@ -276,7 +276,14 @@ export function StatsView() {
             </div>
           }
         >
-          {actView === 'heatmap' ? <Heatmap counts={heat} due={dueDays} /> : <ActivityChart data={activity} daily={period === '30d'} />}
+          {actView === 'heatmap' ? (
+            <>
+              <Heatmap counts={heat} due={dueDays} />
+              <HeatPalettePicker />
+            </>
+          ) : (
+            <ActivityChart data={activity} daily={period === '30d'} />
+          )}
         </Panel>
 
         <div className="stats-panels">

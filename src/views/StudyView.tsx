@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
-import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
+import { loadNational, loadPrefGeometry, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
 import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
@@ -255,9 +255,26 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   const busy = useRef(false);
   const card = useFloatCard(settings.studyFloat);
 
+  // Random study picks the NEXT question while the current one is on screen and loads that prefecture's map in
+  // the background, so moving to another prefecture doesn't wait for its (large) border data.
+  const queued = useRef<QuizItem | null>(null);
+  const queueNext = useCallback(() => {
+    if (!random) return;
+    const nx = planner.randomNext(Date.now());
+    queued.current = nx;
+    if (nx) {
+      const pref = db.unit(nx.unit)!.pref;
+      const idle = (window as any).requestIdleCallback ?? ((f: () => void) => window.setTimeout(f, 200));
+      idle(() => void loadPrefGeometry(db, pref));
+    }
+  }, [random, planner, db]);
   const advance = useCallback(
     (practiceAhead = practice) => {
-      const item = random ? planner.randomNext(Date.now()) : planner.next(Date.now(), { practiceAhead });
+      let item: QuizItem | null;
+      if (random) {
+        item = queued.current ?? planner.randomNext(Date.now());
+        queued.current = null;
+      } else item = planner.next(Date.now(), { practiceAhead });
       if (!item) {
         setDone(true);
         setPhase(null);
@@ -268,8 +285,9 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
         play('reveal');
       }
       setPhase({ item, shownAt: Date.now() });
+      queueNext();
     },
-    [planner, progress, practice]
+    [planner, progress, practice, random, queueNext]
   );
   useEffect(() => advance(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 

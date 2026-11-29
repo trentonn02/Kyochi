@@ -60,9 +60,25 @@ export interface Settings {
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
   prefReview: Record<string, ReviewPrefs>;
+  /** study calendar (heatmap) colours */
+  heatPalette: HeatPalette;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
+
+export type HeatPalette = 'red' | 'orange' | 'yellow' | 'green' | 'blue' | 'lightblue' | 'purple' | 'pink' | 'brown';
+/** four steps (fewest → most answers) per palette */
+export const HEAT_PALETTES: Record<HeatPalette, [string, string, string, string]> = {
+  red: ['#f4c4bd', '#e88c80', '#d4544a', '#a8302a'],
+  orange: ['#f8d5b0', '#f2ab6c', '#e57f34', '#b85a17'],
+  yellow: ['#f6ebaa', '#ecd56a', '#d9b72e', '#a88a12'],
+  green: ['#d9e6a6', '#a9cf86', '#74b06a', '#3f8a4f'],
+  blue: ['#c3d3ec', '#8aaad8', '#4f7cbd', '#2a5390'],
+  lightblue: ['#c6e9f2', '#8dd0e3', '#4fb0cf', '#2482a3'],
+  purple: ['#dccdea', '#b79ad6', '#8f68b8', '#643f8e'],
+  pink: ['#f6cfe0', '#eda2c4', '#dc6ea2', '#b0437a'],
+  brown: ['#e5d4c0', '#c9a684', '#a07650', '#6f4b2c'],
+};
 
 /** Main-menu map colours. Every colour is optional: unset = the built-in colour for the current mode. */
 export interface MenuLook {
@@ -146,6 +162,7 @@ export const DEFAULT_SETTINGS: Settings = {
   contextOpacity: 0.3,
   activePrefs: [],
   prefReview: {},
+  heatPalette: 'green',
   settingsVersion: 3,
 };
 
@@ -193,6 +210,7 @@ function merge(s: Partial<Settings>): Settings {
     savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
+    heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),

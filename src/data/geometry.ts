@@ -84,6 +84,8 @@ export function loadPrefGeometry(db: AtlasDB, prefCode: string): Promise<UnitGeo
 
 /** Combined detailed geometry for several prefectures (region study maps). */
 export async function loadPrefsGeometry(db: AtlasDB, prefCodes: string[]): Promise<UnitGeometry> {
+  // a single prefecture: the cached object itself (same identity, so maps drawn from it can reuse their work)
+  if (prefCodes.length === 1) return loadPrefGeometry(db, prefCodes[0]);
   const parts = await Promise.all(prefCodes.map((c) => loadPrefGeometry(db, c)));
   const out: UnitGeometry = { units: new Map(), aggregates: new Map(), prefs: new Map() };
   for (const g of parts) {
