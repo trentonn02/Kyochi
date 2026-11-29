@@ -19,6 +19,8 @@ import { merge, mesh } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { MultiPolygon, Polygon, Position } from 'geojson';
 import { nationalProjection } from '../geo/projection';
+import { loadWater, type Lake } from '../geo/water';
+import type { Mountain } from '../geo/mountains';
 
 type NationalTopo = Topology<{ units: GeometryCollection<{ code: string }>; prefs: GeometryCollection<{ pref: string }> }>;
 
@@ -42,7 +44,17 @@ export interface ReliefOptions {
   onReady?: () => void;
   look: ReliefLook;
   colors?: ReliefColors;
+  /** feature mode: the mountain/lake under the cursor (null = none) */
+  onFeatureHover?: (f: Feature | null, client: { x: number; y: number } | null) => void;
+  /** feature mode: a click on a mountain/lake (null = clicked elsewhere) */
+  onFeatureSelect?: (f: Feature | null) => void;
 }
+
+/** A pickable map feature in feature mode: a named peak or a lake (index into the lists given to the map). */
+export type Feature = { kind: 'mountain'; index: number; mountain: Mountain } | { kind: 'lake'; index: number; lake: Lake };
+const sameFeature = (a: Feature | null, b: Feature | null) => (a && b ? a.kind === b.kind && a.index === b.index : a === b);
+/** peak search grid cell (world units ≈ km) */
+const PEAK_CELL = 20;
 
 /** User colors for the main-menu map (Settings → Main menu appearance). Unset = built-in color. */
 export interface ReliefColors {
@@ -54,8 +66,12 @@ export interface ReliefColors {
   sky?: string;
   /** prefecture outlines: 0 = hidden … 1 = solid (unset = DEFAULT_BORDER_OPACITY) */
   borderOpacity?: number;
+  /** lakes (unset = LAKE_DEFAULT for the current look) */
+  lake?: string;
 }
 export const DEFAULT_BORDER_OPACITY = 0.55;
+/** lake color while unset: a soft water blue on the paper table, a deeper one with the Lush Menu's sea */
+export const LAKE_DEFAULT = { paper: '#a3c3cc', lush: '#4f93a6' };
 export const DEFAULT_OCEAN = '#3f8199';
 export const DEFAULT_SHALLOW = '#6fb6bd';
 
@@ -95,7 +111,22 @@ export class JapanRelief {
     uHoverT: { value: 0 },
     uSelected: { value: 0 },
     uHoverColor: { value: new THREE.Color('#c99a4a') },
+    uLakeTex: { value: null as THREE.Texture | null },
+    uLakeColor: { value: new THREE.Color(LAKE_DEFAULT.paper) },
+    /** lake number + 1 to highlight (feature mode), 0 = none */
+    uLakeHL: { value: 0 },
   };
+  private lakeRT: THREE.WebGLRenderTarget | null = null;
+  private lakeScene: THREE.Scene | null = null;
+  private lakes: Lake[] = [];
+  private lakeIds = new Uint16Array(0);
+  // ---- feature mode (mountains / lakes instead of prefectures) ----
+  private featureMode = false;
+  private peaks: { m: Mountain; x: number; z: number }[] = [];
+  private peakGrid = new Map<string, number[]>();
+  private hoverFeature: Feature | null = null;
+  private selectedFeature: Feature | null = null;
+  private marker: THREE.Group | null = null;
   private terrainGeo!: THREE.BufferGeometry;
   private terrainElev!: Float32Array; // elevation (m) per terrain vertex
   private walls: THREE.Mesh | null = null;
@@ -147,18 +178,21 @@ export class JapanRelief {
 
   async init(): Promise<void> {
     const base = document.baseURI;
-    const [meta, img] = await Promise.all([
+    const [meta, img, lakes] = await Promise.all([
       fetch(new URL('data/terrain/terrain.json', base)).then((r) => r.json() as Promise<TerrainMeta>),
       fetch(new URL('data/terrain/height.png', base))
         .then((r) => r.blob())
         .then((b) => createImageBitmap(b, { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })),
+      // lakes are scenery: without them the map still works
+      loadWater().catch(() => [] as Lake[]),
     ]);
     if (this.disposed) return;
     this.meta = meta;
     this.decodeHeights(img);
     this.buildIdTexture();
+    this.buildLakeTexture(lakes);
     const landMask = this.readLandMask();
-    this.buildTerrain(landMask);
+    this.buildTerrain(landMask, this.readLakeMask());
     this.prepareCoast();
     this.buildWalls();
     this.prepareBorders();
@@ -261,6 +295,84 @@ export class JapanRelief {
     this.uniforms.uExtent.value.set(x0, y0, x1, y1);
   }
 
+  // ---------------------------------------------------------------- lakes (GPU mask in the ID texture's frame)
+  /**
+   * Lakes are drawn by the terrain shader from a mask texture (green = lake), so they lie exactly on the surface
+   * at every exaggeration. Lakes outside every prefecture shape (琵琶湖 …) are otherwise holes in the land: the
+   * terrain mesh is extended over them (see buildTerrain) and the shader keeps those pixels as water.
+   */
+  private buildLakeTexture(lakes: Lake[]) {
+    const { x0, y0, x1, y1 } = this.meta;
+    const W = ID_TEX_W;
+    const H = Math.round((W * (y1 - y0)) / (x1 - x0));
+    this.lakes = lakes;
+    const scene = new THREE.Scene();
+    // green = lake (the shader's mask); red + 256·blue = the lake's number + 1 (for picking / highlighting)
+    const mat = new THREE.ShaderMaterial({
+      vertexShader: 'attribute float aId; varying float vId; void main(){ vId = aId; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+      fragmentShader: 'varying float vId; void main(){ float id = floor(vId + 0.5); gl_FragColor = vec4(mod(id, 256.0) / 255.0, 1.0, floor(id / 256.0) / 255.0, 1.0); }',
+      side: THREE.DoubleSide,
+    });
+    const positions: number[] = [];
+    const ids: number[] = [];
+    const strip = (a: THREE.Vector2[]) => (a.length > 1 && a[0].equals(a[a.length - 1]) ? a.slice(0, -1) : a);
+    lakes.forEach((l, li) => {
+      const rings = this.projectRings(l.geometry.coordinates);
+      const contour = strip(rings[0].map(([x, y]) => new THREE.Vector2(x, -y)));
+      if (contour.length < 3) return;
+      const holes = rings.slice(1).map((r) => strip(r.map(([x, y]) => new THREE.Vector2(x, -y))));
+      const tris = ShapeUtils.triangulateShape(contour, holes);
+      const all = [...contour, ...holes.flat()];
+      for (const t of tris)
+        for (const k of t) {
+          positions.push(all[k].x, all[k].y, 0);
+          ids.push(li + 1);
+        }
+    });
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+    geo.setAttribute('aId', new THREE.Float32BufferAttribute(ids, 1));
+    scene.add(new THREE.Mesh(geo, mat));
+    const rt = new THREE.WebGLRenderTarget(W, H, { minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, generateMipmaps: false, depthBuffer: false });
+    this.renderer.setRenderTarget(rt);
+    this.renderer.setClearColor(0x000000, 0);
+    this.renderer.clear();
+    this.renderer.render(scene, this.idCam);
+    this.renderer.setRenderTarget(null);
+    this.lakeRT = rt;
+    this.lakeScene = scene;
+    this.uniforms.uLakeTex.value = rt.texture;
+  }
+
+  /**
+   * CPU lake raster at terrain resolution (lake number + 1, 0 = none): the terrain mesh also covers lakes that
+   * aren't land, and the feature picker finds the lake under the cursor. Returns the 0/1 mask.
+   */
+  private readLakeMask(): Uint8Array {
+    const { width: W, height: H } = this.meta;
+    const out = new Uint8Array(W * H);
+    this.lakeIds = new Uint16Array(W * H);
+    if (!this.lakeScene) return out;
+    const rt = new THREE.WebGLRenderTarget(W, H, { depthBuffer: false });
+    this.renderer.setRenderTarget(rt);
+    this.renderer.clear();
+    this.renderer.render(this.lakeScene, this.idCam);
+    const buf = new Uint8Array(W * H * 4);
+    this.renderer.readRenderTargetPixels(rt, 0, 0, W, H, buf);
+    this.renderer.setRenderTarget(null);
+    rt.dispose();
+    for (let j = 0; j < H; j++) {
+      const src = (H - 1 - j) * W;
+      for (let i = 0; i < W; i++) {
+        const k = (src + i) * 4;
+        if (buf[k + 1] === 0) continue;
+        out[j * W + i] = 1;
+        this.lakeIds[j * W + i] = buf[k] + buf[k + 2] * 256;
+      }
+    }
+    return out;
+  }
+
   /** CPU prefecture-id raster at terrain resolution (for masks, picking and the coast-distance field). */
   private readLandMask(): Uint8Array {
     const { width: W, height: H } = this.meta;
@@ -282,14 +394,14 @@ export class JapanRelief {
   }
 
   // ---------------------------------------------------------------- terrain
-  private buildTerrain(mask: Uint8Array) {
+  private buildTerrain(mask: Uint8Array, lakeMask: Uint8Array) {
     const { x0, y0, res, width: W, height: H } = this.meta;
-    // dilate land by 2 px so the shader (not the mesh) defines the coastline
+    // dilate land (and lakes) by 2 px so the shader (not the mesh) defines the coastline and the shores
     const near = new Uint8Array(W * H);
     const R = 2;
     for (let j = 0; j < H; j++)
       for (let i = 0; i < W; i++) {
-        if (!mask[j * W + i]) continue;
+        if (!mask[j * W + i] && !lakeMask[j * W + i]) continue;
         for (let dj = -R; dj <= R; dj++) {
           const jj = j + dj;
           if (jj < 0 || jj >= H) continue;
@@ -339,16 +451,25 @@ export class JapanRelief {
           `#include <common>
 varying vec2 vXZ;
 uniform sampler2D uIdTex; uniform vec2 uIdSize; uniform vec4 uExtent;
-uniform float uHover; uniform float uHoverT; uniform float uSelected; uniform vec3 uHoverColor;`
+uniform float uHover; uniform float uHoverT; uniform float uSelected; uniform vec3 uHoverColor;
+uniform sampler2D uLakeTex; uniform vec3 uLakeColor; uniform float uLakeHL;`
         )
         .replace(
           '#include <color_fragment>',
           `#include <color_fragment>
 vec2 idUv = vec2((vXZ.x - uExtent.x) / (uExtent.z - uExtent.x), 1.0 - (vXZ.y - uExtent.y) / (uExtent.w - uExtent.y));
-if (texture2D(uIdTex, idUv).g < 0.5) discard;
+float lake = texture2D(uLakeTex, idUv).g;
+if (texture2D(uIdTex, idUv).g < 0.5 && lake < 0.5) discard;
 float pid = floor(texelFetch(uIdTex, ivec2(idUv * uIdSize), 0).r * 255.0 + 0.5);
 if (abs(pid - uHover) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.42 * uHoverT);
-if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.55);`
+if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.55);
+// lakes: their own color over the terrain (soft shore from the filtered mask), never tinted by hover
+vec3 lakeCol = uLakeColor;
+if (uLakeHL > 0.5) {
+  vec4 lt = texelFetch(uLakeTex, ivec2(idUv * uIdSize), 0);
+  if (lt.g > 0.5 && abs(floor(lt.r * 255.0 + 0.5) + floor(lt.b * 255.0 + 0.5) * 256.0 - uLakeHL) < 0.5) lakeCol = mix(uLakeColor, uHoverColor, 0.55);
+}
+diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));`
         );
     };
     const meshObj = new THREE.Mesh(geo, mat);
@@ -558,6 +679,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   /** Live color changes from the theme (no rebuild needed). */
   setLook(look: ReliefLook) {
     this.uniforms.uHoverColor.value.set(look.hover);
+    this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
     this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
     for (const l of this.hoverLines.values()) (l.material as THREE.LineBasicMaterial).color.copy(this.outlineColor);
     if (this.borderMat) this.borderMat.color.set(look.border);
@@ -579,6 +701,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     this.buildBorders();
     this.clearOutlines();
     if (this.water) this.water.position.y = this.waterY;
+    this.updateFeatureLook(); // the marker sits on the (now higher/lower) surface
     // keep the camera's relation to the surface
     this.controls.target.y += dT;
     this.camera.position.y += dT;
@@ -614,6 +737,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     if (this.lush) this.renderer.setClearColor(c.sky ?? OCEAN_HORIZON, 1);
     else if (c.sky) this.renderer.setClearColor(c.sky, 1);
     else this.renderer.setClearColor(0x000000, 0); // the page shows through (paper + ambient light)
+    this.uniforms.uLakeColor.value.set(c.lake ?? LAKE_DEFAULT[this.lush ? 'lush' : 'paper']);
     const u = this.waterUniforms;
     if (u) {
       (u.uDeep.value as THREE.Color).set(c.ocean ?? DEFAULT_OCEAN);
@@ -826,9 +950,137 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   private onClick = (e: MouseEvent) => {
     if (this.downAt && Math.hypot(e.clientX - this.downAt.x, e.clientY - this.downAt.y) > 5) return;
     const r = this.renderer.domElement.getBoundingClientRect();
-    const id = this.pick(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    const nx = ((e.clientX - r.left) / r.width) * 2 - 1, ny = -((e.clientY - r.top) / r.height) * 2 + 1;
+    if (this.featureMode) {
+      // mountains/lakes mode: never opens a prefecture
+      const f = this.featureAt(nx, ny);
+      this.selectFeature(f);
+      this.opts.onFeatureSelect?.(f);
+      return;
+    }
+    const id = this.pick(nx, ny);
     if (id) this.opts.onSelect(String(id).padStart(2, '0'));
   };
+
+  // ---------------------------------------------------------------- feature mode (mountains / lakes)
+  /** Mountains/lakes mode on/off: while on, hovering/clicking picks peaks and lakes, never prefectures. */
+  setFeatureMode(on: boolean) {
+    if (on === this.featureMode) return;
+    this.featureMode = on;
+    this.hoverTarget = 0; // fade out any prefecture hover
+    this.hoverFeature = null;
+    if (!on) this.selectFeature(null);
+    this.updateFeatureLook();
+    this.pointerDirty = true;
+    this.opts.onHover(null, null);
+  }
+
+  /** Peaks that can be picked (highest first is best: the search keeps the first, i.e. highest, of equals). */
+  setMountains(list: Mountain[]) {
+    this.peaks = [];
+    this.peakGrid.clear();
+    list.forEach((m) => {
+      const p = this.proj([m.lon, m.lat]);
+      if (!p) return;
+      const i = this.peaks.push({ m, x: p[0], z: p[1] }) - 1;
+      const k = `${Math.floor(p[0] / PEAK_CELL)},${Math.floor(p[1] / PEAK_CELL)}`;
+      let cell = this.peakGrid.get(k);
+      if (!cell) this.peakGrid.set(k, (cell = []));
+      cell.push(i);
+    });
+    this.pointerDirty = true;
+  }
+
+  /** Show a feature as selected (marker / lake tint), or clear it. */
+  selectFeature(f: Feature | null) {
+    this.selectedFeature = f;
+    this.updateFeatureLook();
+  }
+
+  /** The point on the ground (land or lake) under the cursor, in projected coordinates. */
+  private groundAt(nx: number, ny: number): { x: number; z: number } | null {
+    const ray = new THREE.Raycaster();
+    ray.setFromCamera(new THREE.Vector2(nx, ny), this.camera);
+    const o = ray.ray.origin, d = ray.ray.direction;
+    if (d.y >= 0) return null;
+    const yTop = this.thick + 4000 * this.vs;
+    let t = Math.max(0, (yTop - o.y) / d.y);
+    const tEnd = (0 - o.y) / d.y;
+    const step = 0.5 / Math.max(0.05, Math.hypot(d.x, d.z));
+    const p = new THREE.Vector3();
+    for (; t < tEnd; t += step) {
+      p.copy(o).addScaledVector(d, t);
+      if (!this.landAt(p.x, p.z) && !this.lakeAt(p.x, p.z)) continue;
+      if (p.y <= this.surfaceY(p.x, p.z)) return { x: p.x, z: p.z };
+    }
+    return null;
+  }
+
+  private lakeAt(x: number, y: number): number {
+    const { x0, y0, res, width: W, height: H } = this.meta;
+    const i = Math.floor((x - x0) / res), j = Math.floor((y - y0) / res);
+    if (i < 0 || j < 0 || i >= W || j >= H || !this.lakeIds.length) return 0;
+    return this.lakeIds[j * W + i];
+  }
+
+  /**
+   * The lake under the cursor, else the best peak near it: within a radius that grows with the camera distance
+   * (zoomed out you get the big mountains, zoomed in the small one you point at); higher and nearer wins.
+   */
+  private featureAt(nx: number, ny: number): Feature | null {
+    const g = this.groundAt(nx, ny);
+    if (!g) return null;
+    const lake = this.lakeAt(g.x, g.z);
+    if (lake && this.lakes[lake - 1]) return { kind: 'lake', index: lake - 1, lake: this.lakes[lake - 1] };
+    if (!this.peaks.length) return null;
+    const dist = this.camera.position.distanceTo(this.controls.target);
+    const r = Math.max(1.2, Math.min(30, dist * 0.008));
+    let best = -1, bestScore = -Infinity;
+    const c0 = Math.floor((g.x - r) / PEAK_CELL), c1 = Math.floor((g.x + r) / PEAK_CELL);
+    const r0 = Math.floor((g.z - r) / PEAK_CELL), r1 = Math.floor((g.z + r) / PEAK_CELL);
+    for (let cx = c0; cx <= c1; cx++)
+      for (let cz = r0; cz <= r1; cz++)
+        for (const i of this.peakGrid.get(`${cx},${cz}`) ?? []) {
+          const pk = this.peaks[i];
+          const d = Math.hypot(pk.x - g.x, pk.z - g.z);
+          if (d > r) continue;
+          const score = (pk.m.elevation + 200) * (1 - (d / r) ** 2);
+          if (score > bestScore) (bestScore = score), (best = i);
+        }
+    return best < 0 ? null : { kind: 'mountain', index: best, mountain: this.peaks[best].m };
+  }
+
+  /** Marker on the selected (else hovered) peak; tint on the selected (else hovered) lake. */
+  private updateFeatureLook() {
+    const f = this.featureMode ? this.selectedFeature ?? this.hoverFeature : null;
+    this.uniforms.uLakeHL.value = f?.kind === 'lake' ? f.index + 1 : 0;
+    if (f?.kind !== 'mountain') {
+      if (this.marker) this.marker.visible = false;
+      return;
+    }
+    if (!this.marker) this.marker = this.buildMarker();
+    const pk = this.peaks[f.index];
+    this.marker.position.set(pk.x, this.surfaceY(pk.x, pk.z), pk.z);
+    this.marker.visible = true;
+    const solid = !!this.selectedFeature;
+    this.marker.children.forEach((c) => (((c as THREE.Mesh).material as THREE.MeshBasicMaterial).opacity = solid ? 1 : 0.7));
+  }
+
+  /** A small pin: stem + head, in the theme's accent color, kept a constant size on screen (see loop). */
+  private buildMarker(): THREE.Group {
+    const color = this.uniforms.uHoverColor.value.clone();
+    const mat = () => new THREE.MeshBasicMaterial({ color, transparent: true, depthTest: false });
+    const g = new THREE.Group();
+    const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.02, 3, 8), mat());
+    stem.position.y = 1.5;
+    const head = new THREE.Mesh(new THREE.SphereGeometry(0.45, 16, 12), mat());
+    head.position.y = 3.2;
+    g.add(stem, head);
+    g.renderOrder = 10;
+    stem.renderOrder = head.renderOrder = 10;
+    this.scene.add(g);
+    return g;
+  }
 
   private attachEvents() {
     const el = this.renderer.domElement;
@@ -980,7 +1232,16 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     this.controls.update();
     this.constrainCamera();
 
-    if (this.pointerDirty) {
+    if (this.pointerDirty && this.featureMode) {
+      this.pointerDirty = false;
+      const f = this.pointer ? this.featureAt(this.pointer.x, this.pointer.y) : null;
+      if (!sameFeature(f, this.hoverFeature)) {
+        this.hoverFeature = f;
+        this.updateFeatureLook();
+      }
+      this.renderer.domElement.style.cursor = f ? 'pointer' : 'grab';
+      this.opts.onFeatureHover?.(f, f && this.pointer ? { x: this.pointer.cx, y: this.pointer.cy } : null);
+    } else if (this.pointerDirty) {
       this.pointerDirty = false;
       const id = this.pointer ? this.pick(this.pointer.x, this.pointer.y) : 0;
       if (id !== this.hoverTarget) {
@@ -1012,6 +1273,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
       this.sun.position.set(-900 * Math.cos(a) - 700 * Math.sin(a), 1400, -700 * Math.cos(a) + 900 * Math.sin(a));
     }
     if (this.waterUniforms) this.waterUniforms.uTime.value = this.opts.animations === 'off' ? 0 : time;
+    if (this.marker?.visible) this.marker.scale.setScalar(this.camera.position.distanceTo(this.marker.position) * 0.006);
     this.renderer.render(this.scene, this.camera);
   };
 
@@ -1038,6 +1300,8 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     });
     this.idScene?.traverse((o) => (o as THREE.Mesh).geometry?.dispose?.());
     this.idRT?.dispose();
+    this.lakeScene?.traverse((o) => (o as THREE.Mesh).geometry?.dispose?.());
+    this.lakeRT?.dispose();
     this.renderer.dispose();
     el.remove();
   }

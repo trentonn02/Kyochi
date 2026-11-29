@@ -1,6 +1,6 @@
 import { useApp, useT } from '../app/context';
 import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, type MenuLook, type MenuPreset } from '../settings/settings';
-import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, OCEAN_HORIZON } from '../three/JapanRelief';
+import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, LAKE_DEFAULT, OCEAN_HORIZON } from '../three/JapanRelief';
 import { resolveTheme } from '../theme/theme';
 import { SavedPresets } from './SavedPresets';
 
@@ -26,7 +26,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
     setSettings({ ...settings, menuLook: next });
   };
   const paperSky = resolveTheme(settings.theme).colors.background;
-  const colorRow = (k: 'land' | 'ocean' | 'shallow' | 'side' | 'sky', label: string, fallback: string, lushOnly = false) => {
+  const colorRow = (k: 'land' | 'ocean' | 'shallow' | 'side' | 'sky' | 'lake', label: string, fallback: string, lushOnly = false) => {
     const disabled = lushOnly && !settings.lushMenu;
     return (
       <label key={k} className={`color-row ${disabled ? 'disabled' : ''}`} title={disabled ? t('lushOnly') : undefined}>
@@ -43,7 +43,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
       </label>
     );
   };
-  const customColors = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0 || look.borderOpacity != null;
+  const customColors = (['land', 'ocean', 'shallow', 'side', 'sky', 'lake'] as const).some((k) => look[k]) || look.shelfKm > 0 || look.borderOpacity != null;
 
   return (
     <div className={`appearance ${compact ? 'compact' : ''}`}>
@@ -93,6 +93,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
         {colorRow('land', t('colLand'), LAND_DEFAULT[mode])}
         {colorRow('side', t('colSide'), SIDE_DEFAULT[mode])}
         {colorRow('sky', t('colSky'), settings.lushMenu ? OCEAN_HORIZON : paperSky)}
+        {colorRow('lake', t('colLake'), LAKE_DEFAULT[mode])}
         {colorRow('ocean', t('colOcean'), DEFAULT_OCEAN, true)}
         {colorRow('shallow', t('colShallow'), DEFAULT_SHALLOW, true)}
       </div>

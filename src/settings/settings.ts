@@ -124,6 +124,8 @@ export interface MenuLook {
   sky?: string;
   /** prefecture outlines' opacity (0–1; unset = built-in 0.55) */
   borderOpacity?: number;
+  /** lakes (unset = built-in color for the current mode) */
+  lake?: string;
 }
 /** Everything a saved main-menu preset restores. */
 export interface MenuPreset {

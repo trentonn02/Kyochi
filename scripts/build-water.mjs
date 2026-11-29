@@ -4,10 +4,11 @@
 //
 // Download: 国土数値情報 → 水域 → 湖沼 (the zip holds a Shift-JIS shapefile, JGD2000 lat/lon)
 // Source credit: 「国土数値情報（湖沼データ）」（国土交通省）を加工して作成
-//   W09_001 lake name, W09_002 municipality code(s)
+//   W09_001 lake name, W09_002 municipality code(s) (comma-separated), W09_003 max depth (m), W09_004 surface elevation (m)
+//   (琵琶湖: 104 / 84 — matches the published figures)
 //
-// Output: { source, lakes: [{ n: name, p: [ring, …] }] }  rings delta-encoded like the other overlays
-// (outer boundary first, islands after; drawn with the even-odd rule).
+// Output: { source, lakes: [{ n: name, p: [ring, …], m: [muni codes], a: area km², d?: depth m, e?: elevation m }] }
+// rings delta-encoded like the other overlays (outer boundary first, islands after; drawn with the even-odd rule).
 import fs from 'node:fs';
 import path from 'node:path';
 import { encode, simplify } from './lib/geopack.mjs';
@@ -36,8 +37,26 @@ shapes.forEach((g, i) => {
       outPts += e.length / 2;
     }
   }
-  if (rings.length) lakes.push({ n: rows[i]?.W09_001 ?? '', p: rings });
+  if (!rings.length) return;
+  const r = rows[i] ?? {};
+  const num = (v) => (v === '' || v == null || isNaN(Number(v)) ? undefined : Number(v));
+  const lake = { n: r.W09_001 ?? '', p: rings, m: String(r.W09_002 ?? '').split(',').map((s) => s.trim()).filter((s) => /^\d{5}$/.test(s)), a: Math.round(areaKm2(g.coordinates) * 100) / 100 };
+  const d = num(r.W09_003), e = num(r.W09_004);
+  if (d) lake.d = d; // 0 / blank = not surveyed
+  if (e != null && r.W09_004 !== '') lake.e = e;
+  lakes.push(lake);
 });
+
+/** Area of a lon/lat polygon (outer ring minus islands) in km², on a local equirectangular approximation. */
+function areaKm2(rings) {
+  const ring = (r) => {
+    const k = Math.cos((r[0][1] * Math.PI) / 180);
+    let s = 0;
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) s += (r[j][0] * k + r[i][0] * k) * (r[j][1] - r[i][1]);
+    return Math.abs(s / 2) * 111.32 * 111.32;
+  };
+  return Math.max(0, ring(rings[0]) - rings.slice(1).reduce((t, r) => t + ring(r), 0));
+}
 
 const out = { source: '「国土数値情報（湖沼データ）」（国土交通省）を加工して作成', lakes };
 const file = new URL('../public/data/water.json', import.meta.url);

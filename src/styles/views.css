@@ -2012,6 +2012,93 @@
 .appearance-toggle {
   position: static;
 }
+.appearance-pop {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+/* mountains & lakes mode: a small icon box left of 外観 */
+.feature-toggle {
+  width: 28px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--card) 85%, transparent);
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.feature-toggle:hover {
+  border-color: var(--ink-faint);
+  color: var(--ink);
+}
+.feature-toggle.on {
+  background: var(--ai);
+  border-color: var(--ai);
+  color: var(--on-primary);
+}
+.feature-tip {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.feature-tip b {
+  font-weight: 600;
+}
+.feature-card {
+  position: absolute;
+  z-index: 4;
+  left: 28px;
+  bottom: 56px;
+  width: min(320px, calc(100vw - 56px));
+  padding: 14px 18px 12px;
+  background: color-mix(in srgb, var(--card) 96%, transparent);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  animation: fade-in 0.2s ease both;
+}
+.fc-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 18px;
+  line-height: 1;
+}
+.fc-name {
+  margin: 2px 0 0;
+  font-family: var(--serif-ja);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.3;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.fc-reading {
+  color: var(--ink-soft);
+  font-size: 12.5px;
+}
+.fc-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 14px;
+  margin: 12px 0 8px;
+  font-size: 13.5px;
+}
+.fc-facts dt {
+  color: var(--ink-soft);
+}
+.fc-facts dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.fc-note {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 11px;
+}
 .appearance-panel {
   position: absolute;
   right: 0;
@@ -2550,6 +2637,7 @@
   .appearance-pop {
     left: 16px;
     text-align: right;
+    justify-content: flex-end;
   }
   .appearance-panel {
     left: 0;

@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import { loadNationalTopo } from '../data/geometry';
-import { JapanRelief } from '../three/JapanRelief';
+import { JapanRelief, type Feature } from '../three/JapanRelief';
+import { loadMountains, toHiragana } from '../geo/mountains';
+import { lakePrefs } from '../geo/water';
 import { PrefName } from '../components/PlaceName';
 import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
@@ -25,6 +27,28 @@ export function HomeView({ active = true }: { active?: boolean }) {
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
   const [panel, setPanel] = useState(false);
+  // mountains & lakes mode: the map picks peaks/lakes instead of opening prefectures
+  const [featureMode, setFeatureMode] = useState(false);
+  const [feature, setFeature] = useState<Feature | null>(null);
+  const [featureHover, setFeatureHover] = useState<{ f: Feature; x: number; y: number } | null>(null);
+  const [peaksLoading, setPeaksLoading] = useState(false);
+  const toggleFeatureMode = () => {
+    const on = !featureMode;
+    play('tap');
+    setFeatureMode(on);
+    setFeature(null);
+    setFeatureHover(null);
+    setHover(null);
+    const r = reliefRef.current;
+    r?.setFeatureMode(on);
+    if (on && r) {
+      setPeaksLoading(true);
+      loadMountains()
+        .then((m) => reliefRef.current?.setMountains(m))
+        .catch((e) => console.error('Kyōchi: could not load mountains', e))
+        .finally(() => setPeaksLoading(false));
+    }
+  };
 
   useEffect(() => {
     let relief: JapanRelief | null = null;
@@ -48,6 +72,11 @@ export function HomeView({ active = true }: { active?: boolean }) {
             relief!.flyTo(pref, () => navigate({ name: 'pref', code: pref }));
           },
           onReady: () => setReady(true),
+          onFeatureHover: (f, c) => setFeatureHover(f && c ? { f, x: c.x, y: c.y } : null),
+          onFeatureSelect: (f) => {
+            if (f) play('select');
+            setFeature(f);
+          },
         });
         reliefRef.current = relief;
         // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
@@ -108,6 +137,12 @@ export function HomeView({ active = true }: { active?: boolean }) {
   return (
     <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}`}>
       <div className="appearance-pop">
+        <button className={`feature-toggle ${featureMode ? 'on' : ''}`} onClick={toggleFeatureMode} aria-pressed={featureMode} title={t('featureMode')} aria-label={t('featureMode')}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round" aria-hidden>
+            <path d="M2 20 9 7l4 6 2-3 7 10Z" />
+            <path d="m7.2 10.3 1.8 1.2 1.7-1.3" />
+          </svg>
+        </button>
         <button className={`pref-index-toggle appearance-toggle ${panel ? 'open' : ''}`} onClick={() => setPanel(!panel)} aria-expanded={panel}>
           {t('appearance')} <span>{panel ? '−' : '+'}</span>
         </button>
@@ -127,7 +162,22 @@ export function HomeView({ active = true }: { active?: boolean }) {
       <div className="relief-host" ref={hostRef} />
       {!ready && !error && <div className="relief-loading">{t('loadingTerrain')}</div>}
       {error && <div className="relief-loading error">WebGL: {error}</div>}
-      {ready && <div className="relief-help">{isTouch() ? t('touchHint') : t('homeDrag')}</div>}
+      {ready && <div className="relief-help">{featureMode ? (peaksLoading ? t('loading') : t('featureModeHint')) : isTouch() ? t('touchHint') : t('homeDrag')}</div>}
+      {featureMode && featureHover && !(feature && sameFeatureRef(feature, featureHover.f)) && (
+        <div className="tooltip feature-tip" style={{ left: featureHover.x + 14, top: featureHover.y + 12 }}>
+          <b>{featureHover.f.kind === 'mountain' ? featureHover.f.mountain.name : featureHover.f.lake.name}</b>
+          {featureHover.f.kind === 'mountain' && <span> · {fmtM(featureHover.f.mountain.elevation)}</span>}
+        </div>
+      )}
+      {featureMode && feature && (
+        <FeatureCard
+          f={feature}
+          onClose={() => {
+            setFeature(null);
+            reliefRef.current?.selectFeature(null);
+          }}
+        />
+      )}
       {hp && hover && (
         <div className="tooltip pref-tooltip" style={{ left: hover.x + 16, top: hover.y + 14 }}>
           <div className="tt-name">
@@ -146,6 +196,79 @@ export function HomeView({ active = true }: { active?: boolean }) {
       )}
       <PrefIndex />
     </div>
+  );
+}
+
+const sameFeatureRef = (a: Feature, b: Feature) => a.kind === b.kind && a.index === b.index;
+const fmtM = (m: number) => `${m.toLocaleString(undefined, { maximumFractionDigits: 1 })} m`;
+
+/** Details of a clicked mountain or lake (mountains & lakes mode). */
+function FeatureCard({ f, onClose }: { f: Feature; onClose: () => void }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  const ja = settings.lang === 'ja';
+  const prefName = (c: string) => {
+    const p = db.pref(c);
+    return p ? (ja ? p.name : p.en) : '';
+  };
+  let body: React.ReactNode;
+  if (f.kind === 'mountain') {
+    const m = f.mountain;
+    const u = m.muni ? db.unit(m.muni) : null;
+    body = (
+      <>
+        <div className="label-small">{t('featureMountain')}</div>
+        <h2 className="fc-name">{m.name}</h2>
+        <div className="fc-reading">{toHiragana(m.name)}</div>
+        <dl className="fc-facts">
+          <dt>{t('featureElevation')}</dt>
+          <dd>{fmtM(m.elevation)}</dd>
+          <dt>{t('featureWhere')}</dt>
+          <dd>{u ? `${prefName(u.pref)} ${ja ? u.fullName : u.en ?? u.fullName}` : '—'}</dd>
+          <dt>{t('featureCoords')}</dt>
+          <dd>
+            {m.lat.toFixed(3)}°N {m.lon.toFixed(3)}°E
+          </dd>
+        </dl>
+        <p className="fc-note muted small">{t('featureMountainNote', { y: m.year || '—' })}</p>
+      </>
+    );
+  } else {
+    const l = f.lake;
+    const prefs = lakePrefs(l);
+    body = (
+      <>
+        <div className="label-small">{t('featureLake')}</div>
+        <h2 className="fc-name">{l.name}</h2>
+        <dl className="fc-facts">
+          <dt>{t('featureArea')}</dt>
+          <dd>{l.areaKm2 >= 10 ? Math.round(l.areaKm2).toLocaleString() : l.areaKm2.toFixed(2)} km²</dd>
+          {l.depth != null && (
+            <>
+              <dt>{t('featureDepth')}</dt>
+              <dd>{fmtM(l.depth)}</dd>
+            </>
+          )}
+          {l.elevation != null && (
+            <>
+              <dt>{t('featureSurface')}</dt>
+              <dd>{fmtM(l.elevation)}</dd>
+            </>
+          )}
+          <dt>{t('featureWhere')}</dt>
+          <dd>{prefs.map(prefName).filter(Boolean).join('・') || '—'}</dd>
+        </dl>
+        <p className="fc-note muted small">{t('featureLakeNote')}</p>
+      </>
+    );
+  }
+  return (
+    <aside className="feature-card" role="dialog" aria-label={f.kind === 'mountain' ? f.mountain.name : f.lake.name}>
+      <button className="mini fc-close" onClick={onClose} aria-label="×">
+        ×
+      </button>
+      {body}
+    </aside>
   );
 }
 
