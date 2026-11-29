@@ -441,7 +441,10 @@ const SAT_URL = (z: number, x: number, y: number) => `https://cyberjapandata.gsi
 /** tiles that don't exist (open sea → 404) are remembered for the session and never requested again */
 const missingTiles = new Set<string>();
 const MAX_TILES = 160; // per level: never flood the tile server
-const SatelliteLayer = memo(function SatelliteLayer({ panel, t, fixed, dim }: { panel: Panel; t: ZoomTransform; fixed: boolean; dim: number }) {
+type SatTile = { key: string; href: string; x: number; y: number; size: number };
+type SatSet = { tiles: SatTile[]; box: Box; seam: number };
+/** the tiles needed for a view (pure; see SatelliteLayer) */
+function satTiles(panel: Panel, t: ZoomTransform, fixed: boolean): SatSet | null {
   const s = panel.proj.scale();
   const [tx, ty] = panel.proj.translate();
   const world = 2 * Math.PI * s;
@@ -480,32 +483,83 @@ const SatelliteLayer = memo(function SatelliteLayer({ panel, t, fixed, dim }: { 
     const zf = Math.round(Math.log2((world * t.k * dpr) / 256));
     levels = [...new Set([clampZ(zf - 3), clampZ(zf)])].map((z) => range(z)).filter((r) => r.count <= MAX_TILES);
   }
-  const tiles: { key: string; href: string; x: number; y: number; size: number }[] = [];
+  const tiles: SatTile[] = [];
   for (const r of levels)
     for (let i = r.i0; i <= r.i1; i++)
       for (let j = r.j0; j <= r.j1; j++) {
         const key = `${r.z}/${i}/${j}`;
         if (!missingTiles.has(key)) tiles.push({ key, href: SAT_URL(r.z, i, j), x: ox + i * r.size, y: oy + j * r.size, size: r.size });
       }
-  const seam = 0.6 / (fixed ? 1 : t.k); // overlap by ~half a screen pixel so tile edges never show hairline gaps
+  // overlap by ~half a screen pixel so tile edges never show hairline gaps
+  return { tiles, box: [vx0, vy0, vx1, vy1], seam: 0.6 / (fixed ? 1 : t.k) };
+}
+
+/** tiles already downloaded and decoded this session (shown at once, no waiting) */
+const readyTiles = new Set<string>();
+/**
+ * Flicker-free tile swapping: after a zoom or pan the photos on screen stay put while the next set downloads and
+ * decodes in the background; the new set is swapped in only when it is complete (or after a timeout on a slow
+ * connection), and the old set stays underneath for a moment so no gap can show while the browser paints the new one.
+ */
+const SatelliteLayer = memo(function SatelliteLayer({ panel, t, fixed, dim }: { panel: Panel; t: ZoomTransform; fixed: boolean; dim: number }) {
+  const target = useMemo(() => satTiles(panel, t, fixed), [panel, t, fixed]);
+  const [view, setView] = useState<{ cur: SatSet | null; prev: SatSet | null }>({ cur: target, prev: null });
+  useEffect(() => {
+    let alive = true;
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    const commit = () => {
+      if (!alive) return;
+      alive = false;
+      setView((v) => (v.cur === target ? v : { cur: target, prev: v.cur }));
+      timers.push(setTimeout(() => setView((v) => (v.cur === target ? { cur: target, prev: null } : v)), 700));
+    };
+    const pending = (target?.tiles ?? []).filter((p) => !readyTiles.has(p.key));
+    if (!pending.length) commit();
+    else {
+      let left = pending.length;
+      for (const p of pending) {
+        const img = new Image();
+        img.src = p.href;
+        img
+          .decode()
+          .then(() => readyTiles.add(p.key), () => missingTiles.add(p.key))
+          .finally(() => --left === 0 && commit());
+      }
+      timers.push(setTimeout(commit, 3000)); // slow connection: show what has arrived
+    }
+    return () => {
+      // a newer view supersedes this one; keep the timers that clear an already committed `prev`
+      alive = false;
+    };
+  }, [target]);
+  const layer = (s: SatSet | null, cls: string) =>
+    s && (
+      <g className={cls}>
+        {s.tiles
+          .filter((p) => !missingTiles.has(p.key))
+          .map((p) => (
+            <image
+              key={p.key}
+              href={p.href}
+              x={p.x}
+              y={p.y}
+              width={p.size + s.seam}
+              height={p.size + s.seam}
+              preserveAspectRatio="none"
+              onError={(e) => {
+                missingTiles.add(p.key);
+                e.currentTarget.style.display = 'none';
+              }}
+            />
+          ))}
+      </g>
+    );
+  const box = view.cur?.box ?? target?.box;
   return (
     <g className="satellite-tiles" aria-hidden>
-      {tiles.map((p) => (
-        <image
-          key={p.key}
-          href={p.href}
-          x={p.x}
-          y={p.y}
-          width={p.size + seam}
-          height={p.size + seam}
-          preserveAspectRatio="none"
-          onError={(e) => {
-            missingTiles.add(p.key);
-            e.currentTarget.style.display = 'none';
-          }}
-        />
-      ))}
-      {dim > 0 && <rect x={vx0} y={vy0} width={vx1 - vx0} height={vy1 - vy0} fill="#000" fillOpacity={dim} />}
+      {layer(view.prev, 'sat-prev')}
+      {layer(view.cur, 'sat-cur')}
+      {dim > 0 && box && <rect x={box[0] - (box[2] - box[0])} y={box[1] - (box[3] - box[1])} width={(box[2] - box[0]) * 3} height={(box[3] - box[1]) * 3} fill="#000" fillOpacity={dim} />}
     </g>
   );
 });
