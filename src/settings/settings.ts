@@ -85,6 +85,8 @@ export interface Settings {
   heatPalette: HeatPalette;
   /** Travel Log colors per status (行ったことない = the map's normal look) */
   travelColors: TravelColors;
+  /** Travel Log: show railway lines (国土数値情報 鉄道データ) on its maps */
+  travelRail: boolean;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -200,6 +202,7 @@ export const DEFAULT_SETTINGS: Settings = {
   prefReview: {},
   heatPalette: 'green',
   travelColors: DEFAULT_TRAVEL_COLORS,
+  travelRail: false,
   settingsVersion: 3,
 };
 

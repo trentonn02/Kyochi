@@ -13,6 +13,9 @@ import { PlaceNotes } from '../components/PlaceNotes';
 import { kindLabel } from '../components/labels';
 import { UnitTooltip } from './PrefectureView';
 import { play } from '../sound/sound';
+import type { GeoProjection } from 'd3-geo';
+import { loadRail, railIn, type RailData } from '../travel/rail';
+import { RailSvg, railCanvasDrawer } from '../travel/RailLayer';
 import {
   DEFAULT_TRAVEL_COLORS,
   NOTE_KEY,
@@ -46,9 +49,10 @@ const kataToHira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromChar
 const norm = (s: string) => kataToHira(s.normalize('NFKC').toLowerCase()).replace(/[\s\-ー’'ōūāīē]/g, (c) => ({ ō: 'o', ū: 'u', ā: 'a', ī: 'i', ē: 'e' } as Record<string, string>)[c] ?? '');
 
 export function TravelLogView({ active = true }: { active?: boolean }) {
-  const { db, settings } = useApp();
+  const { db, settings, setSettings } = useApp();
   const t = useT();
   const { travel, version } = useTravel();
+  const rail = useRail(settings.travelRail);
   const ja = settings.lang === 'ja';
   const colors = settings.travelColors;
 
@@ -95,6 +99,22 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
     };
   }, [db, scope, prefCodes]);
   const detail = detailFor && detailFor.key === scopeKey ? detailFor.g : null;
+
+  // railway overlay: lines/stations around the prefectures on screen (SVG), or the whole network (canvas)
+  const railHere = useMemo(() => {
+    if (!rail || scope.type === 'japan') return null;
+    let b: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const c of prefCodes) {
+      const f = db.pref(c)!.fullBbox;
+      b = [Math.min(b[0], f[0]), Math.min(b[1], f[1]), Math.max(b[2], f[2]), Math.max(b[3], f[3])];
+    }
+    return railIn(rail, [b[0] - 0.3, b[1] - 0.3, b[2] + 0.3, b[3] + 0.3]);
+  }, [rail, scope.type, prefCodes, db]);
+  const atlasOverlay = useMemo(
+    () => (railHere ? (proj: GeoProjection, k: number) => <RailSvg proj={proj} k={k} lines={railHere.lines} stations={railHere.stations} /> : undefined),
+    [railHere]
+  );
+  const canvasOverlay = useMemo(() => (rail ? railCanvasDrawer(rail) : undefined), [rail]);
 
   // the map's normal land color (the canvas can't use CSS variables)
   const baseFill = useMemo(
@@ -260,6 +280,10 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
             </div>
           )}
         </div>
+        <button className={'rail-btn' + (settings.travelRail ? ' on' : '')} aria-pressed={settings.travelRail} onClick={() => (play('tap'), setSettings({ ...settings, travelRail: !settings.travelRail }))} title={t('railToggle')}>
+          <TrainIcon />
+          <span>{t('railToggle')}</span>
+        </button>
         <TravelColorsButton />
       </div>
 
@@ -268,7 +292,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
           <div className={'stats-map travel-map' + (mode !== 'select' ? ' painting' : '')}>
             {scope.type === 'japan' ? (
               national ? (
-                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers}
+                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers} overlay={canvasOverlay}
                   onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect} />
               ) : <div className="map-loading">{t('loading')}</div>
             ) : detail ? (
@@ -276,7 +300,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
                 highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
                 onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect}
                 labels={settings.mapLabels} labelFor={labelFor} showWardBoundaries className="theme-borders" noSatellite
-                focus={focus} />
+                focus={focus} overlay={atlasOverlay} />
             ) : <div className="map-loading">{t('loading')}</div>}
             <div className="travel-legend" role="group" aria-label={t('travelShow')}>
               {TRAVEL_STATUSES.map((s) => (
@@ -290,7 +314,22 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
                 <i style={{ background: colors.none ?? baseFill }} />
                 {t('travel_none')}
               </span>
+              {settings.travelRail && (
+                <>
+                  <span className="tl-rail">
+                    <b className="shinkansen" />
+                    {t('railShinkansen')}
+                  </span>
+                  <span className="tl-rail">
+                    <b />
+                    {t('railOther')}
+                  </span>
+                </>
+              )}
             </div>
+            {settings.travelRail && (
+              <div className="rail-credit">{rail ? t('railCredit') : t('loading')}</div>
+            )}
           </div>
           {hu && hover && (
             <div className="tooltip-wrap">
@@ -388,6 +427,32 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
         </aside>
       </div>
     </div>
+  );
+}
+
+/** The railway data while the overlay is on (loaded on first use, then cached). */
+function useRail(on: boolean): RailData | null {
+  const [data, setData] = useState<RailData | null>(null);
+  useEffect(() => {
+    if (!on || data) return;
+    let alive = true;
+    // (a failed load is retried the next time the overlay is switched on)
+    loadRail()
+      .then((d) => alive && setData(d))
+      .catch((e) => console.error('Kyōchi: could not load railway data', e));
+    return () => {
+      alive = false;
+    };
+  }, [on, data]);
+  return on ? data : null;
+}
+
+function TrainIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <rect x="5" y="3" width="14" height="13" rx="3" />
+      <path d="M5 10h14M9 13h.01M15 13h.01M8 20l2-4M16 20l-2-4" />
+    </svg>
   );
 }
 

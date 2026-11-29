@@ -401,7 +401,11 @@ const ja = {
   travelRecorded: '記録 {i} / {n}',
   travelDeselect: '選択を解除',
   travelPanel: '記録パネル',
-  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。航空写真：国土地理院 シームレス空中写真（地理院タイル）。豆知識：観光庁「地域観光資源の多言語解説文データベース」（解説文をもとに当アプリが独自に要約・再構成。原文は観光庁の地域観光資源の多言語解説整備支援事業で作成されたもの）、文化庁「国指定文化財等データベース」、文化遺産オンライン、Wikidata（CC0）ほか。各豆知識に出典を記載しています。',
+  railToggle: '鉄道',
+  railShinkansen: '新幹線',
+  railOther: '在来線・私鉄',
+  railCredit: '出典：国土数値情報（鉄道データ）（国土交通省）を加工して作成',
+  aboutBody: '行政区域：国土数値情報（行政区域データ）N03 2026年1月1日（国土交通省）。読み：総務省 全国地方公共団体コード。標高：国土地理院 標高タイル。航空写真：国土地理院 シームレス空中写真（地理院タイル）。鉄道（旅行記録）：国土数値情報（鉄道データ）（国土交通省）を加工して作成。豆知識：観光庁「地域観光資源の多言語解説文データベース」（解説文をもとに当アプリが独自に要約・再構成。原文は観光庁の地域観光資源の多言語解説整備支援事業で作成されたもの）、文化庁「国指定文化財等データベース」、文化遺産オンライン、Wikidata（CC0）ほか。各豆知識に出典を記載しています。',
 };
 
 const en: typeof ja = {
@@ -801,7 +805,11 @@ const en: typeof ja = {
   travelRecorded: 'Record {i} / {n}',
   travelDeselect: 'Deselect',
   travelPanel: 'Travel panel',
-  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Aerial photos: GSI seamless orthophotos (GSI tiles).Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarized and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
+  railToggle: 'Railways',
+  railShinkansen: 'Shinkansen',
+  railOther: 'Other lines',
+  railCredit: 'Source: MLIT National Land Numerical Information (Railway data), processed by Kyōchi',
+  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Aerial photos: GSI seamless orthophotos (GSI tiles). Railways (Travel Log): MLIT National Land Numerical Information, Railway data (processed by Kyōchi).Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarized and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
 };
 
 export const STRINGS = { ja, en };

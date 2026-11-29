@@ -2907,6 +2907,59 @@
   height: 10px;
   border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
 }
+.travel-legend .tl-rail {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 6px;
+  color: var(--ink-soft);
+}
+.travel-legend .tl-rail b {
+  width: 14px;
+  height: 0;
+  border-top: 1.5px solid #4d4840;
+}
+.travel-legend .tl-rail b.shinkansen {
+  border-top: 3px solid #2f4560;
+}
+.travel-legend .tl-rail:first-of-type {
+  margin-top: 3px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line-soft);
+}
+.rail-credit {
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  z-index: 6;
+  max-width: 60%;
+  padding: 1px 6px;
+  font-size: 10.5px;
+  color: var(--ink-soft);
+  background: color-mix(in srgb, var(--card) 85%, transparent);
+  pointer-events: none;
+}
+.rail-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.rail-btn:hover {
+  border-color: var(--ink-faint);
+}
+.rail-btn.on {
+  background: var(--ai);
+  border-color: var(--ai);
+  color: var(--on-primary);
+}
 .travel-legend .tl-n {
   margin-left: auto;
   padding-left: 10px;

@@ -22,6 +22,8 @@ interface Props {
   version?: number;
   /** small dots drawn on top (lon/lat), e.g. places with travel notes */
   markers?: [number, number][];
+  /** extra drawing above the municipalities; the context is already in map coordinates (zoom k applied) */
+  overlay?: (ctx: CanvasRenderingContext2D, proj: GeoProjection, k: number) => void;
 }
 
 export function CanvasMap(p: Props) {
@@ -111,6 +113,11 @@ export function CanvasMap(p: Props) {
     ctx.lineWidth = 0.9 / t.k;
     ctx.strokeStyle = 'rgba(90,80,62,0.8)';
     for (const pp of paths.prefs) ctx.stroke(pp);
+    if (p.overlay && proj) {
+      ctx.save();
+      p.overlay(ctx, proj, t.k);
+      ctx.restore();
+    }
     const outline = (entity: string, color: string, w: number) => {
       const codes = p.expand?.(entity) ?? [entity];
       ctx.lineWidth = w / t.k;
@@ -137,7 +144,7 @@ export function CanvasMap(p: Props) {
       }
     }
     ctx.restore();
-  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers, p.overlay]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hit = (e: React.MouseEvent): string | null => {
     if (!paths) return null;

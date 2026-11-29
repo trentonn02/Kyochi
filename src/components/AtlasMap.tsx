@@ -60,6 +60,8 @@ export interface AtlasMapProps {
   context?: Map<string, AreaFeature> | null;
   /** never show aerial photos here (and no toggle button) — e.g. the progress page and travel log */
   noSatellite?: boolean;
+  /** extra drawing above the municipalities (in projected map coordinates; never catches the pointer) */
+  overlay?: (proj: GeoProjection, k: number) => React.ReactNode;
 }
 
 interface Panel {
@@ -403,6 +405,11 @@ export function AtlasMap(props: AtlasMapProps) {
             {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} subprefBorders={settings.subprefBorders} />
             <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
+            {props.overlay && (
+              <g className="map-overlay" pointerEvents="none">
+                {props.overlay(panel.proj, transform.k)}
+              </g>
+            )}
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
             {props.ring && <RingMarker proj={panel.proj} k={transform.k} {...props.ring} />}
           </g>
