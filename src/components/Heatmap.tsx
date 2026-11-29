@@ -71,6 +71,22 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
   const C = Math.max(6, Math.min(13, Math.floor(((width || 400) - L) / cols)));
   const G = Math.max(2, Math.round(C * 0.18));
   const W = L + cols * C, H = T + 7 * C;
+  // the grid is centred: the text above and below it (panel title, totals, palette box) lines up with the squares,
+  // not with the panel's edges — insets are published as CSS variables on the surrounding panel
+  const side = Math.max(0, ((width || W) - W) / 2);
+  const insetL = Math.round(side + L), insetR = Math.round(side + G);
+  useEffect(() => {
+    const panel = wrap.current?.closest('.panel') as HTMLElement | null;
+    if (!panel) return;
+    panel.classList.add('heat-aligned');
+    panel.style.setProperty('--heat-l', `${insetL}px`);
+    panel.style.setProperty('--heat-r', `${insetR}px`);
+    return () => {
+      panel.classList.remove('heat-aligned');
+      panel.style.removeProperty('--heat-l');
+      panel.style.removeProperty('--heat-r');
+    };
+  }, [insetL, insetR, wrap]);
   const monthNames = ja ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const dayNames = ja ? ['', '月', '', '水', '', '金', ''] : ['', 'Mon', '', 'Wed', '', 'Fri', ''];
   return (
@@ -132,24 +148,60 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
   );
 }
 
-/** Palette choice for the study calendar: a row of small swatches. */
+const Swatch = ({ k }: { k: HeatPalette }) => (
+  <span className="heat-swatch" aria-hidden>
+    {HEAT_PALETTES[k].map((c, i) => (
+      <i key={i} style={{ background: c }} />
+    ))}
+  </span>
+);
+
+/** Palette choice for the study calendar: a box showing the current colours; clicking it opens the list. */
 export function HeatPalettePicker() {
   const { settings, setSettings } = useApp();
   const t = useT();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const cur = (settings.heatPalette in HEAT_PALETTES ? settings.heatPalette : 'green') as HeatPalette;
+  useEffect(() => {
+    if (!open) return;
+    const close = (e: Event) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !ref.current?.contains(e.target as Node)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('keydown', close);
+    };
+  }, [open]);
   return (
-    <div className="heat-palettes" role="radiogroup" aria-label={t('heatPalette')}>
-      {(Object.keys(HEAT_PALETTES) as HeatPalette[]).map((k) => (
-        <button
-          key={k}
-          role="radio"
-          aria-checked={settings.heatPalette === k}
-          className={settings.heatPalette === k ? 'on' : ''}
-          title={t(`pal_${k}` as any)}
-          aria-label={t(`pal_${k}` as any)}
-          style={{ background: HEAT_PALETTES[k][2] }}
-          onClick={() => setSettings({ ...settings, heatPalette: k })}
-        />
-      ))}
+    <div className="heat-pick" ref={ref}>
+      <button className="heat-pick-btn" aria-haspopup="listbox" aria-expanded={open} title={t('heatPalette')} onClick={() => setOpen((o) => !o)}>
+        <Swatch k={cur} />
+        <span>{t(`pal_${cur}` as any)}</span>
+        <span className="caret" aria-hidden>▾</span>
+      </button>
+      {open && (
+        <ul className="heat-pick-list" role="listbox" aria-label={t('heatPalette')}>
+          {(Object.keys(HEAT_PALETTES) as HeatPalette[]).map((k) => (
+            <li key={k}>
+              <button
+                role="option"
+                aria-selected={k === cur}
+                className={k === cur ? 'on' : ''}
+                onClick={() => {
+                  setSettings({ ...settings, heatPalette: k });
+                  setOpen(false);
+                }}
+              >
+                <Swatch k={k} />
+                <span>{t(`pal_${k}` as any)}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }

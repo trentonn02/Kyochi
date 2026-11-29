@@ -1285,27 +1285,76 @@
 .heatmap-tip.right {
   transform: translate(calc(-100% + 12px), -110%);
 }
-/* heatmap palette swatches (Progress screen) */
-.heat-palettes {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
+/* heatmap palette (Progress screen): a box with the current colours that opens a list */
+.heat-pick {
+  position: relative;
+  display: inline-block;
   margin-top: 10px;
+  margin-left: var(--heat-l, 0px);
 }
-.heat-palettes button {
-  width: 16px;
-  height: 16px;
-  padding: 0;
-  border-radius: 4px;
-  border: 2px solid transparent;
+.heat-pick-btn,
+.heat-pick-list button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: inherit;
+  font-size: 12px;
+  color: var(--ink-2);
   cursor: pointer;
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent);
 }
-.heat-palettes button.on {
-  border-color: var(--ink);
+.heat-pick-btn {
+  padding: 4px 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
 }
-.heat-palettes button:hover:not(.on) {
+.heat-pick-btn:hover {
   border-color: var(--ink-faint);
+}
+.heat-pick-btn .caret {
+  color: var(--ink-soft);
+  font-size: 10px;
+}
+.heat-swatch {
+  display: inline-flex;
+  gap: 2px;
+}
+.heat-swatch i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent);
+}
+.heat-pick-list {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 4px);
+  z-index: 20;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--ink) 18%, transparent);
+  min-width: 100%;
+  max-height: 280px;
+  overflow-y: auto;
+}
+.heat-pick-list button {
+  width: 100%;
+  padding: 5px 8px;
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+.heat-pick-list button:hover {
+  background: var(--paper-2);
+}
+.heat-pick-list button.on {
+  background: color-mix(in srgb, var(--ai) 12%, transparent);
+  color: var(--ink);
 }
 .heatmap rect:hover {
   stroke: var(--ink-2);
@@ -1335,6 +1384,12 @@
   align-items: center;
   margin-top: 8px;
   color: var(--ink-soft);
+}
+/* text above and below the calendar starts and ends where the squares do */
+.panel.heat-aligned .panel-head,
+.panel.heat-aligned .heatmap-foot {
+  padding-left: var(--heat-l, 0px);
+  padding-right: var(--heat-r, 0px);
 }
 .heatmap-legend {
   margin-left: auto;
