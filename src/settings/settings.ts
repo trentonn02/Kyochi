@@ -108,6 +108,8 @@ export interface MenuLook {
   side?: string;
   /** background sky */
   sky?: string;
+  /** prefecture outlines' opacity (0–1; unset = built-in 0.55) */
+  borderOpacity?: number;
 }
 /** Everything a saved main-menu preset restores. */
 export interface MenuPreset {

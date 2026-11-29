@@ -52,7 +52,10 @@ export interface ReliefColors {
   shelfKm: number;
   side?: string;
   sky?: string;
+  /** prefecture outlines: 0 = hidden … 1 = solid (unset = DEFAULT_BORDER_OPACITY) */
+  borderOpacity?: number;
 }
+export const DEFAULT_BORDER_OPACITY = 0.55;
 export const DEFAULT_OCEAN = '#3f8199';
 export const DEFAULT_SHALLOW = '#6fb6bd';
 
@@ -478,7 +481,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   }
 
   private buildBorders() {
-    if (!this.borderMat) this.borderMat = new THREE.LineBasicMaterial({ color: '#5e5344', transparent: true, opacity: 0.55, depthWrite: false });
+    if (!this.borderMat) this.borderMat = new THREE.LineBasicMaterial({ color: '#5e5344', transparent: true, opacity: DEFAULT_BORDER_OPACITY, depthWrite: false });
     if (this.borderLines) {
       this.scene.remove(this.borderLines);
       this.borderLines.geometry.dispose();
@@ -489,6 +492,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     lines.renderOrder = 2;
     this.scene.add(lines);
     this.borderLines = lines;
+    this.applyBorderOpacity();
   }
 
   private outlineFor(id: number): THREE.LineSegments {
@@ -619,10 +623,18 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     }
   }
 
+  /** Prefecture outlines' opacity from the user's setting (0 hides them entirely). */
+  private applyBorderOpacity() {
+    const o = Math.max(0, Math.min(1, this.colors.borderOpacity ?? DEFAULT_BORDER_OPACITY));
+    if (this.borderMat) this.borderMat.opacity = o;
+    if (this.borderLines) this.borderLines.visible = o > 0;
+  }
+
   /** Live colour changes from Settings → Main menu appearance. */
   setColors(colors: ReliefColors) {
     const prev = this.colors;
     this.colors = colors;
+    this.applyBorderOpacity();
     if (!this.ready) return;
     if (prev.land !== colors.land) this.updateTerrainColors();
     if (prev.side !== colors.side || (colors.side && prev.ocean !== colors.ocean)) this.buildWalls();

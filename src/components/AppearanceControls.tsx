@@ -1,6 +1,6 @@
 import { useApp, useT } from '../app/context';
 import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, type MenuLook, type MenuPreset } from '../settings/settings';
-import { DEFAULT_OCEAN, DEFAULT_SHALLOW, OCEAN_HORIZON } from '../three/JapanRelief';
+import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, OCEAN_HORIZON } from '../three/JapanRelief';
 import { resolveTheme } from '../theme/theme';
 import { SavedPresets } from './SavedPresets';
 
@@ -43,7 +43,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
       </label>
     );
   };
-  const customColours = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0;
+  const customColours = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0 || look.borderOpacity != null;
 
   return (
     <div className={`appearance ${compact ? 'compact' : ''}`}>
@@ -101,6 +101,12 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           {t('shelfKm')} <b className="val">{look.shelfKm ? `${look.shelfKm} km` : '—'}</b>
         </span>
         <input type="range" min={SHELF_RANGE[0]} max={SHELF_RANGE[1]} step={2} value={look.shelfKm} disabled={!settings.lushMenu} onChange={(e) => setLook({ shelfKm: Number(e.target.value) })} />
+      </label>
+      <label className="set-row">
+        <span>
+          {t('menuBorderOpacity')} <b className="val">{Math.round((look.borderOpacity ?? DEFAULT_BORDER_OPACITY) * 100)}%</b>
+        </span>
+        <input type="range" min={0} max={1} step={0.05} value={look.borderOpacity ?? DEFAULT_BORDER_OPACITY} onChange={(e) => setLook({ borderOpacity: Number(e.target.value) })} />
       </label>
       {customColours && (
         <button className="btn ghost small-btn" onClick={() => setSettings({ ...settings, menuLook: { ...DEFAULT_MENU_LOOK } })}>
