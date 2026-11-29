@@ -236,7 +236,9 @@ function useFloatCard(enabled: boolean) {
 }
 
 // ------------------------------------------------------------------ session
-type Phase = { item: QuizItem; shownAt: number; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string } };
+/** fallback: a typed name question that was missed (or given up) continues as multiple choice; 	yped = what was entered */
+type Phase = { item: QuizItem; shownAt: number; fallback?: { typed: string }; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string; viaOptions?: boolean } };
+type PickExtra = { typed?: string; secondAttempt?: boolean; viaOptions?: boolean };
 
 function Session({ scope, random = false, active, onExit }: { scope: Scope; random?: boolean; active: boolean; onExit: () => void }) {
   const { db, progress, settings, facts } = useApp();
@@ -301,7 +303,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   }, [mapKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const submit = useCallback(
-    async (picked: string | null, extra: { typed?: string; secondAttempt?: boolean } = {}) => {
+    async (picked: string | null, extra: PickExtra = {}) => {
       if (!phase || phase.answer || busy.current) return;
       const item = phase.item;
       if (item.kind === 'intro') return;
@@ -309,8 +311,9 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
       const target = db.unit(item.unit)!;
       const correct = picked != null && (picked === target.code || (target.kind === 'designated-city' && db.unit(picked)?.parent === target.code));
       const dir = item.kind === 'locate' ? 'locate' : 'recognize';
-      // a guided map question, or a typed answer that needed the 惜しい second try, counts as 'Hard' at best
-      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt, responseMs: Date.now() - phase.shownAt, dir });
+      // a guided map question, a typed answer that needed the 惜しい second try, or a name that was only found among the
+      // options after a missed typed answer, counts as 'Hard' at best (no lapse: the place keeps its level)
+      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt || !!extra.viaOptions, responseMs: Date.now() - phase.shownAt, dir });
       const levelBefore = progress.level(item.unit);
       // extra practice is real recall too, so it is recorded and scheduled like any other review
       // each prefecture can have its own retention target
@@ -320,7 +323,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
       const levelAfter = progress.level(item.unit);
       play(correct ? (levelAfter > levelBefore && levelAfter >= 3 ? 'levelUp' : 'correct') : 'incorrect');
       setCount((c) => ({ answered: c.answered + 1, correct: c.correct + (correct ? 1 : 0) }));
-      setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed } });
+      setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed, viaOptions: extra.viaOptions } });
       busy.current = false;
     },
     [phase, db, progress, planner, facts, scope, settings, random]
@@ -385,8 +388,8 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
       if ((e.key === 'Enter' || e.key === ' ') && (phase.answer || phase.item.kind === 'intro')) {
         e.preventDefault();
         next();
-      } else if (phase.item.kind === 'recognize' && !phase.item.typed && !phase.answer && /^[1-4]$/.test(e.key)) {
-        submit(phase.item.options[Number(e.key) - 1]);
+      } else if (phase.item.kind === 'recognize' && (!phase.item.typed || phase.fallback) && !phase.answer && /^[1-4]$/.test(e.key)) {
+        submit(phase.item.options[Number(e.key) - 1], phase.fallback ? { typed: phase.fallback.typed, viaOptions: true } : {});
       }
     };
     window.addEventListener('keydown', on);
@@ -464,7 +467,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
-          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
+          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onFallback={(typed) => !phase.answer && setPhase({ ...phase, fallback: { typed } })} />
         </div>
         {settings.studyFloat && (
           <div className="float-resize" onPointerDown={card.onResize} title={t('floatResize')} aria-label={t('floatResize')}>
@@ -620,7 +623,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
 }
 
 // ------------------------------------------------------------------ question panel
-function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: { typed?: string; secondAttempt?: boolean }) => void; onNext: () => void }) {
+function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onFallback: (typed: string) => void }) {
   const { db, settings } = useApp();
   const t = useT();
   const item = phase.item;
@@ -652,6 +655,10 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; u
     );
 
   const answer = phase.answer;
+  const fallback = phase.fallback;
+  // in the fallback (typed miss → options), an option or 分からない is graded with the typed attempt attached
+  const fbExtra: PickExtra = fallback ? { typed: fallback.typed, viaOptions: true } : {};
+  const showOptions = item.kind === 'recognize' && (!item.typed || !!fallback);
   const optionsAllSameSuffix = item.kind === 'recognize' && (item.typed || item.options.every((c) => suffixWord(db.unit(c)!) === suffixWord(unit)));
   return (
     <div className="qpanel" key={item.unit + phase.shownAt}>
@@ -662,15 +669,27 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; u
             {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
             {optionsAllSameSuffix ? t('qRecognize', { suffix: settings.lang === 'ja' ? suffixWord(unit) : suffixEn(unit) }) : t('qRecognizeGeneric')}
           </h2>
-          {item.typed ? (
-            <TypedAnswer unit={unit} done={!!answer} onDone={(ok, text, second) => onPick(ok ? unit.code : null, { typed: text, secondAttempt: second })} />
+          {!showOptions ? (
+            // a missed typed answer doesn't count as a miss yet: the question continues as multiple choice
+            <TypedAnswer unit={unit} done={!!answer} onDone={(ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text))} />
           ) : (
+          <>
+          {fallback && !answer && (
+            <div className="fallback-note" role="status">
+              {fallback.typed && (
+                <div className="fb-yours">
+                  {t('yourAnswer')}: <span className="place-name">{fallback.typed}</span>
+                </div>
+              )}
+              <div className="muted small">{t('fallbackPrompt')}</div>
+            </div>
+          )}
           <div className="options">
             {item.options.map((c, i) => {
               const o = db.unit(c)!;
               const state = !answer ? '' : c === unit.code ? 'is-correct' : c === answer.picked ? 'is-wrong' : 'is-dim';
               return (
-                <button key={c} className={`option ${state}`} disabled={!!answer} onClick={() => onPick(c)}>
+                <button key={c} className={`option ${state}`} disabled={!!answer} onClick={() => onPick(c, fbExtra)}>
                   <span className="opt-key">{i + 1}</span>
                   <span className="opt-name">
                     <PlaceName unit={o} />
@@ -681,6 +700,7 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; u
               );
             })}
           </div>
+          </>
           )}
         </>
       ) : (
@@ -710,9 +730,10 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext }: { phase: Phase; u
         </>
       )}
 
-      {/* give up without guessing: counts as a wrong answer and shows the solution */}
+      {/* give up without guessing: counts as a wrong answer and shows the solution — except on a typed name
+          question, where it first offers the options (like a missed typed answer) */}
       {!answer && (
-        <button className="btn ghost dont-know" onClick={() => onPick(null)}>
+        <button className="btn ghost dont-know" onClick={() => (item.kind === 'recognize' && item.typed && !fallback ? onFallback('') : onPick(null, fbExtra))}>
           {t('dontKnow')}
         </button>
       )}
@@ -735,6 +756,7 @@ function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNulla
   return (
     <div className={`feedback ${answer.correct ? 'ok' : 'ng'}`}>
       <div className="fb-verdict">{answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}</div>
+      {answer.correct && answer.viaOptions && <div className="muted small fb-via">{t('fallbackCorrect')}</div>}
       {!answer.correct && answer.typed != null && (
         <div className="fb-yours">
           {t('yourAnswer')}: <span className="place-name">{answer.typed || '—'}</span>

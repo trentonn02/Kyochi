@@ -673,6 +673,19 @@
   margin-bottom: 8px;
   color: var(--ink-2);
 }
+/* typed name question missed → continues as multiple choice */
+.fallback-note {
+  margin: 4px 0 10px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--kin);
+  background: color-mix(in srgb, var(--kin) 8%, transparent);
+}
+.fallback-note .fb-yours {
+  margin-bottom: 2px;
+}
+.fb-via {
+  margin: -4px 0 8px;
+}
 .answer-card {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);

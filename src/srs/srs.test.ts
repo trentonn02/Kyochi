@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyReview, newCard, DEFAULT_OPTIONS } from './scheduler';
+import { applyReview, gradeAnswer, newCard, DEFAULT_OPTIONS } from './scheduler';
 import { retrievability, nextInterval } from './fsrs';
 import { cardLevel, unitLevel } from './mastery';
 
@@ -27,6 +27,21 @@ describe('scheduler', () => {
     const i3 = c.intervalDays;
     expect(i2).toBeGreaterThan(i1);
     expect(i3).toBeGreaterThan(i2);
+  });
+
+  it('a typed miss answered from the options (graded Hard) keeps the learning stage; a real miss drops it', () => {
+    let c = newCard('12204', 'recognize', T0);
+    c = applyReview(c, 3, T0);
+    c = applyReview(c, 3, T0 + 10 * 60_000);
+    while (cardLevel(c, c.due) < 3) c = applyReview(c, 3, c.due); // up to the stage where answers are typed
+    const at = c.due;
+    const before = cardLevel(c, at);
+    expect(gradeAnswer(true, { hinted: true, responseMs: 4000, dir: 'recognize' })).toBe(2);
+    const hard = applyReview(c, 2, at);
+    expect(hard.state).toBe('review');
+    expect(cardLevel(hard, at)).toBeGreaterThanOrEqual(before);
+    const miss = applyReview(c, gradeAnswer(false, { responseMs: 4000, dir: 'recognize' }), at);
+    expect(cardLevel(miss, at)).toBe(1);
   });
 
   it('an incorrect review brings the card back soon and counts a lapse', () => {
