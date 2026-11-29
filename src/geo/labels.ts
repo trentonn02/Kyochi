@@ -15,7 +15,7 @@ export interface LabelInput {
 export interface PlacedLabel {
   id: string;
   text: string;
-  x: number; // text centre
+  x: number; // text center
   y: number;
   ax: number;
   ay: number;

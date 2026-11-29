@@ -25,7 +25,7 @@ export interface Settings {
   /** sound effects */
   sound: boolean;
   soundVolume: number; // 0..1
-  /** visual theme: a preset id plus optional per-colour overrides */
+  /** visual theme: a preset id plus optional per-color overrides */
   theme: { preset: string; custom: Partial<ThemeColors> };
   /** width of the side panels (prefecture info, quiz panel, statistics) in px at 100% */
   sideWidth: number;
@@ -45,16 +45,16 @@ export interface Settings {
   showIslands: boolean;
   /** desktop app: look for a new version when the app starts */
   autoCheckUpdates: boolean;
-  /** main-menu 3D map colours (undefined = built-in colour) */
+  /** main-menu 3D map colors (undefined = built-in color) */
   menuLook: MenuLook;
-  /** named colour presets saved by the user */
+  /** named color presets saved by the user */
   savedThemes: { name: string; theme: Settings['theme'] }[];
   savedMenuLooks: { name: string; look: MenuPreset }[];
   /** study map: border width (multiplier of the default width, municipalities and prefectures alike) */
   borderStroke: number;
   /** study map: show the borders (municipalities and prefectures together) */
   borderLines: boolean;
-  /** 2D maps: border colours, independent of the theme */
+  /** 2D maps: border colors, independent of the theme */
   borderColor: string;
   prefBorderColor: string;
   /** study map: draw the surrounding prefectures darkened around the studied area */
@@ -63,7 +63,7 @@ export interface Settings {
   contextOpacity: number;
   /** 2D maps: show GSI aerial photos (loaded online) under the municipalities */
   satellite: boolean;
-  /** how strongly the municipality colours cover the photos: 0 = clear photo … 1 = opaque */
+  /** how strongly the municipality colors cover the photos: 0 = clear photo … 1 = opaque */
   satelliteFill: number;
   /** how much the photos are darkened: 0 = as is … 0.8 = very dark */
   satelliteDim: number;
@@ -75,7 +75,7 @@ export interface Settings {
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
   prefReview: Record<string, ReviewPrefs>;
-  /** study calendar (heatmap) colours */
+  /** study calendar (heatmap) colors */
   heatPalette: HeatPalette;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
@@ -95,7 +95,7 @@ export const HEAT_PALETTES: Record<HeatPalette, [string, string, string, string]
   brown: ['#e5d4c0', '#c9a684', '#a07650', '#6f4b2c'],
 };
 
-/** Main-menu map colours. Every colour is optional: unset = the built-in colour for the current mode. */
+/** Main-menu map colors. Every color is optional: unset = the built-in color for the current mode. */
 export interface MenuLook {
   /** island surface (lowland tint; mountains follow it) */
   land?: string;
@@ -245,7 +245,7 @@ function merge(s: Partial<Settings>): Settings {
     out.islandThickness = s.islandThickness ?? THICKNESS_DEFAULT;
     if (s.theme?.preset === 'lush') {
       out.lushMenu = true;
-      out.theme = { preset: 'mizuho', custom: out.theme.custom }; // same colours as the old preset
+      out.theme = { preset: 'mizuho', custom: out.theme.custom }; // same colors as the old preset
     }
     out.settingsVersion = 3;
   }

@@ -15,7 +15,7 @@ import { bootSettings } from './settings/settings';
 import { isDesktop } from './desktop/desktop';
 import { DesktopLoginPage, desktopLoginParams } from './sync/DesktopLoginPage';
 
-// apply the saved theme before first paint (no flash of the default colours)
+// apply the saved theme before first paint (no flash of the default colors)
 applyTheme(bootSettings().theme);
 
 // ?desktop-login=… : the desktop app's sign-in page (opened in the normal browser), not the app itself

@@ -482,7 +482,7 @@ const en: typeof ja = {
   streakBest: 'Longest {n} d',
   hmTip: '{d} · {n} answers',
   answersN: '{n} answers',
-  levelInfo: 'What the colours mean',
+  levelInfo: 'What the colors mean',
   levelInfo0: 'Not studied yet.',
   levelInfo1: 'Just introduced, or being relearned after a mistake (first practice steps).',
   levelInfo2: 'Past the practice steps but remembered for less than 3 days — or only the name question is learned, not the location on the map.',
@@ -557,8 +557,8 @@ const en: typeof ja = {
   categoriesNote: 'Turning a category off never deletes its progress.',
   includeNorthern: 'Include the six Northern Territories villages',
   includeTokyoIslands: 'Include the islands of Tokyo (Izu and Ogasawara Islands)',
-  borderColor: 'Municipal border colour',
-  prefBorderColor: 'Prefectural border colour',
+  borderColor: 'Municipal border color',
+  prefBorderColor: 'Prefectural border color',
   review: 'Review',
   newPerDay: 'New places per day',
   retentionTarget: 'Target recall',
@@ -653,7 +653,7 @@ const en: typeof ja = {
   menuBorderOpacity: 'Prefecture outline opacity',
   satelliteGroup: 'Aerial photos',
   satellite: 'Show aerial photos on the map',
-  satelliteFill: 'Colour strength',
+  satelliteFill: 'Color strength',
   satelliteDim: 'Photo darkness',
   satelliteFixed: 'Overview photo only (don’t load sharper photos when zooming)',
   satelliteToggle: 'Toggle aerial photos',
@@ -713,7 +713,7 @@ const en: typeof ja = {
   closeBody: 'Try once more',
   dirRecognizeTyped: 'Place → name (typed)',
   about: 'About',
-  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Aerial photos: GSI seamless orthophotos (GSI tiles).Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
+  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Aerial photos: GSI seamless orthophotos (GSI tiles).Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarized and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
 };
 
 export const STRINGS = { ja, en };

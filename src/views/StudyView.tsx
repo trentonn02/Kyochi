@@ -344,7 +344,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   // time spent in the review screen, attributed to the current question's prefecture. Counts only while the
   // session is on screen, the window is visible and focused, and there was input in the last 2 minutes.
   const timePref = unit?.pref ?? null;
-  // the prefecture on screen, shown centred in the top bar
+  // the prefecture on screen, shown centered in the top bar
   useEffect(() => {
     setStudyIndicator(active && timePref ? { pref: timePref, random } : null);
   }, [active, timePref, random]);
@@ -528,7 +528,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
   const hint = useMemo(() => {
     if (item.kind !== 'locate' || !item.guided) return null;
     const r = Math.max(6, Math.sqrt(unit.areaKm2) * 1.6);
-    // offset the circle so the answer isn't simply its centre
+    // offset the circle so the answer isn't simply its center
     let h = 0;
     for (const ch of unit.code) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
     const a = (h % 360) * (Math.PI / 180), d = (r * 0.45) / 111;

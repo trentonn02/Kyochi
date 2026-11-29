@@ -1,18 +1,18 @@
 // Typed-answer checking for "location → name" questions once a unit is familiar.
 //
-// Accepted (exact after normalisation): the official kanji name (with or without the 市/町/村/区 suffix; wards with or
+// Accepted (exact after normalization): the official kanji name (with or without the 市/町/村/区 suffix; wards with or
 // without their designated city), its official kana reading (hiragana or katakana, ー allowed), and romaji
 // (Hepburn or Kunrei spellings, long vowels optional, "-shi"/" City" style suffixes optional), plus the English name.
 //
 // 「惜しい！」: the answer is exactly ONE kana away from an accepted reading (or one kanji away from the kanji name,
-// or — for romaji typos that don't map to clean kana — at most two letters away from the romanised reading).
+// or — for romaji typos that don't map to clean kana — at most two letters away from the romanized reading).
 // Anything else is wrong. Similar-looking answers are never accepted as correct.
 import type { Unit } from '../data/types';
 import { toRomaji, longVowelMarks } from '../i18n/kana';
 
 export type Verdict = 'correct' | 'close' | 'wrong';
 
-// ---------- normalisation ----------
+// ---------- normalization ----------
 const GLYPH_VARIANTS: Record<string, string> = { 檮: '梼', 﨑: '崎', 髙: '高', 邊: '辺', 邉: '辺', 澤: '沢', 濵: '浜', 濱: '浜', 嶋: '島', 冨: '富', 塚: '塚', 條: '条', 舘: '館', 渕: '淵' };
 
 export function normKanji(s: string): string {

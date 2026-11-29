@@ -1,5 +1,5 @@
 // Statistics derived from the progress store. All mastery numbers use the same unit-level functions as the map
-// colouring, so prefecture/region/municipality figures are always consistent with each other.
+// coloring, so prefecture/region/municipality figures are always consistent with each other.
 import type { AtlasDB } from '../data/db';
 import type { Category, Unit } from '../data/types';
 import { categoryOf } from '../data/types';

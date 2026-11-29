@@ -44,7 +44,7 @@ export interface ReliefOptions {
   colors?: ReliefColors;
 }
 
-/** User colours for the main-menu map (Settings → Main menu appearance). Unset = built-in colour. */
+/** User colors for the main-menu map (Settings → Main menu appearance). Unset = built-in color. */
 export interface ReliefColors {
   land?: string;
   ocean?: string;
@@ -60,7 +60,7 @@ export const DEFAULT_OCEAN = '#3f8199';
 export const DEFAULT_SHALLOW = '#6fb6bd';
 
 export interface ReliefLook {
-  hover: string; // highlight colour (theme accent)
+  hover: string; // highlight color (theme accent)
   border: string; // prefecture borders (theme ink)
   dark: boolean;
 }
@@ -404,10 +404,10 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     const nor: number[] = [];
     const col: number[] = [];
     const lush = this.lush;
-    // Lush: dark cliffs that shade into the sea colour at the waterline (no light rim between land and water)
+    // Lush: dark cliffs that shade into the sea color at the waterline (no light rim between land and water)
     const top = new THREE.Color(lush ? '#4a4c35' : '#cdbf9f'), mid = new THREE.Color(lush ? '#2a4a50' : '#e4d9c2'), bot = new THREE.Color(lush ? '#24505e' : '#efe7d6');
     if (this.colors.side) {
-      // custom side colour at the top edge; lower down it shades into the sea (Lush) or lightens (paper table)
+      // custom side color at the top edge; lower down it shades into the sea (Lush) or lightens (paper table)
       top.set(this.colors.side);
       const toward = lush ? new THREE.Color(this.colors.ocean ?? DEFAULT_OCEAN).multiplyScalar(0.7) : new THREE.Color('#ffffff');
       mid.copy(top).lerp(toward, lush ? 0.45 : 0.3);
@@ -555,7 +555,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
   }
 
   // ---------------------------------------------------------------- live settings
-  /** Live colour changes from the theme (no rebuild needed). */
+  /** Live color changes from the theme (no rebuild needed). */
   setLook(look: ReliefLook) {
     this.uniforms.uHoverColor.value.set(look.hover);
     this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
@@ -608,7 +608,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     this.applySkyAndWater();
   }
 
-  /** Sky (clear colour) and the Lush sea's colours, from the user's colour settings. */
+  /** Sky (clear color) and the Lush sea's colors, from the user's color settings. */
   private applySkyAndWater() {
     const c = this.colors;
     if (this.lush) this.renderer.setClearColor(c.sky ?? OCEAN_HORIZON, 1);
@@ -630,7 +630,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     if (this.borderLines) this.borderLines.visible = o > 0;
   }
 
-  /** Live colour changes from Settings → Main menu appearance. */
+  /** Live color changes from Settings → Main menu appearance. */
   setColors(colors: ReliefColors) {
     const prev = this.colors;
     this.colors = colors;
@@ -645,14 +645,14 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
    * Lush Menu ocean: one plane at sea level that covers the entire view, so the archipelago sits in a continuous
    * sea. Coast distance comes from a coarse distance field (2 km cells) computed once from the land mask; the
    * shader darkens the water slightly at the coast (no light halo), adds slowly moving ripples/subdued reflections and fades into the horizon
-   * colour (which is also the clear colour), so there is no visible edge.
+   * color (which is also the clear color), so there is no visible edge.
    */
   private buildWater() {
     const { x0, y0, width: W, height: H, res } = this.meta;
     const cell = 2;
     const dw = Math.ceil(W / cell), dh = Math.ceil(H / cell);
     // exact Euclidean distance to the nearest land cell (Felzenszwalb–Huttenlocher), so bands of equal distance —
-    // the optional coastal-water colour — follow the coastline smoothly instead of forming octagons
+    // the optional coastal-water color — follow the coastline smoothly instead of forming octagons
     const INF = 1e12;
     const dist = new Float32Array(dw * dh).fill(INF);
     for (let j = 0; j < H; j++)
@@ -711,17 +711,17 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
           vec3 n = normalize(vec3(ra * (r1 + 0.7 * r2) + 0.008 * sw, 1.0, ra * (r3 - 0.6 * r2) + 0.008 * sw));
           float fres = pow(1.0 - max(dot(n, v), 0.0), 3.0);
           float spec = pow(max(dot(reflect(-uSun, n), v), 0.0), 90.0);
-          // open-sea colour, gently deepening offshore. No bright shallow shelf or surf line at the coast
+          // open-sea color, gently deepening offshore. No bright shallow shelf or surf line at the coast
           // (they read as a glow around the land); the water right at the coast is slightly darker instead,
           // matching the shaded cliff walls.
           vec3 col = mix(uDeep, uDeep * 0.92, smoothstep(80.0, 400.0, dkm) * 0.5);
           col *= mix(0.86, 1.0, smoothstep(0.0, 12.0, dkm));
-          // optional coastal water: its own colour near the land, blending into the open sea over uShelf km
+          // optional coastal water: its own color near the land, blending into the open sea over uShelf km
           if (uShelf > 0.0) col = mix(uShallow, col, smoothstep(0.0, uShelf, dkm));
           col *= 0.96 + 0.04 * sin(p.x * 0.012 + p.y * 0.009 + uTime * 0.15);
           // reflections: sky sheen and sun glints, toned down
           col = mix(col, vec3(0.95, 0.97, 0.97), fres * 0.2) + spec * 0.15;
-          // atmospheric fade toward the horizon colour (= clear colour) so the sea has no visible edge
+          // atmospheric fade toward the horizon color (= clear color) so the sea has no visible edge
           col = mix(col, uHorizon, smoothstep(4500.0, 16000.0, camD));
           gl_FragColor = vec4(col, 1.0);
           #include <tonemapping_fragment>
@@ -783,7 +783,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     return this.landAt(x, z) ? Math.max(base, this.surfaceY(x, z)) : base;
   }
 
-  /** Keep the orbit centre near Japan and the camera above the terrain at all times (rotate, zoom and pan). */
+  /** Keep the orbit center near Japan and the camera above the terrain at all times (rotate, zoom and pan). */
   private constrainCamera() {
     const tg = this.controls.target, cam = this.camera.position, { x0, y0, x1, y1 } = this.meta;
     const cx = Math.min(x1, Math.max(x0, tg.x)), cz = Math.min(y1, Math.max(y0, tg.z));
@@ -798,7 +798,7 @@ if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverC
     // minimum height above whatever is directly below the camera (mountains included)
     const floorY = this.groundY(cam.x, cam.z) + MIN_CLEARANCE;
     if (cam.y < floorY) cam.y = floorY;
-    // and never at/below the orbit centre's horizon (the controls' polar limit can be bypassed by panning/zoom-to-cursor)
+    // and never at/below the orbit center's horizon (the controls' polar limit can be bypassed by panning/zoom-to-cursor)
     if (cam.y < tg.y + 5) cam.y = tg.y + 5;
   }
 
@@ -1103,7 +1103,7 @@ function edt2d(g: Float32Array, w: number, h: number) {
 }
 
 /**
- * Elevation palette tinted toward a chosen island colour: the lowland stop becomes that colour and the stops
+ * Elevation palette tinted toward a chosen island color: the lowland stop becomes that color and the stops
  * above it shift by the same hue/saturation/lightness difference, fading out toward the bare peaks.
  */
 function landPalette(base: THREE.Color[], land: string | undefined): THREE.Color[] {

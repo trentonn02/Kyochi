@@ -47,7 +47,7 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
     root.setProperty('--border-k', String(settings.borderStroke));
     root.setProperty('--border-o', settings.borderLines ? '1' : '0');
     root.setProperty('--context-o', String(settings.contextOpacity));
-    // border colours are a setting of their own, not part of the theme
+    // border colors are a setting of their own, not part of the theme
     root.setProperty('--border-c', settings.borderColor);
     root.setProperty('--border-pref-c', settings.prefBorderColor);
   }, [settings.borderStroke, settings.borderLines, settings.contextOpacity, settings.borderColor, settings.prefBorderColor]);

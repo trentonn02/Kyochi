@@ -63,7 +63,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
       cancelled = true;
       relief?.dispose();
     };
-    // only the animation mode needs a rebuild; relief, Lush Menu and colours are applied live below
+    // only the animation mode needs a rebuild; relief, Lush Menu and colors are applied live below
   }, [settings.animations]); // eslint-disable-line react-hooks/exhaustive-deps
   // live relief changes (debounced while a slider is being dragged)
   useEffect(() => {
@@ -73,7 +73,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
   useEffect(() => {
     reliefRef.current?.setLush(settings.lushMenu);
   }, [settings.lushMenu]);
-  // main-menu colours (debounced: colour pickers fire continuously while dragging)
+  // main-menu colors (debounced: color pickers fire continuously while dragging)
   useEffect(() => {
     const id = window.setTimeout(() => reliefRef.current?.setColors(settings.menuLook), 50);
     return () => clearTimeout(id);

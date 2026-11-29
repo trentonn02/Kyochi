@@ -20,7 +20,7 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
     return u ? (lang === 'en' ? u.en ?? u.name : u.name) : c;
   };
   const level = progress.level(unit.code);
-  // the panel already shows area, 郡, neighbours and wards, so only list the distinctive facts here
+  // the panel already shows area, 郡, neighbors and wards, so only list the distinctive facts here
   const list = facts.of(unit.code).filter((f) => f.priority > 0);
 
   return (

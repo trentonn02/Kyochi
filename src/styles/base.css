@@ -186,7 +186,7 @@ ruby rt {
   display: flex;
   gap: 4px;
 }
-/* study session: the prefecture on screen, centred in the bar */
+/* study session: the prefecture on screen, centered in the bar */
 .nav-now {
   position: absolute;
   left: 50%;
@@ -497,7 +497,7 @@ select.select {
 .atlas-map .context-pref {
   fill: #000;
   fill-opacity: var(--context-o, 0.3);
-  /* their own outlines: the prefecture-outline colour made ~30% lighter, at full strength from the default
+  /* their own outlines: the prefecture-outline color made ~30% lighter, at full strength from the default
      opacity (30%) up and fading out with the opacity below it */
   stroke: color-mix(in srgb, var(--border-pref-c, #5c574c) 70%, #fff);
   stroke-width: calc(1.6px * var(--border-k, 1));
@@ -555,8 +555,8 @@ select.select {
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
-/* the progress page's prefecture map keeps the theme's border colours (like the rest of that page), not the
-   border-colour setting */
+/* the progress page's prefecture map keeps the theme's border colors (like the rest of that page), not the
+   border-color setting */
 .atlas-map.theme-borders {
   --border-c: var(--map-stroke);
   --border-pref-c: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
@@ -606,7 +606,7 @@ select.select {
   fill: var(--ink-soft);
   pointer-events: none;
 }
-/* aerial photo mode: the photos show through the municipality colours (strength = the setting) */
+/* aerial photo mode: the photos show through the municipality colors (strength = the setting) */
 .atlas-map.satellite .unit {
   fill-opacity: var(--sat-fill, 0.15);
 }

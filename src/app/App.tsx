@@ -73,7 +73,7 @@ export function App() {
 function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }) {
   const t = useT();
   const { db, settings } = useApp();
-  // during a study session: the prefecture on screen, centred in the bar
+  // during a study session: the prefecture on screen, centered in the bar
   const ind = useStudyIndicator();
   const indPref = route.name === 'study' && ind ? db.pref(ind.pref) : null;
   const items: [Route['name'], string, Route][] = [

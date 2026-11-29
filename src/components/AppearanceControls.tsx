@@ -4,13 +4,13 @@ import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, OCEAN_HORIZON }
 import { resolveTheme } from '../theme/theme';
 import { SavedPresets } from './SavedPresets';
 
-// built-in colours shown in the pickers while a colour is unset (paper table / Lush Menu)
+// built-in colors shown in the pickers while a color is unset (paper table / Lush Menu)
 const LAND_DEFAULT = { paper: '#ebe6d3', lush: '#aac78d' };
 const SIDE_DEFAULT = { paper: '#cdbf9f', lush: '#4a4c35' };
 
 /**
  * Main-menu map appearance: Lush Menu (independent of the theme), terrain exaggeration, island thickness and the
- * map's colours. Used both in Settings (with saved presets) and in the quick panel on the 3D map, so changes can
+ * map's colors. Used both in Settings (with saved presets) and in the quick panel on the 3D map, so changes can
  * be watched live.
  */
 export function AppearanceControls({ compact }: { compact?: boolean }) {
@@ -43,7 +43,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
       </label>
     );
   };
-  const customColours = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0 || look.borderOpacity != null;
+  const customColors = (['land', 'ocean', 'shallow', 'side', 'sky'] as const).some((k) => look[k]) || look.shelfKm > 0 || look.borderOpacity != null;
 
   return (
     <div className={`appearance ${compact ? 'compact' : ''}`}>
@@ -108,7 +108,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
         </span>
         <input type="range" min={0} max={1} step={0.05} value={look.borderOpacity ?? DEFAULT_BORDER_OPACITY} onChange={(e) => setLook({ borderOpacity: Number(e.target.value) })} />
       </label>
-      {customColours && (
+      {customColors && (
         <button className="btn ghost small-btn" onClick={() => setSettings({ ...settings, menuLook: { ...DEFAULT_MENU_LOOK } })}>
           {t('resetCustom')}
         </button>

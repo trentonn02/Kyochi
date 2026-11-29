@@ -769,8 +769,8 @@
 }
 
 /* ---- study layout (experimental): floating card beside the map ----
-   The card floats a little way in from the screen edge; the map is centred in the space beside it, and the
-   sea colour runs under both, so the card reads as a sheet laid on the map rather than a sidebar. */
+   The card floats a little way in from the screen edge; the map is centered in the space beside it, and the
+   sea color runs under both, so the card reads as a sheet laid on the map rather than a sidebar. */
 @media (min-width: 861px) {
   .session.floating {
     --fg: clamp(28px, 5.5vw, 110px); /* gap between the card and the screen edge */
@@ -1336,7 +1336,7 @@
   stroke: var(--ink-soft);
   stroke-width: 1.2;
 }
-/* coming days: grey, a little darker where reviews are scheduled */
+/* coming days: gray, a little darker where reviews are scheduled */
 .heatmap {
   --heat-due: color-mix(in srgb, var(--heat-0) 80%, var(--ink));
 }
@@ -1346,7 +1346,7 @@
 .heatmap-tip.right {
   transform: translate(calc(-100% + 12px), -110%);
 }
-/* heatmap palette (Progress screen): a box with the current colours that opens a list */
+/* heatmap palette (Progress screen): a box with the current colors that opens a list */
 .heat-pick {
   position: relative;
   display: inline-block;
@@ -2007,7 +2007,7 @@
 .home.lush .relief-help {
   color: #f4f8f8;
 }
-/* the corner buttons stay readable on any sea / sky colour */
+/* the corner buttons stay readable on any sea / sky color */
 .home.lush .pref-index-toggle {
   background: color-mix(in srgb, var(--card) 85%, transparent);
   backdrop-filter: blur(4px);
@@ -2074,7 +2074,7 @@
 .appearance.compact .color-row {
   font-size: 12px;
 }
-/* coloured place names (question): only the name itself is coloured; the ending (市・町・村・区) stays plain */
+/* colored place names (question): only the name itself is colored; the ending (市・町・村・区) stays plain */
 .q-name .pn-suffix {
   color: var(--ink);
 }
@@ -2093,7 +2093,7 @@
   pointer-events: none;
 }
 
-/* saved colour presets */
+/* saved color presets */
 .saved-presets {
   display: flex;
   flex-direction: column;

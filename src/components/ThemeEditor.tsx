@@ -4,14 +4,14 @@ import { play } from '../sound/sound';
 import type { Settings } from '../settings/settings';
 import { SavedPresets } from './SavedPresets';
 
-/** Theme presets + per-colour customisation. Changes apply instantly and persist with the other settings. */
+/** Theme presets + per-color customization. Changes apply instantly and persist with the other settings. */
 export function ThemeEditor() {
   const { settings, setSettings } = useApp();
   const t = useT();
   const ja = settings.lang === 'ja';
   const { colors, preset } = resolveTheme(settings.theme);
   const setTheme = (theme: Settings['theme']) => setSettings({ ...settings, theme });
-  const customised = Object.keys(settings.theme.custom).length > 0;
+  const customized = Object.keys(settings.theme.custom).length > 0;
   const textContrast = contrast(colors.text, colors.background);
   const panelContrast = contrast(colors.text, colors.surface);
   const buttonContrast = contrast(onColor(colors.primary), colors.primary);
@@ -70,7 +70,7 @@ export function ThemeEditor() {
         {low ? ` — ${t('contrastLow')}` : ' ✓'}
       </div>
       <div className="row-gap">
-        {customised && (
+        {customized && (
           <button className="btn" onClick={() => setTheme({ preset: settings.theme.preset, custom: {} })}>
             {t('resetCustom')}
           </button>

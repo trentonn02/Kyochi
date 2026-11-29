@@ -22,7 +22,7 @@ describe('fact rotation', () => {
     const db = new FactsDB({ x: mk(1) }, {}, rng());
     expect([db.next('x'), db.next('x')].map((f) => f!.id)).toEqual(['f2-0', 'f2-0']);
   });
-  it('favours higher-priority facts', () => {
+  it('favors higher-priority facts', () => {
     const db = new FactsDB({ x: [...mk(3, 3, 'a'), ...mk(3, 1, 'b')] }, {}, rng(7));
     const seq = Array.from({ length: 600 }, () => db.next('x')!.priority);
     expect(seq.filter((p) => p === 3).length).toBeGreaterThan(seq.filter((p) => p === 1).length * 2);

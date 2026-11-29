@@ -62,7 +62,7 @@ export async function initDesktop(): Promise<{ restored: boolean }> {
     console.error('Kyōchi: could not restore progress file', e);
   }
   onWrite(scheduleSave);
-  // flush promptly when the window is hidden/minimised or closing
+  // flush promptly when the window is hidden/minimized or closing
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden' && timer !== undefined) {
       clearTimeout(timer);

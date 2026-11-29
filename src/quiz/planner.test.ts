@@ -91,7 +91,7 @@ describe('Anki-style sessions', () => {
 });
 
 describe('mixing new places into the pool', () => {
-  it('practises recently introduced places between introductions instead of introducing them all at once', () => {
+  it('practices recently introduced places between introductions instead of introducing them all at once', () => {
     const cards = new MemCards();
     const p = new Planner(db, { type: 'pref', code: '13' }, settings, cards, 5);
     let now = Date.UTC(2026, 0, 1);
@@ -224,7 +224,7 @@ describe('random study', () => {
     const seen = new Set<string>();
     for (let i = 0; i < 60; i++) {
       const it = p.randomNext(now)!;
-      expect(it.kind).toBe('recognize'); // no map skill practised yet
+      expect(it.kind).toBe('recognize'); // no map skill practiced yet
       expect(studied).toContain(it.unit);
       seen.add(it.unit);
     }

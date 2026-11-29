@@ -17,7 +17,7 @@ export function Ruby({ text, reading, show }: { text: string; reading: string | 
   );
 }
 
-/** The administrative ending is wrapped in .pn-suffix so coloured names can keep it plain (東村山|市). */
+/** The administrative ending is wrapped in .pn-suffix so colored names can keep it plain (東村山|市). */
 function SplitRuby({ name, stem, suffix, show }: { name: string; stem: string | null; suffix: string | null; show: boolean }) {
   if (stem == null || suffix == null) {
     if (/[都道府県市町村区]$/.test(name) && name.length > 1)
@@ -48,7 +48,7 @@ interface Props {
   className?: string;
 }
 
-/** Japanese place name with optional furigana, honouring settings. */
+/** Japanese place name with optional furigana, honoring settings. */
 export function PlaceName({ unit, full = true, furigana, className }: Props) {
   const { db, settings } = useApp();
   const show = furigana ?? settings.furigana;

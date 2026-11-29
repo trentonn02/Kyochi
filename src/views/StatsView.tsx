@@ -103,7 +103,7 @@ export function StatsView() {
   const unitSet = useMemo(() => new Set(units.map((u) => u.code)), [units]);
   const summary = useMemo(() => summarize(units, progress), [units, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  /** colour of a drawn map code: its own level, or its designated city's level when only 市 are shown */
+  /** color of a drawn map code: its own level, or its designated city's level when only 市 are shown */
   const fill = useCallback(
     (code: string) => {
       const u = db.unit(code);

@@ -1,4 +1,4 @@
-// The prefecture currently on screen in a study session, shown centred in the top bar. Set by the session,
+// The prefecture currently on screen in a study session, shown centered in the top bar. Set by the session,
 // read by the nav (they live in different parts of the tree).
 import { useSyncExternalStore } from 'react';
 

@@ -3,7 +3,7 @@ import { useT } from '../app/context';
 import { play } from '../sound/sound';
 
 /**
- * Named presets the user saves (main-menu look, study-screen colours). Save the current settings under a name,
+ * Named presets the user saves (main-menu look, study-screen colors). Save the current settings under a name,
  * apply a saved one with a click, delete with ×. Saving under an existing name replaces it.
  */
 export function SavedPresets<T>({
@@ -18,7 +18,7 @@ export function SavedPresets<T>({
   current: () => T;
   onChange: (items: { name: string; value: T }[]) => void;
   onApply: (value: T) => void;
-  /** a few colours to preview each preset */
+  /** a few colors to preview each preset */
   swatches?: (value: T) => string[];
 }) {
   const t = useT();

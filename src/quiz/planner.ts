@@ -163,10 +163,10 @@ export class Planner {
         if (item) return item;
       }
       if (reviews.length) return this.make(reviews[0].u, reviews[0].dir, now);
-      // 5. learning steps coming due soon (learn ahead) — practise the new places again between introductions
+      // 5. learning steps coming due soon (learn ahead) — practice the new places again between introductions
       const soon = soonList.filter((x) => this.notRecent(x.u)).sort((a, b) => a.due - b.due)[0];
       if (soon) return this.make(soon.u, soon.dir, now);
-      // 6. nothing else to practise right now: introduce the next place after all
+      // 6. nothing else to practice right now: introduce the next place after all
       if (canNew) {
         const item = introduce();
         if (item) return item;
@@ -205,7 +205,7 @@ export class Planner {
   }
 
   /**
-   * Random study: a random studied place (anywhere in scope) in a random direction it has been practised in.
+   * Random study: a random studied place (anywhere in scope) in a random direction it has been practiced in.
    * Never new places; answers are recorded and scheduled like any other review.
    */
   randomNext(now = Date.now()): QuizItem | null {
@@ -238,7 +238,7 @@ export class Planner {
 
   /**
    * Order for introducing new units: designated cities before their wards, then by population (larger/more familiar
-   * places first), keeping some geographic locality by preferring neighbours of recently introduced units.
+   * places first), keeping some geographic locality by preferring neighbors of recently introduced units.
    */
   private chooseNew(fresh: Unit[]): Unit | null {
     const cand = fresh.filter((u) => this.notRecent(u.code) && !(u.parent && fresh.some((p) => p.code === u.parent)));
@@ -251,7 +251,7 @@ export class Planner {
 
   /**
    * Four options for a recognition question: the answer + 3 plausible distractors.
-   * Distractors: same kind first (so 「何市」 has four 市), neighbours preferred, same prefecture next, then the scope.
+   * Distractors: same kind first (so 「何市」 has four 市), neighbors preferred, same prefecture next, then the scope.
    * Never two options with the same displayed name; never the answer's parent/children.
    */
   options(code: string): string[] {
@@ -274,10 +274,10 @@ export class Planner {
     };
     const eligible = (u: Unit) => u.kind !== 'unassigned' && !u.northern && categoryOf(u) !== null;
     const sameGroup = (u: Unit) => kindGroup(u) === group;
-    const neighbours = target.neighbors.map((c) => this.db.unit(c)!).filter((u) => u && eligible(u) && sameGroup(u) && u.pref === target.pref);
+    const neighbors = target.neighbors.map((c) => this.db.unit(c)!).filter((u) => u && eligible(u) && sameGroup(u) && u.pref === target.pref);
     const inScope = (u: Unit) => this.unitSet.has(u.code);
     const samePref = this.db.units.filter((u) => u.pref === target.pref && eligible(u) && sameGroup(u));
-    take(neighbours.filter(inScope), 2);
+    take(neighbors.filter(inScope), 2);
     take(samePref.filter(inScope), 3);
     take(samePref, 3);
     if (chosen.length < 3) take(this.units.filter(sameGroup), 3);

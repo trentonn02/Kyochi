@@ -21,9 +21,9 @@ export function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] 
 const FUTURE_WEEKS = 8;
 
 /**
- * Anki-style study calendar: one cell per day (columns = weeks, Sunday on top), coloured by the number of answers
- * that day. With `due`, the coming weeks are shown too: a day with reviews scheduled is a slightly darker grey than an
- * empty day (just whether there are any; hovering shows how many). Colours follow the chosen palette.
+ * Anki-style study calendar: one cell per day (columns = weeks, Sunday on top), colored by the number of answers
+ * that day. With `due`, the coming weeks are shown too: a day with reviews scheduled is a slightly darker gray than an
+ * empty day (just whether there are any; hovering shows how many). Colors follow the chosen palette.
  */
 export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Map<string, number> }) {
   const { settings } = useApp();
@@ -71,7 +71,7 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
   const C = Math.max(6, Math.min(13, Math.floor(((width || 400) - L) / cols)));
   const G = Math.max(2, Math.round(C * 0.18));
   const W = L + cols * C, H = T + 7 * C;
-  // the grid is centred: the text above and below it (panel title, totals, palette box) lines up with the squares,
+  // the grid is centered: the text above and below it (panel title, totals, palette box) lines up with the squares,
   // not with the panel's edges — insets are published as CSS variables on the surrounding panel
   const side = Math.max(0, ((width || W) - W) / 2);
   const insetL = Math.round(side + L), insetR = Math.round(side + G);
@@ -156,7 +156,7 @@ const Swatch = ({ k }: { k: HeatPalette }) => (
   </span>
 );
 
-/** Palette choice for the study calendar: a box showing the current colours; clicking it opens the list. */
+/** Palette choice for the study calendar: a box showing the current colors; clicking it opens the list. */
 export function HeatPalettePicker() {
   const { settings, setSettings } = useApp();
   const t = useT();

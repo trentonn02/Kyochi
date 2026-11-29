@@ -1,5 +1,5 @@
-// Theme system. A theme is a small set of base colours; every CSS token the app uses is derived from them, so a
-// preset or a single custom colour restyles menus, panels, buttons, maps and the 3D view consistently.
+// Theme system. A theme is a small set of base colors; every CSS token the app uses is derived from them, so a
+// preset or a single custom color restyles menus, panels, buttons, maps and the 3D view consistently.
 
 export interface ThemeColors {
   background: string; // page background (washi)
@@ -72,7 +72,7 @@ export function resolveTheme(t: { preset: string; custom: Partial<ThemeColors> }
   return { colors, preset, dark: luminance(colors.background) < 0.25 };
 }
 
-// ---------- colour maths ----------
+// ---------- color math ----------
 export function hexToRgb(h: string): [number, number, number] {
   const s = h.replace('#', '');
   const v = s.length === 3 ? s.split('').map((c) => c + c).join('') : s;
@@ -101,12 +101,12 @@ export function contrast(a: string, b: string): number {
   const la = luminance(a), lb = luminance(b);
   return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
 }
-/** readable ink on top of a colour */
+/** readable ink on top of a color */
 export function onColor(bg: string): string {
   return contrast(bg, '#ffffff') >= contrast(bg, '#1a1a1a') ? '#fbf9f4' : '#1a1a1a';
 }
 
-/** All CSS custom properties derived from the base colours. */
+/** All CSS custom properties derived from the base colors. */
 export function themeTokens(c: ThemeColors, dark: boolean): Record<string, string> {
   return {
     '--paper': c.background,

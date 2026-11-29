@@ -9,7 +9,7 @@
 // fits the mainland only; the zoom range and pan area extend to every island, and the map can be panned freely over the
 // whole range of the islands.
 //
-// Zoom: the d3-zoom behaviour is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
+// Zoom: the d3-zoom behavior is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
 // current transform is kept in a ref, so hovering (which re-renders parents for tooltips) can never reset the zoom.
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { geoMercator, geoPath, type GeoProjection } from 'd3-geo';
@@ -46,7 +46,7 @@ export interface AtlasMapProps {
   labelFor?: (code: string) => { text: string; lon: number; lat: number; code?: string } | null;
   /**
    * 'fit' (default) zooms to the codes (plus any lon/lat `boxes`, plus the home view when `withHome`);
-   * 'pan' keeps the zoom level and only recentres when off-screen. No codes/boxes/home = the home view.
+   * 'pan' keeps the zoom level and only recenters when off-screen. No codes/boxes/home = the home view.
    */
   focus?: { codes: string[]; key: string; maxZoom?: number; mode?: 'fit' | 'pan'; boxes?: Box[]; withHome?: boolean };
   hint?: { lon: number; lat: number; rKm: number } | null;
@@ -309,7 +309,7 @@ export function AtlasMap(props: AtlasMapProps) {
     }
     const [mx, my, mw, mh] = panel.rect;
     if (f.mode === 'pan') {
-      // selection: keep the user's zoom level; only pan if the unit's centre is outside the view
+      // selection: keep the user's zoom level; only pan if the unit's center is outside the view
       const cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
       const cur = tRef.current;
       const sx = cur.applyX(cx), sy = cur.applyY(cy);
@@ -567,7 +567,7 @@ const SatelliteLayer = memo(function SatelliteLayer({ panel, t, fixed, dim }: { 
   );
 });
 
-/** Darkened neighbouring prefectures around the studied area (context only: no hover, no clicks). */
+/** Darkened neighboring prefectures around the studied area (context only: no hover, no clicks). */
 const ContextLayer = memo(function ContextLayer({ panel, context, exclude, detail }: { panel: Panel; context: Map<string, AreaFeature>; exclude: string; detail: number }) {
   const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);
   const paths = useMemo(() => {
@@ -633,7 +633,7 @@ const BaseLayer = memo(function BaseLayer({ panel, detail, geometry, fill, showW
   );
 });
 
-/** Subtle paper tones so neighbouring units read as separate areas without strong colour. */
+/** Subtle paper tones so neighboring units read as separate areas without strong color. */
 function toneFor(code: string): string {
   let h = 0;
   for (let i = 0; i < code.length; i++) h = (h * 31 + code.charCodeAt(i)) >>> 0;
