@@ -1,0 +1,32 @@
+{
+  "06366": [
+    {
+      "id": "06366-totoro-cedar",
+      "title": { "ja": "小杉の大杉", "en": "The Totoro Cedar" },
+      "ja": "鮭川村の「小杉の大杉」は樹齢約千年といわれる杉の巨木で、その姿が映画『となりのトトロ』のトトロに似ていることで知られます。根元には山の神が祀られ、縁結びや子宝の木とも呼ばれています。",
+      "en": "Sakegawa's Kosugi no Osugi is a giant cedar said to be about a thousand years old, famous because its silhouette looks like Totoro from the film My Neighbor Totoro. A mountain god is enshrined at its roots, and it is also called a tree for matchmaking and for being blessed with children.",
+      "category": "nature",
+      "sourceName": "東北観光推進機構（旅東北）",
+      "sourceUrl": "https://www.tohokukanko.jp/attractions/detail_1004028.html",
+      "more": [],
+      "about": null,
+      "locationNote": "source gives the tree's address as 鮭川村大字曲川 (contact: 鮭川村観光協会)",
+      "verified": true
+    }
+  ],
+  "06367": [
+    {
+      "id": "06367-mogami-gorge",
+      "title": { "ja": "最上峡", "en": "Mogami Gorge" },
+      "ja": "戸沢村の最上峡は、最上川が出羽山地を横切る約16kmの峡谷です。両岸から約48の滝が流れ落ちるといわれ、落差約120mの白糸の滝は日本の滝百選に選ばれています。舟歌を聞きながらの舟下りが一年中楽しめます。",
+      "en": "Mogami Gorge in Tozawa is a roughly 16 km canyon where the Mogami River cuts through the Dewa Mountains. Some 48 waterfalls are said to pour down its sides; the roughly 120 m Shiraito Falls is one of Japan's Top 100 Waterfalls. River boats with singing boatmen run all year.",
+      "category": "nature",
+      "sourceName": "東北観光推進機構（旅東北）",
+      "sourceUrl": "https://www.tohokukanko.jp/attractions/detail_1002299.html",
+      "more": [],
+      "about": null,
+      "locationNote": "source states the gorge is in 戸沢村; boat landing at 戸沢村大字古口",
+      "verified": true
+    }
+  ]
+}

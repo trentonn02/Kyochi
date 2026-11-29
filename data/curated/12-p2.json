@@ -1,0 +1,70 @@
+{
+  "12222": [
+    {
+      "id": "12222-shiga-naoya",
+      "title": { "ja": "志賀直哉邸跡", "en": "Shiga Naoya's Abiko years" },
+      "ja": "小説家の志賀直哉は大正4年から大正12年まで我孫子に暮らし、「城の崎にて」「和解」「小僧の神様」などをここで生み出しました。手賀沼を望む書斎は「暗夜行路」の執筆の場となりました。",
+      "en": "Novelist Shiga Naoya lived in Abiko from 1915 to 1923, writing works such as Kinosaki ni te, Wakai and Kozo no Kamisama here. His study overlooking Lake Teganuma, now a city cultural property, is where he worked on An'ya Koro (A Dark Night's Passing).",
+      "category": "people",
+      "period": { "ja": "大正4年〜大正12年", "en": "1915–1923" },
+      "sourceName": "我孫子市公式ウェブサイト",
+      "sourceUrl": "https://www.city.abiko.chiba.jp/event/shiseki_bunkazai/shirakaba/shirakaba_kannai/shiganaoyatei.html",
+      "more": [{ "name": "我孫子市公式ウェブサイト（志賀直哉邸跡書斎）", "url": "https://www.city.abiko.chiba.jp/kouko/siteibunkazai/siga.html" }],
+      "about": null,
+      "locationNote": "official site of 我孫子市; the study is at 我孫子市緑2丁目",
+      "verified": true
+    },
+    {
+      "id": "12222-teganuma",
+      "title": { "ja": "手賀沼", "en": "Lake Teganuma" },
+      "ja": "我孫子市の南端に接する手賀沼は、首都圏30キロ圏内で唯一の天然湖沼とされ、沼のまわりを歩くと1日で30〜40種類ほどの鳥を見られるといいます。",
+      "en": "Lake Teganuma, on Abiko's southern edge, is described by the city as the only natural lake within 30 km of central Tokyo, and a walk around it can reveal some 30 to 40 bird species in a single day.",
+      "category": "nature",
+      "sourceName": "我孫子市公式ウェブサイト",
+      "sourceUrl": "https://www.city.abiko.chiba.jp/miryoku/toritoshizen.html",
+      "more": [],
+      "about": null,
+      "locationNote": "official site of 我孫子市, which states the lake borders the city's southern edge",
+      "verified": true
+    },
+    {
+      "id": "12222-bird-museum",
+      "title": { "ja": "我孫子市鳥の博物館", "en": "Abiko City Museum of Birds" },
+      "ja": "手賀沼のほとりにある我孫子市鳥の博物館は、鳥を専門とする日本で唯一の博物館として平成2年に開館し、手賀沼の四季を再現したジオラマなどを展示しています。",
+      "en": "The Abiko City Museum of Birds beside Lake Teganuma opened in 1990 as Japan's only museum devoted to birds, with displays such as a diorama of the lake through the four seasons.",
+      "category": "landmark",
+      "period": { "ja": "平成2年", "en": "1990" },
+      "sourceName": "我孫子市公式ウェブサイト",
+      "sourceUrl": "https://www.city.abiko.chiba.jp/miryoku/toritoshizen.html",
+      "more": [],
+      "about": null,
+      "locationNote": "municipal museum of 我孫子市, described on the city's official site",
+      "verified": true
+    },
+    {
+      "id": "12222-yamashina",
+      "title": { "ja": "山階鳥類研究所", "en": "Yamashina Institute for Ornithology" },
+      "ja": "我孫子にある山階鳥類研究所は鳥類を専門とする研究機関で、アホウドリやヤンバルクイナなど絶滅が心配される鳥の保護研究や、環境省の委託による鳥類標識調査を行っています。",
+      "en": "The Yamashina Institute for Ornithology in Abiko is a specialist bird research body that works on protecting endangered species such as the short-tailed albatross and Okinawa rail, and runs bird-ringing surveys for the Ministry of the Environment.",
+      "category": "nature",
+      "sourceName": "我孫子市公式ウェブサイト",
+      "sourceUrl": "https://www.city.abiko.chiba.jp/miryoku/toritoshizen.html",
+      "more": [],
+      "about": "Q8047934",
+      "verified": true
+    },
+    {
+      "id": "12222-jbf",
+      "title": { "ja": "ジャパンバードフェスティバル", "en": "Japan Bird Festival" },
+      "ja": "我孫子市では毎年11月に「人と鳥の共存」をテーマにしたジャパンバードフェスティバルが2日間開かれ、日本最大級の鳥の祭典とされています。",
+      "en": "Every November Abiko hosts the two-day Japan Bird Festival, themed on coexistence between people and birds and billed as one of the largest bird events in Japan.",
+      "category": "festival",
+      "sourceName": "我孫子市公式ウェブサイト",
+      "sourceUrl": "https://www.city.abiko.chiba.jp/miryoku/toritoshizen.html",
+      "more": [],
+      "about": null,
+      "locationNote": "official site of 我孫子市 describing its own annual event",
+      "verified": true
+    }
+  ]
+}

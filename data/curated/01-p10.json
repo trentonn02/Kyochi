@@ -1,0 +1,302 @@
+{
+  "01694": [
+    {
+      "id": "01694-rausu-kombu",
+      "title": { "ja": "羅臼昆布", "en": "Rausu kombu" },
+      "ja": "羅臼昆布は根室海峡で2年育ててから収穫され、長さは3メートルにもなります。乾燥や箱詰めなど23もの工程を経て出荷され、その旨みは世界の一流レストランにも評価されています。",
+      "en": "Rausu kombu kelp is harvested from the Nemuro Strait after 2 years of growth and can reach 3 metres long. It goes through as many as 23 processing steps, from drying to boxing, and its umami is prized by top restaurants worldwide.",
+      "category": "food",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00538.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about the town itself, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-nemuro-strait-depth",
+      "title": { "ja": "根室海峡の海底", "en": "A strait of shallows and deeps" },
+      "ja": "羅臼沖の根室海峡は、水深5メートルの浅瀬から約2,000メートルの深みまで一気に深くなります。そのため羅臼漁港には浅い海の魚から深海魚まで、多彩な魚が水揚げされます。",
+      "en": "Off Rausu, the Nemuro Strait drops from 5-metre shallows to depths of about 2,000 metres. That is why Rausu's fish market sees everything from shallow-water species to deep-sea fish.",
+      "category": "geography",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00539.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about Rausu fishing port, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-whales",
+      "title": { "ja": "クジラの見える丘公園", "en": "Whales from the shore" },
+      "ja": "根室海峡ではほぼ1年中クジラが見られ、シャチは4月～7月、マッコウクジラは7月～9月が見頃です。6月から7月には、様々な種類が集まる100頭規模の大群が現れることもあります。",
+      "en": "Whales can be seen in the Nemuro Strait almost all year: orcas from April to July and sperm whales from July to September. In June and July, mixed groups of up to 100 whales sometimes appear.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00545.html",
+      "more": ["https://www.mlit.go.jp/tagengo-db/R2-00533.html"],
+      "about": null,
+      "locationNote": "JTA text about observation decks in Rausu, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-orca-skeleton",
+      "title": { "ja": "シャチの骨格", "en": "The orca skeleton" },
+      "ja": "羅臼ビジターセンターの一番の目玉は、2005年に羅臼の海岸に打ち上げられたオスのシャチの巨大な骨格です。大人のオスのヒグマの前足の大きさを示す肉球の模型も展示されています。",
+      "en": "The highlight of the Rausu Visitor Center is the huge skeleton of a male orca that washed up on Rausu's coast in 2005. Concrete casts of paw pads also show how big an adult male brown bear's front feet are.",
+      "category": "landmark",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00540.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA entry for the visitor center itself, addressed 羅臼町湯ノ沢町",
+      "verified": true
+    },
+    {
+      "id": "01694-fish-owl",
+      "title": { "ja": "シマフクロウ", "en": "Blakiston's fish owl" },
+      "ja": "知床の森には世界最大のフクロウ、シマフクロウが暮らしています。英名はブラキストン線に名を残すイギリスの博物学者トーマス・ブラキストン（1832～1891）にちなみます。",
+      "en": "Shiretoko's forests are home to Blakiston's fish owl, the world's largest owl. Its English name honours the British naturalist Thomas Blakiston (1832-1891), who also gave his name to the Blakiston Line.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00536.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about owl viewing in Rausu, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-rausu-jinja",
+      "title": { "ja": "羅臼神社", "en": "Rausu Shrine" },
+      "ja": "羅臼神社は、1855年頃に港と漁場が開かれた際、漁民を守る神をまつるため羅臼岳に建てられ、1887年に今の場所へ移されました。毎年7月の最初の3日間に例祭が行われます。",
+      "en": "Rausu Shrine was built on Mt. Rausu around 1855, when the port and fishing grounds opened, to honour the god who protects fishermen. It moved to its current site in 1887, and its festival is held on the first 3 days of July.",
+      "category": "history",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00557.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA entry for the shrine itself, addressed 羅臼町栄町",
+      "verified": true
+    },
+    {
+      "id": "01694-isaribi-festival",
+      "title": { "ja": "漁火祭り", "en": "Isaribi Festival" },
+      "ja": "9月末の漁火祭りは、町を支える漁民をたたえる行事で、ボランティアが獲れたての海の幸を使った海鮮丼を来場者に無料でふるまいます。",
+      "en": "The Isaribi Festival at the end of September honours the fishermen who sustain the town; volunteers hand out free seafood bowls made with the fresh catch.",
+      "category": "festival",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00550.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about the town's festivals, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-snow-wall-walk",
+      "title": { "ja": "知床雪壁ウォーク", "en": "Shiretoko Snow Wall Walk" },
+      "ja": "羅臼とウトロを結ぶ知床峠の道路は大雪のため11月上旬から4月下旬まで閉鎖されます。4月上旬の知床雪壁ウォークでは、開通前の道路にそびえる雪の壁の間を歩けます。",
+      "en": "Heavy snow closes the Shiretoko Pass road between Rausu and Utoro from early November to late April. In the Snow Wall Walk in early April, people can walk between towering snow walls on the road before it reopens.",
+      "category": "festival",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00550.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about the town's festivals, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-kunashiri-view",
+      "title": { "ja": "羅臼国後展望塔", "en": "Kunashiri Observation Tower" },
+      "ja": "羅臼国後展望塔は、根室海峡を挟んで25キロ先にある国後島と向き合う2階建ての展望施設で、望遠鏡や屋外デッキから島を眺めることができます。",
+      "en": "The Rausu Kunashiri Observation Tower is a two-storey building facing Kunashiri Island, 25 km away across the Nemuro Strait; visitors can view the island through telescopes or from its outdoor deck.",
+      "category": "geography",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00545.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about observation decks in Rausu, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-seseki-onsen",
+      "title": { "ja": "瀬石露天風呂", "en": "Seseki tidal hot spring" },
+      "ja": "瀬石露天風呂は根室海峡の浅瀬にある温泉で、湯船は干潮のときだけ姿を現し、満潮になると海の中に沈んでしまいます。入れるのは7月上旬から9月下旬です。",
+      "en": "Seseki hot spring sits in the shallows of the Nemuro Strait: its pools appear only at low tide and disappear under the sea at high tide. Bathing is possible from early July to late September.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00546.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about Rausu's outdoor baths, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-ice-diving",
+      "title": { "ja": "流氷ダイビング", "en": "Drift ice diving" },
+      "ja": "羅臼では2月から3月に、チェーンソーで開けた穴から流氷の下に潜るダイビングができ、クリオネなど冷たい海の生き物に出会えます。水温が氷点下のため、各潜水は20分程度に限られます。",
+      "en": "From February to March, divers in Rausu can enter the sea through holes cut in the drift ice with chainsaws and meet cold-water creatures such as clione. With sub-zero water, each dive lasts about 20 minutes.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00535.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about diving off the Rausu coast, written by Rausu's tourism office",
+      "verified": true
+    },
+    {
+      "id": "01694-rausudake-alpine",
+      "title": { "ja": "羅臼岳の高山植物", "en": "Alpine plants of Mt. Rausu" },
+      "ja": "羅臼岳（1,661m）は知床連山の最高峰です。緯度が高いため、本州なら標高2,000メートルを超えないと育たない耐寒性の高山植物が、標高1,100メートル付近で見られます。",
+      "en": "Mt. Rausu (1,661 m) is the highest peak of the Shiretoko range. Because of the high latitude, hardy alpine plants that in Honshu grow only above 2,000 m are found here at around 1,100 m.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00542.html",
+      "more": [],
+      "about": "Q714555",
+      "locationNote": null,
+      "verified": true
+    },
+    {
+      "id": "01694-ainu-kamui",
+      "title": { "ja": "アイヌ民族の神", "en": "Land of the kamui" },
+      "ja": "「知床」はアイヌ語で「地の果て」に近い意味の名です。知床半島は、アイヌ神話に登場する三つの神（カムイ）、ヒグマ・シマフクロウ・シャチがすむ場所とされています。",
+      "en": "The name Shiretoko comes from Ainu and means something close to \"the end of the earth.\" The peninsula is home to three kamui (gods) of Ainu mythology: the brown bear, Blakiston's fish owl and the orca.",
+      "category": "culture",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00552.html",
+      "more": [],
+      "about": "Q629238",
+      "locationNote": null,
+      "verified": true
+    },
+    {
+      "id": "01694-kumagoe-falls",
+      "title": { "ja": "熊越えの滝", "en": "Kumagoe Falls" },
+      "ja": "知床の森の奥にある熊越えの滝は高さ15メートル。樹齢300年を超える木々の間を抜ける遊歩道を約20分歩くと、滝の向かいの展望地に着きます。",
+      "en": "Kumagoe Falls, deep in the Shiretoko forest, is 15 metres high. A trail through trees more than 300 years old leads in about 20 minutes to a viewpoint facing the falls.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00541.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about trekking in Rausu; trailhead near 熊の湯 in the town",
+      "verified": true
+    },
+    {
+      "id": "01694-shearwaters",
+      "title": { "ja": "ハシボソミズナギドリ", "en": "Shearwaters from Australia" },
+      "ja": "初夏の根室海峡には、オーストラリア南東部の繁殖地から何千羽ものハシボソミズナギドリが集まります。冬には流氷とともにオオワシやオジロワシがやって来ます。",
+      "en": "In early summer, thousands of short-tailed shearwaters gather in the Nemuro Strait from their breeding grounds in south-eastern Australia. In winter, Steller's sea eagles and white-tailed eagles arrive with the drift ice.",
+      "category": "nature",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00549.html",
+      "more": [],
+      "about": null,
+      "locationNote": "JTA text about Rausu's birds, written by Rausu's tourism office",
+      "verified": true
+    }
+  ],
+  "01695": [
+    {
+      "id": "01695-chishima-nori",
+      "title": { "ja": "千島海苔と捕鯨", "en": "Seaweed and whaling" },
+      "ja": "戦前の色丹島の主な産業は「千島海苔」の採取と捕鯨でした。捕鯨は東洋一ともいわれ、捕鯨場の入口には鯨のあご骨で組んだ門があったといいます。",
+      "en": "Before the war, Shikotan's main industries were gathering Chishima nori seaweed and whaling. Its whaling was said to be the best in the East, and the whaling station's entrance reportedly had a gate made of whale jawbones.",
+      "category": "history",
+      "sourceName": "北海道 総務部北方領土対策課「色丹島（しこたんとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/sikotanntou.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Hokkaido government page: 色丹島 formed 色丹郡色丹村",
+      "verified": true
+    },
+    {
+      "id": "01695-alpine-flowers",
+      "title": { "ja": "高山植物の宝庫", "en": "An island of alpine flowers" },
+      "ja": "色丹島には火山がなく、斜古丹山（標高413m）を最高峰になだらかな丘が続きます。高山植物の宝庫ともいわれ、島全体に数多くの高山植物が自生しています。",
+      "en": "Shikotan has no volcanoes; gentle hills rise to its highest point, Mt. Shakotan (413 m). Known as a treasure house of alpine plants, the whole island is covered with them.",
+      "category": "nature",
+      "sourceName": "北海道 総務部北方領土対策課「色丹島（しこたんとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/sikotanntou.html",
+      "more": ["https://www8.cao.go.jp/hoppo/sugata/01.html"],
+      "about": null,
+      "locationNote": "Hokkaido government page: 色丹島 formed 色丹郡色丹村",
+      "verified": true
+    }
+  ],
+  "01696": [
+    {
+      "id": "01696-tomari-south-kunashiri",
+      "title": { "ja": "泊村（国後島南部）", "en": "Tomari, southern Kunashiri" },
+      "ja": "泊村は国後島の南半分を占める村で、1945年には4,864人が暮らしていました。泊から根室までは船で3時間半かかりました。",
+      "en": "Tomari village covered the southern half of Kunashiri Island and had 4,864 residents in 1945. The boat from Tomari to Nemuro took three and a half hours.",
+      "category": "history",
+      "sourceName": "北海道 総務部北方領土対策課「国後島（くなしりとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/kunasiritou.html",
+      "more": ["https://www8.cao.go.jp/hoppo/sugata/02.html"],
+      "about": null,
+      "locationNote": "Hokkaido government page describing 国後郡泊村 specifically",
+      "verified": true
+    }
+  ],
+  "01697": [
+    {
+      "id": "01697-rubber-boot-skiers",
+      "title": { "ja": "ゴム靴姿のスキーヤー", "en": "Skiers in rubber boots" },
+      "ja": "国後島の北半分にあった留夜別村では、冬の移動にスキーを使いましたが、海岸では引き潮を待って岩づたいに進むこともあったため、村人は「ゴム靴姿のスキーヤー」になっていました。",
+      "en": "In Ruyobetsu, on the northern half of Kunashiri, people got around in winter on skis, but along the shore they sometimes had to hop across rocks at low tide, so they ended up as \"skiers in rubber boots.\"",
+      "category": "culture",
+      "sourceName": "北海道 総務部北方領土対策課「国後島（くなしりとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/kunasiritou.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Hokkaido government page describing 国後郡留夜別村 specifically",
+      "verified": true
+    }
+  ],
+  "01698": [
+    {
+      "id": "01698-betobu-peat",
+      "title": { "ja": "別飛川（泥炭地）", "en": "Peatlands of the Betobu" },
+      "ja": "択捉島の留別村は、東の海岸が断崖なのに対し西部は段丘やゆるやかな斜面に富み、湖や沼も点在していました。別飛川の流域には広大な泥炭地が広がっています。",
+      "en": "In Rubetsu village on Etorofu, the eastern coast was cliffs, while the west had terraces and gentle slopes dotted with lakes and marshes. A vast peatland spreads along the Betobu River.",
+      "category": "geography",
+      "sourceName": "北海道 総務部北方領土対策課「択捉島（えとろふとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/etorofu.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Hokkaido government page describing 択捉郡留別村 specifically",
+      "verified": true
+    }
+  ],
+  "01699": [
+    {
+      "id": "01699-shana-center",
+      "title": { "ja": "紗那（択捉島の中心）", "en": "Shana, Etorofu's centre" },
+      "ja": "択捉島の中央にあたる紗那は島の行政の中心地で、諸官庁がそろっていました。1945年当時、紗那村には1,001人が暮らしていました。",
+      "en": "Shana, in the middle of Etorofu, was the island's administrative centre, with government offices of all kinds. In 1945, Shana village had 1,001 residents.",
+      "category": "history",
+      "sourceName": "北海道 総務部北方領土対策課「択捉島（えとろふとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/etorofu.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Hokkaido government page describing 紗那郡紗那村 specifically",
+      "verified": true
+    }
+  ],
+  "01700": [
+    {
+      "id": "01700-moyoro-mine",
+      "title": { "ja": "茂世路（鉱山）", "en": "The Moyoro mine" },
+      "ja": "択捉島北部の蘂取村は、1945年当時人口349人の小さな村でした。鉱業では昭和3年に開業した茂世路が知られていました。",
+      "en": "Shibetoro, in northern Etorofu, was a small village of 349 people in 1945. It was known for the Moyoro mine, which opened in Showa 3.",
+      "category": "history",
+      "sourceName": "北海道 総務部北方領土対策課「択捉島（えとろふとう）について」",
+      "sourceUrl": "https://www.pref.hokkaido.lg.jp/sm/hrt/etorofu.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Hokkaido government page describing 蘂取郡蘂取村 specifically",
+      "verified": true
+    }
+  ]
+}

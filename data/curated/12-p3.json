@@ -1,0 +1,171 @@
+{
+  "12410": [
+    {
+      "id": "12410-kiraigo",
+      "title": { "ja": "広済寺の鬼来迎", "en": "Kiraigo at Kosaiji" },
+      "ja": "虫生の広済寺では毎年8月16日、仏教劇「鬼来迎」が演じられます。亡くなった娘が地獄で鬼に責められる夢を見た僧の話が由来とされ、国の重要無形民俗文化財です。",
+      "en": "Every August 16, Kosaiji temple stages Kiraigo, a Buddhist drama of hell. It is said to stem from a monk's dream of a dead girl tormented by demons in hell, told at the temple's founding, and is a national Important Intangible Folk Cultural Property.",
+      "category": "festival",
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/spot/detail_10245.html",
+      "more": ["https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/shichouson/yokoshibahikari.html"],
+      "about": null,
+      "locationNote": "Source gives address 千葉県山武郡横芝光町虫生483; prefectural cultural-property list for 横芝光町 confirms",
+      "verified": true
+    }
+  ],
+  "12423": [
+    {
+      "id": "12423-iwanuma-shishimai",
+      "title": { "ja": "岩沼の獅子舞", "en": "Iwanuma lion dance" },
+      "ja": "皇産霊神社の秋祭りで奉納される岩沼の獅子舞は400年以上続くとされ、県の無形民俗文化財です。最後には2頭の獅子が高さ約8mの大きな梯子に登って舞います。",
+      "en": "The Iwanuma lion dance, performed at Musubi Shrine's autumn festival, is said to have continued for over 400 years and is a prefectural intangible folk cultural property. In the finale, two lions climb a ladder about 8 m tall and dance on it.",
+      "category": "festival",
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/event/detail_10877.html",
+      "more": ["https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/shichouson/chousei.html"],
+      "about": null,
+      "locationNote": "Source gives address 千葉県長生郡長生村岩沼1 (皇産霊神社)",
+      "verified": true
+    }
+  ],
+  "12426": [
+    {
+      "id": "12426-nagara-yokoana",
+      "title": { "ja": "長柄横穴群", "en": "Nagara cave tombs" },
+      "ja": "長柄横穴群は古墳時代の終わりに丘の斜面へ横に掘られた墓の集まりで、東上総に多い「高壇式」の代表例として平成7年に国の史跡になりました。",
+      "en": "The Nagara cave tombs were dug sideways into hillsides at the end of the Kofun period. As a leading example of the raised-platform type common in eastern Kazusa, they became a national historic site in 1995 (Heisei 7).",
+      "category": "history",
+      "period": { "ja": "平成7年指定", "en": "designated 1995" },
+      "sourceName": "長柄町デジタルアーカイブ",
+      "sourceUrl": "https://adeac.jp/nagara-town/texthtml/d100020/mp000020-100020/ht100020",
+      "more": ["https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/shichouson/nagara.html"],
+      "about": null,
+      "locationNote": "Prefectural list gives location 長生郡長柄町徳増; source is the town's own digital archive",
+      "verified": true
+    },
+    {
+      "id": "12426-suisutei",
+      "title": { "ja": "旧スイス大使館「翠州亭」", "en": "The former Swiss embassy" },
+      "ja": "長柄町上野の翠州亭は、実業家の別邸として建てられた数寄屋風の和風邸宅で、現在地に移される前はスイス大使館として使われていました。国の登録有形文化財です。",
+      "en": "Suisu-tei in Nagara's Kamino district is a refined sukiya-style Japanese mansion built as a businessman's villa; before being moved here it served as the Swiss embassy. It is a nationally registered tangible cultural property.",
+      "category": "architecture",
+      "sourceName": "長柄町デジタルアーカイブ",
+      "sourceUrl": "https://adeac.jp/nagara-town/texthtml/d100020/mp000020-100020/ht100050",
+      "more": ["https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/shichouson/nagara.html"],
+      "about": null,
+      "locationNote": "Source gives address 長生郡長柄町上野527-2",
+      "verified": true
+    }
+  ],
+  "12441": [
+    {
+      "id": "12441-honda-tadakatsu",
+      "title": { "ja": "本多忠勝の城", "en": "Honda Tadakatsu's castle" },
+      "ja": "大多喜城は1590年に本多忠勝が入城して以降、譜代大名の居城となりました。本丸跡に再建された天守は県立中央博物館の分館で、周囲の約250本の桜も名物です。",
+      "en": "From 1590, when Honda Tadakatsu entered it, Otaki Castle was the seat of hereditary daimyo. The rebuilt keep on the main-bailey site is a branch of the prefectural museum, ringed by about 250 cherry trees.",
+      "category": "history",
+      "period": { "ja": "1590年", "en": "1590" },
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/spot/detail_10437.html",
+      "more": [],
+      "about": "Q2968402",
+      "locationNote": null,
+      "verified": true
+    }
+  ],
+  "12421": [
+    {
+      "id": "12421-junisha-matsuri",
+      "title": { "ja": "上総十二社祭り", "en": "Kazusa Junisha Festival" },
+      "ja": "毎年9月の上総十二社祭りでは、玉前神社などの5社9基の神輿が釣ヶ崎海岸の祭場に集まります。約2,500人の男衆が神輿を担いで波打ち際を駆け、「裸祭り」とも呼ばれます。807年頃に始まったとされます。",
+      "en": "Every September, nine portable shrines from five shrines, including Tamasaki Shrine, gather at Tsurigasaki Beach for the Kazusa Junisha Festival. About 2,500 men carry them along the surf line, giving it the nickname \"naked festival\". It is said to date back to around 807.",
+      "category": "festival",
+      "period": { "ja": "807年頃〜", "en": "c. 807 onward" },
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/event/detail_10861.html",
+      "more": [],
+      "about": "Q55524061",
+      "locationNote": "Event held at 玉前神社 and 釣ヶ崎海岸 in 一宮町 (address given on the source page)",
+      "verified": true
+    }
+  ],
+  "12422": [
+    {
+      "id": "12422-myorakuji-dainichi",
+      "title": { "ja": "妙楽寺の大日如来", "en": "Myorakuji's Dainichi Buddha" },
+      "ja": "妙楽寺に伝わる木造大日如来坐像は、昭和16年に国の重要文化財に指定されました。寺と日吉神社を包む妙楽寺の森も県の天然記念物です。",
+      "en": "The wooden seated Dainichi Nyorai statue at Myorakuji temple was designated a national Important Cultural Property in 1941 (Showa 16). The surrounding Myorakuji forest, shared with Hiyoshi Shrine, is a prefectural natural monument.",
+      "category": "history",
+      "period": { "ja": "昭和16年指定", "en": "designated 1941" },
+      "sourceName": "千葉県教育委員会 睦沢町の指定文化財",
+      "sourceUrl": "https://www.pref.chiba.lg.jp/kyouiku/bunkazai/shitei/shichouson/mutsusawa.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Prefectural list of designated cultural properties for 睦沢町; location given as 睦沢町妙楽寺500",
+      "verified": true
+    }
+  ],
+  "12424": [
+    {
+      "id": "12424-shirako-onion",
+      "title": { "ja": "白子たまねぎ", "en": "Shirako onions" },
+      "ja": "白子町はたまねぎの産地で、「白子たまねぎ」はみずみずしく辛みが少なく甘いのが特徴です。5月には町内の農家でたまねぎ狩りを体験できます。",
+      "en": "Shirako is an onion-growing town; its Shirako onions are known for being juicy, mild and sweet. In May, visitors can pick their own onions at local farms.",
+      "category": "food",
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/corporate/material/detail_12601.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Source lists farms within 白子町, contact 白子町産業課",
+      "verified": true
+    }
+  ],
+  "12427": [
+    {
+      "id": "12427-kasamori-kannon",
+      "title": { "ja": "笠森観音", "en": "Kasamori Kannon" },
+      "ja": "笠森観音の観音堂は山頂の大岩の上に建つ四方懸造のお堂で、国の重要文化財です。1028年に後一条天皇の勅願で建立されたとされ、坂東三十三観音の第三十一番札所です。",
+      "en": "Kasamori Kannon's hall stands on a huge rock at the top of a hill, propped up on all four sides in the rare shiho-kakezukuri style; it is a national Important Cultural Property. It is said to have been built in 1028 at the wish of Emperor Go-Ichijo and is stop 31 on the Bando 33 Kannon pilgrimage.",
+      "category": "architecture",
+      "period": { "ja": "1028年", "en": "1028" },
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/spot/detail_10302.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Source gives address 千葉県長生郡長南町笠森302",
+      "verified": true
+    }
+  ],
+  "12443": [
+    {
+      "id": "12443-san-francisco-wreck",
+      "title": { "ja": "メキシコ記念塔", "en": "The Mexico Monument" },
+      "ja": "1609年、ドン・ロドリゴらを乗せたサンフランシスコ号が岩和田海岸沖で遭難し、地元の人々の救助で317名が助かりました。これが日本・メキシコ・スペインの交流の始まりとされ、記念碑「メキシコ塔」が建っています。",
+      "en": "In 1609 the galleon San Francisco, carrying Don Rodrigo, governor of the Spanish Philippines, was wrecked off Iwawada; local people rescued 317 of those aboard. This is regarded as the start of ties between Japan, Mexico and Spain, commemorated by the \"Mexico Tower\" monument.",
+      "category": "history",
+      "period": { "ja": "1609年", "en": "1609" },
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/spot/detail_10474.html",
+      "more": [],
+      "about": null,
+      "locationNote": "Source gives address 千葉県夷隅郡御宿町岩和田702",
+      "verified": true
+    }
+  ],
+  "12463": [
+    {
+      "id": "12463-hishikawa-moronobu",
+      "title": { "ja": "浮世絵の祖・菱川師宣", "en": "Hishikawa Moronobu" },
+      "ja": "「見返り美人図」で知られる浮世絵師・菱川師宣は鋸南町保田の生まれです。江戸で版本の挿絵を一枚の絵として独立させたことが浮世絵版画の始まりとされ、町には菱川師宣記念館があります。",
+      "en": "Hishikawa Moronobu, the ukiyo-e artist famous for Beauty Looking Back, was born in Hota, Kyonan. In Edo he turned book illustrations into stand-alone prints, regarded as the beginning of ukiyo-e prints; the town has a museum dedicated to him.",
+      "category": "people",
+      "sourceName": "ちば観光ナビ（千葉県観光物産協会）",
+      "sourceUrl": "https://maruchiba.jp/spot/detail_10454.html",
+      "more": [],
+      "about": "Q122801794",
+      "locationNote": "Museum address 千葉県安房郡鋸南町吉浜516",
+      "verified": true
+    }
+  ]
+}

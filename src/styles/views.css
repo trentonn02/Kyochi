@@ -1938,6 +1938,16 @@
   fill: #000;
   fill-opacity: var(--context-o, 0.3);
 }
+.stroke-preview .sp-context-line {
+  fill: none;
+  stroke: color-mix(in srgb, color-mix(in srgb, var(--map-stroke) 35%, var(--ink)) 70%, #fff);
+  stroke-width: calc(1.6px * var(--border-k, 1));
+  stroke-opacity: min(1, calc(var(--context-o, 0.3) / 0.3));
+}
+/* coloured place names (question): only the name itself is coloured; the ending (市・町・村・区) stays plain */
+.q-name .pn-suffix {
+  color: var(--ink);
+}
 .outline-block {
   display: flex;
   flex-direction: column;

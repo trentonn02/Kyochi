@@ -71,8 +71,11 @@ if (!process.argv.includes('--curated-only')) for (const [id, w] of want) {
   // a ward record also confirms its designated city, and vice versa
   const expand = new Set(found.flatMap((c) => [c, byCode.get(c)?.parent].filter(Boolean)));
   const claimed = [...w.units];
-  const confirmed = claimed.filter((c) => expand.has(c) || (byCode.get(c)?.children ?? []).some((k) => expand.has(k)));
-  checks[id] = { ok: confirmed.length > 0, units: confirmed, claimed, official: found, section: rec.section, name: rec.name, type1: rec.type1, special: rec.special, date: rec.date, specialDate: rec.specialDate, year: rec.year, loc: rec.loc };
+  // a ward claim is consistent with an official record that only names the city
+  const confirmed = claimed.filter((c) => expand.has(c) || (byCode.get(c)?.children ?? []).some((k) => expand.has(k)) || found.includes(byCode.get(c)?.parent));
+  // parts we could not resolve (often pre-merger names such as 安土町) — such records never cause a drop
+  const unresolved = rec.loc.split(/[、,，・]/).filter((x) => x.trim() && !resolveMany(x, pcs).length).length;
+  checks[id] = { ok: confirmed.length > 0, units: confirmed, claimed, official: found, unresolved, section: rec.section, name: rec.name, type1: rec.type1, special: rec.special, date: rec.date, specialDate: rec.specialDate, year: rec.year, loc: rec.loc };
   confirmed.length ? ok++ : bad++;
 }
 if (!process.argv.includes('--curated-only')) fs.writeFileSync(path.join(WORK, 'official-checks.json'), JSON.stringify(checks));

@@ -17,13 +17,25 @@ export function Ruby({ text, reading, show }: { text: string; reading: string | 
   );
 }
 
+/** The administrative ending is wrapped in .pn-suffix so coloured names can keep it plain (東村山|市). */
 function SplitRuby({ name, stem, suffix, show }: { name: string; stem: string | null; suffix: string | null; show: boolean }) {
-  if (stem == null || suffix == null) return <Ruby text={name} reading={null} show={false} />;
+  if (stem == null || suffix == null) {
+    if (/[都道府県市町村区]$/.test(name) && name.length > 1)
+      return (
+        <>
+          {name.slice(0, -1)}
+          <span className="pn-suffix">{name.slice(-1)}</span>
+        </>
+      );
+    return <Ruby text={name} reading={null} show={false} />;
+  }
   if (!suffix) return <Ruby text={name} reading={stem} show={show} />;
   return (
     <>
       <Ruby text={name.slice(0, -1)} reading={stem} show={show} />
-      <Ruby text={name.slice(-1)} reading={suffix} show={show} />
+      <span className="pn-suffix">
+        <Ruby text={name.slice(-1)} reading={suffix} show={show} />
+      </span>
     </>
   );
 }

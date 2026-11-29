@@ -1,0 +1,107 @@
+{
+  "_comment": "Curated facts for 北海道 part 7, written in our own words from the cited sources.",
+  "01546": [
+    {
+      "id": "01546-kaminoko-ike",
+      "title": { "ja": "神の子池", "en": "Kaminoko Pond" },
+      "ja": "神の子池は摩周湖の地下水でできたと言われる青く澄んだ池で、1日に12,000トンもの水が湧き出しています。水温は一年中8℃ほどと低いため、沈んだ倒木が腐らずに残っています。",
+      "en": "Kaminoko Pond is said to be fed by groundwater from Lake Mashu, with about 12,000 tonnes of water welling up every day. The water stays at around 8°C all year, so fallen trees lie on the bottom without rotting.",
+      "category": "nature",
+      "sourceName": "清里町",
+      "sourceUrl": "https://www.town.kiyosato.hokkaido.jp/tourism/?content=1055",
+      "more": [],
+      "about": null,
+      "locationNote": "official site of 清里町 lists the pond as a sightseeing spot in the town",
+      "verified": true
+    }
+  ],
+  "01547": [
+    {
+      "id": "01547-genseikaen-burning",
+      "title": { "ja": "原生花園の火入れ", "en": "Burning the Koshimizu Flower Garden" },
+      "ja": "小清水原生花園では、植生を回復させるため毎年5月初旬の早朝に火入れ（野焼き）が行われています。北海道大学の調査を経て1993年に始まり、66ヘクタールの区域を4区画に分けて順に焼いています。",
+      "en": "Every early May, before dawn, parts of the Koshimizu Natural Flower Garden are deliberately burned to restore its wildflowers. The practice began in 1993 after a Hokkaido University study; the 66-hectare area is split into four sections burned in rotation.",
+      "category": "nature",
+      "period": { "ja": "1993年〜", "en": "since 1993" },
+      "sourceName": "小清水町",
+      "sourceUrl": "https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00007077.html",
+      "more": [],
+      "about": null,
+      "locationNote": "official site of 小清水町 describing the town's own annual burn at 小清水原生花園",
+      "verified": true
+    }
+  ],
+  "01550": [
+    {
+      "id": "01550-oke-craft",
+      "title": { "ja": "オケクラフト", "en": "Oke Craft" },
+      "ja": "置戸町の木工品「オケクラフト」は1983年に生まれた地域ブランドで、エゾマツなど道産材を使った器が中心です。デザイナーの秋岡芳夫の提案から生まれた白い器が知られています。",
+      "en": "Oke Craft, a local woodcraft brand born in 1983, makes tableware mainly from Hokkaido timber such as Yezo spruce. Its pale wooden bowls grew out of a proposal by designer Yoshio Akioka.",
+      "category": "craft",
+      "period": { "ja": "1983年〜", "en": "since 1983" },
+      "sourceName": "北海道観光振興機構 HOKKAIDO LOVE!",
+      "sourceUrl": "https://www.visit-hokkaido.jp/spot/detail_12274.html",
+      "more": [],
+      "about": null,
+      "locationNote": "the Oke Craft Center described on the page is at 置戸町字置戸439-4",
+      "verified": true
+    }
+  ],
+  "01552": [
+    {
+      "id": "01552-horoiwa-view",
+      "title": { "ja": "幌岩山", "en": "Mt. Horoiwa" },
+      "ja": "サロマ湖沿岸のほぼ中央にそびえる標高376メートルの幌岩山は、周りに高い山がないため眺めが抜群で、山上のサロマ湖展望台から湖全体を見渡せます。",
+      "en": "Mt. Horoiwa, 376 m high and standing near the middle of Lake Saroma's shore, has no taller peaks around it, so the Lake Saroma Observatory on top looks out over the whole lake.",
+      "category": "landmark",
+      "sourceName": "佐呂間町",
+      "sourceUrl": "https://www.town.saroma.hokkaido.jp/kakuka/keizaika/tenboudai.html",
+      "more": [],
+      "about": null,
+      "locationNote": "official site of 佐呂間町 describing its own observatory",
+      "verified": true
+    }
+  ],
+  "01559": [
+    {
+      "id": "01559-tulip-park",
+      "title": { "ja": "かみゆうべつチューリップ公園", "en": "Kamiyubetsu Tulip Park" },
+      "ja": "かみゆうべつチューリップ公園では、約7ヘクタールの丘に約200品種・約70万本のチューリップが咲きます。オランダ風車の形をした展望台から花畑を一望でき、球根ごと掘り取って持ち帰ることもできます。",
+      "en": "At Kamiyubetsu Tulip Park, some 700,000 tulips of about 200 varieties cover a hill of about 7 hectares. A Dutch-windmill lookout gives a view over the fields, and visitors can dig up tulips, bulbs and all, to take home.",
+      "category": "nature",
+      "sourceName": "北海道観光振興機構 HOKKAIDO LOVE!",
+      "sourceUrl": "https://www.visit-hokkaido.jp/spot/detail_11295.html",
+      "more": [],
+      "about": null,
+      "locationNote": "page gives the park's address as 湧別町上湧別屯田市街地358-1",
+      "verified": true
+    }
+  ],
+  "01584": [
+    {
+      "id": "01584-irie-shell-mound",
+      "title": { "ja": "入江貝塚", "en": "Irie Shell Mound" },
+      "ja": "入江貝塚の断面では貝殻よりも骨が目立ち、オットセイやイルカ、シカなどの骨が含まれています。ここに暮らした人々は貝よりも肉や魚を多く食べていたと考えられます。",
+      "en": "In the cross-section of the Irie shell mound, bones stand out more than shells — fur seal, dolphin, deer and more. The people who lived here seem to have eaten more meat and fish than shellfish.",
+      "category": "history",
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00498.html",
+      "more": [],
+      "about": "Q123130219",
+      "verified": true
+    },
+    {
+      "id": "01584-takasago-skeletons",
+      "title": { "ja": "高砂貝塚の人骨", "en": "Skeletons of the Takasago Site" },
+      "ja": "日本の土は酸性のため先史時代の人骨はめったに残りませんが、紀元前約900年の墓地である高砂貝塚では、貝殻や骨の炭酸カルシウムのおかげで多くの骨格がそのまま見つかっています。",
+      "en": "Japan's acidic soil rarely preserves prehistoric bodies, but at the Takasago burial site (c. 900 BC) many skeletons were found intact, thanks to calcium carbonate from the shells and bones of the mound they were buried in.",
+      "category": "history",
+      "period": { "ja": "紀元前約900年", "en": "c. 900 BC" },
+      "sourceName": "観光庁 地域観光資源の多言語解説文データベース",
+      "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00499.html",
+      "more": [],
+      "about": "Q123130420",
+      "verified": true
+    }
+  ]
+}

@@ -35,7 +35,7 @@ export function resolveMany(text, prefHint = null) {
   const hints = [prefHint].flat().filter(Boolean);
   const out = new Set();
   let lastCity = null;
-  for (const part of text.split(/[、,，・／/]|及び|及|ほか/)) {
+  for (const part of text.split(/[、,，・／/]|及び|及|ほか|附/)) {
     const p0 = part.replace(/[\s　]/g, '');
     if (!p0) continue;
     // a facility name may precede the address (「埼玉県立○○博物館 埼玉県さいたま市…」): try the text from
@@ -43,7 +43,7 @@ export function resolveMany(text, prefHint = null) {
     const starts = [0];
     for (const n of Object.values(prefName)) for (let i = p0.indexOf(n); i >= 0; i = p0.indexOf(n, i + 1)) starts.push(i);
     let c = null, p = p0;
-    for (const s of [...new Set(starts)].sort((a, b) => b - a)) {
+    for (const s of [...new Set(starts)].sort((a, b) => a - b)) {
       for (const h of hints.length ? hints : [null]) if ((c = resolveAddress(p0.slice(s), h))) break;
       if (c) { p = p0.slice(s); break; }
     }

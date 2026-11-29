@@ -471,7 +471,13 @@ select.select {
 .atlas-map .context-pref {
   fill: #000;
   fill-opacity: var(--context-o, 0.3);
-  stroke: none;
+  /* their own outlines: the prefecture-outline colour made ~30% lighter, at full strength from the default
+     opacity (30%) up and fading out with the opacity below it */
+  stroke: color-mix(in srgb, color-mix(in srgb, var(--map-stroke) 35%, var(--ink)) 70%, #fff);
+  stroke-width: calc(1.6px * var(--border-k, 1));
+  stroke-opacity: min(1, calc(var(--context-o, 0.3) / 0.3));
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
 .atlas-map .hl {

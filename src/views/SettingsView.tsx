@@ -163,6 +163,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <div className="stroke-preview" aria-hidden>
             <svg viewBox="0 0 220 70" width="220" height="70">
               {settings.studyContext && <path className="sp-context" d="M0 58 C 60 48, 150 64, 220 53 L 220 70 L 0 70 Z" />}
+              {settings.studyContext && <path className="sp-context-line" d="M150 59 L 140 70" />}
               <path className="sp-muni" d="M10 35 C 50 20, 70 50, 110 35 M110 35 C 140 25, 170 45, 210 30 M110 35 L 105 52 M60 31 L 55 5" />
               <path className="sp-pref" d="M0 58 C 60 48, 150 64, 220 53" />
             </svg>

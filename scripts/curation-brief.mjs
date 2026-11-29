@@ -3,7 +3,7 @@
 // addressed there (ID, title, address, Japanese text). Large prefectures are split into parts of ~`--chars`.
 // A curator writes facts in their own words (see docs/fact-curation.md), then runs verify-facts + build-facts.
 //
-//   node scripts/curation-brief.mjs 26 [--max 900] [--chars 110000]
+//   node scripts/curation-brief.mjs 26 [--max 900] [--chars 110000] [--units 25]
 //   → data/work/briefs/26-p1.md, 26-p2.md, … and data/work/briefs/26.parts.json (units per part)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,7 +13,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const arg = (k, d) => (process.argv.includes(k) ? Number(process.argv[process.argv.indexOf(k) + 1]) : d);
 const pref = process.argv[2];
 if (!/^\d{2}$/.test(pref ?? '')) throw new Error('usage: node scripts/curation-brief.mjs <2-digit pref code>');
-const max = arg('--max', 900), chars = arg('--chars', 110000);
+const max = arg('--max', 900), chars = arg('--chars', 110000), maxUnits = arg('--units', 25);
 const readJson = (p, d = {}) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8').replace(/^﻿/, '')) : d);
 const entries = readJson(path.join(ROOT, 'data/raw/tagengo/entries.json'), []);
 const facts = readJson(path.join(ROOT, 'public/data/facts.json')).facts;
@@ -45,7 +45,7 @@ for (const u of units.filter((x) => x.pref === pref)) {
 const parts = [];
 let cur = null;
 for (const s of sections) {
-  if (!cur || (cur.len + s.md.length > chars && cur.codes.length)) parts.push((cur = { codes: [], md: '', len: 0 }));
+  if (!cur || ((cur.len + s.md.length > chars || cur.codes.length >= maxUnits) && cur.codes.length)) parts.push((cur = { codes: [], md: '', len: 0 }));
   cur.codes.push(s.code);
   cur.md += s.md;
   cur.len += s.md.length;

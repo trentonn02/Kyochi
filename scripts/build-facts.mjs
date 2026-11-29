@@ -224,7 +224,7 @@ for (const u of units) {
       else more.push(kuniSrc(x.it.kuni));
     }
     if (x.it.bunka) more.push(bunkaSrc(x.it.bunka));
-    if (chk && chk.ok === false && chk.official?.length) continue; // the official record places it elsewhere — drop
+    if (chk && chk.ok === false && chk.official?.length && !chk.unresolved) continue; // the official record places it elsewhere — drop
     const built = x.it.inc && /castle|temple|shrine|bridge|tower|pagoda|lighthouse|dam|building|church/.test(x.c) ? x.it.inc.slice(0, 4).replace(/^0+/, '') : null;
     const desig = officialOk ? officialYear(chk) : null;
     add(u.code, {
