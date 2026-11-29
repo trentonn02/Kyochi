@@ -6,6 +6,7 @@ import { StudyView } from '../views/StudyView';
 import { StatsView } from '../views/StatsView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
+import { useStudyIndicator } from './studyIndicator';
 import { isDesktop } from '../desktop/desktop';
 import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
@@ -71,6 +72,10 @@ export function App() {
 
 function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }) {
   const t = useT();
+  const { db, settings } = useApp();
+  // during a study session: the prefecture on screen, centred in the bar
+  const ind = useStudyIndicator();
+  const indPref = route.name === 'study' && ind ? db.pref(ind.pref) : null;
   const items: [Route['name'], string, Route][] = [
     ['home', t('navHome'), { name: 'home' }],
     ['study', t('navStudy'), { name: 'study' }],
@@ -79,11 +84,17 @@ function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }
   ];
   const active = route.name === 'pref' ? 'home' : route.name;
   return (
-    <header className={`nav${backToStudy ? ' has-back' : ''}`}>
+    <header className={`nav${backToStudy ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
         <span className="brand-mark">郷知</span>
         <span className="brand-roman">Kyouchi</span>
       </a>
+      {indPref && (
+        <div className="nav-now" aria-live="polite">
+          {ind!.random && <span className="nav-now-mode">{t('randomMode')}</span>}
+          <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
+        </div>
+      )}
       <nav>
         {/* opened from a study session: always reachable, however far down Settings is scrolled */}
         {backToStudy && (

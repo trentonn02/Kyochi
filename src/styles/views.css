@@ -1276,6 +1276,20 @@
   stroke: var(--ink-soft);
   stroke-width: 1.2;
 }
+/* coming days: scheduled reviews, drawn lighter than the days already studied */
+.heatmap rect.future {
+  fill-opacity: 0.5;
+}
+.heatmap rect:hover {
+  stroke: var(--ink-2);
+  stroke-width: 1;
+}
+/* progress map tooltip: next scheduled review */
+.tip-next {
+  margin-top: 3px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
 .heatmap-tip {
   position: absolute;
   transform: translate(-50%, -110%);
@@ -2288,6 +2302,25 @@
   .nav.has-back {
     justify-content: flex-end;
   }
+  /* study: the current prefecture takes the logo's place on the left */
+  .nav.has-now .brand {
+    display: none;
+  }
+  .nav.has-now .nav-now {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    gap: 0;
+    align-items: flex-start;
+  }
+  .nav.has-now .nav-now-pref {
+    font-size: 16px;
+    letter-spacing: 0.08em;
+  }
+  .nav.has-now .nav-now-mode {
+    font-size: 9.5px;
+    padding: 0 6px;
+  }
   /* study: a little more room for the answers, a little less for the map */
   .session {
     grid-template-rows: 46% 54%;
@@ -2350,4 +2383,36 @@
   .set-row input[type='range'] {
     max-width: 100%;
   }
+}
+
+/* study lobby: start + random study, and the study calendar for the chosen area */
+.lobby-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.random-btn {
+  border-color: var(--kin);
+  color: var(--ink);
+}
+.random-btn span {
+  color: var(--kin);
+  margin-right: 4px;
+}
+.random-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--kin) 10%, transparent);
+}
+.random-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.random-note {
+  margin-top: 8px;
+}
+.lobby-heatmap {
+  margin-top: 26px;
+}
+.lobby-heatmap .label-small {
+  margin-bottom: 8px;
 }

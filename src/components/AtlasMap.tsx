@@ -6,8 +6,8 @@
 // that unit lights up together.
 //
 // Remote islands (Tokyo's 伊豆諸島 / 小笠原諸島, see geo/islands.ts) are drawn at their true positions. The home view
-// fits the mainland only; the zoom range and pan area extend to every island, and islands too small to see at the
-// current zoom get a clickable ring marker.
+// fits the mainland only; the zoom range and pan area extend to every island, and the map can be panned freely over the
+// whole range of the islands.
 //
 // Zoom: the d3-zoom behaviour is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
 // current transform is kept in a ref, so hovering (which re-renders parents for tooltips) can never reset the zoom.
@@ -165,6 +165,25 @@ export function AtlasMap(props: AtlasMapProps) {
         [Math.min(-w * slack, ex[0] - w * 0.15), Math.min(-h * slack, ex[1] - h * 0.15)],
         [Math.max(w * (1 + slack), ex[2] + w * 0.15), Math.max(h * (1 + slack), ex[3] + h * 0.15)],
       ])
+      // maps with remote islands pan freely: any island can be brought to any side of the screen, as long as some
+      // part of the whole island range stays in view
+      .constrain(
+        hasIslands
+          ? (t, vp) => {
+              const [[vx0, vy0], [vx1, vy1]] = vp;
+              const m = 60;
+              const x0 = t.applyX(ex[0]), x1 = t.applyX(ex[2]), y0 = t.applyY(ex[1]), y1 = t.applyY(ex[3]);
+              const dx = x1 < vx0 + m ? vx0 + m - x1 : x0 > vx1 - m ? vx1 - m - x0 : 0;
+              const dy = y1 < vy0 + m ? vy0 + m - y1 : y0 > vy1 - m ? vy1 - m - y0 : 0;
+              return dx || dy ? t.translate(dx / t.k, dy / t.k) : t;
+            }
+          : (t, vp, te) => {
+              // d3's default: keep the view inside the translate extent
+              const dx0 = t.invertX(vp[0][0]) - te[0][0], dx1 = t.invertX(vp[1][0]) - te[1][0];
+              const dy0 = t.invertY(vp[0][1]) - te[0][1], dy1 = t.invertY(vp[1][1]) - te[1][1];
+              return t.translate(dx1 > dx0 ? (dx0 + dx1) / 2 : Math.min(0, dx0) || Math.max(0, dx1), dy1 > dy0 ? (dy0 + dy1) / 2 : Math.min(0, dy0) || Math.max(0, dy1));
+            }
+      )
       // Only real gestures zoom: wheel, primary-button drag, touch. Never pointer moves, never other buttons.
       .filter((ev: any) => {
         if (ev.type === 'dblclick') return false; // double-click is used for selecting, not zooming
@@ -317,7 +336,6 @@ export function AtlasMap(props: AtlasMapProps) {
             {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} />}
             <BaseLayer panel={panel} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
             <HighlightLayer panel={panel} geometry={props.geometry} highlights={highlights} />
-            {panel.islands.size > 0 && <IslandMarkers panel={panel} geometry={props.geometry} k={transform.k} highlights={highlights} resolve={resolve} />}
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
           </g>
           {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} />}
@@ -425,65 +443,6 @@ function HighlightLayer({ panel, geometry, highlights }: { panel: Panel; geometr
         const d = path(f as any);
         if (!d) return null;
         return <path key={h.kind + h.code} d={d} className={`hl hl-${h.kind}`} />;
-      })}
-    </g>
-  );
-}
-
-/**
- * Ring markers for island parts that are too small to see (or click) at the current zoom. Drawn inside the zoomed
- * group with a radius divided by the zoom, so they keep a constant on-screen size; nearby parts of one unit share
- * a ring. Each ring carries the unit's code, so hovering/clicking it is the same as hovering/clicking the island.
- */
-function IslandMarkers({ panel, geometry, k, highlights, resolve }: { panel: Panel; geometry: UnitGeometry; k: number; highlights: Highlight[]; resolve?: (c: string) => string | null }) {
-  const parts = useMemo(() => {
-    const path = geoPath(panel.proj);
-    const out: { c: string; x: number; y: number; size: number }[] = [];
-    for (const c of panel.codes) {
-      if (!panel.islands.has(c)) continue;
-      const f = geometry.units.get(c) as any;
-      if (!f) continue;
-      const polys: any[] = f.geometry.type === 'MultiPolygon' ? f.geometry.coordinates : [f.geometry.coordinates];
-      const mine: typeof out = [];
-      for (const poly of polys) {
-        const [[x0, y0], [x1, y1]] = path.bounds({ type: 'Polygon', coordinates: poly } as any);
-        if (!isFinite(x0)) continue;
-        mine.push({ c, x: (x0 + x1) / 2, y: (y0 + y1) / 2, size: Math.max(x1 - x0, y1 - y0) });
-      }
-      // bare rocks (a few % of the unit's main island) get no ring of their own
-      const top = Math.max(0, ...mine.map((m) => m.size));
-      out.push(...mine.filter((m) => m.size >= top * 0.1));
-    }
-    // biggest parts first, so a group's ring sits on its main island
-    return out.sort((a, b) => b.size - a.size);
-  }, [panel, geometry]);
-  const rings = useMemo(() => {
-    const R = 7; // on-screen radius (px)
-    const seen: { c: string; x: number; y: number }[] = [];
-    const visible = new Set<string>(); // units already readable on screen
-    for (const p of parts) if (p.size * k >= 10) visible.add(p.c);
-    for (const p of parts) {
-      if (p.size * k >= 10) continue;
-      const sx = p.x * k, sy = p.y * k;
-      // parts of a unit close to one of its visible islands, or to a ring already drawn, need no ring of their own
-      if (seen.some((s) => Math.hypot(s.x * k - sx, s.y * k - sy) < R * 3.2)) continue;
-      if (visible.has(p.c) && parts.some((q) => q.c === p.c && q.size * k >= 10 && Math.hypot(q.x * k - sx, q.y * k - sy) < 40)) continue;
-      seen.push(p);
-    }
-    return seen.map((s) => ({ ...s, r: R / k }));
-  }, [parts, k]);
-  const kindOf = (c: string) => {
-    const entity = resolve ? resolve(c) : c;
-    const order: HighlightKind[] = ['hover', 'reveal', 'selected', 'target', 'wrong', 'correct'];
-    let best: HighlightKind | null = null;
-    for (const h of highlights) if (h.code === entity || h.code === c) if (!best || order.indexOf(h.kind) > order.indexOf(best)) best = h.kind;
-    return best;
-  };
-  return (
-    <g className="island-markers">
-      {rings.map((r) => {
-        const kind = kindOf(r.c);
-        return <circle key={r.c + ':' + Math.round(r.x) + ',' + Math.round(r.y)} data-code={r.c} className={'island-marker' + (kind ? ' hl-' + kind : '')} cx={r.x} cy={r.y} r={r.r} />;
       })}
     </g>
   );

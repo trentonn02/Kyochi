@@ -197,6 +197,28 @@ export class Planner {
     return cardLevel(this.cards.get(code, 'recognize'), now) >= TYPED_THRESHOLD;
   }
 
+  /** Places that may appear in random study: every unit in scope that has been studied at least once. */
+  studied(): Unit[] {
+    return this.units.filter((u) => (this.cards.get(u.code, 'recognize')?.reps ?? 0) > 0);
+  }
+
+  /**
+   * Random study: a random studied place (anywhere in scope) in a random direction it has been practised in.
+   * Never new places; answers are recorded and scheduled like any other review.
+   */
+  randomNext(now = Date.now()): QuizItem | null {
+    const pool = this.studied();
+    if (!pool.length) return null;
+    const fresh = pool.filter((u) => !this.recent.includes(u.code));
+    const from = fresh.length ? fresh : pool;
+    const u = from[Math.floor(this.rng() * from.length)];
+    const canLocate = (this.cards.get(u.code, 'locate')?.reps ?? 0) > 0;
+    const item = canLocate && this.rng() < 0.5 ? this.make(u.code, 'locate', now) : this.make(u.code, 'recognize', now);
+    this.recent.push(u.code);
+    if (this.recent.length > 6) this.recent.shift();
+    return item;
+  }
+
   /** Extra practice when nothing is due: weakest seen units first. */
   private practiceAhead(now: number): QuizItem | null {
     const cands: { u: string; dir: Direction; r: number }[] = [];

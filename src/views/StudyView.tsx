@@ -17,6 +17,10 @@ import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
 import { ReviewLimits } from '../components/ReviewLimits';
 import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
+import { Heatmap } from '../components/Heatmap';
+import { dueByDay, reviewsByDay } from '../stats/stats';
+import { setStudyIndicator } from '../app/studyIndicator';
+import type { ReviewLog } from '../srs/types';
 
 export function parseScope(s: string | undefined): Scope | null {
   if (!s) return null;
@@ -31,21 +35,40 @@ export function StudyView({ scopeParam, active = true }: { scopeParam?: string; 
   const { settings } = useApp();
   const initial = parseScope(scopeParam) ?? settings.defaultScope;
   const [scope, setScope] = useState<Scope>(initial);
-  const [running, setRunning] = useState(false);
+  // null = lobby; 'scope' = the chosen area; 'random' = random questions from every studied place in Japan
+  const [running, setRunning] = useState<null | 'scope' | 'random'>(null);
   useEffect(() => {
     const p = parseScope(scopeParam);
     if (p) setScope(p);
   }, [scopeParam]);
-  if (!running) return <StudyLobby scope={scope} setScope={setScope} onStart={() => setRunning(true)} />;
-  return <Session scope={scope} active={active} onExit={() => setRunning(false)} />;
+  if (!running) return <StudyLobby scope={scope} setScope={setScope} onStart={() => setRunning('scope')} onRandom={() => setRunning('random')} />;
+  return <Session scope={running === 'random' ? JAPAN : scope} random={running === 'random'} active={active} onExit={() => setRunning(null)} />;
 }
 
+const JAPAN: Scope = { type: 'japan' };
+
 // ------------------------------------------------------------------ lobby
-function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: Scope) => void; onStart: () => void }) {
+function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setScope: (s: Scope) => void; onStart: () => void; onRandom: () => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
-  useProgressVersion();
+  const version = useProgressVersion();
   const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope, settings, progress, facts]);
+  // random study: every place studied at least once, anywhere in Japan
+  const randomCount = useMemo(() => new Planner(db, JAPAN, settings, progress, 1, facts.order).studied().length, [db, settings, progress, facts, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  // study calendar for the chosen area: answers so far, and reviews scheduled for the coming weeks
+  const [logs, setLogs] = useState<ReviewLog[]>([]);
+  useEffect(() => {
+    let alive = true;
+    progress.logs().then((l) => alive && setLogs(l));
+    return () => {
+      alive = false;
+    };
+  }, [progress, version]);
+  const unitSet = useMemo(() => new Set(planner.units.map((u) => u.code)), [planner]);
+  const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
+  const due = useMemo(() => dueByDay(planner.units, progress), [planner, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const ja = settings.lang === 'ja';
+  const areaName = scope.type === 'pref' ? (ja ? db.pref(scope.code)!.name : db.pref(scope.code)!.en) : scope.type === 'region' ? (ja ? db.region(scope.id)!.name : db.region(scope.id)!.en) : ja ? '全国' : 'All of Japan';
   const s = planner.summary();
   const mastery = planner.units.length ? planner.units.reduce((a, u) => a + progress.level(u.code), 0) / (planner.units.length * 5) : 0;
   return (
@@ -71,18 +94,30 @@ function StudyLobby({ scope, setScope, onStart }: { scope: Scope; setScope: (s: 
           <div className="label-small">{t('sessionSettings')}</div>
           <ReviewLimits pref={scope.type === 'pref' ? scope.code : null} />
         </div>
-        {s.total === 0 ? (
-          <p className="muted">{t('emptyScope')}</p>
-        ) : (
-          <button className="btn primary big" onClick={onStart}>
-            {t('start')}
+        <div className="lobby-actions">
+          {s.total === 0 ? (
+            <p className="muted">{t('emptyScope')}</p>
+          ) : (
+            <button className="btn primary big" onClick={onStart}>
+              {t('start')}
+            </button>
+          )}
+          <button className="btn big random-btn" onClick={onRandom} disabled={randomCount === 0} title={randomCount ? t('randomStudyNote', { n: randomCount }) : t('randomEmpty')}>
+            <span aria-hidden>⤨</span> {t('randomStudy')}
           </button>
-        )}
+        </div>
+        <p className="muted small random-note">{randomCount ? t('randomStudyNote', { n: randomCount }) : t('randomEmpty')}</p>
         <ActivePrefs scope={scope} onPick={(code) => {
           const sc: Scope = { type: 'pref', code };
           setScope(sc);
           history.replaceState(null, '', `#/study/${scopeKey(sc)}`);
         }} />
+        <section className="lobby-heatmap">
+          <div className="label-small">
+            {t('heatmap')} · {areaName}
+          </div>
+          <Heatmap counts={heat} due={due} />
+        </section>
         <p className="lobby-note">
           {settings.lang === 'ja'
             ? '初めての区域は、まず場所と名前を確認してから四択で覚えます。新しい区域は少しずつ復習の間に混ざって出てきます。慣れてきたら地図上で場所を答える問題が加わり、二つの方向は別々に記録されます。'
@@ -208,7 +243,7 @@ function useFloatCard(enabled: boolean) {
 // ------------------------------------------------------------------ session
 type Phase = { item: QuizItem; shownAt: number; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string } };
 
-function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onExit: () => void }) {
+function Session({ scope, random = false, active, onExit }: { scope: Scope; random?: boolean; active: boolean; onExit: () => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
   const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -222,7 +257,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
 
   const advance = useCallback(
     (practiceAhead = practice) => {
-      const item = planner.next(Date.now(), { practiceAhead });
+      const item = random ? planner.randomNext(Date.now()) : planner.next(Date.now(), { practiceAhead });
       if (!item) {
         setDone(true);
         setPhase(null);
@@ -239,7 +274,8 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   useEffect(() => advance(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const unit = phase ? db.unit(phase.item.unit)! : null;
-  const mapPrefs = unit ? mapPrefsFor(db, scope, unit) : null;
+  // random study shows each question's own prefecture
+  const mapPrefs = unit ? (random ? [unit.pref] : mapPrefsFor(db, scope, unit)) : null;
   const mapKey = mapPrefs?.join(',');
   useEffect(() => {
     if (!mapPrefs) return;
@@ -266,7 +302,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       // extra practice is real recall too, so it is recorded and scheduled like any other review
       // each prefecture can have its own retention target
       const retention = reviewFor(settings, target.pref).desiredRetention;
-      await progress.answer(item.unit, dir, grade, { responseMs: Date.now() - phase.shownAt, scope: scopeKey(scope) }, { ...DEFAULT_OPTIONS, desiredRetention: retention });
+      await progress.answer(item.unit, dir, grade, { responseMs: Date.now() - phase.shownAt, scope: random ? 'random' : scopeKey(scope) }, { ...DEFAULT_OPTIONS, desiredRetention: retention });
       planner.noteAnswered();
       const levelAfter = progress.level(item.unit);
       play(correct ? (levelAfter > levelBefore && levelAfter >= 3 ? 'levelUp' : 'correct') : 'incorrect');
@@ -274,7 +310,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
       setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed } });
       busy.current = false;
     },
-    [phase, db, progress, planner, facts, scope, settings]
+    [phase, db, progress, planner, facts, scope, settings, random]
   );
 
   const next = useCallback(() => {
@@ -295,6 +331,11 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
   // time spent in the review screen, attributed to the current question's prefecture. Counts only while the
   // session is on screen, the window is visible and focused, and there was input in the last 2 minutes.
   const timePref = unit?.pref ?? null;
+  // the prefecture on screen, shown centred in the top bar
+  useEffect(() => {
+    setStudyIndicator(active && timePref ? { pref: timePref, random } : null);
+  }, [active, timePref, random]);
+  useEffect(() => () => setStudyIndicator(null), []);
   useEffect(() => {
     if (!active || !timePref) return;
     let last = Date.now();
@@ -396,7 +437,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
               ← {t('endSession')}
             </button>
             <UiScale />
-            {practice ? (
+            {practice || random ? (
               <div className="session-count">∞</div>
             ) : (
               // remaining today, like Anki: new · learning · due
@@ -408,7 +449,7 @@ function Session({ scope, active, onExit }: { scope: Scope; active: boolean; onE
             )}
           </div>
           <div className="session-progress">
-            <span style={{ width: `${practice ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
+            <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
           <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} />
         </div>

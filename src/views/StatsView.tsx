@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
@@ -10,6 +10,7 @@ import { UnitInfo } from '../components/UnitInfo';
 import { UnitTooltip } from './PrefectureView';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { play } from '../sound/sound';
+import { Heatmap, useWidth } from '../components/Heatmap';
 import {
   activitySeries,
   difficultyFromLogs,
@@ -21,6 +22,8 @@ import {
   prefRanking,
   regionRanking,
   reviewsByDay,
+  dueByDay,
+  nextDue,
   summarize,
   type ActivityBucket,
   type CatFilter,
@@ -28,7 +31,6 @@ import {
   type Ranked,
 } from '../stats/stats';
 import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscribeStudyTime, totalStudyTime, type StudyTime } from '../stats/studyTime';
-import { localDate } from '../srs/progress';
 import type { ReviewLog } from '../srs/types';
 import type { Snapshot } from '../storage/store';
 
@@ -145,6 +147,7 @@ export function StatsView() {
   const reviewed = useMemo(() => mostReviewedFromLogs(plogs, 8), [plogs]);
   const activity = useMemo(() => activitySeries(plogs, period, timeByDay), [plogs, period, timeByDay]);
   const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
+  const dueDays = useMemo(() => dueByDay(units, progress), [units, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ja = settings.lang === 'ja';
   const prefName = (c: string) => (ja ? db.pref(c)!.name : db.pref(c)!.en);
@@ -191,6 +194,7 @@ export function StatsView() {
               <UnitTooltip unit={hu} x={hover.x} y={hover.y} />
               <div className="tooltip" style={{ left: Math.min(hover.x + 16, window.innerWidth - 300), top: hover.y + 104, minWidth: 0 }}>
                 <span className="swatch" style={{ background: LEVEL_COLORS[progress.level(hu.code)] }} /> {t(`level${progress.level(hu.code)}` as any)}
+                <NextDue code={hu.code} />
               </div>
             </div>
           )}
@@ -272,7 +276,7 @@ export function StatsView() {
             </div>
           }
         >
-          {actView === 'heatmap' ? <Heatmap counts={heat} /> : <ActivityChart data={activity} daily={period === '30d'} />}
+          {actView === 'heatmap' ? <Heatmap counts={heat} due={dueDays} /> : <ActivityChart data={activity} daily={period === '30d'} />}
         </Panel>
 
         <div className="stats-panels">
@@ -341,6 +345,27 @@ export function StatsView() {
   );
 }
 
+/** "Next review: Dec 3" for a hovered place (nothing for places not studied yet). */
+function NextDue({ code }: { code: string }) {
+  const { progress, settings } = useApp();
+  const t = useT();
+  const due = nextDue(code, progress);
+  if (due == null) return null;
+  const now = Date.now();
+  const ja = settings.lang === 'ja';
+  const d = new Date(due);
+  const sameYear = d.getFullYear() === new Date(now).getFullYear();
+  const date =
+    due <= now
+      ? t('nextDueNow')
+      : d.toDateString() === new Date(now).toDateString()
+        ? t('nextDueToday')
+        : ja
+        ? `${sameYear ? '' : d.getFullYear() + '年'}${d.getMonth() + 1}月${d.getDate()}日`
+        : d.toLocaleDateString('en', { month: 'short', day: 'numeric', ...(sameYear ? {} : { year: 'numeric' }) });
+  return <div className="tip-next">{t('nextDue', { d: date })}</div>;
+}
+
 function Kpi({ n, of, label, big }: { n: number | string; of?: number; label: string; big?: boolean }) {
   return (
     <div className={`kpi ${big ? 'big' : ''}`}>
@@ -391,20 +416,6 @@ function BarsIcon() {
       {[5, 9, 3, 11, 7].map((h, i) => <rect key={i} x={i * 3.2} y={12 - h} width="2.4" height={h} rx="0.5" fill="currentColor" />)}
     </svg>
   );
-}
-
-/** Width of an element in CSS px (re-measured on resize). */
-function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] {
-  const ref = useRef<T>(null);
-  const [w, setW] = useState(0);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const ro = new ResizeObserver(([e]) => setW(Math.round(e.contentRect.width)));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-  return [ref, w];
 }
 
 function Panel({ title, children, wide, actions, className }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode; className?: string }) {
@@ -477,108 +488,6 @@ function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean
           {d.ms > 0 && ` · ${formatDuration(d.ms, settings.lang)}`}
         </div>
       )}
-    </div>
-  );
-}
-
-/**
- * Anki-style study calendar: the last 53 weeks, one cell per day (columns = weeks, Sunday on top),
- * coloured by the number of answers that day.
- */
-function Heatmap({ counts }: { counts: Map<string, number> }) {
-  const { settings } = useApp();
-  const t = useT();
-  const [hov, setHov] = useState<{ d: string; n: number; x: number; y: number } | null>(null);
-  const ja = settings.lang === 'ja';
-  const today = new Date();
-  today.setHours(12, 0, 0, 0);
-  const start = new Date(today);
-  start.setDate(start.getDate() - 7 * 52 - today.getDay()); // Sunday, 52 full weeks back
-  const days: { d: string; n: number; col: number; row: number; month: number; date: number }[] = [];
-  for (let i = 0, cur = new Date(start); cur <= today; i++, cur.setDate(cur.getDate() + 1)) {
-    const d = localDate(cur.getTime());
-    days.push({ d, n: counts.get(d) ?? 0, col: Math.floor(i / 7), row: cur.getDay(), month: cur.getMonth(), date: cur.getDate() });
-  }
-  const studied = days.filter((x) => x.n > 0);
-  const max = Math.max(1, ...days.map((x) => x.n));
-  // 4 intensity steps scaled to this learner's busiest day
-  const shade = (n: number) => (n === 0 ? 0 : n <= max * 0.25 ? 1 : n <= max * 0.5 ? 2 : n <= max * 0.75 ? 3 : 4);
-  const fills = ['var(--heat-0)', 'var(--heat-1)', 'var(--heat-2)', 'var(--heat-3)', 'var(--heat-4)'];
-  // streaks (a day with no answers yet today doesn't break the current streak)
-  let best = 0, run = 0;
-  for (const x of days) {
-    run = x.n > 0 ? run + 1 : 0;
-    best = Math.max(best, run);
-  }
-  let now = 0;
-  for (let i = days.length - 1; i >= 0; i--) {
-    if (days[i].n > 0) now++;
-    else if (i === days.length - 1) continue;
-    else break;
-  }
-  // compact: cells sized so the year fits the (narrow) panel width, between 6 and 13 px per day
-  const [wrap, width] = useWidth<HTMLDivElement>();
-  const L = 24, T = 16;
-  const cols = days[days.length - 1].col + 1;
-  const C = Math.max(6, Math.min(13, Math.floor(((width || 400) - L) / cols)));
-  const G = Math.max(2, Math.round(C * 0.18));
-  const W = L + cols * C, H = T + 7 * C;
-  const monthNames = ja ? ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'] : ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const dayNames = ja ? ['', '月', '', '水', '', '金', ''] : ['', 'Mon', '', 'Wed', '', 'Fri', ''];
-  return (
-    <div className="heatmap" ref={wrap}>
-      <div className="heatmap-scroll">
-        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
-          {days
-            .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
-            .map((x) => (
-              <text key={'m' + x.d} x={L + x.col * C} y={T - 6} className="tick">
-                {monthNames[x.month]}
-              </text>
-            ))}
-          {dayNames.map((n, r) =>
-            n ? (
-              <text key={'d' + r} x={0} y={T + r * C + (C - G) / 2 + 3.5} className="tick">
-                {n}
-              </text>
-            ) : null
-          )}
-          {days.map((x) => (
-            <rect
-              key={x.d}
-              x={L + x.col * C}
-              y={T + x.row * C}
-              width={C - G}
-              height={C - G}
-              rx={Math.max(2, C * 0.16)}
-              fill={fills[shade(x.n)]}
-              className={x.d === localDate(Date.now()) ? 'today' : ''}
-              onMouseEnter={(e) => {
-                const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect();
-                const b = e.currentTarget.getBoundingClientRect();
-                setHov({ d: x.d, n: x.n, x: b.left - r.left + b.width / 2, y: b.top - r.top });
-              }}
-            />
-          ))}
-        </svg>
-        {hov && (
-          <div className="heatmap-tip" style={{ left: hov.x, top: hov.y }}>
-            {t('hmTip', { d: hov.d.replace(/-/g, '/'), n: hov.n })}
-          </div>
-        )}
-      </div>
-      <div className="heatmap-foot small">
-        <span>{t('daysStudied', { n: studied.length, of: days.length, pct: `${Math.round((studied.length / days.length) * 100)}%` })}</span>
-        <span>{t('streakNow', { n: now })}</span>
-        <span>{t('streakBest', { n: best })}</span>
-        <span className="heatmap-legend">
-          {t('heatmapLess')}
-          {fills.map((f, i) => (
-            <i key={i} style={{ background: f }} />
-          ))}
-          {t('heatmapMore')}
-        </span>
-      </div>
     </div>
   );
 }

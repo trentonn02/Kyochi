@@ -212,3 +212,26 @@ describe('distractors', () => {
     expect(opts.every((o) => db.unit(o)!.parent === '01100')).toBe(true);
   });
 });
+
+describe('random study', () => {
+  it('only asks places studied at least once, from anywhere in Japan, and never introduces new ones', () => {
+    const cards = new MemCards();
+    const now = Date.now();
+    const studied = ['13101', '27100', '01100', '47201'].filter((c) => db.unit(c));
+    for (const c of studied) cards.answer(c, 'recognize', 3, now);
+    const p = new Planner(db, { type: 'japan' }, settings, cards, 3);
+    expect(p.studied().map((u) => u.code).sort()).toEqual([...studied].sort());
+    const seen = new Set<string>();
+    for (let i = 0; i < 60; i++) {
+      const it = p.randomNext(now)!;
+      expect(it.kind).toBe('recognize'); // no map skill practised yet
+      expect(studied).toContain(it.unit);
+      seen.add(it.unit);
+    }
+    expect(seen.size).toBe(studied.length);
+  });
+  it('returns nothing when no place has been studied', () => {
+    const p = new Planner(db, { type: 'japan' }, settings, new MemCards(), 3);
+    expect(p.randomNext()).toBeNull();
+  });
+});

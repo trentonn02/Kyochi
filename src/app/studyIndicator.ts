@@ -1,0 +1,27 @@
+// The prefecture currently on screen in a study session, shown centred in the top bar. Set by the session,
+// read by the nav (they live in different parts of the tree).
+import { useSyncExternalStore } from 'react';
+
+export interface StudyIndicator {
+  pref: string;
+  random: boolean;
+}
+
+let current: StudyIndicator | null = null;
+const subs = new Set<() => void>();
+
+export function setStudyIndicator(v: StudyIndicator | null) {
+  if (current?.pref === v?.pref && current?.random === v?.random) return;
+  current = v;
+  subs.forEach((f) => f());
+}
+
+export function useStudyIndicator(): StudyIndicator | null {
+  return useSyncExternalStore(
+    (f) => {
+      subs.add(f);
+      return () => subs.delete(f);
+    },
+    () => current
+  );
+}

@@ -56,3 +56,19 @@ describe('study time', () => {
     expect(formatDuration(120 * 60_000, 'en')).toBe('2 h');
   });
 });
+
+describe('dueByDay', () => {
+  it('counts reviews per future day, skipping today and unstudied cards', async () => {
+    const { dueByDay } = await import('./stats');
+    const now = new Date(2026, 10, 29, 12).getTime();
+    const day = 86_400_000;
+    const cards: Record<string, { reps: number; due: number }> = {
+      'a:recognize': { reps: 2, due: now + 2 * day },
+      'a:locate': { reps: 1, due: now + 2 * day },
+      'b:recognize': { reps: 1, due: now + 3600_000 }, // later today: not a future cell
+      'c:recognize': { reps: 0, due: now + day }, // never studied
+    };
+    const m = dueByDay([{ code: 'a' }, { code: 'b' }, { code: 'c' }] as any, { get: (u: string, d: string) => cards[`${u}:${d}`] as any }, now);
+    expect([...m.entries()]).toEqual([['2026-12-01', 2]]);
+  });
+});

@@ -190,6 +190,32 @@ export function reviewsByDay(logs: ReviewLog[], unitFilter: Set<string>): Map<st
   return m;
 }
 
+/** Reviews coming due per future local day (tomorrow onward), both directions, for the heatmap's future cells. */
+export function dueByDay(units: Unit[], progress: Pick<ProgressStore, 'get'>, now = Date.now()): Map<string, number> {
+  const m = new Map<string, number>();
+  const today = localDate(now);
+  for (const u of units)
+    for (const dir of ['recognize', 'locate'] as const) {
+      const c = progress.get(u.code, dir);
+      if (!c || c.reps === 0) continue;
+      const d = localDate(c.due);
+      if (d <= today) continue;
+      m.set(d, (m.get(d) ?? 0) + 1);
+    }
+  return m;
+}
+
+/** When a place is next due (earliest of its two directions), or null if it hasn't been studied. */
+export function nextDue(code: string, progress: Pick<ProgressStore, 'get'>): number | null {
+  let best: number | null = null;
+  for (const dir of ['recognize', 'locate'] as const) {
+    const c = progress.get(code, dir);
+    if (!c || c.reps === 0) continue;
+    if (best == null || c.due < best) best = c.due;
+  }
+  return best;
+}
+
 /** Most-answered places in the given (already filtered) logs. */
 export function mostReviewedFromLogs(logs: ReviewLog[], n = 8): Ranked[] {
   const m = new Map<string, { n: number; ok: number }>();

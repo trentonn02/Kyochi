@@ -186,6 +186,32 @@ ruby rt {
   display: flex;
   gap: 4px;
 }
+/* study session: the prefecture on screen, centred in the bar */
+.nav-now {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.nav-now-pref {
+  font-family: var(--serif-ja);
+  font-size: 19px;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+.nav-now-mode {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--kin);
+  border: 1px solid color-mix(in srgb, var(--kin) 45%, transparent);
+  border-radius: 999px;
+  padding: 1px 8px;
+}
 .nav nav a {
   text-decoration: none;
   color: var(--ink-2);
@@ -553,41 +579,7 @@ select.select {
   fill: var(--ink-soft);
   pointer-events: none;
 }
-/* remote islands drawn at their true position (Tokyo): when an island is too small to see at the current zoom,
-   a ring marks it (and is clickable), coloured like the highlight it has */
-.atlas-map .island-marker {
-  fill: color-mix(in srgb, var(--kin) 12%, transparent);
-  stroke: var(--ink-soft);
-  stroke-width: 1.3px;
-  vector-effect: non-scaling-stroke;
-  cursor: pointer;
-}
-.atlas-map .island-marker:hover,
-.atlas-map .island-marker.hl-hover {
-  fill: var(--hl-hover-fill);
-  stroke: var(--kin);
-}
-.atlas-map .island-marker.hl-target {
-  fill: var(--hl-target-fill);
-  stroke: var(--hl-target-stroke);
-  stroke-width: 2.2px;
-}
-.atlas-map .island-marker.hl-selected,
-.atlas-map .island-marker.hl-reveal {
-  fill: var(--hl-selected-fill);
-  stroke: var(--ai);
-  stroke-width: 2px;
-}
-.atlas-map .island-marker.hl-correct {
-  fill: var(--hl-correct-fill);
-  stroke: var(--hl-correct-stroke);
-  stroke-width: 2.2px;
-}
-.atlas-map .island-marker.hl-wrong {
-  fill: var(--hl-wrong-fill);
-  stroke: var(--shu);
-  stroke-width: 2px;
-}.map-zoom {
+.map-zoom {
   position: absolute;
   left: 14px;
   top: 14px;
