@@ -555,6 +555,12 @@ select.select {
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
+/* the progress page's prefecture map keeps the theme's border colours (like the rest of that page), not the
+   border-colour setting */
+.atlas-map.theme-borders {
+  --border-c: var(--map-stroke);
+  --border-pref-c: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));
+}
 /* ring marking which (tiny) island a question is about */
 .atlas-map .target-ring circle {
   fill: none;

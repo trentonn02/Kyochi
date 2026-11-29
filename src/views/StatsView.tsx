@@ -185,7 +185,7 @@ export function StatsView() {
             ) : detail ? (
               <AtlasMap key={prefCodes.join()} geometry={detail} prefCodes={prefCodes} fill={fill} resolve={resolve}
                 highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
-                onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} labels="none" showWardBoundaries />
+                onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={setSelected} labels="none" showWardBoundaries className="theme-borders" />
             ) : <div className="map-loading">{t('loading')}</div>}
             <Legend />
           </div>
