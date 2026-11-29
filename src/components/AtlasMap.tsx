@@ -11,7 +11,7 @@
 //
 // Zoom: the d3-zoom behavior is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
 // current transform is kept in a ref, so hovering (which re-renders parents for tooltips) can never reset the zoom.
-import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { geoMercator, geoPath, type GeoProjection } from 'd3-geo';
 import { select } from 'd3-selection';
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom';
@@ -126,6 +126,9 @@ function screenPath(proj: GeoProjection, detail: number) {
   return geoPath({ stream: (out: any) => proj.stream(thin(out)) } as any).digits(detail >= 16 ? 3 : detail >= 4 ? 2 : 1);
 }
 /** detail level for a zoom factor (re-drawn only when this changes) */
+/** px a pointer may move between press and release and still count as a click (not a pan) */
+export const CLICK_SLOP = 6;
+
 const detailFor = (k: number) => (k < 2.5 ? 1 : k < 8 ? 4 : k < 24 ? 16 : 48);
 
 export function AtlasMap(props: AtlasMapProps) {
@@ -143,12 +146,15 @@ export function AtlasMap(props: AtlasMapProps) {
   const downRef = useRef<{ x: number; y: number } | null>(null);
   const animMs = settings.animations === 'off' ? 0 : settings.animations === 'reduced' ? 250 : 700;
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const el = wrapRef.current!;
-    const ro = new ResizeObserver(([e]) => {
-      const { width, height } = e.contentRect;
+    const apply = (width: number, height: number) => {
       if (width > 10 && height > 10) setSize((s) => (s && s.w === Math.round(width) && s.h === Math.round(height) ? s : { w: Math.round(width), h: Math.round(height) }));
-    });
+    };
+    // measure right away too: the map must never depend on a resize notification arriving to be drawn
+    const r = el.getBoundingClientRect();
+    apply(el.clientWidth || r.width, el.clientHeight || r.height);
+    const ro = new ResizeObserver(([e]) => apply(e.contentRect.width, e.contentRect.height));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
@@ -240,6 +246,9 @@ export function AtlasMap(props: AtlasMapProps) {
         if (ev.type === 'dblclick') return false; // double-click is used for selecting, not zooming
         return (!ev.ctrlKey || ev.type === 'wheel') && !ev.button;
       })
+      // d3's default (0) treats ANY pointer movement between press and release as a drag and swallows the click,
+      // so clicks made with a slightly moving mouse/trackpad were silently lost. Allow a few px of jitter.
+      .clickDistance(CLICK_SLOP)
       .on('start', () => setZooming(true))
       .on('zoom', (ev) => {
         tRef.current = ev.transform;
@@ -350,7 +359,7 @@ export function AtlasMap(props: AtlasMapProps) {
   };
   const onClick = (e: React.MouseEvent) => {
     const d = downRef.current;
-    if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 5) return; // was a drag
+    if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > CLICK_SLOP) return; // was a drag
     props.onSelect?.(codeFromEvent(e));
   };
 

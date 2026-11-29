@@ -55,6 +55,13 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   const [scope, setScopeState] = useState<Scope>(readScope);
   const setScope = (s: Scope) => {
     setScopeState(s);
+    setFly(null); // a zoom target belongs to the map it was made for
+    // the scope <select> would otherwise keep the keyboard: arrow keys then flip prefectures and the
+    // travel shortcuts (B, 1–4, 0, Esc) are ignored until something else is clicked
+    setTimeout(() => {
+      const a = document.activeElement as HTMLElement | null;
+      if (a && a.tagName === 'SELECT' && a.closest('.travel-bar')) a.blur();
+    }, 0);
     try {
       localStorage.setItem(SCOPE_KEY, JSON.stringify(s));
     } catch {
@@ -62,7 +69,8 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
     }
   };
   const [national, setNational] = useState<UnitGeometry | null>(null);
-  const [detail, setDetail] = useState<UnitGeometry | null>(null);
+  /** detailed geometry, tagged with the prefectures it was loaded for (never draw one scope's map with another's data) */
+  const [detailFor, setDetail] = useState<{ key: string; g: UnitGeometry } | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [hover, setHover] = useState<{ code: string; x: number; y: number } | null>(null);
   const [mode, setMode] = useState<Mode>('select');
@@ -77,15 +85,16 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   }, [db]);
   const prefCodes = useMemo(() => db.prefsOfScope(scope), [db, scope]);
   const prefSet = useMemo(() => new Set(prefCodes), [prefCodes]);
+  const scopeKey = prefCodes.join();
   useEffect(() => {
-    if (scope.type === 'japan') return setDetail(null);
+    if (scope.type === 'japan') return;
     let alive = true;
-    setDetail(null);
-    loadPrefsGeometry(db, prefCodes).then((g) => alive && setDetail(g));
+    loadPrefsGeometry(db, prefCodes).then((g) => alive && setDetail({ key: prefCodes.join(), g }));
     return () => {
       alive = false;
     };
   }, [db, scope, prefCodes]);
+  const detail = detailFor && detailFor.key === scopeKey ? detailFor.g : null;
 
   // the map's normal land color (the canvas can't use CSS variables)
   const baseFill = useMemo(
@@ -263,7 +272,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
                   onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect} />
               ) : <div className="map-loading">{t('loading')}</div>
             ) : detail ? (
-              <AtlasMap key={prefCodes.join()} geometry={detail} prefCodes={prefCodes} fill={atlasFill} resolve={resolve}
+              <AtlasMap key={scopeKey} geometry={detail} prefCodes={prefCodes} fill={atlasFill} resolve={resolve}
                 highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
                 onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect}
                 labels={settings.mapLabels} labelFor={labelFor} showWardBoundaries className="theme-borders" noSatellite

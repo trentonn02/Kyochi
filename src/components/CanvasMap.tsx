@@ -74,6 +74,8 @@ export function CanvasMap(p: Props) {
     if (!c || !size) return;
     const z = d3zoom<HTMLCanvasElement, unknown>()
       .scaleExtent([1, 40])
+      // don't swallow clicks made with a slightly moving pointer (d3's default distance is 0)
+      .clickDistance(6)
       .translateExtent([
         [-size.w * 0.2, -size.h * 0.2],
         [size.w * 1.2, size.h * 1.2],
@@ -180,7 +182,7 @@ export function CanvasMap(p: Props) {
         onMouseDown={(e) => (down.current = { x: e.clientX, y: e.clientY })}
         onClick={(e) => {
           const d = down.current;
-          if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 5) return;
+          if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 6) return;
           p.onSelect?.(hit(e));
         }}
       />
