@@ -446,6 +446,8 @@
 .lobby-inner {
   width: 100%;
   max-width: 640px;
+  /* the study tab's main screen (and the session-end screen) is shown 15% larger */
+  zoom: 1.15;
 }
 .lobby-title {
   font-size: 34px;
@@ -2355,6 +2357,44 @@
 .ap-new {
   font-size: 11.5px;
   color: var(--ink-soft);
+}
+/* nothing left to improve in this prefecture today */
+.ap-maxed {
+  margin-left: auto;
+  color: var(--ink-faint);
+  font-size: 12px;
+  cursor: help;
+}
+
+/* "daily progression limit reached" popup during a session */
+.limit-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  background: color-mix(in srgb, var(--ink) 28%, transparent);
+}
+.limit-dialog {
+  width: min(380px, calc(100vw - 32px));
+  padding: 20px 22px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 34px color-mix(in srgb, var(--ink) 22%, transparent);
+}
+.limit-dialog h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+.limit-dialog .limit-star {
+  color: var(--ink-faint);
+  margin-right: 6px;
+}
+.limit-dialog p {
+  margin: 0 0 16px;
+}
+.limit-dialog .row-gap {
+  justify-content: flex-end;
 }
 
 /* progress: mark a prefecture as actively studied */

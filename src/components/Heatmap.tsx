@@ -120,7 +120,8 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
               onMouseEnter={(e) => {
                 const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect();
                 const b = e.currentTarget.getBoundingClientRect();
-                setHov({ d: x.d, n: x.n, future: x.future, x: b.left - r.left + b.width / 2, y: b.top - r.top });
+                const k = r.width / W || 1; // screen px per layout px (the study tab is shown zoomed)
+                setHov({ d: x.d, n: x.n, future: x.future, x: (b.left - r.left + b.width / 2) / k, y: (b.top - r.top) / k });
               }}
             />
           ))}

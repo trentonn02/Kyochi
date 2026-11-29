@@ -27,6 +27,30 @@ class MemCards {
   }
 }
 
+describe('daily progression limit', () => {
+  it('extra practice prefers places that can still grow; the limit is reached when none can', () => {
+    const now = Date.now();
+    const today = new Date(now).toDateString();
+    const villages = { city: false, town: false, village: true, specialWard: false, cityWard: false };
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, categories: villages }, cards);
+    // every village learned (both skills), reviewed earlier today and already given today's one boost
+    for (const u of p.units)
+      for (const d of ['recognize', 'locate'] as Direction[])
+        cards.m.set(cardId(u.code, d), { ...newCard(u.code, d, now - 86_400_000), state: 'review', stability: 8, difficulty: 5, reps: 4, correct: 4, lastReview: now - 3_600_000, due: now + 7 * 86_400_000, boostDay: today });
+    expect(p.dailyLimitReached(now)).toBe(true);
+    // one skill hasn't had its boost yet: it can still grow, and extra practice goes there first
+    const open = p.units[3].code;
+    cards.m.set(cardId(open, 'locate'), { ...cards.get(open, 'locate')!, boostDay: undefined });
+    expect(p.dailyLimitReached(now)).toBe(false);
+    const it = p.next(now, { practiceAhead: true })!;
+    expect(it.unit).toBe(open);
+    expect(it.kind).toBe('locate');
+    // random study prefers it too
+    expect(p.randomNext(now)?.unit).toBe(open);
+  });
+});
+
 describe('sub-prefecture batches', () => {
   it('introduces Hokkaido one 振興局 at a time, in the set order', () => {
     const cards = new MemCards();

@@ -133,8 +133,9 @@ function ActivePrefs({ scope, onPick }: { scope: Scope; onPick: (code: string) =
       settings.activePrefs
         .filter((c) => db.pref(c))
         .map((code) => {
-          const s = new Planner(db, { type: 'pref', code }, settings, progress, 1, facts.order).summary();
-          return { code, due: s.due, learning: s.learning, fresh: s.fresh };
+          const pl = new Planner(db, { type: 'pref', code }, settings, progress, 1, facts.order);
+          const s = pl.summary();
+          return { code, due: s.due, learning: s.learning, fresh: s.fresh, maxed: pl.dailyLimitReached() };
         }),
     [db, progress, settings, facts, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
@@ -155,6 +156,11 @@ function ActivePrefs({ scope, onPick }: { scope: Scope; onPick: (code: string) =
                   <span className="ap-name">{ja ? p.name : p.en}</span>
                   <span className={`ap-due ${r.due ? 'has' : ''}`}>{t('activeDue', { n: r.due })}</span>
                   {r.fresh > 0 && <span className="ap-new">{t('activeNew', { n: r.fresh })}</span>}
+                  {r.maxed && (
+                    <span className="ap-maxed" title={t('dailyLimit')} aria-label={t('dailyLimit')}>
+                      ★
+                    </span>
+                  )}
                 </button>
               </li>
             );
@@ -236,7 +242,7 @@ function useFloatCard(enabled: boolean) {
 }
 
 // ------------------------------------------------------------------ session
-/** fallback: a typed name question that was missed (or given up) continues as multiple choice; 	yped = what was entered */
+/** fallback: a typed name question that was missed (or given up) continues as multiple choice; `typed` = what was entered */
 type Phase = { item: QuizItem; shownAt: number; fallback?: { typed: string }; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string; viaOptions?: boolean } };
 type PickExtra = { typed?: string; secondAttempt?: boolean; viaOptions?: boolean };
 
@@ -248,6 +254,11 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   const [done, setDone] = useState(false);
   const [practice, setPractice] = useState(false);
   const [count, setCount] = useState({ answered: 0, correct: 0 });
+  // 'daily progression limit reached' popup: shown once per session, the moment nothing in scope can improve any
+  // more today (not if the session already started that way, and not again after Continue → a mistake → limit again)
+  const [limit, setLimit] = useState(false);
+  const limitShown = useRef<boolean | null>(null);
+  if (limitShown.current === null) limitShown.current = planner.dailyLimitReached();
   const [geo, setGeo] = useState<{ prefs: string[]; g: UnitGeometry } | null>(null);
   const busy = useRef(false);
   const card = useFloatCard(settings.studyFloat);
@@ -267,6 +278,11 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   }, [random, planner, db]);
   const advance = useCallback(
     (practiceAhead = practice) => {
+      if (!limitShown.current && planner.dailyLimitReached(Date.now())) {
+        limitShown.current = true;
+        setLimit(true);
+        return;
+      }
       let item: QuizItem | null;
       if (random) {
         item = queued.current ?? planner.randomNext(Date.now());
@@ -381,7 +397,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   useEffect(() => {
     if (!active) return; // session kept alive in the background while Settings is open
     const on = (e: KeyboardEvent) => {
-      if (!phase) return;
+      if (!phase || limit) return;
       // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
       const tg = e.target as HTMLElement;
       if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'BUTTON' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT')) return;
@@ -394,7 +410,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [phase, next, submit, active]);
+  }, [phase, next, submit, active, limit]);
 
   if (done)
     return (
@@ -477,6 +493,35 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
           </div>
         )}
       </aside>
+      {limit && (
+        <div className="limit-overlay" role="dialog" aria-modal="true" aria-label={t('dailyLimit')}>
+          <div className="limit-dialog">
+            <h2>
+              <span className="limit-star" aria-hidden>
+                ★
+              </span>
+              {t('dailyLimit')}
+            </h2>
+            <p className="muted small">{t('dailyLimitBody')}</p>
+            <div className="row-gap">
+              <button className="btn" onClick={onExit}>
+                {t('dailyLimitExit')}
+              </button>
+              <button
+                className="btn primary"
+                autoFocus
+                onClick={() => {
+                  setLimit(false);
+                  setPractice(true);
+                  advance(true);
+                }}
+              >
+                {t('dailyLimitContinue')}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

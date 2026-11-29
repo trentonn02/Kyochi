@@ -14,6 +14,16 @@ import { currentRetrievability } from '../srs/scheduler';
 import { cardLevel } from '../srs/mastery';
 import { subprefRank } from '../geo/subprefs';
 
+/**
+ * Can practicing this skill still raise its learning stage today? Learning steps always can; a learned skill can
+ * until it has had today's one same-day boost (see applyReview) or has reached the top stage.
+ */
+export function canGrowToday(c: Card, now: number): boolean {
+  if (c.state !== 'review') return true;
+  if (cardLevel(c, now) >= 5) return false;
+  return c.boostDay !== new Date(now).toDateString();
+}
+
 /** Recognition level (per unit) at which multiple choice gives way to typed answers: the first green tier. */
 export const TYPED_THRESHOLD = 3;
 /** at least this many other questions between two introductions while new places are still being learned */
@@ -212,29 +222,58 @@ export class Planner {
   randomNext(now = Date.now()): QuizItem | null {
     const pool = this.studied();
     if (!pool.length) return null;
-    const fresh = pool.filter((u) => !this.recent.includes(u.code));
-    const from = fresh.length ? fresh : pool;
+    // places that can still grow today come first (any direction), then everything else
+    const growDirs = (code: string) => (['recognize', 'locate'] as Direction[]).filter((d) => {
+      const c = this.cards.get(code, d);
+      return !!c && c.reps > 0 && canGrowToday(c, now);
+    });
+    const growing = pool.filter((u) => growDirs(u.code).length > 0);
+    const base = growing.length ? growing : pool;
+    const fresh = base.filter((u) => !this.recent.includes(u.code));
+    const from = fresh.length ? fresh : base;
     const u = from[Math.floor(this.rng() * from.length)];
-    const canLocate = (this.cards.get(u.code, 'locate')?.reps ?? 0) > 0;
-    const item = canLocate && this.rng() < 0.5 ? this.make(u.code, 'locate', now) : this.make(u.code, 'recognize', now);
+    const dirs = growing.length ? growDirs(u.code) : (['recognize', 'locate'] as Direction[]).filter((d) => (this.cards.get(u.code, d)?.reps ?? 0) > 0);
+    const dir = dirs[Math.floor(this.rng() * dirs.length)] ?? 'recognize';
+    const item = this.make(u.code, dir, now);
     this.recent.push(u.code);
     if (this.recent.length > 6) this.recent.shift();
     return item;
   }
 
-  /** Extra practice when nothing is due: weakest seen units first. */
+  /**
+   * Extra practice when nothing is due: places whose learning stage can still grow today come first (see
+   * canGrowToday), weakest first; only when none are left does it practice the rest.
+   */
   private practiceAhead(now: number): QuizItem | null {
-    const cands: { u: string; dir: Direction; r: number }[] = [];
+    const grow: { u: string; dir: Direction; r: number }[] = [];
+    const rest: { u: string; dir: Direction; r: number }[] = [];
     for (const u of this.units)
       for (const dir of ['recognize', 'locate'] as Direction[]) {
         const c = this.cards.get(u.code, dir);
-        if (c && c.reps > 0 && this.notRecent(u.code)) cands.push({ u: u.code, dir, r: currentRetrievability(c, now) });
+        if (!c || c.reps === 0 || !this.notRecent(u.code)) continue;
+        (canGrowToday(c, now) ? grow : rest).push({ u: u.code, dir, r: currentRetrievability(c, now) });
       }
+    const cands = grow.length ? grow : rest;
     cands.sort((a, b) => a.r - b.r);
     const top = cands.slice(0, 8);
     if (!top.length) return null;
     const x = top[Math.floor(this.rng() * top.length)];
     return this.make(x.u, x.dir, now);
+  }
+
+  /**
+   * Nothing in scope can improve any more today: nothing due or in its learning steps, no new places allowed,
+   * and every learned skill has had its one same-day boost (or is already at the top stage).
+   */
+  dailyLimitReached(now = Date.now()): boolean {
+    const s = this.summary(now);
+    if (s.due > 0 || s.learning > 0 || s.newLeft > 0 || s.seen === 0) return false;
+    for (const u of this.units)
+      for (const dir of ['recognize', 'locate'] as Direction[]) {
+        const c = this.cards.get(u.code, dir);
+        if (c && c.reps > 0 && canGrowToday(c, now)) return false;
+      }
+    return true;
   }
 
   /**
