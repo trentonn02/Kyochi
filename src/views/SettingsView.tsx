@@ -148,6 +148,15 @@ export function SettingsView({ back }: { back?: Route | null }) {
               </span>
               <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteFill} disabled={!settings.satellite} onChange={(e) => set('satelliteFill', Number(e.target.value))} />
             </div>
+            <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
+              <span>
+                {t('satelliteDim')}: {Math.round(settings.satelliteDim * 100)}%
+              </span>
+              <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteDim} disabled={!settings.satellite} onChange={(e) => set('satelliteDim', Number(e.target.value))} />
+            </div>
+            <Row label={t('satelliteFixed')}>
+              <Toggle on={settings.satelliteFixed} onChange={(v) => set('satelliteFixed', v)} />
+            </Row>
           </div>
           <p className="muted small">{t('satelliteNote')}</p>
         </Group>
@@ -219,6 +228,12 @@ export function SettingsView({ back }: { back?: Route | null }) {
           <Row label={t('mapLabels')}>
             <Seg value={settings.mapLabels} options={[['auto', t('labels_auto')], ['all', t('labels_all')], ['none', t('labels_none')]]} onChange={(v) => set('mapLabels', v)} />
           </Row>
+          <div className="set-row">
+            <span>
+              {t('mapLabelScale')}: {Math.round(settings.mapLabelScale * 100)}%
+            </span>
+            <input type="range" min={0.6} max={1.8} step={0.05} value={settings.mapLabelScale} onChange={(e) => set('mapLabelScale', Number(e.target.value))} />
+          </div>
           <Row label={t('reviewAutoZoom')}>
             <Toggle on={settings.reviewAutoZoom} onChange={(v) => set('reviewAutoZoom', v)} />
           </Row>

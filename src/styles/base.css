@@ -626,6 +626,16 @@ select.select {
 .map-zoom button:hover {
   background: var(--paper-2);
 }
+/* aerial photo on/off */
+.map-zoom button.sat-btn {
+  border-top: 2px solid var(--line);
+  display: grid;
+  place-items: center;
+}
+.map-zoom button.sat-btn.on {
+  color: var(--ai);
+  background: color-mix(in srgb, var(--ai) 12%, var(--card));
+}
 /* "show the islands" (Tokyo): zooms out to the mainland and the island chains */
 .map-zoom button.islands-btn {
   border-top: 2px solid var(--line);

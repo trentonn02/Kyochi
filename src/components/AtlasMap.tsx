@@ -125,7 +125,7 @@ function screenPath(proj: GeoProjection, detail: number) {
 const detailFor = (k: number) => (k < 2.5 ? 1 : k < 8 ? 4 : k < 24 ? 16 : 48);
 
 export function AtlasMap(props: AtlasMapProps) {
-  const { db, settings } = useApp();
+  const { db, settings, setSettings } = useApp();
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const mainRef = useRef<SVGGElement>(null);
@@ -381,13 +381,13 @@ export function AtlasMap(props: AtlasMapProps) {
         </defs>
         <g className="panel main">
           <g ref={mainRef} transform={tRef.current.toString()}>
-            {satellite && <SatelliteLayer panel={panel} t={transform} />}
+            {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
             {props.context && <ContextLayer panel={panel} context={props.context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={props.geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
             <HighlightLayer panel={panel} detail={detail} geometry={props.geometry} highlights={highlights} />
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
           </g>
-          {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} />}
+          {showLabels && !zooming && <MainLabels panel={panel} t={transform} labelFor={props.labelFor!} geometry={props.geometry} scale={settings.mapLabelScale} />}
         </g>
       </svg>
       {satellite && (
@@ -406,6 +406,19 @@ export function AtlasMap(props: AtlasMapProps) {
             島
           </button>
         )}
+        <button
+          className={'sat-btn' + (satellite ? ' on' : '')}
+          onClick={() => setSettings({ ...settings, satellite: !satellite })}
+          title={settings.lang === 'ja' ? '航空写真の表示を切り替え' : 'Toggle aerial photos'}
+          aria-label={settings.lang === 'ja' ? '航空写真の表示を切り替え' : 'Toggle aerial photos'}
+          aria-pressed={satellite}
+        >
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden>
+            <circle cx="12" cy="12" r="9" />
+            <ellipse cx="12" cy="12" rx="4" ry="9" />
+            <path d="M3 12h18M4.6 7.5h14.8M4.6 16.5h14.8" />
+          </svg>
+        </button>
       </div>
     </div>
   );
@@ -420,36 +433,74 @@ export function AtlasMap(props: AtlasMapProps) {
  * blank while sharper tiles load. Missing tiles (open sea) simply don't render.
  */
 const SAT_URL = (z: number, x: number, y: number) => `https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/${z}/${x}/${y}.jpg`;
-const SatelliteLayer = memo(function SatelliteLayer({ panel, t }: { panel: Panel; t: ZoomTransform }) {
+/** tiles that don't exist (open sea → 404) are remembered for the session and never requested again */
+const missingTiles = new Set<string>();
+const MAX_TILES = 160; // per level: never flood the tile server
+const SatelliteLayer = memo(function SatelliteLayer({ panel, t, fixed, dim }: { panel: Panel; t: ZoomTransform; fixed: boolean; dim: number }) {
   const s = panel.proj.scale();
   const [tx, ty] = panel.proj.translate();
   const world = 2 * Math.PI * s;
   const ox = tx - Math.PI * s, oy = ty - Math.PI * s;
   const [, , w, h] = panel.rect;
-  // visible area in map coordinates, limited to the map's own extent (plus a margin for the surroundings)
+  // area to cover in map coordinates: the map's own extent plus a margin for the surroundings;
+  // when following the zoom, only the visible part of it
   const ex = panel.extent;
   const m = Math.max(ex[2] - ex[0], ex[3] - ex[1]) * 0.35;
-  const vx0 = Math.max(t.invertX(0), ex[0] - m), vx1 = Math.min(t.invertX(w), ex[2] + m);
-  const vy0 = Math.max(t.invertY(0), ex[1] - m), vy1 = Math.min(t.invertY(h), ex[3] + m);
+  let vx0 = ex[0] - m, vx1 = ex[2] + m, vy0 = ex[1] - m, vy1 = ex[3] + m;
+  if (!fixed) {
+    vx0 = Math.max(vx0, t.invertX(0)); vx1 = Math.min(vx1, t.invertX(w));
+    vy0 = Math.max(vy0, t.invertY(0)); vy1 = Math.min(vy1, t.invertY(h));
+  }
   if (vx1 <= vx0 || vy1 <= vy0) return null;
   const dpr = Math.min(2, window.devicePixelRatio || 1);
-  const zf = Math.round(Math.log2((world * t.k * dpr) / 256));
   const clampZ = (z: number) => Math.max(2, Math.min(18, z));
-  const levels = [...new Set([clampZ(zf - 3), clampZ(zf)])];
-  const tiles: { key: string; href: string; x: number; y: number; size: number }[] = [];
-  for (const z of levels) {
+  const range = (z: number, b: Box = [vx0, vy0, vx1, vy1]) => {
     const n = 2 ** z, size = world / n;
-    const i0 = Math.max(0, Math.floor((vx0 - ox) / size)), i1 = Math.min(n - 1, Math.floor((vx1 - ox) / size));
-    const j0 = Math.max(0, Math.floor((vy0 - oy) / size)), j1 = Math.min(n - 1, Math.floor((vy1 - oy) / size));
-    if ((i1 - i0 + 1) * (j1 - j0 + 1) > 160) continue; // never flood the tile server
-    for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) tiles.push({ key: `${z}/${i}/${j}`, href: SAT_URL(z, i, j), x: ox + i * size, y: oy + j * size, size });
+    const i0 = Math.max(0, Math.floor((b[0] - ox) / size)), i1 = Math.min(n - 1, Math.floor((b[2] - ox) / size));
+    const j0 = Math.max(0, Math.floor((b[1] - oy) / size)), j1 = Math.min(n - 1, Math.floor((b[3] - oy) / size));
+    return { z, size, i0, i1, j0, j1, count: (i1 - i0 + 1) * (j1 - j0 + 1) };
+  };
+  let levels: ReturnType<typeof range>[];
+  if (fixed) {
+    // overview photos that never change with the zoom: the main area (home view + margin) one level sharper than the
+    // home view needs, and the whole extent (e.g. Tokyo's remote islands) at a coarse level underneath
+    const hb = panel.home, hm = Math.max(hb[2] - hb[0], hb[3] - hb[1]) * 0.35;
+    const home: Box = [Math.max(vx0, hb[0] - hm), Math.max(vy0, hb[1] - hm), Math.min(vx1, hb[2] + hm), Math.min(vy1, hb[3] + hm)];
+    let z = clampZ(Math.round(Math.log2((world * dpr) / 256)) + 1);
+    while (z > 2 && range(z, home).count > MAX_TILES) z--;
+    let zc = Math.min(z - 1, clampZ(z - 3));
+    while (zc > 2 && range(zc).count > 60) zc--;
+    levels = zc < z ? [range(zc), range(z, home)] : [range(z, home)];
+  } else {
+    const zf = Math.round(Math.log2((world * t.k * dpr) / 256));
+    levels = [...new Set([clampZ(zf - 3), clampZ(zf)])].map((z) => range(z)).filter((r) => r.count <= MAX_TILES);
   }
-  const seam = 0.6 / t.k; // overlap by ~half a screen pixel so tile edges never show hairline gaps
+  const tiles: { key: string; href: string; x: number; y: number; size: number }[] = [];
+  for (const r of levels)
+    for (let i = r.i0; i <= r.i1; i++)
+      for (let j = r.j0; j <= r.j1; j++) {
+        const key = `${r.z}/${i}/${j}`;
+        if (!missingTiles.has(key)) tiles.push({ key, href: SAT_URL(r.z, i, j), x: ox + i * r.size, y: oy + j * r.size, size: r.size });
+      }
+  const seam = 0.6 / (fixed ? 1 : t.k); // overlap by ~half a screen pixel so tile edges never show hairline gaps
   return (
     <g className="satellite-tiles" aria-hidden>
       {tiles.map((p) => (
-        <image key={p.key} href={p.href} x={p.x} y={p.y} width={p.size + seam} height={p.size + seam} preserveAspectRatio="none" />
+        <image
+          key={p.key}
+          href={p.href}
+          x={p.x}
+          y={p.y}
+          width={p.size + seam}
+          height={p.size + seam}
+          preserveAspectRatio="none"
+          onError={(e) => {
+            missingTiles.add(p.key);
+            e.currentTarget.style.display = 'none';
+          }}
+        />
       ))}
+      {dim > 0 && <rect x={vx0} y={vy0} width={vx1 - vx0} height={vy1 - vy0} fill="#000" fillOpacity={dim} />}
     </g>
   );
 });
@@ -561,7 +612,7 @@ const zoomFactor = (k: number) => (k <= 1 ? 1 : Math.min(2.4, Math.pow(k, 0.4)))
  * Dense areas get offset labels with leader lines (see geo/labels.ts). Zoomed out past the home view, names in
  * a crowded cluster (e.g. the whole mainland shrunk to a speck) are left out.
  */
-function MainLabels({ panel, t, labelFor, geometry }: { panel: Panel; t: ZoomTransform; labelFor: NonNullable<AtlasMapProps['labelFor']>; geometry: UnitGeometry }) {
+function MainLabels({ panel, t, labelFor, geometry, scale = 1 }: { panel: Panel; t: ZoomTransform; labelFor: NonNullable<AtlasMapProps['labelFor']>; geometry: UnitGeometry; scale?: number }) {
   const base = useMemo(() => {
     const path = geoPath(panel.proj);
     const out: { c: string; x: number; y: number; text: string; area: number }[] = [];
@@ -590,9 +641,9 @@ function MainLabels({ panel, t, labelFor, geometry }: { panel: Panel; t: ZoomTra
     // font size adapts to how much land is on screen vs. how much text must fit (every label is still shown)
     const land = Math.min(rw * rh, inputs.reduce((s, i) => s + i.area, 0));
     const textArea1 = inputs.reduce((s, i) => s + textWidth(i.text, 1) * 1.3, 0); // px² per (font px)²
-    const fs = Math.max(7.5, Math.min(12.5, Math.sqrt((land * 0.5) / Math.max(1, textArea1)))) * LABEL_SCALE * zoomFactor(t.k);
+    const fs = Math.max(7.5, Math.min(12.5, Math.sqrt((land * 0.5) / Math.max(1, textArea1)))) * LABEL_SCALE * scale * zoomFactor(t.k);
     return layoutLabels(inputs, { fontSize: fs, bounds: [rx + 2, ry + 2, rx + rw - 2, ry + rh - 2] });
-  }, [base, t, panel.rect]);
+  }, [base, t, panel.rect, scale]);
   return (
     <g className="labels">
       {placed.map((l) =>

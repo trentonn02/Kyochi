@@ -60,6 +60,12 @@ export interface Settings {
   satellite: boolean;
   /** how strongly the municipality colours cover the photos: 0 = clear photo … 1 = opaque */
   satelliteFill: number;
+  /** how much the photos are darkened: 0 = as is … 0.8 = very dark */
+  satelliteDim: number;
+  /** keep the overview photo when zooming (never load sharper tiles) */
+  satelliteFixed: boolean;
+  /** size of place names on the 2D maps (multiplier; zoom still enlarges them) */
+  mapLabelScale: number;
   /** prefectures the learner is actively studying (shown on the study screen with their due reviews) */
   activePrefs: string[];
   /** review settings of individual prefectures (set on the study screen); others use newPerDay / desiredRetention */
@@ -166,6 +172,9 @@ export const DEFAULT_SETTINGS: Settings = {
   contextOpacity: 0.3,
   satellite: false,
   satelliteFill: 0.15,
+  satelliteDim: 0,
+  satelliteFixed: false,
+  mapLabelScale: 1,
   activePrefs: [],
   prefReview: {},
   heatPalette: 'green',
