@@ -44,6 +44,28 @@ describe('scheduler', () => {
     expect(cardLevel(miss, at)).toBe(1);
   });
 
+  it('same-day extra practice strengthens a learned card only once per day; misses still count', () => {
+    let c = newCard('12204', 'recognize', T0);
+    c = applyReview(c, 3, T0);
+    c = applyReview(c, 3, T0 + 10 * 60_000);
+    c = applyReview(c, 3, c.due); // the regular review
+    const t = c.lastReview!;
+    const first = applyReview(c, 3, t + 60_000); // first extra answer the same day: strengthens
+    expect(first.stability).toBeGreaterThan(c.stability);
+    const second = applyReview(first, 3, t + 2 * 60_000); // further repeats: counted, no change in memory or schedule
+    const third = applyReview(second, 3, t + 3 * 60_000);
+    expect(third.stability).toBe(first.stability);
+    expect(third.due).toBe(first.due);
+    expect(third.reps).toBe(first.reps + 2);
+    expect(third.correct).toBe(first.correct + 2);
+    const miss = applyReview(third, 1, t + 4 * 60_000); // a miss during extra practice is a real lapse
+    expect(miss.state).toBe('relearning');
+    expect(miss.lapses).toBe(third.lapses + 1);
+    // the next day, practice strengthens again
+    const nextDay = applyReview(third, 3, t + DAY + 60_000);
+    expect(nextDay.stability).toBeGreaterThan(third.stability);
+  });
+
   it('an incorrect review brings the card back soon and counts a lapse', () => {
     let c = newCard('12204', 'locate', T0);
     c = applyReview(c, 3, T0);

@@ -26,6 +26,8 @@ export interface Card {
   incorrect: number;
   streak: number; // consecutive correct
   intervalDays: number; // current scheduled interval
+  /** local day (Date#toDateString) on which a same-day correct review last strengthened this card */
+  boostDay?: string;
 }
 
 export interface ReviewLog {

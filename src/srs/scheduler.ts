@@ -53,6 +53,14 @@ function reviewInterval(card: Card, stability: number, o: SchedulerOptions): num
 
 /** Apply an answer to a card. Returns the updated card (pure). */
 export function applyReview(card: Card, grade: Grade, now: number, o: SchedulerOptions = DEFAULT_OPTIONS): Card {
+  // Extra practice on the same day: only the first correct same-day answer of a learned (review) card strengthens
+  // it. Later correct repeats that day are counted but leave memory strength and the schedule untouched, so
+  // answering a place over and over can't inflate its learning stage. Wrong answers always count in full.
+  const sameDay = card.lastReview != null && now - card.lastReview < DAY;
+  const today = new Date(now).toDateString();
+  if (card.state === 'review' && sameDay && grade > 1 && card.boostDay === today) {
+    return { ...card, reps: card.reps + 1, correct: card.correct + 1, streak: card.streak + 1 };
+  }
   const mem = updateMemory(card, grade, now);
   const c: Card = { ...card, stability: mem.stability, difficulty: mem.difficulty, lastReview: now, reps: card.reps + 1 };
   const ok = grade > 1;
@@ -101,7 +109,10 @@ export function applyReview(card: Card, grade: Grade, now: number, o: SchedulerO
         c.step = 0;
         c.due = now + RELEARNING_STEPS_MIN[0] * MIN;
         c.intervalDays = 0;
-      } else toReview();
+      } else {
+        toReview();
+        if (sameDay) c.boostDay = today; // this was today's one same-day boost
+      }
       break;
     }
     case 'relearning': {
