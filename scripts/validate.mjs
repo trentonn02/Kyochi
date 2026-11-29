@@ -7,7 +7,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'public/data');
 const db = JSON.parse(fs.readFileSync(path.join(OUT, 'units.json'), 'utf8'));
 const attrs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/work/units_attrs.json'), 'utf8'));
-const lines = ['# Kyouchi — geographic data validation report', '', `Generated ${new Date().toISOString()}`, '', `Source: ${db.meta.source} (${db.meta.sourceDate}); readings: ${db.meta.readingsSource}`, ''];
+const lines = ['# Kyōchi — geographic data validation report', '', `Generated ${new Date().toISOString()}`, '', `Source: ${db.meta.source} (${db.meta.sourceDate}); readings: ${db.meta.readingsSource}`, ''];
 let failures = 0;
 const check = (ok, label, detail = '') => {
   lines.push(`- ${ok ? '✅' : '❌'} ${label}${detail ? ' — ' + detail : ''}`);

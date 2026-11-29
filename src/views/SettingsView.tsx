@@ -222,7 +222,7 @@ export function SettingsView({ back }: { back?: Route | null }) {
                 const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
                 const a = document.createElement('a');
                 a.href = URL.createObjectURL(blob);
-                a.download = `kyouchi-progress-${new Date().toISOString().slice(0, 10)}.json`;
+                a.download = `kyochi-progress-${new Date().toISOString().slice(0, 10)}.json`;
                 a.click();
                 URL.revokeObjectURL(a.href);
               }}
@@ -424,7 +424,7 @@ function AppVersion() {
   useEffect(() => {
     void currentVersion();
   }, []);
-  return <p className="small muted">郷知 Kyouchi {u.current ?? ''}</p>;
+  return <p className="small muted">郷知 Kyōchi {u.current ?? ''}</p>;
 }
 
 /** Desktop app only: current version, check for updates, install. */

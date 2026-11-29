@@ -1,4 +1,4 @@
-# Publish a new version of the Kyouchi desktop app.
+# Publish a new version of the Kyochi desktop app.
 #
 #   .\scripts\release.ps1 -Version 1.3.0 -Notes "What changed (shown in the app's update dialog)"
 #
@@ -17,13 +17,14 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 $env:Path = "$root\tools\node;$root\tools\git\cmd;$root\tools\gh\bin;$env:USERPROFILE\.cargo\bin;$env:Path"
-$repo = 'trentonn02/Kyouchi'
+$repo = 'trentonn02/Kyochi'
 $utf8 = New-Object System.Text.UTF8Encoding $false
+$appName = 'Ky' + [char]0x14D + 'chi'   # display name (this file stays ASCII)
 
 if ($Version -notmatch '^\d+\.\d+\.\d+$') { throw "Version must look like 1.2.3 (got '$Version')" }
 $tag = "v$Version"
 if ($NotesFile) { $Notes = [IO.File]::ReadAllText((Resolve-Path $NotesFile), $utf8).Trim() }
-if (-not $Notes) { $Notes = "Kyouchi $Version" }
+if (-not $Notes) { $Notes = "$appName $Version" }
 
 # --- preconditions ---
 $key = "$env:USERPROFILE\.kyouchi-keys\kyouchi-updater.key"
@@ -52,10 +53,15 @@ $env:TAURI_SIGNING_PRIVATE_KEY_PASSWORD = ''
 npx tauri build
 if ($LASTEXITCODE -ne 0) { throw "Build failed" }
 $bundle = "$root\src-tauri\target\release\bundle\nsis"
-$setupName = "Kyouchi_${Version}_x64-setup.exe"
+# the build names the installer after the internal product name (kept as Kyouchi so updates install over the
+# existing copy); it is published as Kyochi_<version>_x64-setup.exe (the signature covers the content, not the name)
+$built = Join-Path $bundle "Kyouchi_${Version}_x64-setup.exe"
+if (-not (Test-Path $built) -or -not (Test-Path "$built.sig")) { throw "Installer or signature missing in $bundle" }
+$setupName = "Kyochi_${Version}_x64-setup.exe"
 $setup = Join-Path $bundle $setupName
 $sig = "$setup.sig"
-if (-not (Test-Path $setup) -or -not (Test-Path $sig)) { throw "Installer or signature missing in $bundle" }
+Copy-Item $built $setup -Force
+Copy-Item "$built.sig" $sig -Force
 
 # --- 3. update manifest ---
 $manifest = [ordered]@{
@@ -75,21 +81,21 @@ $latest = Join-Path $bundle 'latest.json'
 # --- 4. commit + tag + push ---
 git add -A
 git commit -q -m "Release $tag"
-git tag -a $tag -m "Kyouchi $Version"
+git tag -a $tag -m "$appName $Version"
 git push -q
 git push -q origin $tag
 
 # --- 5. GitHub release ---
-$notesFile = Join-Path $env:TEMP "kyouchi-notes-$Version.md"
+$notesFile = Join-Path $env:TEMP "kyochi-notes-$Version.md"
 [IO.File]::WriteAllText($notesFile, $Notes, $utf8)
-gh release create $tag $setup $sig $latest --repo $repo --title "Kyouchi $Version" --notes-file $notesFile --latest
+gh release create $tag $setup $sig $latest --repo $repo --title "$appName $Version" --notes-file $notesFile --latest
 if ($LASTEXITCODE -ne 0) { throw "Creating the GitHub release failed" }
 Remove-Item $notesFile -ErrorAction SilentlyContinue
 
 # keep only the newest installer in the project folder (all versions stay on GitHub Releases)
-Get-ChildItem $root -Filter 'Kyouchi_*_x64-setup.exe' | Where-Object { $_.Name -ne $setupName } | Remove-Item -Force -ErrorAction SilentlyContinue
+Get-ChildItem $root -Filter 'Ky*chi_*_x64-setup.exe' | Where-Object { $_.Name -ne $setupName } | Remove-Item -Force -ErrorAction SilentlyContinue
 Copy-Item $setup $root -Force
 Write-Host ""
-Write-Host "Released Kyouchi $Version" -ForegroundColor Green
+Write-Host "Released Kyochi $Version" -ForegroundColor Green
 Write-Host "  https://github.com/$repo/releases/tag/$tag"
 Write-Host "  Installer copy: $root\$setupName"

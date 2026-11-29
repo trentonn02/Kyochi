@@ -338,7 +338,7 @@ const ja = {
 };
 
 const en: typeof ja = {
-  appName: 'Kyouchi',
+  appName: 'Kyōchi',
   appSub: 'An atlas for learning the municipalities of Japan',
   navHome: 'Map',
   navStudy: 'Study',
@@ -425,7 +425,7 @@ const en: typeof ja = {
   verification_curated: 'Checked against source',
   verification_official: 'Official record',
   verification_unverified: 'Awaiting verification',
-  factDerived: 'Written by Kyouchi in its own words, based on the cited source.',
+  factDerived: 'Written by Kyōchi in its own words, based on the cited source.',
   inPref: '{pref}: ',
   emptyScope: 'No study items in this scope. Check the categories in Settings.',
   statsTitle: 'Progress',
@@ -667,7 +667,7 @@ const en: typeof ja = {
   closeBody: 'Try once more',
   dirRecognizeTyped: 'Place → name (typed)',
   about: 'About',
-  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyouchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
+  aboutBody: 'Boundaries: MLIT National Land Numerical Information, Administrative Areas N03 (1 Jan 2026). Readings: MIC local government code list. Elevation: GSI elevation tiles. Facts: Japan Tourism Agency “JTA Sightseeing Database” (facts summarised and rewritten by Kyōchi; the original texts were created by the Japan Tourism Agency), Agency for Cultural Affairs Database of National Cultural Properties, Cultural Heritage Online, Wikidata (CC0) and others. Each fact names its source.',
 };
 
 export const STRINGS = { ja, en };

@@ -1,4 +1,4 @@
-# Kyouchi — geographic data validation report
+# Kyōchi — geographic data validation report
 
 Generated 2026-11-29T02:28:56.194Z
 

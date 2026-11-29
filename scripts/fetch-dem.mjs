@@ -32,7 +32,7 @@ async function worker() {
     const url = `https://cyberjapandata.gsi.go.jp/xyz/dem_png/${Z}/${x}/${y}.png`;
     for (let t = 0; t < 4; t++) {
       try {
-        const res = await fetch(url, { headers: { 'User-Agent': 'KyouchiGeographyBuild/1.0' } });
+        const res = await fetch(url, { headers: { 'User-Agent': 'KyochiGeographyBuild/1.0' } });
         if (res.status === 404) { missing++; knownMissing.add(`${x}_${y}`); break; }
         if (!res.ok) throw new Error('HTTP ' + res.status);
         fs.writeFileSync(f, Buffer.from(await res.arrayBuffer()));

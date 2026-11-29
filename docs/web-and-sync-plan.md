@@ -1,6 +1,6 @@
 # Web version + progress sync — agreed plan (2026-11-28)
 
-Status: **item 1 done (2026-11-28)** — live at https://trentonn02.github.io/Kyouchi/ via
+Status: **item 1 done (2026-11-28)** — live at https://trentonn02.github.io/Kyochi/ via
 `.github/workflows/pages.yml` (runs on every `v*` tag pushed by release.ps1, or manually; the
 `github-pages` environment allows branch `main` + tags `v*`).
 **Items 2–5 implemented in 1.3.0** — Firebase project `kyouchi` (config in src/sync/firebase.ts),
@@ -17,8 +17,8 @@ the end of src/styles/views.css, portrait camera framing in JapanRelief (compute
 Android SDK/JDK, a different sign-in flow and manual APK updates; it can reuse this layout work later.
 
 ## Decisions
-- **Web version:** host the existing Vite build on **GitHub Pages** (repo `trentonn02/Kyouchi` is public).
-  URL will be `https://trentonn02.github.io/Kyouchi/`. Add a GitHub Actions workflow so publishing a
+- **Web version:** host the existing Vite build on **GitHub Pages** (repo `trentonn02/Kyochi` is public).
+  URL will be `https://trentonn02.github.io/Kyochi/`. Add a GitHub Actions workflow so publishing a
   release (scripts/release.ps1) also deploys the site. Pages must be enabled (Settings → Pages → Source:
   GitHub Actions — can be done with `gh api`). `vite.config.ts` already uses `base: './'` and hash routing.
 - **Sync backend: Firebase (Firestore + Firebase Auth, free Spark plan)** — chosen over Google Drive because

@@ -120,7 +120,7 @@ export async function exportAll(): Promise<ExportFile> {
 }
 
 export async function importAll(f: ExportFile): Promise<void> {
-  if (f.app !== 'kyouchi') throw new Error('Not a Kyouchi export');
+  if (f.app !== 'kyouchi') throw new Error('Not a Kyōchi export');
   const d = await db();
   const tx = d.transaction(['cards', 'log', 'meta', 'snapshots'], 'readwrite');
   await Promise.all([tx.objectStore('cards').clear(), tx.objectStore('log').clear(), tx.objectStore('meta').clear(), tx.objectStore('snapshots').clear()]);

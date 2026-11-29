@@ -216,7 +216,7 @@ export function syncNow(): Promise<void> {
       saveAccount(user.uid, acc);
       if (state.user?.uid === user.uid) setState({ phase: 'idle', lastSync: acc.lastSync });
     } catch (e: any) {
-      console.warn('Kyouchi sync failed', e);
+      console.warn('Kyōchi sync failed', e);
       if (state.user) setState({ phase: 'error', error: navigator.onLine ? String(e?.message ?? e) : 'offline' });
     }
   })().finally(() => {

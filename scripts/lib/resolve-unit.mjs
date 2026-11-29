@@ -1,4 +1,4 @@
-// Resolve a Japanese address / 所在地 string to Kyouchi unit codes, using the official unit list.
+// Resolve a Japanese address / 所在地 string to Kyōchi unit codes, using the official unit list.
 // Longest match wins (京都市東山区 before 京都市). Towns/villages may be written with or without their 郡.
 // A designated-city address without a ward resolves to the city itself.
 import fs from 'node:fs';

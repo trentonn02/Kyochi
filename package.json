@@ -1,8 +1,8 @@
 {
-  "name": "kyouchi",
+  "name": "kyochi",
   "private": true,
-  "version": "1.11.1",
-  "description": "郷知 Kyouchi — Japan municipality geography learning atlas",
+  "version": "1.12.0",
+  "description": "郷知 Kyōchi — Japan municipality geography learning atlas",
   "type": "module",
   "scripts": {
     "dev": "vite",

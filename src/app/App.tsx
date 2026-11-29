@@ -87,7 +87,7 @@ function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }
     <header className={`nav${backToStudy ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
         <span className="brand-mark">郷知</span>
-        <span className="brand-roman">Kyouchi</span>
+        <span className="brand-roman">Kyōchi</span>
       </a>
       {indPref && (
         <div className="nav-now" aria-live="polite">

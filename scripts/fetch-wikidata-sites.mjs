@@ -14,7 +14,7 @@ const DIR = path.join(ROOT, 'data/raw/wikidata');
 fs.mkdirSync(DIR, { recursive: true });
 const OUT = path.join(DIR, 'sites.json');
 const LABELS = path.join(DIR, 'labels.json');
-const UA = 'KyouchiGeographyBuild/1.0 (offline educational atlas; build script)';
+const UA = 'KyochiGeographyBuild/1.0 (offline educational atlas; build script)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const qid = (uri) => uri?.split('/').pop() ?? null;
 

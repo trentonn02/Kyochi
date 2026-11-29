@@ -1,4 +1,4 @@
-# Publishes the web version to GitHub Pages: https://trentonn02.github.io/Kyouchi/
+# Publishes the web version to GitHub Pages: https://trentonn02.github.io/Kyochi/
 # Runs automatically when scripts/release.ps1 pushes a release tag (v1.2.3), or manually from the Actions tab.
 name: Deploy web version
 

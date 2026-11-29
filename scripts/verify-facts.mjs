@@ -14,7 +14,7 @@ import path from 'node:path';
 import { resolveMany, byCode, prefName } from './lib/resolve-unit.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const UA = 'KyouchiGeographyBuild/1.0 (offline educational atlas; build script)';
+const UA = 'KyochiGeographyBuild/1.0 (offline educational atlas; build script)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const readJson = (p, d = {}) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8').replace(/^﻿/, '')) : d);
 const WORK = path.join(ROOT, 'data/work');

@@ -2,7 +2,7 @@
 //
 // Licence (checked 2026-11): the texts belong to the JTA; reuse incl. commercial use is permitted under
 // the 政府標準利用規約 (第2.0版) with a source citation per entry; the texts themselves should not be
-// altered. Kyouchi therefore never ships the JTA text: facts are written in our own words, and each one
+// altered. Kyōchi therefore never ships the JTA text: facts are written in our own words, and each one
 // cites the entry page it is based on (https://www.mlit.go.jp/tagengo-db/<ID>.html).
 //
 // Steps:
@@ -10,7 +10,7 @@
 //      → data/raw/tagengo/entries.json  (id, FY, prefecture, council, titles, bodies)
 //   2. fetch each entry page once for its 位置情報 (street address) → data/raw/tagengo/addresses.json
 //      (polite: sequential, cached, resumable)
-//   3. resolve the address to a Kyouchi unit code → written into entries.json as `unit`
+//   3. resolve the address to a Kyōchi unit code → written into entries.json as `unit`
 //
 //   node scripts/fetch-tagengo.mjs [--no-fetch]
 import fs from 'node:fs';
@@ -20,7 +20,7 @@ import zlib from 'node:zlib';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIR = path.join(ROOT, 'data/raw/tagengo');
 fs.mkdirSync(DIR, { recursive: true });
-const UA = 'KyouchiGeographyBuild/1.0 (offline educational atlas; build script)';
+const UA = 'KyochiGeographyBuild/1.0 (offline educational atlas; build script)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------- minimal zip reader ----------

@@ -31,7 +31,7 @@ async function saveNow(): Promise<void> {
       await invoke('save_progress', { json: JSON.stringify(data) });
     } while (dirty);
   })()
-    .catch((e) => console.error('Kyouchi: could not save progress file', e))
+    .catch((e) => console.error('Kyōchi: could not save progress file', e))
     .finally(() => {
       saving = null;
     });
@@ -59,7 +59,7 @@ export async function initDesktop(): Promise<{ restored: boolean }> {
       }
     }
   } catch (e) {
-    console.error('Kyouchi: could not restore progress file', e);
+    console.error('Kyōchi: could not restore progress file', e);
   }
   onWrite(scheduleSave);
   // flush promptly when the window is hidden/minimised or closing

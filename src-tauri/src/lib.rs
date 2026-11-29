@@ -1,4 +1,4 @@
-// Kyouchi desktop shell. The app itself is the web build in ../dist; this adds a
+// Kyōchi desktop shell. The app itself is the web build in ../dist; this adds a
 // file-based copy of the learning progress in the user's AppData folder.
 //
 // IndexedDB inside WebView2 stays the live store. After every change the frontend
@@ -28,10 +28,10 @@ fn data_dir(app: &AppHandle) -> Result<PathBuf, String> {
 /// Write the progress export atomically (temp file + rename), keeping the previous copy.
 #[tauri::command]
 fn save_progress(app: AppHandle, json: String) -> Result<(), String> {
-  // refuse anything that isn't a Kyouchi export, so a bug can't overwrite the file with junk
+  // refuse anything that isn't a Kyōchi export, so a bug can't overwrite the file with junk
   let v: serde_json::Value = serde_json::from_str(&json).map_err(|e| e.to_string())?;
   if v.get("app").and_then(|a| a.as_str()) != Some("kyouchi") {
-    return Err("not a Kyouchi export".into());
+    return Err("not a Kyōchi export".into());
   }
   let dir = data_dir(&app)?;
   let path = dir.join(FILE);
@@ -128,7 +128,7 @@ fn auth_stop() {
 /// Open the sign-in page in the default browser (only the app's own web pages).
 #[tauri::command]
 fn open_login_page(app: AppHandle, url: String) -> Result<(), String> {
-  let allowed = url.starts_with("https://trentonn02.github.io/Kyouchi/?") || url.starts_with("http://localhost:5173/?");
+  let allowed = url.starts_with("https://trentonn02.github.io/Kyochi/?") || url.starts_with("http://localhost:5173/?");
   if !allowed {
     return Err("unexpected sign-in URL".into());
   }
@@ -137,7 +137,7 @@ fn open_login_page(app: AppHandle, url: String) -> Result<(), String> {
 
 fn respond(stream: &mut TcpStream, status: &str, body: &str) {
   let page = format!(
-    "<!doctype html><html lang=\"ja\"><meta charset=\"utf-8\"><title>Kyouchi</title>\
+    "<!doctype html><html lang=\"ja\"><meta charset=\"utf-8\"><title>Kyōchi</title>\
      <body style=\"font-family:sans-serif;background:#f6f2e9;color:#2b2a26;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center\">\
      <div><div style=\"font-size:40px;margin-bottom:12px\">郷知</div>{body}</div></body></html>"
   );
@@ -212,7 +212,7 @@ fn handle_auth_request(mut stream: TcpStream, state: &str) -> Option<AuthTokens>
   respond(
     &mut stream,
     "200 OK",
-    "<p style=\"font-size:18px\">サインインしました。Kyouchiアプリに戻ってください。<br>Signed in — you can close this tab and return to Kyouchi.</p>",
+    "<p style=\"font-size:18px\">サインインしました。Kyōchiアプリに戻ってください。<br>Signed in — you can close this tab and return to Kyōchi.</p>",
   );
   Some(tokens)
 }

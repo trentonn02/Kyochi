@@ -13,6 +13,7 @@ data/*.log
 
 # built installers (rebuild with: npx tauri build)
 Kyouchi_*-setup.exe
+Kyochi_*-setup.exe
 
 # machine-specific
 Kyouchi.lnk

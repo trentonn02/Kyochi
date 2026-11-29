@@ -11,7 +11,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIR = path.join(ROOT, 'data/raw/wikidata');
 fs.mkdirSync(DIR, { recursive: true });
-const UA = 'KyouchiGeographyBuild/1.0 (offline educational atlas; build script)';
+const UA = 'KyochiGeographyBuild/1.0 (offline educational atlas; build script)';
 const ENDPOINT = 'https://query.wikidata.org/sparql';
 
 async function sparql(q, tries = 4) {

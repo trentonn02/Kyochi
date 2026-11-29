@@ -43,8 +43,8 @@ export function DesktopLoginPage({ port, state }: { port: number; state: string 
       <h1>{ja ? 'デスクトップアプリにサインイン' : 'Sign in to the desktop app'}</h1>
       <p className="muted">
         {ja
-          ? 'Googleアカウントでサインインすると、Kyouchiデスクトップアプリに戻り、学習の記録が同期されます。'
-          : 'Sign in with Google and you’ll be returned to the Kyouchi desktop app, which will then sync your progress.'}
+          ? 'Googleアカウントでサインインすると、Kyōchiデスクトップアプリに戻り、学習の記録が同期されます。'
+          : 'Sign in with Google and you’ll be returned to the Kyōchi desktop app, which will then sync your progress.'}
       </p>
       <button className="btn primary" disabled={busy} onClick={() => void go()}>
         {busy ? '…' : ja ? 'Googleでサインイン' : 'Sign in with Google'}

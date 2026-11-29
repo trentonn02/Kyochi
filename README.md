@@ -1,4 +1,4 @@
-# 郷知 Kyouchi
+# 郷知 Kyōchi
 
 An interactive atlas for memorising the municipalities of Japan: a 3D relief map of the country, accurate
 prefecture maps, two kinds of quiz questions, and an FSRS-based spaced-repetition system that persists across sessions.

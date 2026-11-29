@@ -10,7 +10,7 @@
     {
       "name": "kyouchi-web-build",
       "runtimeExecutable": "C:\\Users\\upola\\Documents\\Kyouchi\\tools\\node\\node.exe",
-      "runtimeArgs": ["node_modules/vite/bin/vite.js", "preview", "--port", "4173", "--strictPort", "--base", "/Kyouchi/"],
+      "runtimeArgs": ["node_modules/vite/bin/vite.js", "preview", "--port", "4173", "--strictPort", "--base", "/Kyochi/"],
       "port": 4173
     }
   ]

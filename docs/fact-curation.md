@@ -1,6 +1,6 @@
 # Fun-fact curation guide
 
-Kyouchi shows one fun fact after every quiz answer. The automated layer (official 文化庁 records, Wikidata
+Kyōchi shows one fun fact after every quiz answer. The automated layer (official 文化庁 records, Wikidata
 heritage/landmarks, birthplaces) is accurate but formulaic. Curated facts are where the game teaches something
 memorable. This guide is for anyone — human or agent — writing curated facts.
 
