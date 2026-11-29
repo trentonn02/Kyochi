@@ -57,7 +57,8 @@ export interface Settings {
   /** 2D maps: border colors, independent of the theme */
   borderColor: string;
   prefBorderColor: string;
-  /** prefecture border color while aerial photos are shown */
+  /** municipal / prefecture border colors while aerial photos are shown */
+  satBorderColor: string;
   satPrefBorderColor: string;
   /** draw the borders between sub-prefectures (振興局・支庁) like prefecture borders */
   subprefBorders: boolean;
@@ -182,6 +183,7 @@ export const DEFAULT_SETTINGS: Settings = {
   borderLines: true,
   borderColor: '#b9ae98',
   prefBorderColor: '#5c574c',
+  satBorderColor: '#d9d3c3',
   satPrefBorderColor: '#f4f1ea',
   subprefBorders: false,
   studyContext: false,

@@ -560,8 +560,9 @@ select.select {
 }
 /* the progress page's prefecture map keeps the theme's border colors (like the rest of that page), not the
    border-color setting */
-/* aerial photos: prefecture (and sub-prefecture) borders have their own color */
+/* aerial photos: municipal and prefecture (and sub-prefecture) borders have their own colors */
 .atlas-map.satellite {
+  --border-c: var(--border-sat-c, #d9d3c3);
   --border-pref-c: var(--border-pref-sat-c, #f4f1ea);
 }
 .atlas-map.theme-borders {
