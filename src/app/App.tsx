@@ -49,7 +49,7 @@ export function App() {
   return (
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
-      <Nav route={route} backToStudy={route.name === 'settings' && settingsFrom?.name === 'study' ? settingsFrom : null} />
+      <Nav route={route} back={route.name === 'settings' && settingsFrom ? settingsFrom : null} />
       <UpdateBanner />
       <main className="view">
         {(homeBuilt || route.name === 'home') && (
@@ -64,13 +64,13 @@ export function App() {
           </div>
         )}
         {route.name === 'stats' && <StatsView />}
-        {route.name === 'settings' && <SettingsView back={settingsFrom} />}
+        {route.name === 'settings' && <SettingsView />}
       </main>
     </div>
   );
 }
 
-function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }) {
+function Nav({ route, back }: { route: Route; back: Route | null }) {
   const t = useT();
   const { db, settings } = useApp();
   // during a study session: the prefecture on screen, centered in the bar
@@ -84,7 +84,7 @@ function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }
   ];
   const active = route.name === 'pref' ? 'home' : route.name;
   return (
-    <header className={`nav${backToStudy ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
+    <header className={`nav${back ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
         <span className="brand-mark">郷知</span>
         <span className="brand-roman">Kyōchi</span>
@@ -96,10 +96,10 @@ function Nav({ route, backToStudy }: { route: Route; backToStudy: Route | null }
         </div>
       )}
       <nav>
-        {/* opened from a study session: always reachable, however far down Settings is scrolled */}
-        {backToStudy && (
-          <button className="nav-back" onClick={() => (play('tap'), navigate(backToStudy))}>
-            ← {t('backToStudy')}
+        {/* Settings opened from another screen: a way back, always reachable however far down Settings is scrolled */}
+        {back && (
+          <button className="nav-back" onClick={() => (play('tap'), navigate(back))}>
+            ← {t(back.name === 'study' ? 'backToStudy' : back.name === 'stats' ? 'backToStats' : back.name === 'pref' ? 'backToMap' : 'backToHome')}
           </button>
         )}
         {items.map(([k, label, r]) => (

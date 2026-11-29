@@ -1,9 +1,10 @@
 // Geometry access. All polygons sharing an administrative code are ONE MultiPolygon feature here, so any
 // renderer that draws/highlights by feature automatically treats disconnected islands as one entity.
-import { feature, merge } from 'topojson-client';
+import { feature, merge, mesh } from 'topojson-client';
 import type { Topology, GeometryCollection, MultiPolygon as TopoMultiPolygon, Polygon as TopoPolygon } from 'topojson-specification';
-import type { Feature, MultiPolygon, Polygon } from 'geojson';
+import type { Feature, MultiLineString, MultiPolygon, Polygon } from 'geojson';
 import type { AtlasDB } from './db';
+import { subprefOf } from '../geo/subprefs';
 
 export type AreaFeature = Feature<MultiPolygon | Polygon, { code: string }>;
 
@@ -14,6 +15,8 @@ export interface UnitGeometry {
   aggregates: Map<string, AreaFeature>;
   /** prefecture code → outline */
   prefs: Map<string, AreaFeature>;
+  /** prefecture code → borders between its sub-prefectures (振興局・支庁), inland borders only */
+  subprefLines?: Map<string, Feature<MultiLineString>>;
 }
 
 type UnitsTopo = Topology<{ units: GeometryCollection<{ code: string }> }>;
@@ -75,7 +78,15 @@ export function loadPrefGeometry(db: AtlasDB, prefCode: string): Promise<UnitGeo
         properties: { code: prefCode },
         geometry: merge(topo, topo.objects.units.geometries as (TopoPolygon | TopoMultiPolygon)[]),
       };
-      return { units, aggregates, prefs: new Map([[prefCode, outline]]) };
+      // borders where two municipalities of different sub-prefectures meet (none for prefectures without them)
+      const sub = (g: { properties?: unknown }) => {
+        const u = db.unit((g.properties as { code: string }).code);
+        return u ? subprefOf(u) : null;
+      };
+      const lines = mesh(topo, topo.objects.units, (a, b) => a !== b && sub(a) != null && sub(b) != null && sub(a) !== sub(b));
+      const subprefLines = new Map<string, Feature<MultiLineString>>();
+      if (lines.coordinates.length) subprefLines.set(prefCode, { type: 'Feature', properties: {}, geometry: lines });
+      return { units, aggregates, prefs: new Map([[prefCode, outline]]), subprefLines };
     });
     prefCache.set(prefCode, p);
   }
@@ -87,11 +98,12 @@ export async function loadPrefsGeometry(db: AtlasDB, prefCodes: string[]): Promi
   // a single prefecture: the cached object itself (same identity, so maps drawn from it can reuse their work)
   if (prefCodes.length === 1) return loadPrefGeometry(db, prefCodes[0]);
   const parts = await Promise.all(prefCodes.map((c) => loadPrefGeometry(db, c)));
-  const out: UnitGeometry = { units: new Map(), aggregates: new Map(), prefs: new Map() };
+  const out: UnitGeometry = { units: new Map(), aggregates: new Map(), prefs: new Map(), subprefLines: new Map() };
   for (const g of parts) {
     g.units.forEach((v, k) => out.units.set(k, v));
     g.aggregates.forEach((v, k) => out.aggregates.set(k, v));
     g.prefs.forEach((v, k) => out.prefs.set(k, v));
+    g.subprefLines?.forEach((v, k) => out.subprefLines!.set(k, v));
   }
   return out;
 }

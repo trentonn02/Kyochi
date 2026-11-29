@@ -390,7 +390,7 @@ export function AtlasMap(props: AtlasMapProps) {
           <g ref={mainRef} transform={tRef.current.toString()}>
             {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
             {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
-            <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} />
+            <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} subprefBorders={settings.subprefBorders} />
             <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
             {props.hint && <HintCircle proj={panel.proj} {...props.hint} />}
             {props.ring && <RingMarker proj={panel.proj} k={transform.k} {...props.ring} />}
@@ -589,7 +589,7 @@ const ContextLayer = memo(function ContextLayer({ panel, context, exclude, detai
   );
 });
 
-const BaseLayer = memo(function BaseLayer({ panel, detail, geometry, fill, showWardBoundaries, outlineAlways }: { panel: Panel; detail: number; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean; outlineAlways?: boolean }) {
+const BaseLayer = memo(function BaseLayer({ panel, detail, geometry, fill, showWardBoundaries, outlineAlways, subprefBorders }: { panel: Panel; detail: number; geometry: UnitGeometry; fill?: (c: string) => string | undefined; showWardBoundaries: boolean; outlineAlways?: boolean; subprefBorders?: boolean }) {
   const { db } = useApp();
   const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);
   const paths = useMemo(
@@ -622,12 +622,23 @@ const BaseLayer = memo(function BaseLayer({ panel, detail, geometry, fill, showW
     });
     return out;
   }, [geometry, path]);
+  // borders between sub-prefectures (振興局・支庁), drawn like prefecture borders when enabled in Settings
+  const subprefs = useMemo(() => {
+    if (!subprefBorders || !geometry.subprefLines) return [];
+    const out: { c: string; d: string }[] = [];
+    geometry.subprefLines.forEach((f, c) => {
+      const d = path(f as any);
+      if (d) out.push({ c, d });
+    });
+    return out;
+  }, [geometry, path, subprefBorders]);
   return (
     <g className="base">
       {paths.map(({ c, d, u }) => (
         <path key={c} d={d} data-code={c} className={`unit kind-${u.kind}${u.northern ? ' northern' : ''}`} style={{ fill: u.kind === 'unassigned' ? 'url(#hatch)' : fill?.(c) ?? toneFor(c) }} />
       ))}
       {showWardBoundaries && aggregates.map(({ c, d }) => <path key={'a' + c} d={d} className="aggregate-outline" />)}
+      {subprefs.map(({ c, d }) => <path key={'s' + c} d={d} className="subpref-outline" />)}
       {(prefOutlines.length > 1 || outlineAlways) && prefOutlines.map(({ c, d }) => <path key={'p' + c} d={d} className="pref-outline" />)}
     </g>
   );

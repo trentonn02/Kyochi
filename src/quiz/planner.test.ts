@@ -27,6 +27,26 @@ class MemCards {
   }
 }
 
+describe('sub-prefecture batches', () => {
+  it('introduces Hokkaido one 振興局 at a time, in the set order', () => {
+    const cards = new MemCards();
+    const p = new Planner(db, { type: 'pref', code: '01' }, { ...settings, newPerDay: UNLIMITED }, cards);
+    const order: string[] = [];
+    let now = Date.now();
+    for (let i = 0; i < 3000 && order.length < 120; i++) {
+      const it = p.next(now, { practiceAhead: false });
+      if (!it) { now += 11 * 60_000; continue; }
+      if (it.kind === 'intro') order.push(db.unit(it.unit)!.subpref ?? '');
+      cards.answer(it.unit, it.kind === 'locate' ? 'locate' : 'recognize', 3, now);
+      p.noteAnswered();
+      now += 30_000;
+    }
+    const batches = order.filter((s, i) => i === 0 || s !== order[i - 1]);
+    expect(batches.slice(0, 5)).toEqual(['空知総合振興局', '石狩振興局', '後志総合振興局', '胆振総合振興局', '日高振興局']);
+    expect(new Set(batches).size).toBe(batches.length); // never returns to a finished 振興局
+  });
+});
+
 describe('new-places limit', () => {
   it('stops introducing at newPerDay, and never with "no limit" (-1)', () => {
     const now = Date.now();

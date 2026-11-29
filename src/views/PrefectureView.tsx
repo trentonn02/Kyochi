@@ -8,6 +8,7 @@ import { kindLabel } from '../components/labels';
 import type { Unit } from '../data/types';
 import { play } from '../sound/sound';
 import { islandCodes } from '../geo/islands';
+import { subprefOf } from '../geo/subprefs';
 
 export function PrefectureView({ code, unit }: { code: string; unit?: string }) {
   const { db, settings } = useApp();
@@ -123,7 +124,7 @@ function countByKind(units: Unit[]): [string, number][] {
   return order.map(([k, f]) => [k, units.filter(f).length] as [string, number]).filter(([, n]) => n > 0);
 }
 
-export function UnitTooltip({ unit, x, y }: { unit: Unit; x: number; y: number }) {
+export function UnitTooltip({ unit, x, y, children }: { unit: Unit; x: number; y: number; children?: React.ReactNode }) {
   const { db, settings } = useApp();
   const t = useT();
   const parent = unit.parent ? db.unit(unit.parent) : null;
@@ -143,6 +144,8 @@ export function UnitTooltip({ unit, x, y }: { unit: Unit; x: number; y: number }
         {unit.gun && <> · {unit.gun}</>}
         {unit.northern && <> · {t('northern')}</>}
       </div>
+      {subprefOf(unit) && <div className="tt-meta">{subprefOf(unit)}</div>}
+      {children && <div className="tt-extra">{children}</div>}
     </div>
   );
 }

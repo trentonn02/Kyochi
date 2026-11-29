@@ -673,6 +673,12 @@
   margin-bottom: 8px;
   color: var(--ink-2);
 }
+/* progress map tooltip: the learning level, under the place's details */
+.tooltip .tt-extra {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line-soft);
+}
 /* typed name question missed → continues as multiple choice */
 .fallback-note {
   margin: 4px 0 10px;

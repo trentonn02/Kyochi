@@ -468,14 +468,16 @@ select.select {
   stroke-dasharray: 4 3;
 }
 .atlas-map .aggregate-outline,
-.atlas-map .pref-outline {
+.atlas-map .pref-outline,
+.atlas-map .subpref-outline {
   fill: none;
   stroke: color-mix(in srgb, var(--border-c, #b9ae98) 45%, var(--border-pref-c, #5c574c));
   stroke-width: 1.2px;
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
-.atlas-map .pref-outline {
+.atlas-map .pref-outline,
+.atlas-map .subpref-outline {
   stroke: var(--border-pref-c, #5c574c);
   stroke-width: 1.6px;
 }
@@ -488,7 +490,8 @@ select.select {
   stroke-width: calc(1.2px * var(--border-k, 1));
   stroke-opacity: var(--border-o, 1);
 }
-.session-map .atlas-map .pref-outline {
+.session-map .atlas-map .pref-outline,
+.session-map .atlas-map .subpref-outline {
   stroke-width: calc(1.6px * var(--border-k, 1));
   stroke-opacity: var(--border-o, 1);
 }
@@ -557,6 +560,10 @@ select.select {
 }
 /* the progress page's prefecture map keeps the theme's border colors (like the rest of that page), not the
    border-color setting */
+/* aerial photos: prefecture (and sub-prefecture) borders have their own color */
+.atlas-map.satellite {
+  --border-pref-c: var(--border-pref-sat-c, #f4f1ea);
+}
 .atlas-map.theme-borders {
   --border-c: var(--map-stroke);
   --border-pref-c: color-mix(in srgb, var(--map-stroke) 35%, var(--ink));

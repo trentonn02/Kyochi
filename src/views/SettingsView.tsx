@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
 import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../desktop/updates';
-import { navigate, useApp, useT, type Route } from '../app/context';
+import { useApp, useT } from '../app/context';
 import type { Category } from '../data/types';
 import { ScopePicker } from '../components/ScopePicker';
 import { exportAll, importAll, clearAll, deleteMeta } from '../storage/store';
@@ -15,7 +15,7 @@ import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
 
-export function SettingsView({ back }: { back?: Route | null }) {
+export function SettingsView() {
   const { settings, setSettings, progress, db } = useApp();
   const t = useT();
   const fileRef = useRef<HTMLInputElement>(null);
@@ -30,11 +30,6 @@ export function SettingsView({ back }: { back?: Route | null }) {
   return (
     <div className="settings-view enter">
       <div className="settings-inner">
-        {back && back.name !== 'study' && (
-          <button className="back-link settings-back" onClick={() => navigate(back)}>
-            ← {t('back')}
-          </button>
-        )}
         <h1 className="lobby-title">{t('settingsTitle')}</h1>
 
         {/* ---------------- general ---------------- */}
@@ -196,10 +191,21 @@ export function SettingsView({ back }: { back?: Route | null }) {
               <span>{t('prefBorderColor')}</span>
               <input type="color" value={settings.prefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('prefBorderColor', e.target.value)} />
             </div>
+            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+              <span>{t('satPrefBorderColor')}</span>
+              <input type="color" value={settings.satPrefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satPrefBorderColor', e.target.value)} />
+            </div>
+            <label className={`set-row check-row ${settings.borderLines ? '' : 'disabled'}`}>
+              <span>
+                {t('subprefBorders')}
+                <small className="muted block">{t('subprefBordersNote')}</small>
+              </span>
+              <input type="checkbox" checked={settings.subprefBorders} disabled={!settings.borderLines} onChange={(e) => set('subprefBorders', e.target.checked)} />
+            </label>
           </div>
           <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor })}>
+          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor || settings.satPrefBorderColor !== DEFAULT_SETTINGS.satPrefBorderColor) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor, satPrefBorderColor: DEFAULT_SETTINGS.satPrefBorderColor })}>
               {t('resetDefault')}
             </button>
           )}

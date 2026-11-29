@@ -50,7 +50,8 @@ export function AppProvider({ db, progress, facts, initialSettings, children }: 
     // border colors are a setting of their own, not part of the theme
     root.setProperty('--border-c', settings.borderColor);
     root.setProperty('--border-pref-c', settings.prefBorderColor);
-  }, [settings.borderStroke, settings.borderLines, settings.contextOpacity, settings.borderColor, settings.prefBorderColor]);
+    root.setProperty('--border-pref-sat-c', settings.satPrefBorderColor);
+  }, [settings.borderStroke, settings.borderLines, settings.contextOpacity, settings.borderColor, settings.prefBorderColor, settings.satPrefBorderColor]);
   useEffect(() => configureSound(settings.sound, settings.soundVolume), [settings.sound, settings.soundVolume]);
   const value = useMemo(() => ({ db, progress, facts, settings, setSettings }), [db, progress, facts, settings, setSettings]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

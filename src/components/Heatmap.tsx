@@ -132,7 +132,7 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
           </div>
         )}
       </div>
-      <div className="heatmap-foot small">
+      <div className="heatmap-foot small" style={{ paddingLeft: insetL, paddingRight: insetR }}>
         <span>{t('daysStudied', { n: studied.length, of: past.length, pct: `${Math.round((studied.length / past.length) * 100)}%` })}</span>
         <span>{t('streakNow', { n: now })}</span>
         <span>{t('streakBest', { n: best })}</span>

@@ -12,6 +12,7 @@ import { categoryOf } from '../data/types';
 import type { Card, Direction } from '../srs/types';
 import { currentRetrievability } from '../srs/scheduler';
 import { cardLevel } from '../srs/mastery';
+import { subprefRank } from '../geo/subprefs';
 
 /** Recognition level (per unit) at which multiple choice gives way to typed answers: the first green tier. */
 export const TYPED_THRESHOLD = 3;
@@ -237,11 +238,20 @@ export class Planner {
   }
 
   /**
-   * Order for introducing new units: designated cities before their wards, then by population (larger/more familiar
-   * places first), keeping some geographic locality by preferring neighbors of recently introduced units.
+   * Order for introducing new units: sub-prefecture by sub-prefecture where a prefecture has them, designated cities
+   * before their wards, then by population (larger/more familiar places first), keeping some geographic locality by
+   * preferring neighbors of recently introduced units.
    */
   private chooseNew(fresh: Unit[]): Unit | null {
-    const cand = fresh.filter((u) => this.notRecent(u.code) && !(u.parent && fresh.some((p) => p.code === u.parent)));
+    const eligible = fresh.filter((u) => !(u.parent && fresh.some((p) => p.code === u.parent)));
+    // prefectures with sub-prefectures (北海道の振興局, 東京都の支庁) are introduced one sub-prefecture at a time,
+    // in a fixed order: only the earliest sub-prefecture with places still to learn is open
+    const openRank = new Map<string, number>();
+    for (const u of eligible) openRank.set(u.pref, Math.min(openRank.get(u.pref) ?? Infinity, subprefRank(u)));
+    const inBatch = (u: Unit) => subprefRank(u) === openRank.get(u.pref);
+    const all = eligible.filter((u) => this.notRecent(u.code));
+    const batched = all.filter(inBatch);
+    const cand = batched.length ? batched : all;
     if (!cand.length) return null;
     const recentSet = new Set(this.recent);
     const score = (u: Unit) => (this.order[u.code] ?? 0) * (u.neighbors.some((n) => recentSet.has(n)) ? 1.6 : 1);

@@ -191,11 +191,10 @@ export function StatsView() {
           </div>
           {hu && hover && (
             <div className="tooltip-wrap">
-              <UnitTooltip unit={hu} x={hover.x} y={hover.y} />
-              <div className="tooltip" style={{ left: Math.min(hover.x + 16, window.innerWidth - 300), top: hover.y + 104, minWidth: 0 }}>
+              <UnitTooltip unit={hu} x={hover.x} y={hover.y}>
                 <span className="swatch" style={{ background: LEVEL_COLORS[progress.level(hu.code)] }} /> {t(`level${progress.level(hu.code)}` as any)}
                 <NextDue code={hu.code} />
-              </div>
+              </UnitTooltip>
             </div>
           )}
         </section>
@@ -247,7 +246,6 @@ export function StatsView() {
                 <Kpi n={summary.mastered} of={summary.total} label={t('mastered')} />
                 <Kpi n={summary.due} label={t('workload')} />
               </div>
-              <LevelBar levels={summary.levels} total={summary.total} />
               <div className="kpi-period-head label-small">
                 {t(`p${period}` as any)}
                 {scope.type === 'pref' ? ` · ${prefName(scope.code)}` : scope.type === 'region' ? ` · ${ja ? db.region(scope.id)!.name : db.region(scope.id)!.en}` : ja ? ' · 全国' : ' · All of Japan'}
@@ -257,6 +255,7 @@ export function StatsView() {
                 <Kpi n={ps.accuracy == null ? '—' : `${Math.round(ps.accuracy * 100)}%`} label={t('accuracy')} />
                 <Kpi n={ps.reviews} label={t('reviewsCount')} />
               </div>
+              <LevelBar levels={summary.levels} total={summary.total} />
             </>
           )}
         </aside>
