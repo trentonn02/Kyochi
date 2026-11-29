@@ -485,7 +485,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
           </div>
           <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onFallback={(typed) => {
             if (phase.answer) return;
-            if (typed) play('incorrect'); // a wrong typed answer sounds like any wrong answer (not when just giving up)
+            play('incorrect'); // a wrong typed answer (or giving up with 分からない) sounds like any wrong answer
             setPhase({ ...phase, fallback: { typed } });
           }} />
         </div>
@@ -725,15 +725,13 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
           <>
           {fallback && !answer && (
             <div className="fallback-note" role="status">
-              {fallback.typed && (
-                // the wrong typed answer, marked like a wrong option (red, with a shake)
-                <div className="typed-wrong" aria-label={t('yourAnswer')}>
-                  <span className="tw-mark" aria-hidden>
-                    ×
-                  </span>
-                  <span className="place-name">{fallback.typed}</span>
-                </div>
-              )}
+              {/* the wrong typed answer (or 分からない), marked like a wrong option (red, with a shake) */}
+              <div className={'typed-wrong' + (fallback.typed ? '' : ' gave-up')} aria-label={t('yourAnswer')}>
+                <span className="tw-mark" aria-hidden>
+                  ×
+                </span>
+                <span className="place-name">{fallback.typed || t('dontKnow')}</span>
+              </div>
               <div className="muted small">{t('fallbackPrompt')}</div>
             </div>
           )}

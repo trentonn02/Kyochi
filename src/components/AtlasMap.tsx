@@ -58,6 +58,8 @@ export interface AtlasMapProps {
   minZoom?: number;
   /** surrounding prefectures drawn darkened under the map for context (not clickable) */
   context?: Map<string, AreaFeature> | null;
+  /** never show aerial photos here (and no toggle button) — e.g. the progress page and travel log */
+  noSatellite?: boolean;
 }
 
 interface Panel {
@@ -363,7 +365,7 @@ export function AtlasMap(props: AtlasMapProps) {
   const showLabels = props.labels !== 'none' && !!props.labelFor;
   const detail = detailFor(transform.k);
 
-  const satellite = settings.satellite;
+  const satellite = settings.satellite && !props.noSatellite;
   return (
     <div
       ref={wrapRef}
@@ -414,7 +416,7 @@ export function AtlasMap(props: AtlasMapProps) {
             島
           </button>
         )}
-        <button
+        {!props.noSatellite && <button
           className={'sat-btn' + (satellite ? ' on' : '')}
           onClick={() => setSettings({ ...settings, satellite: !satellite })}
           title={settings.lang === 'ja' ? '航空写真の表示を切り替え' : 'Toggle aerial photos'}
@@ -426,7 +428,7 @@ export function AtlasMap(props: AtlasMapProps) {
             <ellipse cx="12" cy="12" rx="4" ry="9" />
             <path d="M3 12h18M4.6 7.5h14.8M4.6 16.5h14.8" />
           </svg>
-        </button>
+        </button>}
       </div>
     </div>
   );

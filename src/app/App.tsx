@@ -3,7 +3,7 @@ import { navigate, useApp, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
 import { StudyView } from '../views/StudyView';
-import { StatsView } from '../views/StatsView';
+import { ProgressView } from '../views/ProgressView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
@@ -63,7 +63,7 @@ export function App() {
             <StudyView scopeParam={lastStudy.current.scope} active={route.name === 'study'} />
           </div>
         )}
-        {route.name === 'stats' && <StatsView />}
+        {route.name === 'stats' && <ProgressView />}
         {route.name === 'settings' && <SettingsView />}
       </main>
     </div>

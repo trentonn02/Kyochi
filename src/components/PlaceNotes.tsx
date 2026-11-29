@@ -1,14 +1,27 @@
-// Personal notes about a place. Stored per unit code in the 'meta' store (key "note:<code>"), so they are
-// included in Export/Import and in the desktop app's progress file. Saved automatically while typing.
+// Personal notes about a place. Stored per unit code in the 'meta' store (key "<prefix><code>", study notes use
+// "note:", the travel journal "tripnote:"), so they are included in Export/Import and in the desktop app's
+// progress file. Saved automatically while typing.
 import { useEffect, useRef, useState } from 'react';
 import { useT } from '../app/context';
 import { deleteMeta, getMeta, setMeta } from '../storage/store';
 
-const key = (code: string) => `note:${code}`;
 const SAVE_DELAY = 600;
 
-export function PlaceNotes({ code }: { code: string }) {
+interface Props {
+  code: string;
+  /** meta key prefix (default: study notes) */
+  prefix?: string;
+  label?: string;
+  placeholder?: string;
+  /** textarea height range in px (it grows with the text) */
+  minHeight?: number;
+  maxHeight?: number;
+  className?: string;
+}
+
+export function PlaceNotes({ code, prefix = 'note:', label, placeholder, minHeight = 64, maxHeight = 240, className }: Props) {
   const t = useT();
+  const key = (c: string) => prefix + c;
   const [text, setText] = useState('');
   const [loaded, setLoaded] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -41,15 +54,15 @@ export function PlaceNotes({ code }: { code: string }) {
       const l = latest.current;
       if (l.dirty) void save(l.code, l.text);
     };
-  }, [code]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [code, prefix]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // grow with the content
   useEffect(() => {
     const el = area.current;
     if (!el) return;
     el.style.height = 'auto';
-    el.style.height = Math.min(240, Math.max(64, el.scrollHeight + 2)) + 'px';
-  }, [text, loaded]);
+    el.style.height = Math.min(maxHeight, Math.max(minHeight, el.scrollHeight + 2)) + 'px';
+  }, [text, loaded, minHeight, maxHeight]);
 
   const onChange = (v: string) => {
     setText(v);
@@ -60,16 +73,16 @@ export function PlaceNotes({ code }: { code: string }) {
   };
 
   return (
-    <div className="place-notes">
+    <div className={'place-notes ' + (className ?? '')}>
       <div className="notes-head">
-        <span className="label-small">{t('notes')}</span>
+        <span className="label-small">{label ?? t('notes')}</span>
         {saved && <span className="notes-saved small">✓ {t('notesSaved')}</span>}
       </div>
       <textarea
         ref={area}
         value={text}
         disabled={!loaded}
-        placeholder={t('notesPlaceholder')}
+        placeholder={placeholder ?? t('notesPlaceholder')}
         onChange={(e) => onChange(e.target.value)}
         onBlur={() => {
           if (latest.current.dirty) {
@@ -77,7 +90,7 @@ export function PlaceNotes({ code }: { code: string }) {
             void save(code, latest.current.text);
           }
         }}
-        // keep Enter/1-4 inside the box (the quiz uses them as shortcuts)
+        // keep Enter/1-4 inside the box (the quiz and the travel log use them as shortcuts)
         onKeyDown={(e) => e.stopPropagation()}
         rows={3}
         spellCheck={false}

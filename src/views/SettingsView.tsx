@@ -156,6 +156,21 @@ export function SettingsView() {
               <Toggle on={settings.satelliteFixed} onChange={(v) => set('satelliteFixed', v)} />
             </Row>
           </div>
+          <div className="outline-block">
+            <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
+              <span>{t('satBorderColor')}</span>
+              <input type="color" value={settings.satBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satBorderColor', e.target.value)} />
+            </div>
+            <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
+              <span>{t('satPrefBorderColor')}</span>
+              <input type="color" value={settings.satPrefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satPrefBorderColor', e.target.value)} />
+            </div>
+            {(settings.satBorderColor !== DEFAULT_SETTINGS.satBorderColor || settings.satPrefBorderColor !== DEFAULT_SETTINGS.satPrefBorderColor) && (
+              <button className="btn ghost" onClick={() => setSettings({ ...settings, satBorderColor: DEFAULT_SETTINGS.satBorderColor, satPrefBorderColor: DEFAULT_SETTINGS.satPrefBorderColor })}>
+                {t('resetDefault')}
+              </button>
+            )}
+          </div>
           <p className="muted small">{t('satelliteNote')}</p>
         </Group>
 
@@ -191,14 +206,6 @@ export function SettingsView() {
               <span>{t('prefBorderColor')}</span>
               <input type="color" value={settings.prefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('prefBorderColor', e.target.value)} />
             </div>
-            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('satBorderColor')}</span>
-              <input type="color" value={settings.satBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satBorderColor', e.target.value)} />
-            </div>
-            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('satPrefBorderColor')}</span>
-              <input type="color" value={settings.satPrefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satPrefBorderColor', e.target.value)} />
-            </div>
             <label className={`set-row check-row ${settings.borderLines ? '' : 'disabled'}`}>
               <span>
                 {t('subprefBorders')}
@@ -208,8 +215,8 @@ export function SettingsView() {
             </label>
           </div>
           <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor || settings.satBorderColor !== DEFAULT_SETTINGS.satBorderColor || settings.satPrefBorderColor !== DEFAULT_SETTINGS.satPrefBorderColor) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor, satBorderColor: DEFAULT_SETTINGS.satBorderColor, satPrefBorderColor: DEFAULT_SETTINGS.satPrefBorderColor })}>
+          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor) && (
+            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor })}>
               {t('resetDefault')}
             </button>
           )}

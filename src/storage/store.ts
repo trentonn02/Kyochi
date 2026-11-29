@@ -72,6 +72,10 @@ export async function setMeta(key: string, value: unknown): Promise<void> {
   await (await db()).put('meta', { key, value });
   wrote({ store: 'meta', key });
 }
+/** All meta entries whose key starts with `prefix` (e.g. every "trip:<code>"). */
+export async function getMetaByPrefix<T>(prefix: string): Promise<{ key: string; value: T }[]> {
+  return (await (await db()).getAll('meta', IDBKeyRange.bound(prefix, prefix + '￿'))) as { key: string; value: T }[];
+}
 export async function getMetaKeys(): Promise<string[]> {
   return (await db()).getAllKeys('meta');
 }

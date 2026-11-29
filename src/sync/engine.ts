@@ -185,7 +185,8 @@ export async function syncOnce(uid: string, acc: AccountState): Promise<void> {
       stamps[key] = m.updatedAt;
     } else {
       const local = await getMeta<string>(key);
-      if (mine == null && fullPush && typeof local === 'string' && local.trim() && !m.deleted && typeof m.value === 'string' && m.value !== local) {
+      // (travel statuses are single values, not texts: those simply take the newest)
+      if (mine == null && fullPush && !key.startsWith('trip:') && typeof local === 'string' && local.trim() && !m.deleted && typeof m.value === 'string' && m.value !== local) {
         // this device had its own note before it was ever synced: keep both texts (and upload the result)
         const both = combineNotes(local, m.value);
         await quietly(() => setMeta(key, both));

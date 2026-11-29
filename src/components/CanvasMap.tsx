@@ -20,6 +20,8 @@ interface Props {
   onSelect?: (entity: string | null) => void;
   bbox?: [number, number, number, number];
   version?: number;
+  /** small dots drawn on top (lon/lat), e.g. places with travel notes */
+  markers?: [number, number][];
 }
 
 export function CanvasMap(p: Props) {
@@ -118,8 +120,22 @@ export function CanvasMap(p: Props) {
     };
     if (hover) outline(hover, '#a07a32', 2);
     if (p.selected) outline(p.selected, '#2f4560', 2.4);
+    if (p.markers?.length && proj) {
+      const r = Math.min(3.2, 1.6 + t.k * 0.12) / t.k;
+      ctx.fillStyle = 'rgba(42,40,35,0.85)';
+      ctx.strokeStyle = 'rgba(255,253,246,0.95)';
+      ctx.lineWidth = 1 / t.k;
+      for (const m of p.markers) {
+        const xy = proj(m);
+        if (!xy) continue;
+        ctx.beginPath();
+        ctx.arc(xy[0], xy[1], r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+      }
+    }
     ctx.restore();
-  }, [size, paths, t, hover, p.selected, p.fill, p.version]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hit = (e: React.MouseEvent): string | null => {
     if (!paths) return null;

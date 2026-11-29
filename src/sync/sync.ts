@@ -70,8 +70,8 @@ const writeJSON = (k: string, v: unknown) => {
   }
 };
 
-/** Notes and settings are synced; everything else in 'meta' is device-local (or synced differently). */
-export const isSyncedMetaKey = (k?: string): k is string => !!k && (k === 'settings' || k.startsWith('note:'));
+/** Notes, settings and the travel log are synced; everything else in 'meta' is device-local (or synced differently). */
+export const isSyncedMetaKey = (k?: string): k is string => !!k && (k === 'settings' || k.startsWith('note:') || k.startsWith('trip:') || k.startsWith('tripnote:'));
 
 /** When each synced note/setting was last edited on this device (or received). */
 export const stamps: Record<string, number> = readJSON(LS_STAMPS, {});

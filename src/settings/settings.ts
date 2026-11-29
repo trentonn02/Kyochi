@@ -3,6 +3,7 @@ import type { FuriganaScript } from '../i18n/kana';
 import type { Lang } from '../i18n/strings';
 import { getMeta, setMeta } from '../storage/store';
 import type { ThemeColors } from '../theme/theme';
+import { DEFAULT_TRAVEL_COLORS, type TravelColors } from '../travel/travel';
 
 export interface Settings {
   lang: Lang;
@@ -82,6 +83,8 @@ export interface Settings {
   prefReview: Record<string, ReviewPrefs>;
   /** study calendar (heatmap) colors */
   heatPalette: HeatPalette;
+  /** Travel Log colors per status (行ったことない = the map's normal look) */
+  travelColors: TravelColors;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -196,6 +199,7 @@ export const DEFAULT_SETTINGS: Settings = {
   activePrefs: [],
   prefReview: {},
   heatPalette: 'green',
+  travelColors: DEFAULT_TRAVEL_COLORS,
   settingsVersion: 3,
 };
 
@@ -244,6 +248,7 @@ function merge(s: Partial<Settings>): Settings {
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
+    travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),
