@@ -483,7 +483,11 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
-          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onFallback={(typed) => !phase.answer && setPhase({ ...phase, fallback: { typed } })} />
+          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onFallback={(typed) => {
+            if (phase.answer) return;
+            if (typed) play('incorrect'); // a wrong typed answer sounds like any wrong answer (not when just giving up)
+            setPhase({ ...phase, fallback: { typed } });
+          }} />
         </div>
         {settings.studyFloat && (
           <div className="float-resize" onPointerDown={card.onResize} title={t('floatResize')} aria-label={t('floatResize')}>
@@ -722,8 +726,12 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
           {fallback && !answer && (
             <div className="fallback-note" role="status">
               {fallback.typed && (
-                <div className="fb-yours">
-                  {t('yourAnswer')}: <span className="place-name">{fallback.typed}</span>
+                // the wrong typed answer, marked like a wrong option (red, with a shake)
+                <div className="typed-wrong" aria-label={t('yourAnswer')}>
+                  <span className="tw-mark" aria-hidden>
+                    ×
+                  </span>
+                  <span className="place-name">{fallback.typed}</span>
                 </div>
               )}
               <div className="muted small">{t('fallbackPrompt')}</div>
