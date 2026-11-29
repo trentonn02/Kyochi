@@ -2150,7 +2150,7 @@ dependencies = [
 
 [[package]]
 name = "kyouchi"
-version = "1.11.0"
+version = "1.11.1"
 dependencies = [
  "log",
  "serde",

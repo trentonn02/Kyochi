@@ -1,6 +1,6 @@
 # Kyouchi — geographic data validation report
 
-Generated 2026-11-27T12:43:59.899Z
+Generated 2026-11-29T02:28:56.194Z
 
 Source: 国土数値情報（行政区域データ）N03-20260101, 国土交通省 (2026-01-01); readings: 総務省 全国地方公共団体コード (R6.1.1)
 

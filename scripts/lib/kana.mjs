@@ -69,3 +69,46 @@ export function romanize(h) {
   }
   return out.replace(/ou/g, 'o').replace(/oo/g, 'o').replace(/uu/g, 'u');
 }
+
+const YOUON_HEAD = 'きしちにひみりぎじぢびぴ';
+const SMALL_OF = { や: 'ゃ', ゆ: 'ゅ', よ: 'ょ', つ: 'っ' };
+const SOKUON_NEXT = 'かきくけこさしすせそたちつてとぱぴぷぺぽがぎぐげござじずぜぞだぢづでどばびぶべぼ';
+
+/** English place-name spelling reduced to the shape `romanize` produces (no macrons/hyphens, long vowels collapsed). */
+function canonEn(en) {
+  return en
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z]/g, '')
+    .replace(/m(?=[bpm])/g, 'n')
+    .replace(/oh(?=[^aiueo]|$)/g, 'o')
+    .replace(/ou/g, 'o').replace(/oo/g, 'o').replace(/uu/g, 'u');
+}
+
+/**
+ * The official 総務省 list sometimes writes 拗音/促音 with full-size kana (庄内町 しようない for しょうない).
+ * Using the English name as evidence, restore the small kana: of all ways to shrink candidate や/ゆ/よ/つ, keep the one
+ * whose romanization matches the English spelling — only when exactly one does and the reading as given doesn't.
+ * Returns the (possibly) corrected stem reading.
+ */
+export function restoreSmallKana(stem, en) {
+  if (!stem || !en) return stem;
+  const target = canonEn(en);
+  if (romanize(stem) === target) return stem;
+  const cand = [];
+  for (let i = 1; i < stem.length; i++) {
+    const c = stem[i];
+    if ('やゆよ'.includes(c) && YOUON_HEAD.includes(stem[i - 1])) cand.push(i);
+    else if (c === 'つ' && SOKUON_NEXT.includes(stem[i + 1] ?? '')) cand.push(i);
+  }
+  if (!cand.length || cand.length > 8) return stem;
+  const hits = [];
+  for (let m = 1; m < 1 << cand.length; m++) {
+    const chars = [...stem];
+    cand.forEach((i, b) => { if (m & (1 << b)) chars[i] = SMALL_OF[chars[i]]; });
+    const v = chars.join('');
+    if (romanize(v) === target) hits.push(v);
+  }
+  return hits.length === 1 ? hits[0] : stem;
+}

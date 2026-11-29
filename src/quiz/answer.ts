@@ -20,16 +20,31 @@ export function normKanji(s: string): string {
     .normalize('NFKC')
     .replace(/[\s・･·\-‐ー'’"、。,.]/g, '')
     .replace(/[ヶヵケ]/g, 'ケ')
-    .replace(/./gu, (c) => GLYPH_VARIANTS[c] ?? c);
+    .replace(/./gu, (c) => GLYPH_VARIANTS[c] ?? c)
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)) // kana parts in any script / size
+    .replace(/[ぁぃぅぇぉっゃゅょゎゕゖ]/g, (c) => LARGE[c]);
 }
 
 export function kataToHira(s: string): string {
   return s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 }
 
+/** Dashes/tildes typed in place of the long-vowel mark (ｰ is already ー after NFKC). */
+const LONG_DASH = /[-‐‑‒–—―−－~～〜]/g;
+
 /** Kana-only form: hiragana, no spaces/punctuation, ー kept (handled by comparing long-vowel variants). */
 export function normKana(s: string): string {
-  return kataToHira(s.normalize('NFKC')).replace(/[\s・･·、。'’"\-]/g, '');
+  return kataToHira(s.normalize('NFKC').replace(LONG_DASH, 'ー')).replace(/[\s・･·、。'’"]/g, '');
+}
+
+const LARGE: Record<string, string> = { ぁ: 'あ', ぃ: 'い', ぅ: 'う', ぇ: 'え', ぉ: 'お', っ: 'つ', ゃ: 'や', ゅ: 'ゆ', ょ: 'よ', ゎ: 'わ', ゕ: 'か', ゖ: 'け' };
+/** Small kana written full-size (しょう ≡ しよう): the official readings are not consistent about this. */
+export function enlargeKana(h: string): string {
+  return h.replace(/[ぁぃぅぇぉっゃゅょゎゕゖ]/g, (c) => LARGE[c]);
+}
+/** Loosest kana key: small ≡ full-size kana, and long vowels (ー / う / お / doubled) all collapse the way romaji does. */
+export function looseKey(h: string): string {
+  return canonRomaji(toRomaji(enlargeKana(h), false));
 }
 
 /** Canonical romaji: lower-case Hepburn, no diacritics/punctuation, long vowels collapsed. */
@@ -61,7 +76,7 @@ export function isRomaji(s: string): boolean {
   return /^[\sa-zA-ZÀ-ſ'’\-.]+$/.test(s.trim());
 }
 export function isKana(s: string): boolean {
-  return /^[\s぀-ヿー・]+$/.test(s.normalize('NFKC').trim());
+  return /^[\s぀-ヿー・]+$/.test(s.normalize('NFKC').replace(LONG_DASH, 'ー').trim());
 }
 
 // ---------- romaji → kana (IME-like, for measuring "one kana off") ----------
@@ -135,6 +150,7 @@ export interface AnswerForms {
   kanji: string[];
   kana: string[]; // hiragana
   romaji: string[]; // canonical
+  loose: string[]; // looseKey of each kana form
 }
 
 export function answerForms(u: Unit, parent?: Unit | null): AnswerForms {
@@ -146,6 +162,11 @@ export function answerForms(u: Unit, parent?: Unit | null): AnswerForms {
     if (stemKana != null) {
       kana.add(stemKana);
       if (sufKana) kana.add(stemKana + sufKana);
+      // mixed notation: 庄内まち / しょうない町
+      if (sufKana && name.length > 1) {
+        kanji.add(normKanji(name.slice(0, -1) + sufKana));
+        kanji.add(normKanji(stemKana + name.slice(-1)));
+      }
     }
   };
   add(u.name, u.stemKana, u.suffixKana);
@@ -155,7 +176,7 @@ export function answerForms(u: Unit, parent?: Unit | null): AnswerForms {
   }
   const romaji = new Set<string>([...kana].map((k) => canonRomaji(toRomaji(k, false))));
   if (u.en) romaji.add(canonRomaji(u.en));
-  return { kanji: [...kanji].filter(Boolean), kana: [...kana], romaji: [...romaji] };
+  return { kanji: [...kanji].filter(Boolean), kana: [...kana], romaji: [...romaji], loose: [...kana].map(looseKey) };
 }
 
 /** Judge a typed answer. */
@@ -170,6 +191,7 @@ export function judgeTyped(input: string, u: Unit, parent?: Unit | null): Verdic
     const c = canonRomaji(stripped);
     if (f.romaji.includes(c)) return 'correct';
     const k = romajiToKana(stripped);
+    if (f.loose.includes(looseKey(k))) return 'correct';
     if (minKanaDistance(k, f.kana) === 1) return 'close';
     if (c.length >= 5 && Math.min(...f.romaji.map((r) => levenshtein(c, r))) <= 2) return 'close';
     return 'wrong';
@@ -177,12 +199,12 @@ export function judgeTyped(input: string, u: Unit, parent?: Unit | null): Verdic
   if (isKana(raw)) {
     const k = normKana(raw);
     // compare via romaji so ー / う / お spellings of long vowels are equivalent
-    if (f.romaji.includes(canonRomaji(toRomaji(k, false)))) return 'correct';
+    if (f.romaji.includes(canonRomaji(toRomaji(k, false))) || f.loose.includes(looseKey(k))) return 'correct';
     if (minKanaDistance(k, f.kana) === 1) return 'close';
     return 'wrong';
   }
   // kanji (possibly mixed with kana)
-  const nk = normKanji(raw);
+  const nk = normKanji(raw.replace(LONG_DASH, 'ー'));
   if (f.kanji.includes(nk)) return 'correct';
   const dK = Math.min(...f.kanji.map((x) => levenshtein(nk, x)));
   const full = normKanji(u.name);
@@ -193,7 +215,8 @@ export function judgeTyped(input: string, u: Unit, parent?: Unit | null): Verdic
 function minKanaDistance(k: string, forms: string[]): number {
   let best = Infinity;
   for (const f of forms) {
-    best = Math.min(best, levenshtein(k, f), levenshtein(k, longVowelMarks(f)));
+    const K = enlargeKana(k), F = enlargeKana(f);
+    best = Math.min(best, levenshtein(K, F), levenshtein(K, longVowelMarks(F)), levenshtein(longVowelMarks(K), longVowelMarks(F)));
   }
   return best;
 }

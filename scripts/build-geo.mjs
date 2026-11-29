@@ -16,7 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import mapshaper from 'mapshaper';
 import { REGIONS, PREF_EN } from './lib/constants.mjs';
-import { toHiragana, stripSuffixKana, romanize } from './lib/kana.mjs';
+import { toHiragana, stripSuffixKana, romanize, restoreSmallKana } from './lib/kana.mjs';
 import { coverage, polysOf, appendPolygon } from './lib/coverage.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -302,6 +302,16 @@ for (const u of units) {
   u.en = en ?? (u.romaji ? capitalize(u.romaji) : null);
   u.enSource = en ? 'wikidata' : 'hepburn';
   if (w?.qid) u.qid = w.qid;
+  fixSmallKana(u);
+}
+/** 庄内町 しようない → しょうない etc., using the Wikidata English name as evidence (see restoreSmallKana). */
+function fixSmallKana(u) {
+  if (u.enSource !== 'wikidata' || !u.stemKana) return;
+  const stem = restoreSmallKana(u.stemKana, u.en);
+  if (stem === u.stemKana) return;
+  u.stemKana = stem;
+  u.kana = stem + (u.suffixKana ?? '');
+  u.romaji = romanize(stem);
 }
 function cleanEnLabel(label, u) {
   let s = label.split(',')[0].trim();

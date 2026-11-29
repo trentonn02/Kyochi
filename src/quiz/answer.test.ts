@@ -30,6 +30,17 @@ describe('typed answers — correct', () => {
     expect(judge('chuuou', '01101')).toBe('correct');
     expect(judge('Chūō-ku', '01101')).toBe('correct');
   });
+  it('any notation: small/full-size kana, ー or dashes, katakana, mixed kanji + kana', () => {
+    for (const s of ['しょーないまち', 'しょうないまち', 'しようないまち', 'ショーナイマチ', 'ｼｮｰﾅｲﾏﾁ', 'しょ-ないまち', 'しょ－ない', 'しょーない', '庄内まち', 'しょうない町', 'Shonai', 'shounai-machi', 'syônai'])
+      expect([s, judge(s, '06428')]).toEqual([s, 'correct']); // 庄内町
+    expect(judge('ぎょーだし', '11206')).toBe('correct'); // 行田市
+    expect(judge('ちゃたん', '47326')).toBe('correct'); // 北谷町
+    expect(judge('りゅーおー', '25384')).toBe('correct'); // 竜王町
+    expect(judge('しじょーなわて', '27229')).toBe('correct');
+    expect(judge('ちゅーおーく', '01101')).toBe('correct');
+    expect(judge('しょーない', '06428')).not.toBe('wrong');
+    expect(judge('しょーなし', '06428')).toBe('close');
+  });
   it('irregular official readings come from the data, not the kanji', () => {
     expect(judge('ゆすはらちょう', '39405')).toBe('correct'); // 檮原町
     expect(judge('梼原町', '39405')).toBe('correct'); // glyph variant
