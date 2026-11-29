@@ -2922,6 +2922,20 @@
 .travel-legend .tl-rail b.shinkansen {
   border-top: 3px solid #2f4560;
 }
+.travel-legend .tl-rail b.highway {
+  border-top: 3px solid #3f8a4f;
+}
+.layer-btns {
+  display: inline-flex;
+  gap: 4px;
+}
+/* municipality borders off: no strokes (the areas still take hover and clicks); prefecture borders stay */
+.travel-map.no-outlines .atlas-map .unit {
+  stroke: transparent;
+}
+.travel-map.no-outlines .atlas-map .aggregate-outline {
+  display: none;
+}
 .travel-legend .tl-rail:first-of-type {
   margin-top: 3px;
   padding-top: 6px;

@@ -6,6 +6,7 @@ import { select } from 'd3-selection';
 import { zoom as d3zoom, zoomIdentity, type ZoomTransform } from 'd3-zoom';
 import type { AreaFeature } from '../data/geometry';
 import { nationalProjection } from '../geo/projection';
+import { useWater } from '../geo/water';
 
 interface Props {
   units: Map<string, AreaFeature>;
@@ -22,6 +23,8 @@ interface Props {
   version?: number;
   /** small dots drawn on top (lon/lat), e.g. places with travel notes */
   markers?: [number, number][];
+  /** draw the borders between municipalities (default true); prefecture borders are always drawn */
+  unitOutlines?: boolean;
   /** extra drawing above the municipalities; the context is already in map coordinates (zoom k applied) */
   overlay?: (ctx: CanvasRenderingContext2D, proj: GeoProjection, k: number) => void;
 }
@@ -70,6 +73,18 @@ export function CanvasMap(p: Props) {
     return { items, prefs, byCode: new Map(items.map((i) => [i.code, i])) };
   }, [proj, p.units, p.prefs]);
 
+  const lakes = useWater();
+  const lakePath = useMemo(() => {
+    if (!proj || !lakes) return null;
+    const gp = geoPath(proj);
+    const all = new Path2D();
+    for (const l of lakes) {
+      const d = gp(l.geometry);
+      if (d) all.addPath(new Path2D(d));
+    }
+    return all;
+  }, [proj, lakes]);
+
   // zoom
   useEffect(() => {
     const c = canvas.current;
@@ -107,9 +122,20 @@ export function CanvasMap(p: Props) {
       ctx.fillStyle = p.fill(it.code);
       ctx.fill(it.path);
     }
-    ctx.lineWidth = Math.min(0.5, 0.18 * t.k) / t.k;
-    ctx.strokeStyle = 'rgba(120,108,85,0.45)';
-    for (const it of paths.items) ctx.stroke(it.path);
+    if (p.unitOutlines !== false) {
+      ctx.lineWidth = Math.min(0.5, 0.18 * t.k) / t.k;
+      ctx.strokeStyle = 'rgba(120,108,85,0.45)';
+      for (const it of paths.items) ctx.stroke(it.path);
+    }
+    // lakes: scenery over the municipalities (hit-testing below ignores them)
+    if (lakePath) {
+      const sea = getComputedStyle(canvas.current!).getPropertyValue('--sea').trim() || '#e8ecea';
+      ctx.fillStyle = sea;
+      ctx.fill(lakePath, 'evenodd');
+      ctx.lineWidth = 0.5 / t.k;
+      ctx.strokeStyle = 'rgba(79,113,134,0.55)';
+      ctx.stroke(lakePath);
+    }
     ctx.lineWidth = 0.9 / t.k;
     ctx.strokeStyle = 'rgba(90,80,62,0.8)';
     for (const pp of paths.prefs) ctx.stroke(pp);
@@ -144,7 +170,7 @@ export function CanvasMap(p: Props) {
       }
     }
     ctx.restore();
-  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers, p.overlay]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers, p.overlay, p.unitOutlines, lakePath]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hit = (e: React.MouseEvent): string | null => {
     if (!paths) return null;

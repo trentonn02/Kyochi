@@ -12,6 +12,7 @@
 // Zoom: the d3-zoom behavior is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
 // current transform is kept in a ref, so hovering (which re-renders parents for tooltips) can never reset the zoom.
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useWater, type Lake } from '../geo/water';
 import { geoMercator, geoPath, type GeoProjection } from 'd3-geo';
 import { select } from 'd3-selection';
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom';
@@ -135,6 +136,7 @@ const detailFor = (k: number) => (k < 2.5 ? 1 : k < 8 ? 4 : k < 24 ? 16 : 48);
 
 export function AtlasMap(props: AtlasMapProps) {
   const { db, settings, setSettings } = useApp();
+  const lakes = useWater();
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const mainRef = useRef<SVGGElement>(null);
@@ -404,6 +406,7 @@ export function AtlasMap(props: AtlasMapProps) {
             {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
             {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} subprefBorders={settings.subprefBorders} />
+            {lakes && !satellite && <WaterLayer panel={panel} lakes={lakes} />}
             <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
             {props.overlay && (
               <g className="map-overlay" pointerEvents="none">
@@ -668,6 +671,29 @@ function toneFor(code: string): string {
   for (let i = 0; i < code.length; i++) h = (h * 31 + code.charCodeAt(i)) >>> 0;
   return `var(--map-tone-${h % 4})`;
 }
+
+/** Lakes on screen: scenery only (pointer events pass through to the municipalities underneath). */
+const WaterLayer = memo(function WaterLayer({ panel, lakes }: { panel: Panel; lakes: Lake[] }) {
+  const paths = useMemo(() => {
+    const gp = geoPath(panel.proj);
+    const [ex0, ey0, ex1, ey1] = panel.extent;
+    const out: { key: string; d: string }[] = [];
+    lakes.forEach((l, i) => {
+      const [[x0, y0], [x1, y1]] = gp.bounds(l.geometry);
+      if (x1 < ex0 || x0 > ex1 || y1 < ey0 || y0 > ey1) return; // off this map
+      const d = gp(l.geometry);
+      if (d) out.push({ key: i + l.name, d });
+    });
+    return out;
+  }, [panel, lakes]);
+  return (
+    <g className="water-layer" pointerEvents="none" aria-hidden>
+      {paths.map((p) => (
+        <path key={p.key} d={p.d} className="lake" />
+      ))}
+    </g>
+  );
+});
 
 function HighlightLayer({ panel, detail, geometry, highlights }: { panel: Panel; detail: number; geometry: UnitGeometry; highlights: Highlight[] }) {
   const path = useMemo(() => screenPath(panel.proj, detail), [panel.proj, detail]);

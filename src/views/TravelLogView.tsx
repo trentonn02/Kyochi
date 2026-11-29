@@ -14,8 +14,9 @@ import { kindLabel } from '../components/labels';
 import { UnitTooltip } from './PrefectureView';
 import { play } from '../sound/sound';
 import type { GeoProjection } from 'd3-geo';
-import { loadRail, railIn, type RailData } from '../travel/rail';
-import { RailSvg, railCanvasDrawer } from '../travel/RailLayer';
+import { loadRail, railIn } from '../travel/rail';
+import { highwaysIn, loadHighways } from '../travel/highways';
+import { HighwaySvg, RailSvg, highwayCanvasDrawer, railCanvasDrawer } from '../travel/RailLayer';
 import {
   DEFAULT_TRAVEL_COLORS,
   NOTE_KEY,
@@ -52,7 +53,12 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   const { db, settings, setSettings } = useApp();
   const t = useT();
   const { travel, version } = useTravel();
-  const rail = useRail(settings.travelRail);
+  const rail = useOverlayData(settings.travelRail, loadRail);
+  const highways = useOverlayData(settings.travelHighways, loadHighways);
+  const toggle = (k: 'travelRail' | 'travelHighways' | 'travelOutlines') => {
+    play('tap');
+    setSettings({ ...settings, [k]: !settings[k] });
+  };
   const ja = settings.lang === 'ja';
   const colors = settings.travelColors;
 
@@ -100,21 +106,36 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   }, [db, scope, prefCodes]);
   const detail = detailFor && detailFor.key === scopeKey ? detailFor.g : null;
 
-  // railway overlay: lines/stations around the prefectures on screen (SVG), or the whole network (canvas)
-  const railHere = useMemo(() => {
-    if (!rail || scope.type === 'japan') return null;
+  // railway / expressway overlays: what lies around the prefectures on screen (SVG), or everything (canvas)
+  const areaBox = useMemo<[number, number, number, number] | null>(() => {
+    if (scope.type === 'japan') return null;
     let b: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
     for (const c of prefCodes) {
       const f = db.pref(c)!.fullBbox;
       b = [Math.min(b[0], f[0]), Math.min(b[1], f[1]), Math.max(b[2], f[2]), Math.max(b[3], f[3])];
     }
-    return railIn(rail, [b[0] - 0.3, b[1] - 0.3, b[2] + 0.3, b[3] + 0.3]);
-  }, [rail, scope.type, prefCodes, db]);
+    return [b[0] - 0.3, b[1] - 0.3, b[2] + 0.3, b[3] + 0.3];
+  }, [scope.type, prefCodes, db]);
+  const railHere = useMemo(() => (rail && areaBox ? railIn(rail, areaBox) : null), [rail, areaBox]);
+  const highwaysHere = useMemo(() => (highways && areaBox ? highwaysIn(highways, areaBox) : null), [highways, areaBox]);
   const atlasOverlay = useMemo(
-    () => (railHere ? (proj: GeoProjection, k: number) => <RailSvg proj={proj} k={k} lines={railHere.lines} stations={railHere.stations} /> : undefined),
-    [railHere]
+    () =>
+      railHere || highwaysHere
+        ? (proj: GeoProjection, k: number) => (
+            <>
+              {highwaysHere && <HighwaySvg proj={proj} k={k} lines={highwaysHere.lines} joints={highwaysHere.joints} />}
+              {railHere && <RailSvg proj={proj} k={k} lines={railHere.lines} stations={railHere.stations} />}
+            </>
+          )
+        : undefined,
+    [railHere, highwaysHere]
   );
-  const canvasOverlay = useMemo(() => (rail ? railCanvasDrawer(rail) : undefined), [rail]);
+  const canvasOverlay = useMemo(() => {
+    const draws = [highways && highwayCanvasDrawer(highways), rail && railCanvasDrawer(rail)].filter(Boolean) as ((ctx: CanvasRenderingContext2D, proj: GeoProjection, k: number) => void)[];
+    return draws.length ? (ctx: CanvasRenderingContext2D, proj: GeoProjection, k: number) => draws.forEach((d) => d(ctx, proj, k)) : undefined;
+  }, [rail, highways]);
+  const overlayLoading = (settings.travelRail && !rail) || (settings.travelHighways && !highways);
+  const credits = [settings.travelRail && t('railCredit'), settings.travelHighways && t('highwayCredit')].filter(Boolean).join(' / ');
 
   // the map's normal land color (the canvas can't use CSS variables)
   const baseFill = useMemo(
@@ -280,19 +301,29 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
             </div>
           )}
         </div>
-        <button className={'rail-btn' + (settings.travelRail ? ' on' : '')} aria-pressed={settings.travelRail} onClick={() => (play('tap'), setSettings({ ...settings, travelRail: !settings.travelRail }))} title={t('railToggle')}>
-          <TrainIcon />
-          <span>{t('railToggle')}</span>
-        </button>
+        <div className="layer-btns" role="group" aria-label={t('layers')}>
+          <button className={'rail-btn' + (settings.travelOutlines ? ' on' : '')} aria-pressed={settings.travelOutlines} onClick={() => toggle('travelOutlines')} title={t('outlineToggleHint')}>
+            <OutlineIcon />
+            <span>{t('outlineToggle')}</span>
+          </button>
+          <button className={'rail-btn' + (settings.travelRail ? ' on' : '')} aria-pressed={settings.travelRail} onClick={() => toggle('travelRail')} title={t('railToggle')}>
+            <TrainIcon />
+            <span>{t('railToggle')}</span>
+          </button>
+          <button className={'rail-btn' + (settings.travelHighways ? ' on' : '')} aria-pressed={settings.travelHighways} onClick={() => toggle('travelHighways')} title={t('highwayToggle')}>
+            <RoadIcon />
+            <span>{t('highwayToggle')}</span>
+          </button>
+        </div>
         <TravelColorsButton />
       </div>
 
       <div className="travel-main">
         <section className="travel-map-wrap">
-          <div className={'stats-map travel-map' + (mode !== 'select' ? ' painting' : '')}>
+          <div className={'stats-map travel-map' + (mode !== 'select' ? ' painting' : '') + (settings.travelOutlines ? '' : ' no-outlines')}>
             {scope.type === 'japan' ? (
               national ? (
-                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers} overlay={canvasOverlay}
+                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers} overlay={canvasOverlay} unitOutlines={settings.travelOutlines}
                   onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect} />
               ) : <div className="map-loading">{t('loading')}</div>
             ) : detail ? (
@@ -326,10 +357,14 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
                   </span>
                 </>
               )}
+              {settings.travelHighways && (
+                <span className="tl-rail">
+                  <b className="highway" />
+                  {t('highwayToggle')}
+                </span>
+              )}
             </div>
-            {settings.travelRail && (
-              <div className="rail-credit">{rail ? t('railCredit') : t('loading')}</div>
-            )}
+            {(settings.travelRail || settings.travelHighways) && <div className="rail-credit">{overlayLoading ? t('loading') : credits}</div>}
           </div>
           {hu && hover && (
             <div className="tooltip-wrap">
@@ -430,21 +465,36 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   );
 }
 
-/** The railway data while the overlay is on (loaded on first use, then cached). */
-function useRail(on: boolean): RailData | null {
-  const [data, setData] = useState<RailData | null>(null);
+/** An overlay's data while it is switched on (loaded on first use, then cached; a failed load retries next time). */
+function useOverlayData<T>(on: boolean, load: () => Promise<T>): T | null {
+  const [data, setData] = useState<T | null>(null);
   useEffect(() => {
     if (!on || data) return;
     let alive = true;
-    // (a failed load is retried the next time the overlay is switched on)
-    loadRail()
+    load()
       .then((d) => alive && setData(d))
-      .catch((e) => console.error('Kyōchi: could not load railway data', e));
+      .catch((e) => console.error('Kyōchi: could not load map overlay', e));
     return () => {
       alive = false;
     };
-  }, [on, data]);
+  }, [on, data, load]);
   return on ? data : null;
+}
+
+function RoadIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden>
+      <path d="M8 3 4 21M16 3l4 18M12 4v3M12 10.5v3M12 17v3" />
+    </svg>
+  );
+}
+function OutlineIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden>
+      <path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2Z" />
+      <path d="M9 3v15M15 6v15" strokeDasharray="2 2" />
+    </svg>
+  );
 }
 
 function TrainIcon() {

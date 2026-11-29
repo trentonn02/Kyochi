@@ -87,6 +87,10 @@ export interface Settings {
   travelColors: TravelColors;
   /** Travel Log: show railway lines (国土数値情報 鉄道データ) on its maps */
   travelRail: boolean;
+  /** Travel Log: show expressways (国土数値情報 高速道路時系列) on its maps */
+  travelHighways: boolean;
+  /** Travel Log: draw the borders between municipalities (hover/click work either way) */
+  travelOutlines: boolean;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -203,6 +207,8 @@ export const DEFAULT_SETTINGS: Settings = {
   heatPalette: 'green',
   travelColors: DEFAULT_TRAVEL_COLORS,
   travelRail: false,
+  travelHighways: false,
+  travelOutlines: true,
   settingsVersion: 3,
 };
 

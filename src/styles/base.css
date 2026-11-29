@@ -509,6 +509,16 @@ select.select {
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
+/* lakes (国土数値情報 湖沼): the sea's color with a faint shore line; islands stay land (even-odd) */
+.atlas-map .lake {
+  fill: var(--sea);
+  fill-rule: evenodd;
+  stroke: color-mix(in srgb, var(--sea) 55%, #4f7186);
+  stroke-width: 0.6px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
 .atlas-map .hl {
   pointer-events: none;
   vector-effect: non-scaling-stroke;

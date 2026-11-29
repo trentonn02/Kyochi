@@ -11,6 +11,7 @@
 //     stations: [[x, y, nameIndex, t], …], names: [...] }    station x/y also in 1e-4° (not delta-encoded)
 import fs from 'node:fs';
 import path from 'node:path';
+import { Q, encode, simplify } from './lib/geopack.mjs';
 
 const dir = process.argv[2];
 if (!dir) throw new Error('usage: node scripts/build-rail.mjs <N02 UTF-8 folder>');
@@ -22,50 +23,7 @@ const find = (suffix) => {
 const sections = JSON.parse(fs.readFileSync(find('_RailroadSection.geojson'), 'utf8')).features;
 const stationsIn = JSON.parse(fs.readFileSync(find('_Station.geojson'), 'utf8')).features;
 
-const Q = 1e4; // 1e-4° ≈ 10 m
 const TOL = 0.00025; // Douglas–Peucker tolerance in degrees (≈ 25 m): invisible even at the closest zoom
-
-function simplify(pts, tol) {
-  if (pts.length < 3) return pts;
-  const keep = new Uint8Array(pts.length);
-  keep[0] = keep[pts.length - 1] = 1;
-  const stack = [[0, pts.length - 1]];
-  const t2 = tol * tol;
-  while (stack.length) {
-    const [a, b] = stack.pop();
-    const [ax, ay] = pts[a], [bx, by] = pts[b];
-    const dx = bx - ax, dy = by - ay, len2 = dx * dx + dy * dy;
-    let best = -1, bd = t2;
-    for (let i = a + 1; i < b; i++) {
-      const [px, py] = pts[i];
-      let d;
-      if (len2 === 0) d = (px - ax) ** 2 + (py - ay) ** 2;
-      else {
-        const t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len2));
-        d = (px - ax - t * dx) ** 2 + (py - ay - t * dy) ** 2;
-      }
-      if (d > bd) (bd = d), (best = i);
-    }
-    if (best >= 0) {
-      keep[best] = 1;
-      stack.push([a, best], [best, b]);
-    }
-  }
-  return pts.filter((_, i) => keep[i]);
-}
-
-function encode(pts) {
-  const out = [];
-  let px = 0, py = 0;
-  for (const [x, y] of pts) {
-    const qx = Math.round(x * Q), qy = Math.round(y * Q);
-    if (out.length && qx === px && qy === py) continue;
-    out.push(qx - px, qy - py);
-    px = qx;
-    py = qy;
-  }
-  return out;
-}
 
 const lines = new Map();
 let inPts = 0, outPts = 0;
