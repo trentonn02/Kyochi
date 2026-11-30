@@ -10,10 +10,14 @@ import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
 import { AppearanceControls, LAND_DEFAULT } from '../components/AppearanceControls';
 import { isTouch, usePhone } from '../app/install';
-import { HomeDecorBack, HomeDecorClouds, HomeSeal } from '../components/HomeDecor';
+import { HomeDecorBack, HomeDecorClouds, HomeSeal, ThemeDecor } from '../components/HomeDecor';
+import { hasSea, themeStyle } from '../three/menuThemes';
 
 export function HomeView({ active = true }: { active?: boolean }) {
-  const { db, settings, progress } = useApp();
+  const { db, settings, progress, facts } = useApp();
+  const mt = settings.menuTheme;
+  // night theme: every place lights up by its population (designated cities through their wards)
+  const cityData = () => db.units.filter((u) => !u.children && u.kind !== 'unassigned' && !u.northern).map((u) => ({ lon: u.label[0], lat: u.label[1], pop: facts.order[u.code] ?? 0 }));
   const t = useT();
   useProgressVersion();
   // phones get a flat 2D map instead of the 3D relief (no mountains & lakes mode, no 3D appearance panel)
@@ -81,7 +85,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
         relief = new JapanRelief(hostRef.current!, topo, {
           exaggeration: settingsRef.current.terrainExaggeration,
           thickness: settingsRef.current.islandThickness,
-          lush: settingsRef.current.lushMenu,
+          lush: settingsRef.current.menuTheme === 'lush',
           animations: settings.animations,
           look: lookRef.current,
           colors: settingsRef.current.menuLook,
@@ -101,6 +105,8 @@ export function HomeView({ active = true }: { active?: boolean }) {
           },
         });
         reliefRef.current = relief;
+        relief.setTheme(themeStyle(settingsRef.current.menuTheme));
+        relief.setCityData(cityData());
         // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
         return relief.init().then(() => {
           if (!wasActive.current) relief?.setActive(false);
@@ -126,8 +132,9 @@ export function HomeView({ active = true }: { active?: boolean }) {
     return () => clearTimeout(id);
   }, [settings.terrainExaggeration, settings.islandThickness]);
   useEffect(() => {
-    reliefRef.current?.setLush(settings.lushMenu);
-  }, [settings.lushMenu]);
+    reliefRef.current?.setLush(settings.menuTheme === 'lush');
+    reliefRef.current?.setTheme(themeStyle(settings.menuTheme));
+  }, [settings.menuTheme]);
   // main-menu colors (debounced: color pickers fire continuously while dragging)
   useEffect(() => {
     const id = window.setTimeout(() => reliefRef.current?.setColors(settings.menuLook), 50);
@@ -162,7 +169,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
   const mastery = hp && prefUnits.length ? prefUnits.reduce((s, u) => s + progress.level(u.code), 0) / (prefUnits.length * 5) : 0;
 
   return (
-    <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}${phone ? ' flat' : ''}${settings.menuDecor ? ' decor' : ''}`}>
+    <div className={`home ${leaving ? 'leaving' : ''} theme-${mt}${hasSea(mt) ? ' sea' : ''}${phone ? ' flat' : ''}${mt !== 'paper' && mt !== 'lush' ? ' decor' : ''}`}>
       {!phone && (
         // mountains & lakes mode: bottom-left corner (its info card opens just above it)
         <button className={`feature-toggle ${featureMode ? 'on' : ''}`} onClick={toggleFeatureMode} aria-pressed={featureMode} title={t('featureMode')} aria-label={t('featureMode')}>
@@ -188,14 +195,15 @@ export function HomeView({ active = true }: { active?: boolean }) {
         <h1 className="home-title">
           <span className="ja">
             郷知
-            {settings.menuDecor && <HomeSeal />}
+            {(mt === 'oldmap' || mt === 'ukiyo' || mt === 'sumi') && <HomeSeal />}
           </span>
           <span className="en">{settings.lang === 'ja' ? '日本の市区町村を覚える地図帳' : 'An atlas of Japan’s municipalities'}</span>
         </h1>
         <p className="home-hint">{t('homeHint')}</p>
       </div>
-      {settings.menuDecor && <HomeDecorBack />}
-      {settings.menuDecor && <HomeDecorClouds />}
+      {mt === 'oldmap' && <HomeDecorBack />}
+      {mt === 'oldmap' && <HomeDecorClouds />}
+      <ThemeDecor theme={mt} />
       {phone ? (
         <HomeMap2D selected={picked} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />
       ) : (
@@ -262,7 +270,8 @@ function HomeMap2D({ selected, onHover, onPick }: { selected: string | null; onH
     };
   }, [db]);
   // same land color as the 3D map (Appearance → land), so both menus look alike
-  const land = settings.menuLook.land ?? LAND_DEFAULT[settings.lushMenu ? 'lush' : 'paper'];
+  const style = themeStyle(settings.menuTheme);
+  const land = style ? style.flat.land : settings.menuLook.land ?? LAND_DEFAULT[settings.menuTheme === 'lush' ? 'lush' : 'paper'];
   const fill = useCallback(() => land, [land]);
   if (!geo) return <div className={`relief-loading ${error ? 'error' : ''}`}>{error ? t('loadFailed') : t('loading')}</div>;
   return (

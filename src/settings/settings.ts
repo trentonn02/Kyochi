@@ -1,3 +1,4 @@
+import { isMenuTheme, type MenuTheme } from '../three/menuThemes';
 import type { Category, Scope } from '../data/types';
 import type { FuriganaScript } from '../i18n/kana';
 import type { Lang } from '../i18n/strings';
@@ -32,8 +33,10 @@ export interface Settings {
   sideWidth: number;
   /** main-menu 3D map: greener islands + animated ocean background (independent of the theme) */
   lushMenu: boolean;
-  /** main menu: old-map decoration (washi, gold clouds, waves, seal) */
+  /** main menu: old-map decoration (washi, gold clouds, waves, seal) — kept in step with menuTheme for older versions */
   menuDecor: boolean;
+  /** main-menu theme (one at a time); lushMenu / menuDecor mirror it for older app versions */
+  menuTheme: MenuTheme;
   /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
@@ -136,6 +139,8 @@ export interface MenuLook {
 /** Everything a saved main-menu preset restores. */
 export interface MenuPreset {
   lushMenu: boolean;
+  /** saved since the themes became presets (older saves: from lushMenu) */
+  menuTheme?: MenuTheme;
   terrainExaggeration: number;
   islandThickness: number;
   menuLook: MenuLook;
@@ -187,6 +192,7 @@ export const DEFAULT_SETTINGS: Settings = {
   sideWidth: SIDE_WIDTH_DEFAULT,
   lushMenu: false,
   menuDecor: true,
+  menuTheme: 'oldmap',
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
   studySide: 'right',
@@ -269,6 +275,8 @@ function merge(s: Partial<Settings>): Settings {
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
+    // before themes were presets: the Lush Menu and old-map toggles (old map was on by default)
+    menuTheme: isMenuTheme(s.menuTheme) ? s.menuTheme : s.lushMenu ? 'lush' : s.menuDecor === false ? 'paper' : 'oldmap',
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),
@@ -278,9 +286,15 @@ function merge(s: Partial<Settings>): Settings {
     out.islandThickness = s.islandThickness ?? THICKNESS_DEFAULT;
     if (s.theme?.preset === 'lush') {
       out.lushMenu = true;
+      out.menuTheme = 'lush';
       out.theme = { preset: 'mizuho', custom: out.theme.custom }; // same colors as the old preset
     }
     out.settingsVersion = 3;
   }
   return out;
+}
+
+/** Switch the main-menu theme, keeping the older lushMenu / menuDecor flags in step (other devices on older versions). */
+export function withMenuTheme(s: Settings, menuTheme: MenuTheme): Settings {
+  return { ...s, menuTheme, lushMenu: menuTheme === 'lush', menuDecor: menuTheme === 'oldmap' };
 }

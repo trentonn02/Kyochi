@@ -205,9 +205,6 @@
   inset: 0;
   background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(120, 90, 40, 0.13) 100%);
 }
-.home.lush .home-decor {
-  display: none;
-}
 
 /* 金雲: drifting slowly along the edges, above the map but never in the way of it */
 .home-clouds {
@@ -271,8 +268,233 @@
   width: 48vw;
   bottom: 24%;
 }
-.home.lush .kin-cloud {
+.home.sea .kin-cloud {
   opacity: 0.9;
+}
+
+/* main-menu theme picker (Appearance): one card per theme, with a three-color swatch */
+.menu-themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 6px;
+  width: 100%;
+  margin: 2px 0 6px;
+}
+.menu-theme {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  padding: 5px 5px 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.menu-theme:hover {
+  border-color: var(--ink-faint);
+}
+.menu-theme.on {
+  border-color: var(--ai);
+  box-shadow: 0 0 0 1px var(--ai);
+  color: var(--ink);
+}
+.mt-swatch {
+  display: flex;
+  height: 22px;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.mt-swatch i {
+  flex: 1;
+}
+.mt-swatch i:first-child {
+  flex: 2;
+}
+
+/* ---------- fixed-color themes: decoration layers ---------- */
+.theme-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.theme-decor.back {
+  z-index: 0;
+}
+.theme-decor.over {
+  z-index: 2;
+}
+.theme-decor > * {
+  position: absolute;
+}
+
+/* 浮世絵: indigo bokashi band at the top, a vermilion sun, a great wave in the corner, print grain */
+.uk-bokashi {
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(16, 36, 72, 0.62), rgba(16, 36, 72, 0) 17%), linear-gradient(to top, rgba(16, 36, 72, 0.35), rgba(16, 36, 72, 0) 12%);
+}
+.uk-sun {
+  width: min(12vmin, 110px);
+  aspect-ratio: 1;
+  right: 9%;
+  bottom: 20%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 42% 40%, #d9563a, #c03f27 70%, #a93520);
+  box-shadow: 0 0 0 1px rgba(80, 20, 10, 0.25);
+  opacity: 0.92;
+}
+.uk-wave {
+  left: 0;
+  bottom: 0;
+  width: min(42vw, 540px);
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.18));
+}
+.uk-grain {
+  inset: 0;
+  background-size: 100% 100%;
+  mix-blend-mode: multiply;
+  opacity: 0.35;
+}
+.home.theme-ukiyo .home-hint {
+  border-left-color: #c9452c;
+}
+
+/* 夜景: a band of stars at the top, the moon, darker edges */
+.nt-stars {
+  inset: 0 0 auto 0;
+  height: 26%;
+  background-size: 400px 300px;
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
+  mask-image: linear-gradient(to bottom, #000, transparent);
+  animation: nt-twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes nt-twinkle {
+  from {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.nt-moon {
+  width: 64px;
+  height: 64px;
+  right: 15%;
+  top: 14%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #fffbe9, #f3ebcd 60%, #e2d6ae);
+  box-shadow: 0 0 24px 8px rgba(255, 244, 205, 0.28), 0 0 80px 30px rgba(190, 210, 255, 0.12);
+}
+.home.flat .nt-moon {
+  top: 30%;
+  right: 8%;
+  width: 48px;
+  height: 48px;
+}
+.nt-vignette {
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 55%, transparent 55%, rgba(0, 2, 10, 0.5) 100%);
+}
+
+/* 墨絵: washi, one faint ensō, ink bleeding in at the edges, mist drifting over the map's edges */
+.sm-paper {
+  inset: 0;
+  background-size: 100% 100%;
+  opacity: 0.8;
+}
+.sm-enso {
+  width: min(36vmin, 340px);
+  right: 6%;
+  bottom: 8%;
+  opacity: 0.07;
+}
+.sm-bleed {
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(40, 38, 34, 0.14) 100%);
+}
+.sm-mist {
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 50%, rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0) 70%);
+  filter: blur(6px);
+  animation: kin-drift 80s ease-in-out infinite alternate;
+}
+.sm-mist.m1 {
+  width: 55vw;
+  height: 22vh;
+  left: -14vw;
+  bottom: 6%;
+}
+.sm-mist.m2 {
+  width: 48vw;
+  height: 18vh;
+  right: -12vw;
+  top: 18%;
+  animation-duration: 100s;
+  animation-delay: -30s;
+}
+.sm-mist.m3 {
+  width: 40vw;
+  height: 14vh;
+  right: 4vw;
+  bottom: 22%;
+  opacity: 0.7;
+  animation-duration: 120s;
+  animation-delay: -60s;
+}
+:root[data-anim='reduced'] .sm-mist,
+:root[data-anim='reduced'] .nt-stars {
+  animation: none;
+}
+
+/* 地形図: pale blue sea, a light grid, and a map-sheet frame with corner coordinates */
+.tp-sea {
+  inset: 0;
+  background: radial-gradient(ellipse at 55% 50%, #e3f0f5, #cfe3ec 75%, #c3dbe6);
+}
+.tp-grid {
+  inset: 0;
+  background-image: linear-gradient(rgba(70, 120, 150, 0.16) 1px, transparent 1px), linear-gradient(90deg, rgba(70, 120, 150, 0.16) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+.tp-frame {
+  inset: 12px;
+  border: 1px solid rgba(60, 80, 95, 0.55);
+  outline: 3px double rgba(60, 80, 95, 0.35);
+  outline-offset: 4px;
+  font-family: var(--serif-en);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: rgba(50, 70, 85, 0.7);
+}
+.tp-frame span {
+  position: absolute;
+  padding: 3px 6px;
+}
+.tp-tl {
+  left: 0;
+  top: 0;
+}
+.tp-tr {
+  right: 0;
+  top: 0;
+}
+.tp-bl {
+  left: 48px;
+  bottom: 0;
+}
+.tp-br {
+  right: 0;
+  bottom: 0;
+}
+.home.theme-topo .home-intro {
+  left: 48px;
+  top: 40px;
 }
 
 /* 落款: the seal beside the title */
@@ -2408,21 +2630,27 @@
   width: 140px;
 }
 /* Lush Menu: the home screen sits on the ocean (only the main menu) */
-.home.lush {
+.home.theme-lush {
   background: #a7cbd2;
 }
-.home.lush .home-intro {
+.home.theme-ukiyo {
+  background: #1d4a78;
+}
+.home.theme-night {
+  background: #08111f;
+}
+.home.sea .home-intro {
   background: color-mix(in srgb, var(--card) 82%, transparent);
   backdrop-filter: blur(4px);
   padding: 14px 20px 12px;
   margin: -14px -20px;
   border: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
 }
-.home.lush .relief-help {
+.home.sea .relief-help {
   color: #f4f8f8;
 }
 /* the corner buttons stay readable on any sea / sky color */
-.home.lush .pref-index-toggle {
+.home.sea .pref-index-toggle {
   background: color-mix(in srgb, var(--card) 85%, transparent);
   backdrop-filter: blur(4px);
   padding: 4px 10px;

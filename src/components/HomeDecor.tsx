@@ -99,6 +99,101 @@ export function HomeDecorClouds() {
   );
 }
 
+/** Decoration of the fixed-color themes. `back` layers sit behind the map (seen where the paper table shows), the
+ *  others above it along the edges. Pure decoration: aria-hidden, no pointer events. */
+export function ThemeDecor({ theme }: { theme: string }) {
+  if (theme === 'ukiyo')
+    return (
+      <div className="theme-decor over" aria-hidden>
+        <div className="uk-bokashi" />
+        <div className="uk-sun" />
+        <UkiyoWave />
+        <div className="uk-grain" style={{ backgroundImage: FIBERS }} />
+      </div>
+    );
+  if (theme === 'night')
+    return (
+      <div className="theme-decor over" aria-hidden>
+        <div className="nt-stars" style={{ backgroundImage: STARS }} />
+        <div className="nt-moon" />
+        <div className="nt-vignette" />
+      </div>
+    );
+  if (theme === 'sumi')
+    return (
+      <>
+        <div className="theme-decor back" aria-hidden>
+          <div className="sm-paper" style={{ backgroundImage: FIBERS }} />
+          <Enso />
+          <div className="sm-bleed" />
+        </div>
+        <div className="theme-decor over" aria-hidden>
+          <div className="sm-mist m1" />
+          <div className="sm-mist m2" />
+          <div className="sm-mist m3" />
+        </div>
+      </>
+    );
+  if (theme === 'topo')
+    return (
+      <div className="theme-decor back" aria-hidden>
+        <div className="tp-sea" />
+        <div className="tp-grid" />
+        <div className="tp-frame">
+          <span className="tp-tl">N 46°</span>
+          <span className="tp-tr">E 146°</span>
+          <span className="tp-bl">E 128°</span>
+          <span className="tp-br">N 30°</span>
+        </div>
+      </div>
+    );
+  return null;
+}
+
+/** night sky: a sparse tile of tiny stars (shown only in a band at the top) */
+const STARS = (() => {
+  const r = rng(11);
+  let s = '';
+  for (let i = 0; i < 40; i++) s += `<circle cx='${(r() * 400).toFixed(1)}' cy='${(r() * 300).toFixed(1)}' r='${(0.4 + r() * 0.9).toFixed(2)}' fill='%23e8eeff' opacity='${(0.3 + r() * 0.6).toFixed(2)}'/>`;
+  return `url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'>${s}</svg>")`;
+})();
+
+/** A great wave curling in from the bottom-left corner, with white claw-like foam along its crest. */
+function UkiyoWave() {
+  const foam: [number, number, number][] = [
+    [34, 86, 7], [58, 66, 8], [86, 52, 8.5], [116, 43, 9], [147, 40, 9], [177, 44, 8.5], [204, 54, 8], [226, 69, 7.5], [240, 88, 7], [242, 106, 6],
+  ];
+  return (
+    <svg className="uk-wave" viewBox="0 0 400 220" preserveAspectRatio="xMinYMax meet">
+      <path d="M0,220 L0,118 C36,64 110,32 182,44 C236,54 262,92 246,118 C236,134 214,132 208,118 C203,106 213,96 224,100 C214,84 186,80 166,98 C138,124 146,180 206,220 Z" fill="#1d4a78" stroke="#0f2c4d" strokeWidth="2.5" />
+      {/* inner bands of the wave */}
+      <path d="M0,150 C40,98 104,70 164,76" fill="none" stroke="#5d8fb5" strokeWidth="5" strokeLinecap="round" opacity="0.8" />
+      <path d="M0,184 C44,136 96,112 142,112" fill="none" stroke="#5d8fb5" strokeWidth="5" strokeLinecap="round" opacity="0.65" />
+      <path d="M40,220 C70,178 110,154 150,150" fill="none" stroke="#3f6f99" strokeWidth="4" strokeLinecap="round" opacity="0.7" />
+      {foam.map(([x, y, r], i) => (
+        <g key={i}>
+          <circle cx={x} cy={y} r={r} fill="#fbf6e9" stroke="#0f2c4d" strokeWidth="1.6" />
+          <circle cx={x + r * 0.7} cy={y - r * 0.9} r={r * 0.42} fill="#fbf6e9" stroke="#0f2c4d" strokeWidth="1.2" />
+        </g>
+      ))}
+      {/* spray */}
+      {[[120, 22], [150, 16], [182, 22], [210, 32], [96, 30], [232, 46]].map(([x, y], i) => (
+        <circle key={'s' + i} cx={x} cy={y} r={2.2} fill="#fbf6e9" stroke="#0f2c4d" strokeWidth="0.8" />
+      ))}
+    </svg>
+  );
+}
+
+/** 円相: one faint brush circle behind the map (sumi-e) */
+function Enso() {
+  return (
+    <svg className="sm-enso" viewBox="0 0 200 200">
+      <path d="M150,42 C118,16 62,20 38,58 C14,96 30,152 78,170 C122,186 170,160 176,112 C180,84 170,64 156,52" fill="none" stroke="#2b2926" strokeWidth="13" strokeLinecap="round" />
+      <path d="M152,46 C124,26 74,28 50,60" fill="none" stroke="#2b2926" strokeWidth="5" strokeLinecap="round" opacity="0.6" />
+    </svg>
+  );
+}
+
 /** 落款: a small vermilion seal with 郷知 in white (白文印), slightly rough and tilted */
 export function HomeSeal() {
   return (

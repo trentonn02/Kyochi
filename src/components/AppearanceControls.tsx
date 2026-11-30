@@ -1,5 +1,7 @@
 import { useApp, useT } from '../app/context';
-import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, type MenuLook, type MenuPreset } from '../settings/settings';
+import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, withMenuTheme, type MenuLook, type MenuPreset } from '../settings/settings';
+import { MENU_THEMES, THEME_SWATCH, themeStyle } from '../three/menuThemes';
+import { play } from '../sound/sound';
 import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, LAKE_DEFAULT, OCEAN_HORIZON } from '../three/JapanRelief';
 import { resolveTheme } from '../theme/theme';
 import { SavedPresets } from './SavedPresets';
@@ -18,7 +20,10 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
   const t = useT();
   const isDefault = settings.terrainExaggeration === TERRAIN_DEFAULT && settings.islandThickness === THICKNESS_DEFAULT;
   const look = settings.menuLook;
-  const mode = settings.lushMenu ? 'lush' : 'paper';
+  const lush = settings.menuTheme === 'lush';
+  const mode = lush ? 'lush' : 'paper';
+  // ukiyo-e / night / sumi-e / topographic bring their own colors: the color settings below don't apply to them
+  const fixed = !!themeStyle(settings.menuTheme);
   const setLook = (patch: Partial<MenuLook>) => setSettings({ ...settings, menuLook: { ...look, ...patch } });
   const unset = (k: keyof MenuLook) => {
     const next = { ...look };
@@ -27,7 +32,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
   };
   const paperSky = resolveTheme(settings.theme).colors.background;
   const colorRow = (k: 'land' | 'ocean' | 'shallow' | 'side' | 'sky' | 'lake', label: string, fallback: string, lushOnly = false) => {
-    const disabled = lushOnly && !settings.lushMenu;
+    const disabled = lushOnly && !lush;
     return (
       <label key={k} className={`color-row ${disabled ? 'disabled' : ''}`} title={disabled ? t('lushOnly') : undefined}>
         <input type="color" value={look[k] ?? fallback} disabled={disabled} onChange={(e) => setLook({ [k]: e.target.value })} />
@@ -47,21 +52,29 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
 
   return (
     <div className={`appearance ${compact ? 'compact' : ''}`}>
-      <label className="set-row">
-        <span>
-          {t('lushMenu')}
-          {!compact && <small className="muted block">{t('lushMenuNote')}</small>}
-        </span>
-        <button className={`toggle ${settings.lushMenu ? 'on' : ''}`} role="switch" aria-checked={settings.lushMenu} onClick={() => setSettings({ ...settings, lushMenu: !settings.lushMenu })}>
-          <span />
-        </button>
-      </label>
-      <label className="set-row">
-        <span>{t('menuDecor')}</span>
-        <button className={`toggle ${settings.menuDecor ? 'on' : ''}`} role="switch" aria-checked={settings.menuDecor} onClick={() => setSettings({ ...settings, menuDecor: !settings.menuDecor })}>
-          <span />
-        </button>
-      </label>
+      {/* one theme at a time */}
+      <div className="label-small">{t('menuThemeHead')}</div>
+      <div className="menu-themes" role="radiogroup" aria-label={t('menuThemeHead')}>
+        {MENU_THEMES.map((m) => (
+          <button
+            key={m}
+            role="radio"
+            aria-checked={settings.menuTheme === m}
+            className={`menu-theme ${settings.menuTheme === m ? 'on' : ''}`}
+            onClick={() => {
+              play('tap');
+              setSettings(withMenuTheme(settings, m));
+            }}
+          >
+            <span className="mt-swatch" aria-hidden>
+              {THEME_SWATCH[m].map((c, i) => (
+                <i key={i} style={{ background: c }} />
+              ))}
+            </span>
+            <span className="mt-name">{t((`theme_${m}`) as any)}</span>
+          </button>
+        ))}
+      </div>
       <label className="set-row">
         <span>
           {t('terrainExaggeration')} <b className="val">×{settings.terrainExaggeration}</b>
@@ -94,20 +107,24 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
         </button>
       )}
 
+      {fixed ? (
+        <p className="muted small menu-colors-head">{t('fixedThemeNote')}</p>
+      ) : (
+      <>
       <div className="label-small menu-colors-head">{t('menuColors')}</div>
       <div className="color-grid menu-colors">
         {colorRow('land', t('colLand'), LAND_DEFAULT[mode])}
         {colorRow('side', t('colSide'), SIDE_DEFAULT[mode])}
-        {colorRow('sky', t('colSky'), settings.lushMenu ? OCEAN_HORIZON : paperSky)}
+        {colorRow('sky', t('colSky'), lush ? OCEAN_HORIZON : paperSky)}
         {colorRow('lake', t('colLake'), LAKE_DEFAULT[mode])}
         {colorRow('ocean', t('colOcean'), DEFAULT_OCEAN, true)}
         {colorRow('shallow', t('colShallow'), DEFAULT_SHALLOW, true)}
       </div>
-      <label className={`set-row ${settings.lushMenu ? '' : 'disabled'}`}>
+      <label className={`set-row ${lush ? '' : 'disabled'}`}>
         <span>
           {t('shelfKm')} <b className="val">{look.shelfKm ? `${look.shelfKm} km` : '—'}</b>
         </span>
-        <input type="range" min={SHELF_RANGE[0]} max={SHELF_RANGE[1]} step={2} value={look.shelfKm} disabled={!settings.lushMenu} onChange={(e) => setLook({ shelfKm: Number(e.target.value) })} />
+        <input type="range" min={SHELF_RANGE[0]} max={SHELF_RANGE[1]} step={2} value={look.shelfKm} disabled={!lush} onChange={(e) => setLook({ shelfKm: Number(e.target.value) })} />
       </label>
       <label className="set-row">
         <span>
@@ -120,13 +137,15 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           {t('resetCustom')}
         </button>
       )}
+      </>
+      )}
 
       {!compact && (
         <SavedPresets<MenuPreset>
           items={settings.savedMenuLooks.map((p) => ({ name: p.name, value: p.look }))}
-          current={() => ({ lushMenu: settings.lushMenu, terrainExaggeration: settings.terrainExaggeration, islandThickness: settings.islandThickness, menuLook: { ...look } })}
+          current={() => ({ lushMenu: lush, menuTheme: settings.menuTheme, terrainExaggeration: settings.terrainExaggeration, islandThickness: settings.islandThickness, menuLook: { ...look } })}
           onChange={(items) => setSettings({ ...settings, savedMenuLooks: items.map((i) => ({ name: i.name, look: i.value })) })}
-          onApply={(p) => setSettings({ ...settings, lushMenu: p.lushMenu, terrainExaggeration: p.terrainExaggeration, islandThickness: p.islandThickness, menuLook: { ...DEFAULT_MENU_LOOK, ...p.menuLook } })}
+          onApply={(p) => setSettings({ ...withMenuTheme(settings, p.menuTheme ?? (p.lushMenu ? 'lush' : 'paper')), terrainExaggeration: p.terrainExaggeration, islandThickness: p.islandThickness, menuLook: { ...DEFAULT_MENU_LOOK, ...p.menuLook } })}
           swatches={(p) => {
             const m = p.lushMenu ? 'lush' : 'paper';
             return [p.menuLook.land ?? LAND_DEFAULT[m], p.menuLook.side ?? SIDE_DEFAULT[m], p.menuLook.sky ?? (p.lushMenu ? OCEAN_HORIZON : paperSky), ...(p.lushMenu ? [p.menuLook.ocean ?? DEFAULT_OCEAN] : [])];

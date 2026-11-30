@@ -21,6 +21,7 @@ import type { MultiPolygon, Polygon, Position } from 'geojson';
 import { nationalProjection } from '../geo/projection';
 import { loadWater, type Lake } from '../geo/water';
 import type { Mountain } from '../geo/mountains';
+import type { ThemeStyle } from './menuThemes';
 
 type NationalTopo = Topology<{ units: GeometryCollection<{ code: string }>; prefs: GeometryCollection<{ pref: string }> }>;
 
@@ -100,8 +101,16 @@ export class JapanRelief {
   private heights!: Float32Array;
   private vs: number;
   private thick: number;
+  /** effective sea / colors: the theme's while a fixed theme is on, else the user's */
   private lush: boolean;
   private colors: ReliefColors;
+  private userLush: boolean;
+  private userColors: ReliefColors;
+  private userLook: ReliefLook | null = null;
+  private style: ThemeStyle | null = null;
+  private hemi: THREE.HemisphereLight | null = null;
+  private cityLights: THREE.Points | null = null;
+  private cityData: { lon: number; lat: number; pop: number }[] = [];
   private idRT!: THREE.WebGLRenderTarget;
   private uniforms = {
     uIdTex: { value: null as THREE.Texture | null },
@@ -115,6 +124,11 @@ export class JapanRelief {
     uLakeColor: { value: new THREE.Color(LAKE_DEFAULT.paper) },
     /** lake number + 1 to highlight (feature mode), 0 = none */
     uLakeHL: { value: 0 },
+    // contour lines (topographic theme): interval in m (0 = off), and the elevation scale to recover meters
+    uContour: { value: 0 },
+    uContourColor: { value: new THREE.Color('#8a5f3c') },
+    uThick: { value: 0 },
+    uVs: { value: 0.005 },
   };
   private lakeRT: THREE.WebGLRenderTarget | null = null;
   private lakeScene: THREE.Scene | null = null;
@@ -162,8 +176,8 @@ export class JapanRelief {
   constructor(private container: HTMLElement, private topo: NationalTopo, private opts: ReliefOptions) {
     this.vs = opts.exaggeration / 1000;
     this.thick = opts.thickness;
-    this.lush = opts.lush;
-    this.colors = opts.colors ?? { shelfKm: 0 };
+    this.lush = this.userLush = opts.lush;
+    this.colors = this.userColors = opts.colors ?? { shelfKm: 0 };
     this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     this.renderer.shadowMap.enabled = true;
@@ -200,7 +214,11 @@ export class JapanRelief {
     this.buildLights();
     this.buildFloor();
     this.applyLush();
-    this.setLook(this.opts.look);
+    this.setLook(this.userLook ?? this.opts.look);
+    this.applyLights();
+    this.uniforms.uContour.value = this.style?.contours?.every ?? 0;
+    if (this.style?.contours) this.uniforms.uContourColor.value.set(this.style.contours.color);
+    this.applyCityLights();
     this.setupCamera();
     this.attachEvents();
     this.resize();
@@ -443,13 +461,15 @@ export class JapanRelief {
     mat.onBeforeCompile = (shader) => {
       Object.assign(shader.uniforms, this.uniforms);
       shader.vertexShader = shader.vertexShader
-        .replace('#include <common>', '#include <common>\nvarying vec2 vXZ;')
-        .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvXZ = (modelMatrix * vec4(transformed,1.0)).xz;');
+        .replace('#include <common>', '#include <common>\nvarying vec2 vXZ;\nvarying float vYw;')
+        .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvXZ = (modelMatrix * vec4(transformed,1.0)).xz;\nvYw = (modelMatrix * vec4(transformed,1.0)).y;');
       shader.fragmentShader = shader.fragmentShader
         .replace(
           '#include <common>',
           `#include <common>
 varying vec2 vXZ;
+varying float vYw;
+uniform float uContour; uniform vec3 uContourColor; uniform float uThick; uniform float uVs;
 uniform sampler2D uIdTex; uniform vec2 uIdSize; uniform vec4 uExtent;
 uniform float uHover; uniform float uHoverT; uniform float uSelected; uniform vec3 uHoverColor;
 uniform sampler2D uLakeTex; uniform vec3 uLakeColor; uniform float uLakeHL;`
@@ -463,6 +483,20 @@ if (texture2D(uIdTex, idUv).g < 0.5 && lake < 0.5) discard;
 float pid = floor(texelFetch(uIdTex, ivec2(idUv * uIdSize), 0).r * 255.0 + 0.5);
 if (abs(pid - uHover) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.42 * uHoverT);
 if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.55);
+// contour lines (topographic theme): thin lines every uContour m, a stronger index line every 5th
+if (uContour > 0.0) {
+  float em = (vYw - uThick) / max(uVs, 1e-6);
+  if (em > 4.0) {
+    float f1 = em / uContour, f5 = em / (uContour * 5.0);
+    float w1 = fwidth(f1), w5 = fwidth(f5);
+    float l1 = 1.0 - smoothstep(0.0, w1 * 1.2, abs(fract(f1 + 0.5) - 0.5));
+    float l5 = 1.0 - smoothstep(0.0, w5 * 1.8, abs(fract(f5 + 0.5) - 0.5));
+    // lines closer together than a few pixels fade out (no brown haze when zoomed out; detail appears zooming in)
+    l1 *= 1.0 - smoothstep(0.12, 0.28, w1);
+    l5 *= 1.0 - smoothstep(0.12, 0.28, w5);
+    diffuseColor.rgb = mix(diffuseColor.rgb, uContourColor, max(l1 * 0.35, l5 * 0.65));
+  }
+}
 // lakes: their own color over the terrain (soft shore from the filtered mask), never tinted by hover
 vec3 lakeCol = uLakeColor;
 if (uLakeHL > 0.5) {
@@ -482,6 +516,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     const p = this.terrainGeo.getAttribute('position') as THREE.BufferAttribute;
     const e = this.terrainElev;
     for (let i = 0; i < e.length; i++) p.setY(i, this.thick + Math.max(-100, e[i]) * this.vs);
+    this.uniforms.uThick.value = this.thick;
+    this.uniforms.uVs.value = this.vs;
     p.needsUpdate = true;
     this.terrainGeo.computeVertexNormals();
     this.terrainGeo.computeBoundingSphere();
@@ -490,7 +526,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   private updateTerrainColors() {
     const c = this.terrainGeo.getAttribute('color') as THREE.BufferAttribute;
     const tint = new THREE.Color();
-    const pal = landPalette(this.lush ? LUSH_STOP_COLORS : STOP_COLORS, this.colors.land);
+    const pal = this.style ? this.style.stops.map((s) => new THREE.Color(s)) : landPalette(this.lush ? LUSH_STOP_COLORS : STOP_COLORS, this.colors.land);
     for (let i = 0; i < this.terrainElev.length; i++) {
       hypsometric(this.terrainElev[i], tint, pal);
       c.setXYZ(i, tint.r, tint.g, tint.b);
@@ -527,7 +563,11 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     const lush = this.lush;
     // Lush: dark cliffs that shade into the sea color at the waterline (no light rim between land and water)
     const top = new THREE.Color(lush ? '#4a4c35' : '#cdbf9f'), mid = new THREE.Color(lush ? '#2a4a50' : '#e4d9c2'), bot = new THREE.Color(lush ? '#24505e' : '#efe7d6');
-    if (this.colors.side) {
+    if (this.style) {
+      top.set(this.style.walls[0]);
+      mid.set(this.style.walls[1]);
+      bot.set(this.style.walls[2]);
+    } else if (this.colors.side) {
       // custom side color at the top edge; lower down it shades into the sea (Lush) or lightens (paper table)
       top.set(this.colors.side);
       const toward = lush ? new THREE.Color(this.colors.ocean ?? DEFAULT_OCEAN).multiplyScalar(0.7) : new THREE.Color('#ffffff');
@@ -646,7 +686,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
 
   // ---------------------------------------------------------------- lights, floor
   private buildLights() {
-    this.scene.add(new THREE.HemisphereLight('#fffaf0', '#d9cfbd', 1.25));
+    this.hemi = new THREE.HemisphereLight('#fffaf0', '#d9cfbd', 1.25);
+    this.scene.add(this.hemi);
     const sun = new THREE.DirectionalLight('#fff4e2', 2.4);
     sun.position.set(-900, 1400, -700); // from the north-west, like a classic hillshade
     sun.castShadow = true;
@@ -678,6 +719,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   // ---------------------------------------------------------------- live settings
   /** Live color changes from the theme (no rebuild needed). */
   setLook(look: ReliefLook) {
+    this.userLook = look;
+    if (this.style) look = { ...look, hover: this.style.hover, border: this.style.border };
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
     this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
@@ -700,6 +743,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.buildWalls();
     this.buildBorders();
     this.clearOutlines();
+    if (this.cityLights) this.setCityData(this.cityData); // they sit on the (now higher/lower) surface
     if (this.water) this.water.position.y = this.waterY;
     this.updateFeatureLook(); // the marker sits on the (now higher/lower) surface
     // keep the camera's relation to the surface
@@ -710,7 +754,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
 
   /** Lush Menu on/off: greener terrain + animated ocean across the whole background. */
   setLush(on: boolean) {
-    if (on === this.lush) return;
+    this.userLush = on;
+    if (this.style || on === this.lush) return;
     this.lush = on;
     if (this.ready) this.applyLush(true);
   }
@@ -744,7 +789,112 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
       (u.uHorizon.value as THREE.Color).set(c.sky ?? OCEAN_HORIZON);
       (u.uShallow.value as THREE.Color).set(c.shallow ?? DEFAULT_SHALLOW);
       u.uShelf.value = c.shelfKm;
+      u.uSheen.value = this.style?.sheen ?? 0.2;
     }
+  }
+
+  /**
+   * Main-menu theme with fixed colors (ukiyo-e, night, sumi-e, topographic), or null for the themes that follow the
+   * user's colors (paper / old map / lush). Applied live: palette, sea, walls, sky, lights, borders, contours, lights.
+   */
+  setTheme(style: ThemeStyle | null) {
+    this.style = style;
+    this.lush = style ? style.sea : this.userLush;
+    this.colors = style ? style.colors : this.userColors;
+    if (this.userLook) this.setLook(this.userLook);
+    if (!this.ready) return;
+    this.applyLush(true);
+    this.applyBorderOpacity();
+    this.applyLights();
+    this.uniforms.uContour.value = style?.contours?.every ?? 0;
+    if (style?.contours) this.uniforms.uContourColor.value.set(style.contours.color);
+    this.applyCityLights();
+  }
+
+  private applyLights() {
+    const l = this.style?.light ?? { sky: '#fffaf0', ground: '#d9cfbd', hemi: 1.25, sun: '#fff4e2', sunI: 2.4, exposure: 1.05 };
+    if (this.hemi) {
+      this.hemi.color.set(l.sky);
+      this.hemi.groundColor.set(l.ground);
+      this.hemi.intensity = l.hemi;
+    }
+    if (this.sun) {
+      this.sun.color.set(l.sun);
+      this.sun.intensity = l.sunI;
+    }
+    this.renderer.toneMappingExposure = l.exposure;
+    if (this.floor) ((this.floor.material as THREE.ShadowMaterial).opacity = this.style?.floorShadow ?? 0.16);
+  }
+
+  /** Places that light up in the night theme (municipality label points with their population). */
+  setCityData(points: { lon: number; lat: number; pop: number }[]) {
+    this.cityData = points;
+    if (this.cityLights) {
+      this.scene.remove(this.cityLights);
+      this.cityLights.geometry.dispose();
+      (this.cityLights.material as THREE.Material).dispose();
+      this.cityLights = null;
+    }
+    if (this.ready) this.applyCityLights();
+  }
+
+  private applyCityLights() {
+    const color = this.style?.cityLights;
+    if (!color) {
+      if (this.cityLights) this.cityLights.visible = false;
+      return;
+    }
+    if (!this.cityLights && this.cityData.length) this.buildCityLights();
+    if (!this.cityLights) return;
+    ((this.cityLights.material as THREE.ShaderMaterial).uniforms.uColor.value as THREE.Color).set(color);
+    this.cityLights.visible = true;
+  }
+
+  /** One soft glowing point per place, sized and brightened by population (log scale), resting on the terrain. */
+  private buildCityLights() {
+    const pos: number[] = [], size: number[] = [], bright: number[] = [];
+    const lo = Math.log(500), hi = Math.log(3_800_000);
+    for (const c of this.cityData) {
+      const xy = this.proj([c.lon, c.lat]);
+      if (!xy) continue;
+      const t = Math.max(0, Math.min(1, (Math.log(Math.max(500, c.pop)) - lo) / (hi - lo)));
+      pos.push(xy[0], this.surfaceY(xy[0], xy[1]) + 1.5, xy[1]);
+      size.push(4 + 22 * t * t);
+      bright.push(0.35 + 0.65 * t);
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+    geo.setAttribute('aSize', new THREE.Float32BufferAttribute(size, 1));
+    geo.setAttribute('aBright', new THREE.Float32BufferAttribute(bright, 1));
+    const mat = new THREE.ShaderMaterial({
+      uniforms: { uColor: { value: new THREE.Color('#ffd38a') }, uScale: { value: this.renderer.getPixelRatio() } },
+      vertexShader: `
+        attribute float aSize; attribute float aBright; uniform float uScale;
+        varying float vB;
+        void main() {
+          vec4 mv = modelViewMatrix * vec4(position, 1.0);
+          gl_PointSize = min(90.0, aSize * uScale * (2600.0 / -mv.z));
+          gl_Position = projectionMatrix * mv;
+          vB = aBright;
+        }`,
+      fragmentShader: `
+        uniform vec3 uColor; varying float vB;
+        void main() {
+          float r = length(gl_PointCoord - 0.5) * 2.0;
+          if (r > 1.0) discard;
+          // bright core + soft halo
+          float a = (exp(-r * r * 9.0) + 0.35 * exp(-r * r * 2.5)) * vB;
+          gl_FragColor = vec4(mix(uColor, vec3(1.0, 0.97, 0.9), exp(-r * r * 20.0) * 0.6) * a, a);
+        }`,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    });
+    const pts = new THREE.Points(geo, mat);
+    pts.renderOrder = 4;
+    pts.frustumCulled = false;
+    this.scene.add(pts);
+    this.cityLights = pts;
   }
 
   /** Prefecture outlines' opacity from the user's setting (0 hides them entirely). */
@@ -756,6 +906,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
 
   /** Live color changes from Settings → Main menu appearance. */
   setColors(colors: ReliefColors) {
+    this.userColors = colors;
+    if (this.style) return; // a fixed theme's colors win
     const prev = this.colors;
     this.colors = colors;
     this.applyBorderOpacity();
@@ -804,6 +956,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
       uHorizon: { value: new THREE.Color(this.colors.sky ?? OCEAN_HORIZON) },
       uShallow: { value: new THREE.Color(this.colors.shallow ?? DEFAULT_SHALLOW) },
       uShelf: { value: this.colors.shelfKm },
+      uSheen: { value: this.style?.sheen ?? 0.2 },
     };
     const mat = new THREE.ShaderMaterial({
       uniforms: this.waterUniforms,
@@ -816,7 +969,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
         }`,
       fragmentShader: `
         uniform float uTime; uniform sampler2D uDist; uniform vec4 uExtent; uniform vec3 uSun;
-        uniform vec3 uDeep; uniform vec3 uHorizon; uniform vec3 uShallow; uniform float uShelf;
+        uniform vec3 uDeep; uniform vec3 uHorizon; uniform vec3 uShallow; uniform float uShelf; uniform float uSheen;
         varying vec3 vWorld;
         float wave(vec2 p, vec2 dir, float freq, float speed) { return sin(dot(p, dir) * freq + uTime * speed); }
         void main() {
@@ -844,7 +997,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
           if (uShelf > 0.0) col = mix(uShallow, col, smoothstep(0.0, uShelf, dkm));
           col *= 0.96 + 0.04 * sin(p.x * 0.012 + p.y * 0.009 + uTime * 0.15);
           // reflections: sky sheen and sun glints, toned down
-          col = mix(col, vec3(0.95, 0.97, 0.97), fres * 0.2) + spec * 0.15;
+          col = mix(col, vec3(0.95, 0.97, 0.97), fres * uSheen) + spec * 0.75 * uSheen;
           // atmospheric fade toward the horizon color (= clear color) so the sea has no visible edge
           col = mix(col, uHorizon, smoothstep(4500.0, 16000.0, camD));
           gl_FragColor = vec4(col, 1.0);
