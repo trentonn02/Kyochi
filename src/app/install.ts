@@ -53,17 +53,22 @@ export async function promptInstall(): Promise<boolean> {
 }
 
 const NARROW = '(max-width: 860px)';
-/** Phone-sized screen (same breakpoint as the stacked layouts in views.css). */
-export function useNarrow(): boolean {
-  const [n, setN] = useState(() => typeof window !== 'undefined' && window.matchMedia(NARROW).matches);
+const TOUCH = '(hover: none) and (pointer: coarse)';
+function useMedia(q: string): boolean {
+  const [n, setN] = useState(() => typeof window !== 'undefined' && window.matchMedia(q).matches);
   useEffect(() => {
-    const m = window.matchMedia(NARROW);
+    const m = window.matchMedia(q);
     const on = () => setN(m.matches);
+    on();
     m.addEventListener('change', on);
     return () => m.removeEventListener('change', on);
-  }, []);
+  }, [q]);
   return n;
 }
+/** Phone-sized screen (same breakpoint as the stacked layouts in views.css). */
+export const useNarrow = (): boolean => useMedia(NARROW);
+/** A phone: phone-sized AND touch-only (a narrow desktop window is not a phone). */
+export const usePhone = (): boolean => useMedia(`${NARROW} and ${TOUCH}`);
 
 /** Touch screen without a mouse (phones, tablets). */
-export const isTouch = (): boolean => typeof window !== 'undefined' && window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+export const isTouch = (): boolean => typeof window !== 'undefined' && window.matchMedia(TOUCH).matches;

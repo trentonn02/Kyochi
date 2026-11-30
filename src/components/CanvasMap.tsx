@@ -38,7 +38,11 @@ export function CanvasMap(p: Props) {
   const down = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
-    const ro = new ResizeObserver(([e]) => setSize({ w: Math.round(e.contentRect.width), h: Math.round(e.contentRect.height) }));
+    // ignore a collapsed (hidden) container: keep the last real size instead of fitting the map into nothing
+    const ro = new ResizeObserver(([e]) => {
+      const w = Math.round(e.contentRect.width), h = Math.round(e.contentRect.height);
+      if (w > 10 && h > 10) setSize((s) => (s && s.w === w && s.h === h ? s : { w, h }));
+    });
     ro.observe(wrap.current!);
     return () => ro.disconnect();
   }, []);

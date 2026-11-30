@@ -33,6 +33,11 @@ import {
 import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscribeStudyTime, totalStudyTime, type StudyTime } from '../stats/studyTime';
 import type { ReviewLog } from '../srs/types';
 import type { Snapshot } from '../storage/store';
+import { usePhone } from '../app/install';
+
+/** phones: the Progress page shows one section at a time, picked from a tab bar */
+type PhoneTab = 'map' | 'summary' | 'activity' | 'ranks';
+const PHONE_TABS: PhoneTab[] = ['map', 'summary', 'activity', 'ranks'];
 
 const ALL_CATS: CatFilter = { city: true, town: true, village: true, specialWard: true, cityWard: true };
 const EXCLUDED_FILL = '#ece8df';
@@ -71,6 +76,27 @@ export function StatsView() {
       /* ignore */
     }
   }, [actView]);
+  const phone = usePhone();
+  const [tab, setTabState] = useState<PhoneTab>(() => {
+    try {
+      const v = localStorage.getItem('kyouchi.statsTab') as PhoneTab | null;
+      return v && PHONE_TABS.includes(v) ? v : 'map';
+    } catch {
+      return 'map';
+    }
+  });
+  const viewRef = useRef<HTMLDivElement>(null);
+  const setTab = (k: PhoneTab) => {
+    setTabState(k);
+    viewRef.current?.scrollTo({ top: 0 });
+    try {
+      localStorage.setItem('kyouchi.statsTab', k);
+    } catch {
+      /* ignore */
+    }
+  };
+  // which sections are on screen: all of them on larger screens, the chosen tab on phones
+  const show = (k: PhoneTab) => !phone || tab === k;
   const [time, setTime] = useState<StudyTime>({});
   const [timeVer, setTimeVer] = useState(0);
   useEffect(() => {
@@ -200,8 +226,38 @@ export function StatsView() {
         </section>
   );
 
+  const kpiSummary = (
+    <>
+      <div className="kpis">
+        <Kpi n={`${Math.round(summary.masteryPct * 100)}%`} label={t('masteryPct')} big />
+        <Kpi n={summary.introduced} of={summary.total} label={t('introduced')} />
+        <Kpi n={summary.familiar} of={summary.total} label={t('familiar')} />
+        <Kpi n={summary.mastered} of={summary.total} label={t('mastered')} />
+        <Kpi n={summary.due} label={t('workload')} />
+      </div>
+      <div className="kpi-period-head label-small">
+        {t(`p${period}` as any)}
+        {scope.type === 'pref' ? ` · ${prefName(scope.code)}` : scope.type === 'region' ? ` · ${ja ? db.region(scope.id)!.name : db.region(scope.id)!.en}` : ja ? ' · 全国' : ' · All of Japan'}
+      </div>
+      <div className="kpis">
+        <Kpi n={formatDuration(timeTotal, settings.lang)} label={t('timeSpent')} big />
+        <Kpi n={ps.accuracy == null ? '—' : `${Math.round(ps.accuracy * 100)}%`} label={t('accuracy')} />
+        <Kpi n={ps.reviews} label={t('reviewsCount')} />
+      </div>
+      <LevelBar levels={summary.levels} total={summary.total} />
+    </>
+  );
+  // the side column: a picked place's details, else the numbers. Phones: details under the map, numbers in their own tab
+  const unitInfo = su ? <UnitInfo unit={su} onClose={() => setSelected(null)} onSelect={setSelected} compact /> : null;
+  const sideContent = !phone ? unitInfo ?? kpiSummary : tab === 'map' ? unitInfo : tab === 'summary' ? kpiSummary : null;
+  // a place picked from a ranking list is shown on the map (phones switch to the map tab)
+  const pickUnit = (c: string) => {
+    setSelected(c);
+    if (phone) setTab('map');
+  };
+
   return (
-    <div className="stats-view enter">
+    <div ref={viewRef} className={`stats-view enter${phone ? ` phone tab-${tab}` : ''}`}>
       <div className="stats-filters">
         <ScopePicker scope={scope} onChange={(s) => { setScope(s); setSelected(null); }} />
         {scope.type === 'pref' && (
@@ -238,36 +294,23 @@ export function StatsView() {
         </button>
       </div>
 
+      {phone && (
+        <div className="stats-tabs" role="tablist">
+          {PHONE_TABS.map((k) => (
+            <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => tab !== k && (play('tap'), setTab(k))}>
+              {t(`statsTab_${k}` as any)}
+            </button>
+          ))}
+        </div>
+      )}
+
       <div className="stats-dash">
-        {mapFull ? <section className="stats-map-wrap" /> : mapSection}
-        {mapFull && createPortal(<div className="stats-map-overlay">{mapSection}</div>, document.body)}
+        {show('map') && (mapFull ? <section className="stats-map-wrap" /> : mapSection)}
+        {show('map') && mapFull && createPortal(<div className="stats-map-overlay">{mapSection}</div>, document.body)}
 
-        <aside className="stats-side">
-          {su ? (
-            <UnitInfo unit={su} onClose={() => setSelected(null)} onSelect={setSelected} compact />
-          ) : (
-            <>
-              <div className="kpis">
-                <Kpi n={`${Math.round(summary.masteryPct * 100)}%`} label={t('masteryPct')} big />
-                <Kpi n={summary.introduced} of={summary.total} label={t('introduced')} />
-                <Kpi n={summary.familiar} of={summary.total} label={t('familiar')} />
-                <Kpi n={summary.mastered} of={summary.total} label={t('mastered')} />
-                <Kpi n={summary.due} label={t('workload')} />
-              </div>
-              <div className="kpi-period-head label-small">
-                {t(`p${period}` as any)}
-                {scope.type === 'pref' ? ` · ${prefName(scope.code)}` : scope.type === 'region' ? ` · ${ja ? db.region(scope.id)!.name : db.region(scope.id)!.en}` : ja ? ' · 全国' : ' · All of Japan'}
-              </div>
-              <div className="kpis">
-                <Kpi n={formatDuration(timeTotal, settings.lang)} label={t('timeSpent')} big />
-                <Kpi n={ps.accuracy == null ? '—' : `${Math.round(ps.accuracy * 100)}%`} label={t('accuracy')} />
-                <Kpi n={ps.reviews} label={t('reviewsCount')} />
-              </div>
-              <LevelBar levels={summary.levels} total={summary.total} />
-            </>
-          )}
-        </aside>
+        {sideContent && <aside className="stats-side">{sideContent}</aside>}
 
+        {show('activity') && (
         <Panel
           className="dash-activity"
           title={actView === 'heatmap' ? t('heatmap') : `${period === '30d' ? t('dailyActivity') : t('monthlyActivity')} · ${t(`p${period}` as any)}`}
@@ -291,7 +334,15 @@ export function StatsView() {
             <ActivityChart data={activity} daily={period === '30d'} />
           )}
         </Panel>
+        )}
+        {/* phones: the learning history sits with the other charts over time */}
+        {phone && tab === 'activity' && (
+          <Panel title={t('history')} className="dash-history">
+            <HistoryChart snaps={snaps} />
+          </Panel>
+        )}
 
+        {show('ranks') && (
         <div className="stats-panels">
         <Panel title={t('activePrefs')} className="active-panel">
           {settings.activePrefs.length === 0 ? (
@@ -328,9 +379,11 @@ export function StatsView() {
             ))}
           </select>
         </Panel>
-        <Panel title={t('history')}>
-          <HistoryChart snaps={snaps} />
-        </Panel>
+        {!phone && (
+          <Panel title={t('history')}>
+            <HistoryChart snaps={snaps} />
+          </Panel>
+        )}
         {scope.type === 'japan' && (
           <Panel title={t('rankRegions')}>
             <RankList items={regions} name={(id) => (ja ? db.region(id)!.name : db.region(id)!.en)} pct />
@@ -350,9 +403,10 @@ export function StatsView() {
           <RankList items={difficult} name={prefName} detailLabel={ja ? '誤答率' : 'errors'} />
         </Panel>
         <Panel title={t('rankReviewed')}>
-          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率' : 'accuracy'} onClick={setSelected} />
+          <RankList items={reviewed} name={unitName} detailLabel={ja ? '正答率' : 'accuracy'} onClick={pickUnit} />
         </Panel>
         </div>
+        )}
       </div>
     </div>
   );

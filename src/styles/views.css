@@ -150,6 +150,21 @@
 .pref-tooltip .tt-name {
   font-size: 24px;
 }
+/* phones: flat 2D map below the title instead of the 3D relief */
+.home-map2d {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  top: 120px;
+  bottom: 36px;
+}
+.home-map2d canvas {
+  touch-action: none; /* pinch and drag move the map, not the page */
+}
+.home.flat {
+  transition: opacity 0.25s ease 0.15s;
+}
 
 /* ================= PREFECTURE ================= */
 .pref-view {
@@ -1787,6 +1802,157 @@
   }
 }
 
+/* ---------- Progress page on phones: compact filters, a tab bar, one section at a time ---------- */
+.stats-view.phone {
+  padding: 10px 12px calc(20px + env(safe-area-inset-bottom));
+}
+.stats-view.phone .stats-filters {
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+.stats-view.phone .scope-picker {
+  gap: 8px;
+}
+.stats-view.phone .scope-picker .seg button,
+.stats-view.phone .period-filter .seg button {
+  padding: 5px 11px;
+  font-size: 13px;
+}
+.stats-view.phone .period-filter,
+.stats-view.phone .cat-filter {
+  gap: 6px;
+}
+/* the place-type filters stay on one line and scroll sideways instead of wrapping into extra rows */
+.stats-view.phone .cat-filter {
+  flex-wrap: nowrap;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.stats-view.phone .cat-filter::-webkit-scrollbar {
+  display: none;
+}
+.stats-view.phone .cat-filter .check {
+  flex: none;
+  padding: 3px 9px;
+}
+/* the travel-log link rides on the scope row instead of taking a row of its own */
+.stats-view.phone .stats-filters > * {
+  order: 2;
+}
+.stats-view.phone .stats-filters > .scope-picker {
+  order: 0;
+}
+.stats-view.phone .travel-open {
+  order: 1;
+  padding: 3px 4px;
+}
+.stats-tabs {
+  position: sticky;
+  top: -10px;
+  z-index: 6;
+  display: flex;
+  margin: 0 -12px 12px;
+  padding: 0 12px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.stats-tabs button {
+  flex: 1;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  padding: 9px 4px 8px;
+  font: inherit;
+  font-size: 13.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.stats-tabs button.on {
+  color: var(--ai);
+  border-bottom-color: var(--ai);
+}
+/* one section at a time: a plain column (no grid areas for sections that are not shown) */
+.stats-view.phone .stats-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+/* map tab: the map fills the screen below the tabs; a picked place's details sit under it and scroll on their own */
+.stats-view.phone.tab-map {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.stats-view.phone.tab-map .stats-dash {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.stats-view.phone.tab-map .stats-dash > .stats-map-wrap {
+  flex: 1 1 0;
+  min-height: 56%;
+}
+.stats-view.phone.tab-map .stats-map {
+  height: 100%;
+}
+.stats-view.phone.tab-map .stats-dash > .stats-side {
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: 44%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+/* the level legend as a compact strip along the bottom of the map */
+.stats-view.phone .map-legend {
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  padding: 5px 26px 5px 8px;
+  font-size: 10.5px;
+}
+.stats-view.phone .map-legend > span:first-of-type {
+  padding-right: 0;
+}
+.stats-view.phone .map-legend .legend-info-btn {
+  top: 50%;
+  transform: translateY(-50%);
+  right: 6px;
+}
+.stats-view.phone .map-legend i {
+  width: 11px;
+  height: 8px;
+}
+/* overview tab: denser numbers */
+.stats-view.phone .stats-side {
+  padding: 12px 14px;
+}
+.stats-view.phone .kpi {
+  padding: 6px 0;
+}
+.stats-view.phone .kpi-n {
+  font-size: 22px;
+}
+.stats-view.phone .kpi.big .kpi-n {
+  font-size: 34px;
+}
+.stats-view.phone .kpi-of {
+  font-size: 12.5px;
+}
+.stats-view.phone .kpi-period-head {
+  margin-top: 12px;
+}
+.stats-view.phone .stats-panels {
+  gap: 14px;
+}
+
 /* side panels scale their whole content with the chosen width (text, buttons, icons stay proportional) */
 .pref-side > *,
 .session-panel > .session-panel-body,
@@ -2596,12 +2762,31 @@
     font-size: 9.5px;
     padding: 0 6px;
   }
-  /* study: a little more room for the answers, a little less for the map */
+  /* study: the panel is as tall as its content (which follows the UI size setting) and the map takes the rest,
+     so a smaller UI leaves no empty band at the bottom; long content (answer, fact, notes) scrolls in the panel */
   .session {
-    grid-template-rows: 46% 54%;
+    display: flex;
+    flex-direction: column;
+  }
+  .session-map {
+    flex: 1 1 0;
+    min-height: 34%;
   }
   .session-panel {
-    padding: 10px 16px 24px;
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: 66%;
+    padding: 10px 16px calc(14px + env(safe-area-inset-bottom));
+    overscroll-behavior: contain;
+  }
+  /* answer shown: keep the question's panel height (at least 45%); the answer, fact and notes scroll inside */
+  .session.answered .session-panel {
+    flex: 0 0 auto;
+    height: max(var(--pre-h, 0px), 45%);
+  }
+  /* 次へ where the answer controls were (above the verdict), so it never needs scrolling to */
+  .fb-next-top {
+    margin: 0 0 14px;
   }
   .session-progress {
     margin: 8px 0 14px;
@@ -2627,7 +2812,7 @@
     font-size: 28px;
   }
   .feedback {
-    margin-top: 14px;
+    margin-top: 12px;
   }
   .map-zoom button {
     width: 36px;
@@ -2658,6 +2843,31 @@
   }
   .set-row input[type='range'] {
     max-width: 100%;
+  }
+}
+
+/* phones held sideways: too short to stack map and panel, so they sit side by side again */
+@media (max-width: 860px) and (orientation: landscape) and (max-height: 520px) {
+  .session {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 48%);
+    grid-template-rows: none;
+  }
+  .session-map {
+    min-height: 0;
+  }
+  .session-panel,
+  .session.answered .session-panel {
+    height: auto;
+    max-height: none;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+  /* home: the flat map beside the title instead of under it */
+  .home-map2d {
+    top: 8px;
+    left: 36%;
+    bottom: 28px;
   }
 }
 

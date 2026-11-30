@@ -1,19 +1,37 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
-import { loadNationalTopo } from '../data/geometry';
+import { loadNational, loadNationalTopo, type UnitGeometry } from '../data/geometry';
+import { CanvasMap } from '../components/CanvasMap';
 import { JapanRelief, type Feature } from '../three/JapanRelief';
 import { loadMountains, toHiragana } from '../geo/mountains';
 import { lakePrefs } from '../geo/water';
 import { PrefName } from '../components/PlaceName';
 import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
-import { AppearanceControls } from '../components/AppearanceControls';
-import { isTouch } from '../app/install';
+import { AppearanceControls, LAND_DEFAULT } from '../components/AppearanceControls';
+import { isTouch, usePhone } from '../app/install';
 
 export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress } = useApp();
   const t = useT();
   useProgressVersion();
+  // phones get a flat 2D map instead of the 3D relief (no mountains & lakes mode, no 3D appearance panel)
+  const phone = usePhone();
+  const [picked, setPicked] = useState<string | null>(null);
+  const pickTimer = useRef(0);
+  useEffect(() => () => clearTimeout(pickTimer.current), []);
+  const pick2d = useCallback((pref: string) => {
+    if (pickTimer.current) return;
+    setHover(null);
+    setPicked(pref);
+    setLeaving(true);
+    play('select');
+    // a short beat with the prefecture outlined, then open it (the 3D map flies there instead)
+    pickTimer.current = window.setTimeout(() => {
+      pickTimer.current = 0;
+      navigate({ name: 'pref', code: pref });
+    }, settings.animations === 'off' ? 0 : 380);
+  }, [settings.animations]);
   const hostRef = useRef<HTMLDivElement>(null);
   const reliefRef = useRef<JapanRelief | null>(null);
   const [ready, setReady] = useState(false);
@@ -51,8 +69,11 @@ export function HomeView({ active = true }: { active?: boolean }) {
   };
 
   useEffect(() => {
+    if (phone) return; // the 2D map needs no WebGL scene
     let relief: JapanRelief | null = null;
     let cancelled = false;
+    setReady(false);
+    setError(null);
     loadNationalTopo()
       .then((topo) => {
         if (cancelled) return;
@@ -91,9 +112,13 @@ export function HomeView({ active = true }: { active?: boolean }) {
     return () => {
       cancelled = true;
       relief?.dispose();
+      if (reliefRef.current === relief) reliefRef.current = null;
+      setFeatureMode(false);
+      setFeature(null);
+      setFeatureHover(null);
     };
     // only the animation mode needs a rebuild; relief, Lush Menu and colors are applied live below
-  }, [settings.animations]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [settings.animations, phone]); // eslint-disable-line react-hooks/exhaustive-deps
   // live relief changes (debounced while a slider is being dragged)
   useEffect(() => {
     const id = window.setTimeout(() => reliefRef.current?.setRelief(settings.terrainExaggeration, settings.islandThickness), 60);
@@ -114,13 +139,14 @@ export function HomeView({ active = true }: { active?: boolean }) {
     const r = reliefRef.current;
     if (active === wasActive.current) return;
     wasActive.current = active;
-    if (!r) return;
     if (!active) {
-      r.setActive(false);
+      r?.setActive(false);
       return;
     }
     setLeaving(false);
     setHover(null);
+    setPicked(null);
+    if (!r) return;
     r.setSelected(null);
     r.setActive(true);
     r.resetView();
@@ -135,7 +161,8 @@ export function HomeView({ active = true }: { active?: boolean }) {
   const mastery = hp && prefUnits.length ? prefUnits.reduce((s, u) => s + progress.level(u.code), 0) / (prefUnits.length * 5) : 0;
 
   return (
-    <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}`}>
+    <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}${phone ? ' flat' : ''}`}>
+      {!phone && (
       <div className="appearance-pop">
         <button className={`feature-toggle ${featureMode ? 'on' : ''}`} onClick={toggleFeatureMode} aria-pressed={featureMode} title={t('featureMode')} aria-label={t('featureMode')}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round" aria-hidden>
@@ -152,6 +179,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
           </div>
         )}
       </div>
+      )}
       <div className="home-intro">
         <h1 className="home-title">
           <span className="ja">郷知</span>
@@ -159,10 +187,17 @@ export function HomeView({ active = true }: { active?: boolean }) {
         </h1>
         <p className="home-hint">{t('homeHint')}</p>
       </div>
-      <div className="relief-host" ref={hostRef} />
-      {!ready && !error && <div className="relief-loading">{t('loadingTerrain')}</div>}
-      {error && <div className="relief-loading error">WebGL: {error}</div>}
-      {ready && <div className="relief-help">{featureMode ? (peaksLoading ? t('loading') : t('featureModeHint')) : isTouch() ? t('touchHint') : t('homeDrag')}</div>}
+      {phone ? (
+        <HomeMap2D selected={picked} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />
+      ) : (
+        <>
+          <div className="relief-host" ref={hostRef} />
+          {!ready && !error && <div className="relief-loading">{t('loadingTerrain')}</div>}
+          {error && <div className="relief-loading error">WebGL: {error}</div>}
+        </>
+      )}
+      {phone && <div className="relief-help">{t('touchHint2d')}</div>}
+      {!phone && ready && <div className="relief-help">{featureMode ? (peaksLoading ? t('loading') : t('featureModeHint')) : isTouch() ? t('touchHint') : t('homeDrag')}</div>}
       {featureMode && featureHover && !(feature && sameFeatureRef(feature, featureHover.f)) && (
         <div className="tooltip feature-tip" style={{ left: featureHover.x + 14, top: featureHover.y + 12 }}>
           <b>{featureHover.f.kind === 'mountain' ? featureHover.f.mountain.name : featureHover.f.lake.name}</b>
@@ -195,6 +230,35 @@ export function HomeView({ active = true }: { active?: boolean }) {
         </div>
       )}
       <PrefIndex />
+    </div>
+  );
+}
+
+// Japan down to Okinawa's main island (the far southwestern islands are a pan away); fits a portrait phone better
+const HOME_BBOX: [number, number, number, number] = [127.5, 26.0, 145.9, 45.6];
+
+/** Phones: flat map of the prefectures. Tap (or click) a prefecture to open it, like the 3D map. */
+function HomeMap2D({ selected, onHover, onPick }: { selected: string | null; onHover: (pref: string | null, c?: { x: number; y: number }) => void; onPick: (pref: string) => void }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  const [geo, setGeo] = useState<UnitGeometry | null>(null);
+  const [error, setError] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    loadNational(db)
+      .then((g) => alive && setGeo(g))
+      .catch((e) => (console.error(e), alive && setError(true)));
+    return () => {
+      alive = false;
+    };
+  }, [db]);
+  // same land color as the 3D map (Appearance → land), so both menus look alike
+  const land = settings.menuLook.land ?? LAND_DEFAULT[settings.lushMenu ? 'lush' : 'paper'];
+  const fill = useCallback(() => land, [land]);
+  if (!geo) return <div className={`relief-loading ${error ? 'error' : ''}`}>{error ? t('loadFailed') : t('loading')}</div>;
+  return (
+    <div className="home-map2d">
+      <CanvasMap units={geo.prefs} prefs={geo.prefs} fill={fill} unitOutlines={false} bbox={HOME_BBOX} selected={selected} onHover={onHover} onSelect={(c) => c && onPick(c)} />
     </div>
   );
 }

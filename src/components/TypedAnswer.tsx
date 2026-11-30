@@ -8,7 +8,7 @@ import { play } from '../sound/sound';
  * Typed answer box. First answer that is one kana (or one kanji) off gets 「惜しい！」 and a second attempt;
  * the answer is graded wrong only after the second miss. Unrelated first answers are graded immediately.
  */
-export function TypedAnswer({ unit, done, onDone }: { unit: Unit; done: boolean; onDone: (correct: boolean, text: string, secondAttempt: boolean) => void }) {
+export function TypedAnswer({ unit, done, onDone, onNext }: { unit: Unit; done: boolean; onDone: (correct: boolean, text: string, secondAttempt: boolean) => void; onNext?: () => void }) {
   const { db } = useApp();
   const t = useT();
   const [text, setText] = useState('');
@@ -19,6 +19,11 @@ export function TypedAnswer({ unit, done, onDone }: { unit: Unit; done: boolean;
   useEffect(() => {
     ref.current?.focus();
   }, []);
+  const nextRef = useRef<HTMLButtonElement>(null);
+  const showNext = done && !!onNext;
+  useEffect(() => {
+    if (showNext) nextRef.current?.focus({ preventScroll: true }); // Enter continues, without scrolling the page
+  }, [showNext]);
 
   const submit = () => {
     if (done || !text.trim()) return;
@@ -62,9 +67,16 @@ export function TypedAnswer({ unit, done, onDone }: { unit: Unit; done: boolean;
           }}
           aria-label={t('typeAnswer')}
         />
-        <button className="btn primary" disabled={done || !text.trim()} onClick={submit}>
-          {t('submit')}
-        </button>
+        {done && onNext ? (
+          // answered (phones): 次へ takes the 答える button's place
+          <button ref={nextRef} className="btn primary typed-next" onClick={onNext}>
+            {t('next')}
+          </button>
+        ) : (
+          <button className="btn primary" disabled={done || !text.trim()} onClick={submit}>
+            {t('submit')}
+          </button>
+        )}
       </div>
       {close && !done ? (
         <div className="oshii" role="status">

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
@@ -20,6 +20,7 @@ import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
 import { Heatmap } from '../components/Heatmap';
 import { dueByDay, reviewsByDay } from '../stats/stats';
 import { setStudyIndicator } from '../app/studyIndicator';
+import { isTouch, usePhone } from '../app/install';
 import type { ReviewLog } from '../srs/types';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -359,6 +360,20 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   useEffect(() => {
     if (done && count.answered > 0) play('complete');
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
+  // each new question starts at the top of the panel (not where the last answer's notes were scrolled to)
+  useLayoutEffect(() => {
+    const p = card.panelRef.current;
+    if (p) p.scrollTop = 0;
+  }, [phase?.item, phase?.shownAt]); // eslint-disable-line react-hooks/exhaustive-deps
+  // phones (stacked layout): the panel is as tall as the question. Remember that height, so revealing the answer
+  // keeps the panel about the same size (CSS: at least that, or 45%) instead of squeezing the map that shows it
+  const preH = useRef(0);
+  useLayoutEffect(() => {
+    const p = card.panelRef.current;
+    if (!p) return;
+    if (!phase?.answer) preH.current = p.offsetHeight;
+    else p.style.setProperty('--pre-h', `${preH.current}px`);
+  });
 
   // time spent in the review screen, attributed to the current question's prefecture. Counts only while the
   // session is on screen, the window is visible and focused, and there was input in the last 2 minutes.
@@ -449,7 +464,7 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   const left = planner.summary();
 
   return (
-    <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}`}>
+    <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}`}>
       <div className="session-map">
         {geo && geo.prefs.join(',') === mapKey ? (
           <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} onPick={(c) => submit(c)} />
@@ -678,6 +693,7 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
   const item = phase.item;
   const pref = db.pref(unit.pref)!;
   const showPref = scope.type !== 'pref' || db.isAmbiguousName(unit);
+  const phone = usePhone();
 
   if (item.kind === 'intro')
     return (
@@ -713,14 +729,15 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
     <div className="qpanel" key={item.unit + phase.shownAt}>
       {item.kind === 'recognize' ? (
         <>
-          <div className="label-small">{item.typed ? t('dirRecognizeTyped') : t('dirRecognize')}{item.firstTime ? ' · ' + t('introTitle') : ''}</div>
+          {item.firstTime && <div className="label-small">{t('introTitle')}</div>}
           <h2 className="question">
             {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
             {optionsAllSameSuffix ? t('qRecognize', { suffix: settings.lang === 'ja' ? suffixWord(unit) : suffixEn(unit) }) : t('qRecognizeGeneric')}
           </h2>
           {!showOptions ? (
-            // a missed typed answer doesn't count as a miss yet: the question continues as multiple choice
-            <TypedAnswer unit={unit} done={!!answer} onDone={(ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text))} />
+            // a missed typed answer doesn't count as a miss yet: the question continues as multiple choice.
+            // Phones: once answered, 次へ takes the place of the 答える button.
+            <TypedAnswer unit={unit} done={!!answer} onNext={phone && answer ? onNext : undefined} onDone={(ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text))} />
           ) : (
           <>
           {fallback && !answer && (
@@ -756,7 +773,6 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
         </>
       ) : (
         <>
-          <div className="label-small">{t('dirLocate')}</div>
           <h2 className="question locate">
             {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
             {settings.lang === 'ja' ? (
@@ -777,7 +793,7 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
             )}
           </h2>
           {settings.lang === 'en' && <div className="q-en"><EnName unit={unit} /></div>}
-          {!answer && <p className="muted small">{item.guided ? t('guided') : t('qLocateHint')}</p>}
+          {!answer && <p className="muted small">{item.guided ? t('guided') : isTouch() ? t('qLocateHintTouch') : t('qLocateHint')}</p>}
         </>
       )}
 
@@ -789,7 +805,8 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
         </button>
       )}
 
-      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} />}
+      {/* phones: 次へ appears where the answer controls were (top of the feedback), not at the bottom of the page */}
+      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} next={!phone ? 'bottom' : showOptions || item.kind !== 'recognize' ? 'top' : 'none'} />}
     </div>
   );
 }
@@ -798,14 +815,33 @@ function suffixEn(u: Unit): string {
   return u.kind === 'town' ? 'town' : u.kind === 'village' ? 'village' : u.kind === 'special-ward' || u.kind === 'city-ward' ? 'ward' : 'city';
 }
 
-function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void }) {
+/** next: where the 次へ button goes — 'bottom' (desktop), 'top' (phones: right under the question), 'none' (shown elsewhere) */
+function Feedback({ unit, answer, item, onNext, next = 'bottom' }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void; next?: 'bottom' | 'top' | 'none' }) {
   const { db, settings } = useApp();
   const t = useT();
   const picked = answer.picked ? db.unit(answer.picked) : null;
   const ref = useRef<HTMLButtonElement>(null);
-  useEffect(() => ref.current?.focus(), []);
+  // focused for Enter; on desktop focusing also scrolls it into view (as before), on phones the view stays put
+  useEffect(() => {
+    const b = ref.current;
+    if (!b) return;
+    if (next === 'bottom') return b.focus();
+    b.focus({ preventScroll: true });
+    // phones: the panel stays where it was; it only moves as far as needed for 次へ to be fully visible
+    // (the button is a little taller than the 分からない it replaces; with a large UI size it may start below)
+    const panel = b.closest('.session-panel');
+    if (!panel) return;
+    const over = b.getBoundingClientRect().bottom + 10 - panel.getBoundingClientRect().bottom;
+    if (over > 0) panel.scrollTop += over;
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const nextBtn = (
+    <button ref={ref} className={`btn primary wide${next === 'top' ? ' fb-next-top' : ''}`} onClick={onNext}>
+      {t('next')} <kbd>Enter</kbd>
+    </button>
+  );
   return (
     <div className={`feedback ${answer.correct ? 'ok' : 'ng'}`}>
+      {next === 'top' && nextBtn}
       <div className="fb-verdict">{answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}</div>
       {answer.correct && answer.viaOptions && <div className="muted small fb-via">{t('fallbackCorrect')}</div>}
       {!answer.correct && answer.typed != null && (
@@ -832,9 +868,7 @@ function Feedback({ unit, answer, item, onNext }: { unit: Unit; answer: NonNulla
       </div>
       <FactCard unit={unit} fact={answer.fact} />
       <PlaceNotes code={unit.code} />
-      <button ref={ref} className="btn primary wide" onClick={onNext}>
-        {t('next')} <kbd>Enter</kbd>
-      </button>
+      {next === 'bottom' && nextBtn}
     </div>
   );
 }

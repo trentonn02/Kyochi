@@ -5,7 +5,7 @@ import { resolveTheme } from '../theme/theme';
 import { SavedPresets } from './SavedPresets';
 
 // built-in colors shown in the pickers while a color is unset (paper table / Lush Menu)
-const LAND_DEFAULT = { paper: '#ebe6d3', lush: '#aac78d' };
+export const LAND_DEFAULT ={ paper: '#ebe6d3', lush: '#aac78d' };
 const SIDE_DEFAULT = { paper: '#cdbf9f', lush: '#4a4c35' };
 
 /**
