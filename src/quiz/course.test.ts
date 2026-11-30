@@ -3,20 +3,23 @@ import { Course } from './course';
 import type { Planner, QuizItem } from './planner';
 
 /** a stand-in planner for one prefecture with `due` reviews left */
-function fake(pref: string, due: number) {
+/** `grow`: practice questions that can still raise a level today */
+function fake(pref: string, due: number, grow = 0) {
   const p = {
     pref,
     left: due,
+    grow,
     answered: 0,
     units: [{ code: pref + '001', pref }],
     summary: () => ({ total: 1, due: p.left, learning: 0, fresh: 0, seen: 1, newLeft: 0 }),
     next: (_now?: number, opts: { practiceAhead?: boolean } = {}): QuizItem | null =>
-      p.left > 0 ? { kind: 'locate', unit: pref + '001', guided: false } : opts.practiceAhead ? { kind: 'locate', unit: pref + '001', guided: false } : null,
+      p.left > 0 || opts.practiceAhead ? { kind: 'locate', unit: pref + '001', guided: false } : null,
     noteAnswered: () => {
       p.answered++;
-      p.left--;
+      if (p.left > 0) p.left--;
+      else if (p.grow > 0) p.grow--;
     },
-    dailyLimitReached: () => p.left === 0,
+    dailyLimitReached: () => p.left === 0 && p.grow === 0,
     options: () => [pref],
   };
   return p;
@@ -39,9 +42,15 @@ describe('Course (all active prefectures)', () => {
     expect(b.answered).toBe(3);
     expect(a.answered).toBe(1);
   });
-  it('practice ahead rotates through the prefectures', () => {
-    const course = new Course([fake('01', 0), fake('13', 0)] as unknown as Planner[]);
-    const prefs = [0, 1, 2].map(() => course.next(Date.now(), { practiceAhead: true })!.unit.slice(0, 2));
-    expect(prefs).toEqual(['01', '13', '01']);
+  it('practice ahead follows the review order, then stays with the first prefecture', () => {
+    // 27 had the most due at the start, so it comes first; each prefecture is practiced until nothing can grow
+    const a = fake('01', 0, 1), b = fake('13', 0, 2), c = fake('27', 1, 1);
+    const course = new Course([a, b, c] as unknown as Planner[]);
+    const prefs: string[] = [];
+    for (let i = 0; i < 7; i++) {
+      prefs.push(course.next(Date.now(), { practiceAhead: true })!.unit.slice(0, 2));
+      course.noteAnswered();
+    }
+    expect(prefs).toEqual(['27', '27', '01', '13', '13', '27', '27']);
   });
 });

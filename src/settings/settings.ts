@@ -91,6 +91,10 @@ export interface Settings {
   travelHighways: boolean;
   /** Travel Log: draw the borders between municipalities (hover/click work either way) */
   travelOutlines: boolean;
+  /** Travel Log: place names on the maps */
+  travelNames: boolean;
+  /** study: show a fun fact (ひとこと) with the answer */
+  funFacts: boolean;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -211,6 +215,8 @@ export const DEFAULT_SETTINGS: Settings = {
   travelRail: false,
   travelHighways: false,
   travelOutlines: true,
+  travelNames: true,
+  funFacts: true,
   settingsVersion: 3,
 };
 

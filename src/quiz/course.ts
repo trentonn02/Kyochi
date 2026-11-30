@@ -14,8 +14,6 @@ export class Course implements QuizSource {
   readonly units: Unit[];
   /** the planner that produced the question on screen */
   private current: Planner | null = null;
-  /** practice-ahead rotates through the prefectures */
-  private practiceIdx = 0;
 
   /** `planners`: one per prefecture; ordered here by reviews due right now (most first), ties keep their order */
   constructor(planners: Planner[], now = Date.now()) {
@@ -39,14 +37,17 @@ export class Course implements QuizSource {
       const item = p.next(now);
       if (item) return this.took(p, item);
     }
-    if (!opts.practiceAhead || !this.planners.length) return null;
-    for (let k = 0; k < this.planners.length; k++) {
-      const p = this.planners[(this.practiceIdx + k) % this.planners.length];
+    if (!opts.practiceAhead) return null;
+    // extra practice, in the same order as the reviews: the first prefecture whose places can still grow today,
+    // then the next one, ...; once nothing anywhere can grow any more, it stays with the first prefecture
+    for (const p of this.planners) {
+      if (p.dailyLimitReached(now)) continue;
       const item = p.next(now, { practiceAhead: true });
-      if (item) {
-        this.practiceIdx = (this.practiceIdx + k + 1) % this.planners.length;
-        return this.took(p, item);
-      }
+      if (item) return this.took(p, item);
+    }
+    for (const p of this.planners) {
+      const item = p.next(now, { practiceAhead: true });
+      if (item) return this.took(p, item);
     }
     return null;
   }

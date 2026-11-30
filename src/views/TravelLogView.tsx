@@ -55,7 +55,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   const { travel, version } = useTravel();
   const rail = useOverlayData(settings.travelRail, loadRail);
   const highways = useOverlayData(settings.travelHighways, loadHighways);
-  const toggle = (k: 'travelRail' | 'travelHighways' | 'travelOutlines') => {
+  const toggle = (k: 'travelRail' | 'travelHighways' | 'travelOutlines' | 'travelNames') => {
     play('tap');
     setSettings({ ...settings, [k]: !settings[k] });
   };
@@ -306,6 +306,10 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
             <OutlineIcon />
             <span>{t('outlineToggle')}</span>
           </button>
+          <button className={'rail-btn' + (settings.travelNames ? ' on' : '')} aria-pressed={settings.travelNames} onClick={() => toggle('travelNames')} title={t('namesToggleHint')}>
+            <NamesIcon />
+            <span>{t('namesToggle')}</span>
+          </button>
           <button className={'rail-btn' + (settings.travelRail ? ' on' : '')} aria-pressed={settings.travelRail} onClick={() => toggle('travelRail')} title={t('railToggle')}>
             <TrainIcon />
             <span>{t('railToggle')}</span>
@@ -323,14 +327,14 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
           <div className={'stats-map travel-map' + (mode !== 'select' ? ' painting' : '') + (settings.travelOutlines ? '' : ' no-outlines')}>
             {scope.type === 'japan' ? (
               national ? (
-                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers} overlay={canvasOverlay} unitOutlines={settings.travelOutlines}
+                <CanvasMap units={national.units} prefs={national.prefs} fill={canvasFill} resolve={resolve} selected={selected} version={version} markers={markers} overlay={canvasOverlay} unitOutlines={settings.travelOutlines} labelFor={settings.travelNames ? labelFor : undefined}
                   onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect} />
               ) : <div className="map-loading">{t('loading')}</div>
             ) : detail ? (
               <AtlasMap key={scopeKey} geometry={detail} prefCodes={prefCodes} fill={atlasFill} resolve={resolve}
                 highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
                 onHover={(c, p) => setHover(c && p ? { code: c, x: p.x, y: p.y } : null)} onSelect={onMapSelect}
-                labels={settings.mapLabels} labelFor={labelFor} showWardBoundaries className="theme-borders" noSatellite
+                labels={settings.travelNames ? settings.mapLabels : 'none'} labelFor={labelFor} showWardBoundaries className="theme-borders" noSatellite
                 focus={focus} overlay={atlasOverlay} />
             ) : <div className="map-loading">{t('loading')}</div>}
             <div className="travel-legend" role="group" aria-label={t('travelShow')}>
@@ -493,6 +497,16 @@ function OutlineIcon() {
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden>
       <path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2Z" />
       <path d="M9 3v15M15 6v15" strokeDasharray="2 2" />
+    </svg>
+  );
+}
+
+/** a text "A" with a baseline: place names on the map */
+function NamesIcon() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round" aria-hidden>
+      <path d="M6 17 12 4l6 13M8.4 12h7.2" />
+      <path d="M4 21h16" />
     </svg>
   );
 }

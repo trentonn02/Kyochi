@@ -69,7 +69,7 @@ export function ReviewLimits({ pref }: { pref?: string | null }) {
         <span>
           {t('newPerDay')}: <b className="val">{lim(eff.newPerDay)}</b>
         </span>
-        <LimitSlider value={eff.newPerDay} min={0} max={200} step={5} onChange={(v) => set({ newPerDay: v })} />
+        <LimitSlider value={eff.newPerDay} min={0} max={200} step={1} onChange={(v) => set({ newPerDay: v })} />
       </div>
       <div className="set-row">
         <span>

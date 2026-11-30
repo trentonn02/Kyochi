@@ -27,315 +27,359 @@ export function SettingsView() {
   // the layout options (side, floating card, panel width) only apply to wide screens
   const narrow = useNarrow();
 
+  // collapsed sections (remembered on this device); the jump bar opens a section and scrolls to it
+  const [collapsed, setCollapsed] = useState<Set<string>>(loadCollapsed);
+  const setOpen = (id: string, open: boolean) => {
+    const next = new Set(collapsed);
+    if (open) next.delete(id);
+    else next.add(id);
+    setCollapsed(next);
+    try {
+      localStorage.setItem(COLLAPSE_KEY, JSON.stringify([...next]));
+    } catch {
+      /* ignore */
+    }
+  };
+  const sec = (id: string) => ({ id, open: !collapsed.has(id), onToggle: () => (play('tap'), setOpen(id, collapsed.has(id))) });
+  const sections: [string, string][] = [
+    ['general', t('secGeneral')],
+    ['learn', t('secStudy')],
+    ['maps', t('secMaps')],
+    ['look', t('secLook')],
+    ['app', t('secApp')],
+    ['data', t('secData')],
+  ];
+  const jump = (id: string) => {
+    play('tap');
+    if (collapsed.has(id)) setOpen(id, true);
+    requestAnimationFrame(() => document.getElementById(`set-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
+
   return (
     <div className="settings-view enter">
       <div className="settings-inner">
         <h1 className="lobby-title">{t('settingsTitle')}</h1>
-
-        {/* ---------------- general ---------------- */}
-        <Section id="general" title={t('secGeneral')}>
-        {isDesktop && (
-          <Group title={t('updates')}>
-            <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
-          </Group>
-        )}
-
-        <Group title={t('syncTitle')}>
-          <SyncPanel />
-        </Group>
-
-        {!isDesktop && (
-          <Group title={t('installTitle')}>
-            <InstallPanel />
-          </Group>
-        )}
-
-        <Group title={t('language')}>
-          <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
-        </Group>
-
-        <Group title={t('furigana')}>
-          <Row label={t('furigana')}>
-            <Seg value={settings.furigana ? 'on' : 'off'} options={[['on', t('furiganaOn')], ['off', t('furiganaOff')]]} onChange={(v) => set('furigana', v === 'on')} />
-          </Row>
-          <Row label={t('furiganaScript')}>
-            <Seg value={settings.furiganaScript} options={[['hiragana', t('script_hiragana')], ['katakana', t('script_katakana')], ['romaji', t('script_romaji')]]} onChange={(v) => set('furiganaScript', v)} />
-          </Row>
-          <Row label={t('longVowel')}>
-            <Toggle on={settings.longVowelMark} onChange={(v) => set('longVowelMark', v)} />
-          </Row>
-          <div className="preview" lang="ja">
-            <ruby>東京<rt>{formatReading(tokyo.stemKana, fo)}</rt></ruby>
-            <ruby>都<rt>{formatReading(tokyo.suffixKana, fo)}</rt></ruby>
-            <span className="muted"> / </span>
-            <ruby>札幌<rt>{formatReading('さっぽろ', fo)}</rt></ruby>
-            <ruby>市<rt>{formatReading('し', fo)}</rt></ruby>
-            <ruby>中央<rt>{formatReading(sample.stemKana!, fo)}</rt></ruby>
-            <ruby>区<rt>{formatReading(sample.suffixKana!, fo)}</rt></ruby>
-          </div>
-          <Row label={t('showEnglish')}>
-            <Toggle on={settings.showEnglish} onChange={(v) => set('showEnglish', v)} />
-          </Row>
-        </Group>
-
-        <Group title={t('animations')}>
-          <Seg value={settings.animations} options={[['full', t('anim_full')], ['reduced', t('anim_reduced')], ['off', t('anim_off')]]} onChange={(v) => set('animations', v)} />
-        </Group>
-
-        <Group title={t('sound')}>
-          <Row label={t('soundEffects')}>
-            <Toggle on={settings.sound} onChange={(v) => { set('sound', v); if (v) setTimeout(() => play('correct'), 50); }} />
-          </Row>
-          <Row label={`${t('volume')}: ${Math.round(settings.soundVolume * 100)}%`}>
-            <input type="range" min={0.1} max={1} step={0.05} value={settings.soundVolume} disabled={!settings.sound}
-              onChange={(e) => set('soundVolume', Number(e.target.value))} onPointerUp={() => play('select')} />
-          </Row>
-        </Group>
-
-        </Section>
-
-        {/* ---------------- review ---------------- */}
-        <Section id="review" title={t('secReview')}>
-        <Group title={t('review')}>
-          <ReviewLimits />
-          <p className="muted small">{t('rlDefaultsNote')}</p>
-          <PrefReviewList />
-        </Group>
-
-        <Group title={t('defaultScope')}>
-          <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
-        </Group>
-
-        <Group title={t('categories')}>
-          {(['city', 'town', 'village', 'specialWard', 'cityWard'] as Category[]).map((k) => (
-            <Row key={k} label={t(`cat_${k}` as any)}>
-              <Toggle on={settings.categories[k]} onChange={(v) => set('categories', { ...settings.categories, [k]: v })} />
-            </Row>
+        <nav className="set-jump" aria-label={t('settingsTitle')}>
+          {sections.map(([id, title]) => (
+            <button key={id} onClick={() => jump(id)}>
+              {title}
+            </button>
           ))}
-          <Row label={t('includeNorthern')}>
-            <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
-          </Row>
-          <Row label={t('includeTokyoIslands')}>
-            <Toggle on={settings.includeTokyoIslands} onChange={(v) => set('includeTokyoIslands', v)} />
-          </Row>
-          <p className="muted small">{t('categoriesNote')}</p>
-        </Group>
+        </nav>
+
+        {/* ---------------- general: language, names, sound, motion ---------------- */}
+        <Section {...sec('general')} title={t('secGeneral')}>
+          <Group title={t('language')}>
+            <Seg value={settings.lang} options={[['ja', '日本語'], ['en', 'English']]} onChange={(v) => set('lang', v)} />
+          </Group>
+
+          <Group title={t('groupNames')}>
+            <Row label={t('furigana')}>
+              <Seg value={settings.furigana ? 'on' : 'off'} options={[['on', t('furiganaOn')], ['off', t('furiganaOff')]]} onChange={(v) => set('furigana', v === 'on')} />
+            </Row>
+            <Row label={t('furiganaScript')}>
+              <Seg value={settings.furiganaScript} options={[['hiragana', t('script_hiragana')], ['katakana', t('script_katakana')], ['romaji', t('script_romaji')]]} onChange={(v) => set('furiganaScript', v)} />
+            </Row>
+            <Row label={t('longVowel')}>
+              <Toggle on={settings.longVowelMark} onChange={(v) => set('longVowelMark', v)} />
+            </Row>
+            <div className="preview" lang="ja">
+              <ruby>東京<rt>{formatReading(tokyo.stemKana, fo)}</rt></ruby>
+              <ruby>都<rt>{formatReading(tokyo.suffixKana, fo)}</rt></ruby>
+              <span className="muted"> / </span>
+              <ruby>札幌<rt>{formatReading('さっぽろ', fo)}</rt></ruby>
+              <ruby>市<rt>{formatReading('し', fo)}</rt></ruby>
+              <ruby>中央<rt>{formatReading(sample.stemKana!, fo)}</rt></ruby>
+              <ruby>区<rt>{formatReading(sample.suffixKana!, fo)}</rt></ruby>
+            </div>
+            <Row label={t('showEnglish')}>
+              <Toggle on={settings.showEnglish} onChange={(v) => set('showEnglish', v)} />
+            </Row>
+          </Group>
+
+          <Group title={t('sound')}>
+            <Row label={t('soundEffects')}>
+              <Toggle on={settings.sound} onChange={(v) => { set('sound', v); if (v) setTimeout(() => play('correct'), 50); }} />
+            </Row>
+            <Row label={`${t('volume')}: ${Math.round(settings.soundVolume * 100)}%`}>
+              <input type="range" min={0.1} max={1} step={0.05} value={settings.soundVolume} disabled={!settings.sound}
+                onChange={(e) => set('soundVolume', Number(e.target.value))} onPointerUp={() => play('select')} />
+            </Row>
+          </Group>
+
+          <Group title={t('animations')}>
+            <Seg value={settings.animations} options={[['full', t('anim_full')], ['reduced', t('anim_reduced')], ['off', t('anim_off')]]} onChange={(v) => set('animations', v)} />
+          </Group>
         </Section>
 
-        {/* ---------------- main menu appearance ---------------- */}
-        <Section id="menu" title={t('secMenu')}>
-        <Group title={t('appearance')}>
-          <AppearanceControls />
-        </Group>
+        {/* ---------------- study: daily limits, what is asked, how questions behave ---------------- */}
+        <Section {...sec('learn')} title={t('secStudy')}>
+          <Group title={t('review')}>
+            <ReviewLimits />
+            <p className="muted small">{t('rlDefaultsNote')}</p>
+            <PrefReviewList />
+          </Group>
+
+          <Group title={t('groupQuestions')}>
+            <Row label={t('reviewAutoZoom')}>
+              <Toggle on={settings.reviewAutoZoom} onChange={(v) => set('reviewAutoZoom', v)} />
+            </Row>
+            <p className="muted small">{t('reviewAutoZoomNote')}</p>
+            <Row label={t('funFactsSetting')}>
+              <Toggle on={settings.funFacts} onChange={(v) => set('funFacts', v)} />
+            </Row>
+          </Group>
+
+          <Group title={t('defaultScope')}>
+            <ScopePicker scope={settings.defaultScope} onChange={(s) => set('defaultScope', s)} />
+          </Group>
+
+          <Group title={t('categories')}>
+            {(['city', 'town', 'village', 'specialWard', 'cityWard'] as Category[]).map((k) => (
+              <Row key={k} label={t(`cat_${k}` as any)}>
+                <Toggle on={settings.categories[k]} onChange={(v) => set('categories', { ...settings.categories, [k]: v })} />
+              </Row>
+            ))}
+            <Row label={t('includeNorthern')}>
+              <Toggle on={settings.includeNorthern} onChange={(v) => set('includeNorthern', v)} />
+            </Row>
+            <Row label={t('includeTokyoIslands')}>
+              <Toggle on={settings.includeTokyoIslands} onChange={(v) => set('includeTokyoIslands', v)} />
+            </Row>
+            <p className="muted small">{t('categoriesNote')}</p>
+          </Group>
         </Section>
 
-        {/* ---------------- study screen appearance ---------------- */}
-        <Section id="study" title={t('secStudyLook')}>
-        <Group title={t('theme')}>
-          <ThemeEditor />
-        </Group>
+        {/* ---------------- maps: names, borders, aerial photos ---------------- */}
+        <Section {...sec('maps')} title={t('secMaps')}>
+          <Group title={t('groupPlaceNames')}>
+            <Row label={t('mapLabels')}>
+              <Seg value={settings.mapLabels} options={[['auto', t('labels_auto')], ['all', t('labels_all')], ['none', t('labels_none')]]} onChange={(v) => set('mapLabels', v)} />
+            </Row>
+            <div className="set-row">
+              <span>
+                {t('mapLabelScale')}: {Math.round(settings.mapLabelScale * 100)}%
+              </span>
+              <input type="range" min={0.6} max={1.8} step={0.05} value={settings.mapLabelScale} onChange={(e) => set('mapLabelScale', Number(e.target.value))} />
+            </div>
+          </Group>
 
-        <Group title={t('satelliteGroup')}>
-          <div className="outline-block">
-            <Row label={t('satellite')}>
-              <Toggle on={settings.satellite} onChange={(v) => set('satellite', v)} />
-            </Row>
-            <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
-              <span>
-                {t('satelliteFill')}: {Math.round(settings.satelliteFill * 100)}%
-              </span>
-              <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteFill} disabled={!settings.satellite} onChange={(e) => set('satelliteFill', Number(e.target.value))} />
+          <Group title={t('outlines')}>
+            <div className="outline-block">
+              <Row label={t('studyContext')}>
+                <Toggle on={settings.studyContext} onChange={(v) => set('studyContext', v)} />
+              </Row>
+              <div className={`set-row ${settings.studyContext ? '' : 'disabled'}`}>
+                <span>
+                  {t('contextOpacity')}: {Math.round(settings.contextOpacity * 100)}%
+                </span>
+                <input type="range" min={0} max={1} step={0.05} value={settings.contextOpacity} disabled={!settings.studyContext} onChange={(e) => set('contextOpacity', Number(e.target.value))} />
+              </div>
             </div>
-            <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
-              <span>
-                {t('satelliteDim')}: {Math.round(settings.satelliteDim * 100)}%
-              </span>
-              <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteDim} disabled={!settings.satellite} onChange={(e) => set('satelliteDim', Number(e.target.value))} />
+            <div className="outline-block">
+              <Row label={t('borders')}>
+                <Toggle on={settings.borderLines} onChange={(v) => set('borderLines', v)} />
+              </Row>
+              <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+                <span>
+                  {t('lineWidth')}: {Math.round(settings.borderStroke * 100)}%
+                </span>
+                <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.borderStroke} disabled={!settings.borderLines} onChange={(e) => set('borderStroke', Number(e.target.value))} />
+              </div>
             </div>
-            <Row label={t('satelliteFixed')}>
-              <Toggle on={settings.satelliteFixed} onChange={(v) => set('satelliteFixed', v)} />
-            </Row>
-          </div>
-          <div className="outline-block">
-            <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('satBorderColor')}</span>
-              <input type="color" value={settings.satBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satBorderColor', e.target.value)} />
+            <div className="outline-block">
+              <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+                <span>{t('borderColor')}</span>
+                <input type="color" value={settings.borderColor} disabled={!settings.borderLines} onChange={(e) => set('borderColor', e.target.value)} />
+              </div>
+              <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
+                <span>{t('prefBorderColor')}</span>
+                <input type="color" value={settings.prefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('prefBorderColor', e.target.value)} />
+              </div>
+              <label className={`set-row check-row ${settings.borderLines ? '' : 'disabled'}`}>
+                <span>
+                  {t('subprefBorders')}
+                  <small className="muted block">{t('subprefBordersNote')}</small>
+                </span>
+                <input type="checkbox" checked={settings.subprefBorders} disabled={!settings.borderLines} onChange={(e) => set('subprefBorders', e.target.checked)} />
+              </label>
             </div>
-            <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('satPrefBorderColor')}</span>
-              <input type="color" value={settings.satPrefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satPrefBorderColor', e.target.value)} />
-            </div>
-            {(settings.satBorderColor !== DEFAULT_SETTINGS.satBorderColor || settings.satPrefBorderColor !== DEFAULT_SETTINGS.satPrefBorderColor) && (
-              <button className="btn ghost" onClick={() => setSettings({ ...settings, satBorderColor: DEFAULT_SETTINGS.satBorderColor, satPrefBorderColor: DEFAULT_SETTINGS.satPrefBorderColor })}>
+            <p className="muted small">{t('outlinesNote')}</p>
+            {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor) && (
+              <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor })}>
                 {t('resetDefault')}
               </button>
             )}
-          </div>
-          <p className="muted small">{t('satelliteNote')}</p>
-        </Group>
+          </Group>
 
-        <Group title={t('outlines')}>
-          <div className="outline-block">
-            <Row label={t('studyContext')}>
-              <Toggle on={settings.studyContext} onChange={(v) => set('studyContext', v)} />
-            </Row>
-            <div className={`set-row ${settings.studyContext ? '' : 'disabled'}`}>
-              <span>
-                {t('contextOpacity')}: {Math.round(settings.contextOpacity * 100)}%
-              </span>
-              <input type="range" min={0} max={1} step={0.05} value={settings.contextOpacity} disabled={!settings.studyContext} onChange={(e) => set('contextOpacity', Number(e.target.value))} />
+          <Group title={t('satelliteGroup')}>
+            <div className="outline-block">
+              <Row label={t('satellite')}>
+                <Toggle on={settings.satellite} onChange={(v) => set('satellite', v)} />
+              </Row>
+              <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
+                <span>
+                  {t('satelliteFill')}: {Math.round(settings.satelliteFill * 100)}%
+                </span>
+                <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteFill} disabled={!settings.satellite} onChange={(e) => set('satelliteFill', Number(e.target.value))} />
+              </div>
+              <div className={`set-row ${settings.satellite ? '' : 'disabled'}`}>
+                <span>
+                  {t('satelliteDim')}: {Math.round(settings.satelliteDim * 100)}%
+                </span>
+                <input type="range" min={0} max={0.8} step={0.05} value={settings.satelliteDim} disabled={!settings.satellite} onChange={(e) => set('satelliteDim', Number(e.target.value))} />
+              </div>
+              <Row label={t('satelliteFixed')}>
+                <Toggle on={settings.satelliteFixed} onChange={(v) => set('satelliteFixed', v)} />
+              </Row>
             </div>
-          </div>
-          <div className="outline-block">
-            <Row label={t('borders')}>
-              <Toggle on={settings.borderLines} onChange={(v) => set('borderLines', v)} />
-            </Row>
-            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>
-                {t('lineWidth')}: {Math.round(settings.borderStroke * 100)}%
-              </span>
-              <input type="range" min={STROKE_RANGE[0]} max={STROKE_RANGE[1]} step={0.05} value={settings.borderStroke} disabled={!settings.borderLines} onChange={(e) => set('borderStroke', Number(e.target.value))} />
+            <div className="outline-block">
+              <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
+                <span>{t('satBorderColor')}</span>
+                <input type="color" value={settings.satBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satBorderColor', e.target.value)} />
+              </div>
+              <div className={`set-row ${settings.satellite && settings.borderLines ? '' : 'disabled'}`}>
+                <span>{t('satPrefBorderColor')}</span>
+                <input type="color" value={settings.satPrefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('satPrefBorderColor', e.target.value)} />
+              </div>
+              {(settings.satBorderColor !== DEFAULT_SETTINGS.satBorderColor || settings.satPrefBorderColor !== DEFAULT_SETTINGS.satPrefBorderColor) && (
+                <button className="btn ghost" onClick={() => setSettings({ ...settings, satBorderColor: DEFAULT_SETTINGS.satBorderColor, satPrefBorderColor: DEFAULT_SETTINGS.satPrefBorderColor })}>
+                  {t('resetDefault')}
+                </button>
+              )}
             </div>
-          </div>
-          <div className="outline-block">
-            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('borderColor')}</span>
-              <input type="color" value={settings.borderColor} disabled={!settings.borderLines} onChange={(e) => set('borderColor', e.target.value)} />
-            </div>
-            <div className={`set-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>{t('prefBorderColor')}</span>
-              <input type="color" value={settings.prefBorderColor} disabled={!settings.borderLines} onChange={(e) => set('prefBorderColor', e.target.value)} />
-            </div>
-            <label className={`set-row check-row ${settings.borderLines ? '' : 'disabled'}`}>
-              <span>
-                {t('subprefBorders')}
-                <small className="muted block">{t('subprefBordersNote')}</small>
-              </span>
-              <input type="checkbox" checked={settings.subprefBorders} disabled={!settings.borderLines} onChange={(e) => set('subprefBorders', e.target.checked)} />
-            </label>
-          </div>
-          <p className="muted small">{t('outlinesNote')}</p>
-          {(settings.borderStroke !== 1 || !settings.borderLines || settings.contextOpacity !== DEFAULT_SETTINGS.contextOpacity || settings.borderColor !== DEFAULT_SETTINGS.borderColor || settings.prefBorderColor !== DEFAULT_SETTINGS.prefBorderColor) && (
-            <button className="btn ghost" onClick={() => setSettings({ ...settings, borderStroke: 1, borderLines: true, contextOpacity: DEFAULT_SETTINGS.contextOpacity, borderColor: DEFAULT_SETTINGS.borderColor, prefBorderColor: DEFAULT_SETTINGS.prefBorderColor })}>
-              {t('resetDefault')}
-            </button>
-          )}
-        </Group>
-
-        {!narrow && <Group title={t('layout')}>
-          <Row label={t('studyFloat')}>
-            <Toggle on={settings.studyFloat} onChange={(v) => set('studyFloat', v)} />
-          </Row>
-          <p className="muted small">{t('studyFloatNote')}</p>
-          {settings.studyFloat && settings.floatBox && (
-            <button className="btn ghost" onClick={() => set('floatBox', null)}>
-              {t('floatReset')}
-            </button>
-          )}
-          <Row label={t('studySide')}>
-            <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
-          </Row>
-          <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
-            <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
-          </Row>
-          {settings.sideWidth !== SIDE_WIDTH_DEFAULT && (
-            <button className="btn ghost" onClick={() => set('sideWidth', SIDE_WIDTH_DEFAULT)}>
-              {t('resetDefault')}
-            </button>
-          )}
-          <p className="muted small">{t('sideWidthNote')}</p>
-        </Group>}
-
-        <Group title={settings.lang === 'ja' ? '地図' : 'Maps'}>
-          <Row label={t('mapLabels')}>
-            <Seg value={settings.mapLabels} options={[['auto', t('labels_auto')], ['all', t('labels_all')], ['none', t('labels_none')]]} onChange={(v) => set('mapLabels', v)} />
-          </Row>
-          <div className="set-row">
-            <span>
-              {t('mapLabelScale')}: {Math.round(settings.mapLabelScale * 100)}%
-            </span>
-            <input type="range" min={0.6} max={1.8} step={0.05} value={settings.mapLabelScale} onChange={(e) => set('mapLabelScale', Number(e.target.value))} />
-          </div>
-          <Row label={t('reviewAutoZoom')}>
-            <Toggle on={settings.reviewAutoZoom} onChange={(v) => set('reviewAutoZoom', v)} />
-          </Row>
-          <p className="muted small">{t('reviewAutoZoomNote')}</p>
-        </Group>
+            <p className="muted small">{t('satelliteNote')}</p>
+          </Group>
         </Section>
 
-        {/* ---------------- data ---------------- */}
-        <Section id="data" title={t('secData')}>
-        <Group title={t('data')}>
-          <div className="row-gap">
-            <button
-              className="btn"
-              onClick={async () => {
-                const data = await exportAll();
-                const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
-                const a = document.createElement('a');
-                a.href = URL.createObjectURL(blob);
-                a.download = `kyochi-progress-${new Date().toISOString().slice(0, 10)}.json`;
-                a.click();
-                URL.revokeObjectURL(a.href);
-              }}
-            >
-              {t('exportData')}
-            </button>
-            <button className="btn" onClick={() => fileRef.current?.click()}>
-              {t('importData')}
-            </button>
-            <input
-              ref={fileRef}
-              type="file"
-              accept="application/json"
-              hidden
-              onChange={async (e) => {
-                const f = e.target.files?.[0];
-                if (!f) return;
-                try {
-                  await importAll(JSON.parse(await f.text()));
+        {/* ---------------- appearance: colors, study screen layout, main menu ---------------- */}
+        <Section {...sec('look')} title={t('secLook')}>
+          <Group title={t('theme')}>
+            <ThemeEditor />
+          </Group>
+
+          {!narrow && (
+            <Group title={t('layout')}>
+              <Row label={t('studyFloat')}>
+                <Toggle on={settings.studyFloat} onChange={(v) => set('studyFloat', v)} />
+              </Row>
+              <p className="muted small">{t('studyFloatNote')}</p>
+              {settings.studyFloat && settings.floatBox && (
+                <button className="btn ghost" onClick={() => set('floatBox', null)}>
+                  {t('floatReset')}
+                </button>
+              )}
+              <Row label={t('studySide')}>
+                <Seg value={settings.studySide} options={[['left', t('sideLeft')], ['right', t('sideRight')]]} onChange={(v) => set('studySide', v)} />
+              </Row>
+              <Row label={`${t('sideWidth')}: ${Math.round((settings.sideWidth / SIDE_WIDTH_DEFAULT) * 100)}%`}>
+                <input type="range" min={SIDE_WIDTH_RANGE[0]} max={SIDE_WIDTH_RANGE[1]} step={10} value={settings.sideWidth} onChange={(e) => set('sideWidth', Number(e.target.value))} />
+              </Row>
+              {settings.sideWidth !== SIDE_WIDTH_DEFAULT && (
+                <button className="btn ghost" onClick={() => set('sideWidth', SIDE_WIDTH_DEFAULT)}>
+                  {t('resetDefault')}
+                </button>
+              )}
+            </Group>
+          )}
+
+          <Group title={t('groupMenu')}>
+            <AppearanceControls />
+          </Group>
+        </Section>
+
+        {/* ---------------- sync, updates, install ---------------- */}
+        <Section {...sec('app')} title={t('secApp')}>
+          <Group title={t('syncTitle')}>
+            <SyncPanel />
+          </Group>
+
+          {isDesktop && (
+            <Group title={t('updates')}>
+              <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
+            </Group>
+          )}
+
+          {!isDesktop && (
+            <Group title={t('installTitle')}>
+              <InstallPanel />
+            </Group>
+          )}
+        </Section>
+
+        {/* ---------------- data: backup, restore, reset, about ---------------- */}
+        <Section {...sec('data')} title={t('secData')}>
+          <Group title={t('data')}>
+            <div className="row-gap">
+              <button
+                className="btn"
+                onClick={async () => {
+                  const data = await exportAll();
+                  const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
+                  const a = document.createElement('a');
+                  a.href = URL.createObjectURL(blob);
+                  a.download = `kyochi-progress-${new Date().toISOString().slice(0, 10)}.json`;
+                  a.click();
+                  URL.revokeObjectURL(a.href);
+                }}
+              >
+                {t('exportData')}
+              </button>
+              <button className="btn" onClick={() => fileRef.current?.click()}>
+                {t('importData')}
+              </button>
+              <input
+                ref={fileRef}
+                type="file"
+                accept="application/json"
+                hidden
+                onChange={async (e) => {
+                  const f = e.target.files?.[0];
+                  if (!f) return;
+                  try {
+                    await importAll(JSON.parse(await f.text()));
+                    reloadStudyTime();
+                    await progress.reload();
+                    setMsg(t('importDone'));
+                  } catch (err) {
+                    setMsg(String(err));
+                  }
+                }}
+              />
+              <button
+                className="btn ghost danger"
+                onClick={async () => {
+                  const signedIn = !!syncState().user;
+                  if (!confirm(t(signedIn ? 'resetConfirmSync' : 'resetConfirm'))) return;
+                  if (signedIn) {
+                    try {
+                      await eraseCloudProgress(); // first, so nothing gets synced back
+                    } catch (err) {
+                      setMsg(t('syncError', { e: String(err) }));
+                      return;
+                    }
+                  }
+                  await clearAll();
+                  await deleteMeta('studyTime'); // study time is part of the learning record (notes are kept)
+                  await deleteMeta(OTHERS_KEY);
                   reloadStudyTime();
                   await progress.reload();
-                  setMsg(t('importDone'));
-                } catch (err) {
-                  setMsg(String(err));
-                }
-              }}
-            />
-            <button
-              className="btn ghost danger"
-              onClick={async () => {
-                const signedIn = !!syncState().user;
-                if (!confirm(t(signedIn ? 'resetConfirmSync' : 'resetConfirm'))) return;
-                if (signedIn) {
-                  try {
-                    await eraseCloudProgress(); // first, so nothing gets synced back
-                  } catch (err) {
-                    setMsg(t('syncError', { e: String(err) }));
-                    return;
-                  }
-                }
-                await clearAll();
-                await deleteMeta('studyTime'); // study time is part of the learning record (notes are kept)
-                await deleteMeta(OTHERS_KEY);
-                reloadStudyTime();
-                await progress.reload();
-              }}
-            >
-              {t('resetData')}
-            </button>
-          </div>
-          {msg && <p className="small">{msg}</p>}
-          {isDesktop && <DesktopFile onMsg={setMsg} />}
-        </Group>
+                }}
+              >
+                {t('resetData')}
+              </button>
+            </div>
+            {msg && <p className="small">{msg}</p>}
+            {isDesktop && <DesktopFile onMsg={setMsg} />}
+          </Group>
 
-        <Group title={t('about')}>
-          <p className="small muted about">{t('aboutBody')}</p>
-          {isDesktop && <AppVersion />}
-          <p className="small muted">
-            {db.meta.source} · {db.meta.readingsSource}
-          </p>
-        </Group>
+          <Group title={t('about')}>
+            <p className="small muted about">{t('aboutBody')}</p>
+            {isDesktop && <AppVersion />}
+            <p className="small muted">
+              {db.meta.source} · {db.meta.readingsSource}
+            </p>
+          </Group>
         </Section>
       </div>
     </div>
@@ -351,25 +395,11 @@ function loadCollapsed(): Set<string> {
     return new Set();
   }
 }
-function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  const [open, setOpen] = useState(() => !loadCollapsed().has(id));
-  const toggle = () => {
-    const next = !open;
-    setOpen(next);
-    play('tap');
-    const s = loadCollapsed();
-    if (next) s.delete(id);
-    else s.add(id);
-    try {
-      localStorage.setItem(COLLAPSE_KEY, JSON.stringify([...s]));
-    } catch {
-      /* ignore */
-    }
-  };
+function Section({ id, title, open, onToggle, children }: { id: string; title: string; open: boolean; onToggle: () => void; children: ReactNode }) {
   return (
-    <section className={`set-sec ${open ? 'open' : 'closed'}`}>
+    <section className={`set-sec ${open ? 'open' : 'closed'}`} id={`set-${id}`}>
       <h2 className="set-section">
-        <button className="set-section-toggle" onClick={toggle} aria-expanded={open} aria-controls={`sec-${id}`}>
+        <button className="set-section-toggle" onClick={onToggle} aria-expanded={open} aria-controls={`sec-${id}`}>
           <span>{title}</span>
           <span className="chev" aria-hidden>
             ▾

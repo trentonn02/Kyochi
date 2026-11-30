@@ -105,21 +105,18 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
   return (
     <div className="study-lobby enter">
       <div className="lobby-inner">
-        <div className="label-small">{t('studyTitle')}</div>
         <h1 className="lobby-title">{t('scope')}</h1>
         <ScopePicker scope={scope} onChange={choose} all={activeList.length ? { on: all, label: t('scopeActive'), onPick: () => choose(null) } : undefined} />
         <div className="lobby-stats">
-          <Stat n={s.total} label={t('inScope')} />
-          <Stat n={s.due} label={t('dueNow')} accent />
-          <Stat n={s.learning} label={t('learning')} />
-          <Stat n={s.fresh} label={t('newAvailable')} />
+          {/* Anki-style: only what is left for today */}
           <Stat n={s.newLeft} label={t('newToday')} />
+          <Stat n={s.learning} label={t('learning')} />
+          <Stat n={s.due} label={t('dueNow')} accent />
         </div>
         <div className="lobby-bar" title={`${Math.round(mastery * 100)}%`}>
           <span style={{ width: `${mastery * 100}%` }} />
         </div>
         <div className="lobby-limits">
-          <div className="label-small">{t('sessionSettings')}</div>
           <ReviewLimits pref={!all && scope.type === 'pref' ? scope.code : null} />
         </div>
         <div className="lobby-actions">
@@ -394,7 +391,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       const levelAfter = progress.level(item.unit);
       play(correct ? (levelAfter > levelBefore && levelAfter >= 3 ? 'levelUp' : 'correct') : 'incorrect');
       setCount((c) => ({ answered: c.answered + 1, correct: c.correct + (correct ? 1 : 0) }));
-      setPhase({ ...phase, answer: { picked, correct, fact: facts.next(item.unit), typed: extra.typed, viaOptions: extra.viaOptions } });
+      setPhase({ ...phase, answer: { picked, correct, fact: settings.funFacts ? facts.next(item.unit) : null, typed: extra.typed, viaOptions: extra.viaOptions } });
       busy.current = false;
     },
     [phase, db, progress, planner, facts, scope, settings, random]
@@ -920,7 +917,7 @@ function Feedback({ unit, answer, item, onNext, next = 'bottom' }: { unit: Unit;
           {unit.parent && <> · {t('parentCity', { city: db.unit(unit.parent)!.name })}</>}
         </div>
       </div>
-      <FactCard unit={unit} fact={answer.fact} />
+      {settings.funFacts && <FactCard unit={unit} fact={answer.fact} />}
       <PlaceNotes code={unit.code} />
       {next === 'bottom' && nextBtn}
     </div>

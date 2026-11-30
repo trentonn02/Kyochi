@@ -2348,6 +2348,35 @@
 .set-sec.closed .set-section {
   opacity: 0.75;
 }
+/* the section heading already draws a line: no second line above its first group */
+.set-sec > div > .set-group:first-child {
+  border-top: 0;
+}
+.set-sec {
+  scroll-margin-top: 12px;
+}
+/* jump bar under the title: one chip per section (opens it if collapsed) */
+.set-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 6px;
+}
+.set-jump button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink-2);
+  padding: 4px 12px;
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.set-jump button:hover {
+  border-color: var(--ai);
+  color: var(--ai);
+}
 .set-row.disabled,
 .color-row.disabled {
   opacity: 0.45;
@@ -3076,6 +3105,10 @@
 }
 .lobby-heatmap .label-small {
   margin-bottom: 8px;
+}
+/* the calendar title starts where the squares start (inset published by the Heatmap) */
+.lobby-heatmap.heat-aligned > .label-small {
+  padding-left: var(--heat-l, 0px);
 }
 
 /* Progress page: the small way into the Travel Log (right end of the filter row) */

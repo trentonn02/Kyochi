@@ -27,6 +27,8 @@ interface Props {
   unitOutlines?: boolean;
   /** extra drawing above the municipalities; the context is already in map coordinates (zoom k applied) */
   overlay?: (ctx: CanvasRenderingContext2D, proj: GeoProjection, k: number) => void;
+  /** place names: shown once a place is zoomed in far enough for its name to fit, never overlapping */
+  labelFor?: (code: string) => { text: string; lon: number; lat: number } | null;
 }
 
 export function CanvasMap(p: Props) {
@@ -174,7 +176,40 @@ export function CanvasMap(p: Props) {
       }
     }
     ctx.restore();
-  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers, p.overlay, p.unitOutlines, lakePath]); // eslint-disable-line react-hooks/exhaustive-deps
+    // names, in screen space: larger places first; a name is drawn only if it fits inside its place's box
+    // (roughly) and doesn't overlap a name already drawn
+    if (p.labelFor && proj && t.k >= 2) {
+      const font = getComputedStyle(canvas.current!).getPropertyValue('--serif-ja').trim() || 'serif';
+      ctx.font = `12px ${font}`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.lineJoin = 'round';
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = 'rgba(255,253,246,0.9)';
+      ctx.fillStyle = 'rgba(42,40,35,0.9)';
+      const taken: number[][] = [];
+      const cands = paths.items
+        .map((it) => ({ it, w: (it.b[2] - it.b[0]) * t.k, h: (it.b[3] - it.b[1]) * t.k }))
+        .filter((x) => x.w > 24 && x.h > 10)
+        .sort((a, b) => b.w * b.h - a.w * a.h);
+      for (const { it, w } of cands) {
+        if (taken.length > 400) break;
+        const l = p.labelFor(it.code);
+        if (!l) continue;
+        const xy = proj([l.lon, l.lat]);
+        if (!xy) continue;
+        const x = xy[0] * t.k + t.x, y = xy[1] * t.k + t.y;
+        if (x < -40 || y < -10 || x > size.w + 40 || y > size.h + 10) continue;
+        const tw = ctx.measureText(l.text).width;
+        if (tw > w * 1.15) continue;
+        const r = [x - tw / 2 - 2, y - 8, x + tw / 2 + 2, y + 8];
+        if (taken.some((o) => r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1])) continue;
+        taken.push(r);
+        ctx.strokeText(l.text, x, y);
+        ctx.fillText(l.text, x, y);
+      }
+    }
+  }, [size, paths, t, hover, p.selected, p.fill, p.version, p.markers, p.overlay, p.unitOutlines, p.labelFor, lakePath]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hit = (e: React.MouseEvent): string | null => {
     if (!paths) return null;

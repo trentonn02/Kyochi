@@ -76,7 +76,7 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
   const side = Math.max(0, ((width || W) - W) / 2);
   const insetL = Math.round(side + L), insetR = Math.round(side + G);
   useEffect(() => {
-    const panel = wrap.current?.closest('.panel') as HTMLElement | null;
+    const panel = wrap.current?.closest('.panel, .lobby-heatmap') as HTMLElement | null;
     if (!panel) return;
     panel.classList.add('heat-aligned');
     panel.style.setProperty('--heat-l', `${insetL}px`);
