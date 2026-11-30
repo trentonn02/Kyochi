@@ -32,6 +32,8 @@ export interface Settings {
   sideWidth: number;
   /** main-menu 3D map: greener islands + animated ocean background (independent of the theme) */
   lushMenu: boolean;
+  /** main menu: old-map decoration (washi, gold clouds, waves, seal) */
+  menuDecor: boolean;
   /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
@@ -184,6 +186,7 @@ export const DEFAULT_SETTINGS: Settings = {
   theme: { preset: 'washi', custom: {} },
   sideWidth: SIDE_WIDTH_DEFAULT,
   lushMenu: false,
+  menuDecor: true,
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
   studySide: 'right',

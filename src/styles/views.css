@@ -166,6 +166,129 @@
   transition: opacity 0.25s ease 0.15s;
 }
 
+/* ---------- old-map decoration (古地図): washi, gold flecks, 青海波, 金雲, 落款 ---------- */
+.home-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+/* 青海波: drawn two-tone, then made very faint; stronger toward the edges, almost gone behind the islands */
+.decor-waves {
+  position: absolute;
+  inset: 0;
+  --w1: var(--paper);
+  --w2: #2f5f7a;
+  background-image:
+    radial-gradient(circle at 100% 150%, var(--w1) 24%, var(--w2) 24%, var(--w2) 26%, var(--w1) 26%, var(--w1) 36%, var(--w2) 36%, var(--w2) 38%, transparent 38%, transparent),
+    radial-gradient(circle at 0 150%, var(--w1) 24%, var(--w2) 24%, var(--w2) 26%, var(--w1) 26%, var(--w1) 36%, var(--w2) 36%, var(--w2) 38%, transparent 38%, transparent),
+    radial-gradient(circle at 50% 100%, var(--w2) 10%, var(--w1) 10%, var(--w1) 23%, var(--w2) 23%, var(--w2) 25%, var(--w1) 25%, var(--w1) 43%, var(--w2) 43%, var(--w2) 45%, var(--w1) 45%, var(--w1) 63%, var(--w2) 63%, var(--w2) 65%, transparent 65%, transparent),
+    radial-gradient(circle at 100% 50%, var(--w2) 5%, var(--w1) 5%, var(--w1) 15%, var(--w2) 15%, var(--w2) 17%, var(--w1) 17%, var(--w1) 29%, var(--w2) 29%, var(--w2) 31%, var(--w1) 31%, var(--w1) 44%, var(--w2) 44%, var(--w2) 46%, transparent 46%, transparent),
+    radial-gradient(circle at 0 50%, var(--w2) 5%, var(--w1) 5%, var(--w1) 15%, var(--w2) 15%, var(--w2) 17%, var(--w1) 17%, var(--w1) 29%, var(--w2) 29%, var(--w2) 31%, var(--w1) 31%, var(--w1) 44%, var(--w2) 44%, var(--w2) 46%, transparent 46%, transparent);
+  background-color: var(--w1);
+  background-size: 64px 32px;
+  opacity: 0.075;
+  -webkit-mask-image: radial-gradient(ellipse 70% 65% at 58% 52%, rgba(0, 0, 0, 0.25), #000 80%);
+  mask-image: radial-gradient(ellipse 70% 65% at 58% 52%, rgba(0, 0, 0, 0.25), #000 80%);
+}
+/* washi fibers + 金砂子, and gently aged edges */
+.decor-paper {
+  position: absolute;
+  inset: 0;
+  background-size: 480px 480px, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  opacity: 0.7;
+}
+.home-decor::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(120, 90, 40, 0.13) 100%);
+}
+.home.lush .home-decor {
+  display: none;
+}
+
+/* 金雲: drifting slowly along the edges, above the map but never in the way of it */
+.home-clouds {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.home.decor .home-intro,
+.home.decor .relief-help {
+  z-index: 3;
+}
+.kin-cloud {
+  position: absolute;
+  opacity: 0.82;
+  filter: drop-shadow(0 2px 3px rgba(120, 90, 30, 0.18));
+  animation: kin-drift 90s ease-in-out infinite alternate;
+}
+.kin-cloud.kc-1 {
+  width: min(34vw, 460px);
+  right: -7%;
+  top: 15%;
+}
+.kin-cloud.kc-2 {
+  width: min(40vw, 540px);
+  left: -10%;
+  bottom: 10%;
+  animation-duration: 110s;
+  animation-delay: -40s;
+}
+.kin-cloud.kc-3 {
+  width: min(30vw, 400px);
+  right: -8%;
+  bottom: 16%;
+  opacity: 0.6;
+  animation-duration: 130s;
+  animation-delay: -70s;
+}
+@keyframes kin-drift {
+  from {
+    transform: translateX(-3vw);
+  }
+  to {
+    transform: translateX(3vw);
+  }
+}
+:root[data-anim='reduced'] .kin-cloud {
+  animation: none;
+}
+/* phones (flat 2D map): bigger clouds, clear of the title and hint */
+.home.flat .kin-cloud.kc-1 {
+  width: 52vw;
+  top: 27%;
+}
+.home.flat .kin-cloud.kc-2 {
+  width: 62vw;
+  bottom: 9%;
+}
+.home.flat .kin-cloud.kc-3 {
+  width: 48vw;
+  bottom: 24%;
+}
+.home.lush .kin-cloud {
+  opacity: 0.9;
+}
+
+/* 落款: the seal beside the title */
+.home-title .ja {
+  display: inline-flex;
+  align-items: flex-end;
+}
+.home-seal {
+  width: 36px;
+  height: 36px;
+  margin: 0 0 6px 2px;
+  transform: rotate(-4deg);
+  opacity: 0.92;
+  flex: none;
+}
+
 /* ================= PREFECTURE ================= */
 .pref-view {
   position: absolute;

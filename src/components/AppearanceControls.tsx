@@ -57,6 +57,12 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
         </button>
       </label>
       <label className="set-row">
+        <span>{t('menuDecor')}</span>
+        <button className={`toggle ${settings.menuDecor ? 'on' : ''}`} role="switch" aria-checked={settings.menuDecor} onClick={() => setSettings({ ...settings, menuDecor: !settings.menuDecor })}>
+          <span />
+        </button>
+      </label>
+      <label className="set-row">
         <span>
           {t('terrainExaggeration')} <b className="val">×{settings.terrainExaggeration}</b>
         </span>

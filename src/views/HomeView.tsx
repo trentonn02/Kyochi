@@ -10,6 +10,7 @@ import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
 import { AppearanceControls, LAND_DEFAULT } from '../components/AppearanceControls';
 import { isTouch, usePhone } from '../app/install';
+import { HomeDecorBack, HomeDecorClouds, HomeSeal } from '../components/HomeDecor';
 
 export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress } = useApp();
@@ -161,7 +162,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
   const mastery = hp && prefUnits.length ? prefUnits.reduce((s, u) => s + progress.level(u.code), 0) / (prefUnits.length * 5) : 0;
 
   return (
-    <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}${phone ? ' flat' : ''}`}>
+    <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}${phone ? ' flat' : ''}${settings.menuDecor ? ' decor' : ''}`}>
       {!phone && (
         // mountains & lakes mode: bottom-left corner (its info card opens just above it)
         <button className={`feature-toggle ${featureMode ? 'on' : ''}`} onClick={toggleFeatureMode} aria-pressed={featureMode} title={t('featureMode')} aria-label={t('featureMode')}>
@@ -185,11 +186,16 @@ export function HomeView({ active = true }: { active?: boolean }) {
       )}
       <div className="home-intro">
         <h1 className="home-title">
-          <span className="ja">郷知</span>
+          <span className="ja">
+            郷知
+            {settings.menuDecor && <HomeSeal />}
+          </span>
           <span className="en">{settings.lang === 'ja' ? '日本の市区町村を覚える地図帳' : 'An atlas of Japan’s municipalities'}</span>
         </h1>
         <p className="home-hint">{t('homeHint')}</p>
       </div>
+      {settings.menuDecor && <HomeDecorBack />}
+      {settings.menuDecor && <HomeDecorClouds />}
       {phone ? (
         <HomeMap2D selected={picked} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />
       ) : (
