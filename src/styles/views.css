@@ -2183,10 +2183,14 @@
   align-items: flex-end;
   gap: 10px;
 }
-/* mountains & lakes mode: a small icon box left of 外観 */
+/* mountains & lakes mode: a small icon box in the bottom-left corner */
 .feature-toggle {
-  width: 28px;
-  height: 26px;
+  position: absolute;
+  z-index: 3;
+  left: 28px;
+  bottom: 18px;
+  width: 32px;
+  height: 30px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2579,15 +2583,35 @@
 .active-prefs {
   margin-top: 30px;
 }
+/* grouped by region: a small region heading over each group */
+.ap-region {
+  margin-top: 12px;
+}
+.ap-region-name {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--ink-faint);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ap-region-name::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
 .active-prefs ul {
   list-style: none;
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   gap: 6px;
 }
 .active-pref {
+  position: relative;
+  overflow: hidden;
   width: 100%;
   display: flex;
   align-items: baseline;
@@ -2596,7 +2620,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--card);
-  padding: 8px 12px;
+  padding: 8px 12px 10px;
   cursor: pointer;
 }
 .active-pref:hover {
@@ -2610,6 +2634,160 @@
   font-family: var(--serif-ja);
   font-size: 16px;
   flex: 1;
+}
+/* mastery meter along the bottom edge */
+.ap-meter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: color-mix(in srgb, var(--line) 60%, transparent);
+}
+.ap-meter span {
+  display: block;
+  height: 100%;
+  background: var(--ai);
+  opacity: 0.55;
+}
+
+/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 95 %. A metallic gradient border (two background
+   layers: the card on the padding box, the metal on the border box), a faint tinted wash, a metal meter, a small
+   medal by the name, and a light sheen that sweeps across on hover (gold also catches the light now and then). */
+.active-pref.metal {
+  --m1: #a0673a;
+  --m2: #e2ac7c;
+  --m3: #7a4a26;
+  --mt: rgba(184, 115, 51, 0.09);
+  border-color: transparent;
+  background:
+    linear-gradient(135deg, var(--mt), transparent 55%) padding-box,
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(135deg, var(--m1), var(--m2) 30%, var(--m3) 52%, var(--m2) 75%, var(--m1)) border-box;
+}
+.active-pref.metal.silver {
+  --m1: #7d858e;
+  --m2: #f2f4f7;
+  --m3: #5b626a;
+  --mt: rgba(160, 172, 186, 0.16);
+}
+.active-pref.metal.gold {
+  --m1: #b8860b;
+  --m2: #ffe08a;
+  --m3: #8f6508;
+  --mt: rgba(230, 180, 40, 0.12);
+}
+.active-pref.metal .ap-meter span {
+  opacity: 1;
+  background: linear-gradient(90deg, var(--m3), var(--m2) 50%, var(--m1));
+}
+.active-pref.metal .ap-name::after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 7px;
+  vertical-align: 0.18em;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, var(--m2), var(--m1) 55%, var(--m3));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 40%, transparent);
+}
+.active-pref.metal.gold .ap-name::after {
+  width: 9px;
+  height: 9px;
+  vertical-align: 0.12em;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 40%, transparent), 0 0 6px rgba(255, 210, 90, 0.7);
+}
+.active-pref.metal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.38) 50%, transparent 65%);
+  transform: translateX(-120%);
+}
+.active-pref.metal:hover::before {
+  transition: transform 0.7s ease;
+  transform: translateX(120%);
+}
+.active-pref.metal.gold::before {
+  animation: ap-glint 7s ease-in-out infinite;
+}
+@keyframes ap-glint {
+  0%,
+  82% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+.active-pref.metal.on {
+  box-shadow: inset 3px 0 0 var(--ai);
+}
+.active-pref.metal:hover {
+  box-shadow: 0 2px 10px -4px var(--m1);
+}
+.active-pref.metal.on:hover {
+  box-shadow: inset 3px 0 0 var(--ai), 0 2px 10px -4px var(--m1);
+}
+
+/* many active prefectures: smaller boxes, so the list doesn't take over the screen */
+.active-prefs.dense-1 ul {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px;
+}
+/* compact boxes: the name on its own line, the counts in a smaller line under it */
+.active-prefs.dense-1 .active-pref,
+.active-prefs.dense-2 .active-pref {
+  flex-wrap: wrap;
+  row-gap: 1px;
+}
+.active-prefs.dense-1 .ap-name,
+.active-prefs.dense-2 .ap-name {
+  flex: 1 0 100%;
+}
+.ap-name,
+.ap-due,
+.ap-new {
+  white-space: nowrap;
+}
+.active-prefs.dense-1 .active-pref {
+  padding: 6px 10px 8px;
+  column-gap: 8px;
+}
+.active-prefs.dense-1 .ap-due {
+  font-size: 12px;
+}
+.active-prefs.dense-1 .ap-new {
+  font-size: 11px;
+}
+.active-prefs.dense-1 .ap-name {
+  font-size: 14.5px;
+}
+.active-prefs.dense-1 .ap-region {
+  margin-top: 9px;
+}
+.active-prefs.dense-2 ul {
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 4px;
+}
+.active-prefs.dense-2 .active-pref {
+  padding: 4px 8px 6px;
+  column-gap: 6px;
+  row-gap: 0;
+}
+.active-prefs.dense-2 .ap-name {
+  font-size: 13.5px;
+}
+.active-prefs.dense-2 .ap-due {
+  font-size: 11.5px;
+}
+.active-prefs.dense-2 .ap-new {
+  font-size: 10.5px;
+}
+.active-prefs.dense-2 .ap-region {
+  margin-top: 7px;
 }
 .ap-due {
   font-size: 12.5px;
@@ -2892,9 +3070,6 @@
 .random-btn:disabled {
   opacity: 0.45;
   cursor: default;
-}
-.random-note {
-  margin-top: 8px;
 }
 .lobby-heatmap {
   margin-top: 26px;

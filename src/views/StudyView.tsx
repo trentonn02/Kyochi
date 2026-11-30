@@ -4,6 +4,7 @@ import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
 import { loadNational, loadPrefGeometry, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
 import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { Course, type QuizSource } from '../quiz/course';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
 import { kindLabel, suffixWord } from '../components/labels';
@@ -33,27 +34,56 @@ export function parseScope(s: string | undefined): Scope | null {
 }
 
 export function StudyView({ scopeParam, active = true }: { scopeParam?: string; active?: boolean }) {
-  const { settings } = useApp();
+  const { settings, db } = useApp();
   const initial = parseScope(scopeParam) ?? settings.defaultScope;
   const [scope, setScope] = useState<Scope>(initial);
-  // null = lobby; 'scope' = the chosen area; 'random' = random questions from every studied place in Japan
-  const [running, setRunning] = useState<null | 'scope' | 'random'>(null);
+  // no area chosen (no scope in the link): study every "actively studying" prefecture, one after another
+  const [allMode, setAllMode] = useState(() => !parseScope(scopeParam));
+  const activeList = useMemo(() => settings.activePrefs.filter((c) => db.pref(c)), [settings.activePrefs, db]);
+  const all = allMode && activeList.length > 0;
+  // null = lobby; 'scope' = the chosen area; 'all' = every active prefecture; 'random' = random questions from every studied place in Japan
+  const [running, setRunning] = useState<null | 'scope' | 'all' | 'random'>(null);
+  const [runPrefs, setRunPrefs] = useState<string[]>([]);
   useEffect(() => {
     const p = parseScope(scopeParam);
-    if (p) setScope(p);
+    if (p) {
+      setScope(p);
+      setAllMode(false);
+    } else setAllMode(true); // no area in the link ('active' or none): all active prefectures
   }, [scopeParam]);
-  if (!running) return <StudyLobby scope={scope} setScope={setScope} onStart={() => setRunning('scope')} onRandom={() => setRunning('random')} />;
-  return <Session scope={running === 'random' ? JAPAN : scope} random={running === 'random'} active={active} onExit={() => setRunning(null)} />;
+  const choose = (sc: Scope | null) => {
+    if (sc) setScope(sc);
+    setAllMode(!sc);
+    history.replaceState(null, '', `#/study/${sc ? scopeKey(sc) : 'active'}`);
+  };
+  if (!running)
+    return (
+      <StudyLobby
+        scope={scope}
+        all={all}
+        activeList={activeList}
+        choose={choose}
+        onStart={() => {
+          setRunPrefs(activeList);
+          setRunning(all ? 'all' : 'scope');
+        }}
+        onRandom={() => setRunning('random')}
+      />
+    );
+  return <Session scope={running === 'random' ? JAPAN : scope} random={running === 'random'} prefs={running === 'all' ? runPrefs : undefined} active={active} onExit={() => setRunning(null)} />;
 }
 
 const JAPAN: Scope = { type: 'japan' };
 
 // ------------------------------------------------------------------ lobby
-function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setScope: (s: Scope) => void; onStart: () => void; onRandom: () => void }) {
+function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { scope: Scope; all: boolean; activeList: string[]; choose: (s: Scope | null) => void; onStart: () => void; onRandom: () => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
   const version = useProgressVersion();
-  const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope, settings, progress, facts]);
+  const planner: QuizSource = useMemo(
+    () => (all ? new Course(activeList.map((code) => new Planner(db, { type: 'pref', code }, settings, progress, Date.now(), facts.order))) : new Planner(db, scope, settings, progress, Date.now(), facts.order)),
+    [db, scope, settings, progress, facts, all, activeList]
+  );
   // random study: every place studied at least once, anywhere in Japan
   const randomCount = useMemo(() => new Planner(db, JAPAN, settings, progress, 1, facts.order).studied().length, [db, settings, progress, facts, version]); // eslint-disable-line react-hooks/exhaustive-deps
   // study calendar for the chosen area: answers so far, and reviews scheduled for the coming weeks
@@ -69,7 +99,7 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
   const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
   const due = useMemo(() => dueByDay(planner.units, progress), [planner, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const ja = settings.lang === 'ja';
-  const areaName = scope.type === 'pref' ? (ja ? db.pref(scope.code)!.name : db.pref(scope.code)!.en) : scope.type === 'region' ? (ja ? db.region(scope.id)!.name : db.region(scope.id)!.en) : ja ? '全国' : 'All of Japan';
+  const areaName = all ? t('activePrefs') : scope.type === 'pref' ? (ja ? db.pref(scope.code)!.name : db.pref(scope.code)!.en) : scope.type === 'region' ? (ja ? db.region(scope.id)!.name : db.region(scope.id)!.en) : ja ? '全国' : 'All of Japan';
   const s = planner.summary();
   const mastery = planner.units.length ? planner.units.reduce((a, u) => a + progress.level(u.code), 0) / (planner.units.length * 5) : 0;
   return (
@@ -77,10 +107,7 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
       <div className="lobby-inner">
         <div className="label-small">{t('studyTitle')}</div>
         <h1 className="lobby-title">{t('scope')}</h1>
-        <ScopePicker scope={scope} onChange={(sc) => {
-          setScope(sc);
-          history.replaceState(null, '', `#/study/${scopeKey(sc)}`);
-        }} />
+        <ScopePicker scope={scope} onChange={choose} all={activeList.length ? { on: all, label: t('scopeActive'), onPick: () => choose(null) } : undefined} />
         <div className="lobby-stats">
           <Stat n={s.total} label={t('inScope')} />
           <Stat n={s.due} label={t('dueNow')} accent />
@@ -93,7 +120,7 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
         </div>
         <div className="lobby-limits">
           <div className="label-small">{t('sessionSettings')}</div>
-          <ReviewLimits pref={scope.type === 'pref' ? scope.code : null} />
+          <ReviewLimits pref={!all && scope.type === 'pref' ? scope.code : null} />
         </div>
         <div className="lobby-actions">
           {s.total === 0 ? (
@@ -107,12 +134,8 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
             <span aria-hidden>⤨</span> {t('randomStudy')}
           </button>
         </div>
-        <p className="muted small random-note">{randomCount ? t('randomStudyNote', { n: randomCount }) : t('randomEmpty')}</p>
-        <ActivePrefs scope={scope} onPick={(code) => {
-          const sc: Scope = { type: 'pref', code };
-          setScope(sc);
-          history.replaceState(null, '', `#/study/${scopeKey(sc)}`);
-        }} />
+        {/* clicking the selected prefecture again goes back to studying all of them */}
+        <ActivePrefs selected={!all && scope.type === 'pref' ? scope.code : null} onPick={(code) => choose(!all && scope.type === 'pref' && scope.code === code ? null : { type: 'pref', code })} />
         <section className="lobby-heatmap">
           <div className="label-small">
             {t('heatmap')} · {areaName}
@@ -125,7 +148,15 @@ function StudyLobby({ scope, setScope, onStart, onRandom }: { scope: Scope; setS
 }
 
 /** Prefectures marked as "actively studying" (Progress screen), each with its reviews due now. Click = study it. */
-function ActivePrefs({ scope, onPick }: { scope: Scope; onPick: (code: string) => void }) {
+/** metal tier of a prefecture's mastery (bronze > 50 %, silver > 80 %, gold > 95 %) */
+export function metalTier(mastery: number): '' | 'bronze' | 'silver' | 'gold' {
+  return mastery > 0.95 ? 'gold' : mastery > 0.8 ? 'silver' : mastery > 0.5 ? 'bronze' : '';
+}
+/** from this many active prefectures on, the boxes get smaller (and smaller again from DENSE_2) */
+const DENSE_1 = 9, DENSE_2 = 18;
+
+/** Prefectures marked as "actively studying" (Progress screen), grouped by region, each with its reviews due now. Click = study it. */
+function ActivePrefs({ selected, onPick }: { selected: string | null; onPick: (code: string) => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
   const version = useProgressVersion();
@@ -136,37 +167,52 @@ function ActivePrefs({ scope, onPick }: { scope: Scope; onPick: (code: string) =
         .map((code) => {
           const pl = new Planner(db, { type: 'pref', code }, settings, progress, 1, facts.order);
           const s = pl.summary();
-          return { code, due: s.due, learning: s.learning, fresh: s.fresh, maxed: pl.dailyLimitReached() };
+          const mastery = pl.units.length ? pl.units.reduce((a, u) => a + progress.level(u.code), 0) / (pl.units.length * 5) : 0;
+          return { code, due: s.due, learning: s.learning, fresh: s.fresh, maxed: pl.dailyLimitReached(), mastery };
         }),
     [db, progress, settings, facts, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
   const ja = settings.lang === 'ja';
+  // regions in their usual north → south order, prefectures in code order within each
+  const groups = db.regions
+    .map((r) => ({ r, rows: rows.filter((x) => db.regionOfPref(x.code).id === r.id).sort((a, b) => a.code.localeCompare(b.code)) }))
+    .filter((g) => g.rows.length);
+  const density = rows.length >= DENSE_2 ? 'dense-2' : rows.length >= DENSE_1 ? 'dense-1' : '';
   return (
-    <section className="active-prefs">
+    <section className={`active-prefs ${density}`}>
       <div className="label-small">{t('activePrefs')}</div>
       {rows.length === 0 ? (
         <p className="muted small">{t('activeNone')}</p>
       ) : (
-        <ul>
-          {rows.map((r) => {
-            const p = db.pref(r.code)!;
-            const on = scope.type === 'pref' && scope.code === r.code;
-            return (
-              <li key={r.code}>
-                <button className={`active-pref ${on ? 'on' : ''}`} onClick={() => onPick(r.code)}>
-                  <span className="ap-name">{ja ? p.name : p.en}</span>
-                  <span className={`ap-due ${r.due ? 'has' : ''}`}>{t('activeDue', { n: r.due })}</span>
-                  {r.fresh > 0 && <span className="ap-new">{t('activeNew', { n: r.fresh })}</span>}
-                  {r.maxed && (
-                    <span className="ap-maxed" title={t('dailyLimit')} aria-label={t('dailyLimit')}>
-                      ★
-                    </span>
-                  )}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+        groups.map(({ r, rows: rs }) => (
+          <div className="ap-region" key={r.id}>
+            <div className="ap-region-name">{ja ? r.name : r.en}</div>
+            <ul>
+              {rs.map((x) => {
+                const p = db.pref(x.code)!;
+                const tier = metalTier(x.mastery);
+                const pct = Math.round(x.mastery * 100);
+                return (
+                  <li key={x.code}>
+                    <button className={`active-pref ${tier ? 'metal ' + tier : ''} ${selected === x.code ? 'on' : ''}`} onClick={() => onPick(x.code)} title={`${ja ? p.name : p.en} · ${pct}%`}>
+                      <span className="ap-name">{ja ? p.name : p.en}</span>
+                      <span className={`ap-due ${x.due ? 'has' : ''}`}>{t('activeDue', { n: x.due })}</span>
+                      {x.fresh > 0 && <span className="ap-new">{t('activeNew', { n: x.fresh })}</span>}
+                      {x.maxed && (
+                        <span className="ap-maxed" title={t('dailyLimit')} aria-label={t('dailyLimit')}>
+                          ★
+                        </span>
+                      )}
+                      <span className="ap-meter" aria-hidden>
+                        <span style={{ width: `${pct}%` }} />
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))
       )}
     </section>
   );
@@ -247,10 +293,15 @@ function useFloatCard(enabled: boolean) {
 type Phase = { item: QuizItem; shownAt: number; fallback?: { typed: string }; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string; viaOptions?: boolean } };
 type PickExtra = { typed?: string; secondAttempt?: boolean; viaOptions?: boolean };
 
-function Session({ scope, random = false, active, onExit }: { scope: Scope; random?: boolean; active: boolean; onExit: () => void }) {
+function Session({ scope: chosenScope, random = false, prefs, active, onExit }: { scope: Scope; random?: boolean; prefs?: string[]; active: boolean; onExit: () => void }) {
   const { db, progress, settings, facts } = useApp();
   const t = useT();
-  const planner = useMemo(() => new Planner(db, scope, settings, progress, Date.now(), facts.order), [db, scope]); // eslint-disable-line react-hooks/exhaustive-deps
+  // `prefs`: every active prefecture, one after another (most reviews due first); otherwise the chosen scope
+  const planner: QuizSource = useMemo(
+    () =>
+      prefs ? new Course(prefs.map((code) => new Planner(db, { type: 'pref', code }, settings, progress, Date.now(), facts.order))) : new Planner(db, chosenScope, settings, progress, Date.now(), facts.order),
+    [db, chosenScope] // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const [phase, setPhase] = useState<Phase | null>(null);
   const [done, setDone] = useState(false);
   const [practice, setPractice] = useState(false);
@@ -306,6 +357,9 @@ function Session({ scope, random = false, active, onExit }: { scope: Scope; rand
   useEffect(() => advance(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const unit = phase ? db.unit(phase.item.unit)! : null;
+  // studying all active prefectures: each question belongs to (and is recorded under) its own prefecture
+  const prefScope = useMemo<Scope | null>(() => (prefs && unit ? { type: 'pref', code: unit.pref } : null), [prefs, unit?.pref]); // eslint-disable-line react-hooks/exhaustive-deps
+  const scope = prefScope ?? chosenScope;
   // random study shows each question's own prefecture
   const mapPrefs = unit ? (random ? [unit.pref] : mapPrefsFor(db, scope, unit)) : null;
   const mapKey = mapPrefs?.join(',');

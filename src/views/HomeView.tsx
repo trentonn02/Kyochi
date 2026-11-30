@@ -163,13 +163,16 @@ export function HomeView({ active = true }: { active?: boolean }) {
   return (
     <div className={`home ${leaving ? 'leaving' : ''} ${settings.lushMenu ? 'lush' : ''}${phone ? ' flat' : ''}`}>
       {!phone && (
-      <div className="appearance-pop">
+        // mountains & lakes mode: bottom-left corner (its info card opens just above it)
         <button className={`feature-toggle ${featureMode ? 'on' : ''}`} onClick={toggleFeatureMode} aria-pressed={featureMode} title={t('featureMode')} aria-label={t('featureMode')}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" strokeLinecap="round" aria-hidden>
             <path d="M2 20 9 7l4 6 2-3 7 10Z" />
             <path d="m7.2 10.3 1.8 1.2 1.7-1.3" />
           </svg>
         </button>
+      )}
+      {!phone && (
+      <div className="appearance-pop">
         <button className={`pref-index-toggle appearance-toggle ${panel ? 'open' : ''}`} onClick={() => setPanel(!panel)} aria-expanded={panel}>
           {t('appearance')} <span>{panel ? '−' : '+'}</span>
         </button>
