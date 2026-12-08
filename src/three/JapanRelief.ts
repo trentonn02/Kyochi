@@ -819,7 +819,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     if (this.style) look = { ...look, hover: this.style.hover, border: this.style.border };
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
-    this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
+    this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35).multiplyScalar(0.6); // darker, so the plain outline reads
     for (const [id, l] of this.hoverLines) l.material.color.copy(this.lineColor(id));
     if (this.borderMat) this.borderMat.color.set(look.border);
   }
@@ -923,7 +923,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   }
   /** high in the overview, in the empty sky between the title and the islands */
   private aimMoon() {
-    this.moon?.aim(this.camera, this.homeCam, this.homeTarget, this.homePortrait ? { x: 0.55, y: 0.88 } : { x: 0.25, y: 0.82 });
+    this.moon?.aim(this.homeCam, this.homeTarget, this.homePortrait ? 0.1 : 0.22);
   }
 
   private applyLights() {

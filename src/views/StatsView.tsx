@@ -72,7 +72,7 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
   const [hover, setHover] = useState<{ code: string; x: number; y: number } | null>(null);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   const [snaps, setSnaps] = useState<Snapshot[]>([]);
-  const [period, setPeriod] = useState<Period>('30d');
+  const [period, setPeriod] = useState<Period>('all');
   const [mapFull, setMapFull] = useState(false);
   useEffect(() => {
     if (!mapFull) return;
@@ -329,7 +329,7 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
         <div className="period-filter">
           <span className="label-small">{t('period')}</span>
           <div className="seg">
-            {(['30d', '12m', 'all'] as Period[]).map((p) => (
+            {(['all', '12m', '30d'] as Period[]).map((p) => (
               <button key={p} className={period === p ? 'on' : ''} onClick={() => setPeriod(p)}>
                 {t(`p${p}` as any)}
               </button>

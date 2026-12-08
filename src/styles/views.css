@@ -4218,3 +4218,219 @@
 .tc-readonly {
   margin: 10px 0 4px;
 }
+
+/* ---------- study screen: "i" guide to grading and FSRS ---------- */
+.guide-btn {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--serif-en);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 0.2s, color 0.2s;
+}
+.guide-btn:hover,
+.guide-btn:focus-visible,
+.guide-btn[aria-expanded='true'] {
+  opacity: 1;
+  color: var(--ai);
+  border-color: var(--ai);
+}
+.guide-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: color-mix(in srgb, var(--ink) 30%, transparent);
+}
+.guide-dialog {
+  width: min(620px, 100%);
+  max-height: min(86vh, 900px);
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 38px color-mix(in srgb, var(--ink) 24%, transparent);
+  outline: none;
+}
+.guide-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px 10px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.guide-head h2 {
+  margin: 0;
+  font-size: 17px;
+  flex: 1;
+}
+.guide-close {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.guide-close:hover {
+  color: var(--ink);
+}
+.guide-body {
+  overflow-y: auto;
+  padding: 12px 18px 18px;
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+.guide-body p {
+  margin: 6px 0;
+}
+.guide-body ul,
+.guide-body ol {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.guide-body li {
+  margin: 3px 0;
+}
+.guide-lead {
+  padding: 8px 12px;
+  background: var(--paper-2);
+  border-left: 3px solid var(--ai);
+}
+.guide-sec {
+  margin-top: 16px;
+}
+.guide-sec h3 {
+  margin: 0 0 4px;
+  font-size: 14.5px;
+  color: var(--ai);
+}
+.guide-grades {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0;
+}
+.guide-grades th,
+.guide-grades td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--line-soft);
+  text-align: left;
+  vertical-align: top;
+}
+.guide-grades th {
+  white-space: nowrap;
+  width: 1%;
+  font-weight: 600;
+}
+.guide-grades th::before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 7px;
+  vertical-align: 0;
+}
+.guide-grades .g-again::before {
+  background: #c8553d;
+}
+.guide-grades .g-hard::before {
+  background: #d9a033;
+}
+.guide-grades .g-good::before {
+  background: #5aa355;
+}
+.guide-terms {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 12px;
+  margin: 6px 0;
+}
+.guide-terms dt {
+  font-weight: 600;
+}
+.guide-terms dd {
+  margin: 0;
+}
+.guide-curve {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 8px auto;
+}
+.guide-curve .gc-line {
+  fill: none;
+  stroke: var(--ai);
+  stroke-width: 2;
+}
+.guide-curve .gc-axis {
+  stroke: var(--line);
+}
+.guide-curve .gc-target {
+  stroke: var(--ink-faint);
+  stroke-dasharray: 3 3;
+}
+.guide-curve .gc-dot {
+  fill: var(--ai);
+}
+.guide-curve .gc-label {
+  font-size: 9px;
+  fill: var(--ink-soft);
+}
+.guide-levels {
+  margin: 6px 0;
+}
+.guide-levels > div {
+  display: grid;
+  grid-template-columns: 8.5em 1fr;
+  gap: 10px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.guide-levels dt {
+  font-weight: 600;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.guide-levels dd {
+  margin: 0;
+}
+.guide-levels i,
+.guide-tiers i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  flex: none;
+}
+.guide-tiers {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+}
+.guide-tiers i + * {
+  margin-right: 6px;
+}
+@media (max-width: 520px) {
+  .guide-levels > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

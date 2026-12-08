@@ -1,4 +1,5 @@
 // Card scheduling: Anki-style learning steps on top of the FSRS memory model.
+// The study screen's "i" guide (components/SrsGuide.tsx) explains all of this to the user: update it with any change here.
 import { nextInterval, retrievability, updateMemory } from './fsrs';
 import type { Card, Direction, Grade } from './types';
 import { cardId } from './types';
@@ -157,11 +158,15 @@ export function currentRetrievability(card: Card | undefined, now: number): numb
   return retrievability((now - card.lastReview) / DAY, card.stability);
 }
 
-/** Grade an answer from correctness and context. */
+/** a correct answer slower than this counts as Hard (name question / map question) */
+export const SLOW_RECOGNIZE_MS = 15_000;
+export const SLOW_LOCATE_MS = 25_000;
+
+/** Grade an answer from correctness and context. (Explained to the user in components/SrsGuide.tsx: keep it in step.) */
 export function gradeAnswer(correct: boolean, opts: { hinted?: boolean; responseMs: number; dir: Direction }): Grade {
   if (!correct) return 1;
   if (opts.hinted) return 2;
-  const slow = opts.dir === 'locate' ? 25_000 : 15_000;
+  const slow = opts.dir === 'locate' ? SLOW_LOCATE_MS : SLOW_RECOGNIZE_MS;
   if (opts.responseMs > slow) return 2;
   return 3;
 }

@@ -17,6 +17,7 @@ import { islandGroupOf } from '../geo/islands';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
 import { ReviewLimits } from '../components/ReviewLimits';
+import { SrsGuide } from '../components/SrsGuide';
 import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
 import { Heatmap } from '../components/Heatmap';
 import { dueByDay, reviewsByDay } from '../stats/stats';
@@ -327,6 +328,8 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   // 'daily progression limit reached' popup: shown once per session, the moment nothing in scope can improve any
   // more today (not if the session already started that way, and not again after Continue → a mistake → limit again)
   const [limit, setLimit] = useState(false);
+  const [guide, setGuide] = useState(false);
+  const closeGuide = useCallback(() => setGuide(false), []);
   const limitShown = useRef<boolean | null>(null);
   if (limitShown.current === null) limitShown.current = planner.dailyLimitReached();
   const [geo, setGeo] = useState<{ prefs: string[]; g: UnitGeometry } | null>(null);
@@ -621,6 +624,9 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
                 <span className="r-due">{left.due}</span>
               </div>
             )}
+            <button className="guide-btn" onClick={() => setGuide(true)} title={t('srsGuide')} aria-label={t('srsGuide')} aria-expanded={guide}>
+              i
+            </button>
           </div>
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
@@ -639,6 +645,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
           </div>
         )}
       </aside>
+      {guide && <SrsGuide retention={reviewFor(settings, unit.pref).desiredRetention} onClose={closeGuide} />}
       {limit && (
         <div className="limit-overlay" role="dialog" aria-modal="true" aria-label={t('dailyLimit')}>
           <div className="limit-dialog">

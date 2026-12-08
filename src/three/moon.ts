@@ -1,12 +1,15 @@
 // The night theme's moon: a lit sphere (with maria and a soft halo) that belongs to the sky, not the screen.
 // It sits in a fixed direction "at infinity": every frame it is placed that far from the camera, so turning the
 // view moves it across the screen like a real celestial body, while zooming and panning leave it in place.
-// It is drawn over the sea and the land (no depth test), so it always stays up in the sky, never under the islands.
+// It hangs a few degrees above the horizon, so it only comes into view when the camera is tilted up toward the sky,
+// and it is depth-tested, so the land and mountains in front of it hide it rather than it showing over them.
 import * as THREE from 'three';
 
 /** distance from the camera (inside the camera's far plane) and the radius that gives ~1.7° on screen */
 const DIST = 5000;
 const RADIUS = 72;
+/** height above the horizon (the camera's 24° view, tilted as low as it goes, shows up to ~8.6° above it) */
+const ELEVATION = THREE.MathUtils.degToRad(4.2);
 
 const vertex = /* glsl */ `
 varying vec3 vN;
@@ -82,11 +85,11 @@ export class NightMoon {
   private light = new THREE.Vector3();
 
   constructor() {
-    const mat = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, uniforms: { uLight: { value: this.light } }, depthWrite: false, depthTest: false });
+    const mat = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, uniforms: { uLight: { value: this.light } }, depthWrite: false, depthTest: true });
     this.sphere = new THREE.Mesh(new THREE.SphereGeometry(RADIUS, 48, 32), mat);
     this.sphere.rotation.set(0.4, 2.2, 0.1); // which side of the "moon" faces us
-    this.sphere.renderOrder = 6; // after the land, borders, outlines and city lights
-    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTexture(), blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false, transparent: true }));
+    this.sphere.renderOrder = 6; // after the land, so the depth test hides it behind mountains
+    const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTexture(), blending: THREE.AdditiveBlending, depthWrite: false, depthTest: true, transparent: true }));
     halo.scale.setScalar(RADIUS * 7);
     halo.renderOrder = 5.9;
     this.group.add(halo, this.sphere);
@@ -95,17 +98,14 @@ export class NightMoon {
   }
 
   /**
-   * Fix the moon's direction so that, seen from the overview camera, it shows at this screen point
-   * (normalized device coordinates, -1…1). The sunlight on it comes from the side: a waxing gibbous moon.
+   * Fix the moon's direction: a little above the horizon, off to one side of where the overview camera faces
+   * (yaw in radians, positive = to the right). The sunlight on it comes from the side: a waxing gibbous moon.
    */
-  aim(camera: THREE.PerspectiveCamera, eye: THREE.Vector3, target: THREE.Vector3, ndc: { x: number; y: number }) {
-    const cam = camera.clone();
-    cam.position.copy(eye);
-    cam.up.set(0, 1, 0);
-    cam.lookAt(target);
-    cam.updateMatrixWorld(true);
-    cam.updateProjectionMatrix();
-    this.dir.set(ndc.x, ndc.y, 0.5).unproject(cam).sub(eye).normalize();
+  aim(eye: THREE.Vector3, target: THREE.Vector3, yaw: number) {
+    const f = new THREE.Vector3().subVectors(target, eye).setY(0);
+    if (f.lengthSq() < 1e-6) f.set(0, 0, -1);
+    f.normalize().applyAxisAngle(new THREE.Vector3(0, 1, 0), -yaw);
+    this.dir.copy(f).multiplyScalar(Math.cos(ELEVATION)).setY(Math.sin(ELEVATION)).normalize();
     const side = new THREE.Vector3().crossVectors(this.dir, new THREE.Vector3(0, 1, 0)).normalize();
     this.light.copy(this.dir).multiplyScalar(-0.5).addScaledVector(side, -0.86).normalize();
   }
