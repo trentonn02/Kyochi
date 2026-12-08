@@ -41,7 +41,7 @@ import { localDate } from '../srs/progress';
 import { calendarDate } from '../srs/day';
 import type { Card, ReviewLog } from '../srs/types';
 import { OTHERS_KEY, ownStudyTime, reloadStudyTime, setOtherStudyTime, type StudyTime } from '../stats/studyTime';
-import { bootSettings, effectiveStamps, LOCAL_ONLY_SETTINGS, normalizeSettings, saveSettings, type FieldStamps, type Settings } from '../settings/settings';
+import { bootSettings, effectiveStamps, LOCAL_ONLY_SETTINGS, NESTED_SETTINGS, normalizeSettings, saveSettings, type FieldStamps, type Settings } from '../settings/settings';
 
 const COLLS = ['cards', 'logs', 'snaps', 'meta', 'time'] as const;
 type Coll = (typeof COLLS)[number];
@@ -112,7 +112,7 @@ async function applyRemoteSettings(remote: Partial<Settings>, at: number): Promi
  */
 async function applyRemoteSettingsByField(remote: Partial<Settings>, times: Record<string, number>, docStamp: number): Promise<boolean> {
   const current = normalizeSettings((await getMeta<Partial<Settings>>('settings')) ?? bootSettings());
-  const { next, taken, localNewer } = mergeSettingFields(current, effectiveStamps(current, docStamp), remote, times, LOCAL_ONLY_SETTINGS);
+  const { next, taken, localNewer } = mergeSettingFields(current, effectiveStamps(current, docStamp), remote, times, LOCAL_ONLY_SETTINGS, NESTED_SETTINGS);
   if (Object.keys(taken).length) {
     const merged = normalizeSettings(next);
     await saveSettings(merged, taken);

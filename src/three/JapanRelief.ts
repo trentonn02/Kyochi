@@ -698,7 +698,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     return new LineSegments2(geo, mat);
   }
 
-  /** hover outline color: the prefecture's tier color if it has one, else a dark line (plain hover only darkens) */
+  /** hover outline color: the prefecture's tier color if it has one, else the theme outline as before (1 px) */
   private lineColor(id: number): THREE.Color {
     const tier = Math.round(this.uniforms.uTier.value[id] ?? 0);
     return tier > 0 ? this.tierLineColor(tier) : this.outlineColor;
@@ -709,7 +709,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     return this.tierLineCols[tier - 1].copy(this.uniforms.uTierColors.value[tier]).multiplyScalar(0.8);
   }
   private lineWidth(id: number): number {
-    return (this.uniforms.uTier.value[id] ?? 0) > 0 ? 3.2 : 2;
+    return (this.uniforms.uTier.value[id] ?? 0) > 0 ? 2.6 : 1;
   }
 
   private outlineFor(id: number): LineSegments2 {
@@ -751,7 +751,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     if (!this.ready || this.uniforms.uTierAlways.value < 0.5) return;
     this.uniforms.uTier.value.forEach((tier, id) => {
       if (!tier) return;
-      const l = this.fatOutline(id, 0.5, this.tierLineColor(tier), 2.4, 0.95);
+      const l = this.fatOutline(id, 0.5, this.tierLineColor(tier), 2, 0.95);
       l.renderOrder = 2;
       this.tierLines.set(id, l);
       this.scene.add(l);
@@ -819,7 +819,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     if (this.style) look = { ...look, hover: this.style.hover, border: this.style.border };
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
-    this.outlineColor.set(look.border).multiplyScalar(0.45);
+    this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
     for (const [id, l] of this.hoverLines) l.material.color.copy(this.lineColor(id));
     if (this.borderMat) this.borderMat.color.set(look.border);
   }
@@ -921,9 +921,9 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.aimMoon();
     this.moon.group.visible = true;
   }
-  /** up and to the right of the overview (where the flat map's moon is drawn) */
+  /** high in the overview, in the empty sky between the title and the islands */
   private aimMoon() {
-    this.moon?.aim(this.camera, this.homeCam, this.homeTarget, this.homePortrait ? { x: 0.5, y: 0.8 } : { x: 0.66, y: 0.66 });
+    this.moon?.aim(this.camera, this.homeCam, this.homeTarget, this.homePortrait ? { x: 0.55, y: 0.88 } : { x: 0.25, y: 0.82 });
   }
 
   private applyLights() {
@@ -1525,7 +1525,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     const speed = this.opts.animations === 'off' ? 1000 : 7;
     if (this.hovered !== this.hoverTarget) {
       this.uniforms.uHoverT.value = Math.max(0, this.uniforms.uHoverT.value - dt * speed);
-      if (this.hoverLine) this.hoverLine.material.opacity = this.uniforms.uHoverT.value;
+      if (this.hoverLine) this.hoverLine.material.opacity = this.uniforms.uHoverT.value * (this.uniforms.uTier.value[this.hovered] ? 1 : 0.9);
       if (this.uniforms.uHoverT.value <= 0) {
         if (this.hoverLine) this.hoverLine.visible = false;
         this.hovered = this.hoverTarget;
@@ -1535,7 +1535,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
       }
     } else if (this.hovered) {
       this.uniforms.uHoverT.value = Math.min(1, this.uniforms.uHoverT.value + dt * speed);
-      if (this.hoverLine) this.hoverLine.material.opacity = this.uniforms.uHoverT.value;
+      if (this.hoverLine) this.hoverLine.material.opacity = this.uniforms.uHoverT.value * (this.uniforms.uTier.value[this.hovered] ? 1 : 0.9);
     }
 
     // very slow drift of the sun (gentle light movement)

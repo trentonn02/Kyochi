@@ -276,8 +276,13 @@ export async function loadSettings(): Promise<Settings> {
 }
 
 // ---- per-setting change times (cloud sync merges settings one setting at a time, newest change wins) ----
-/** When each setting was last changed on this device (or received from another one), epoch ms. */
-export type FieldStamps = Partial<Record<keyof Settings, number>>;
+/** When each setting was last changed on this device (or received from another one), epoch ms. Settings in
+ *  NESTED_SETTINGS also have a time per entry, under "<setting>:<entry>" (e.g. "prefReview:13"). */
+export type FieldStamps = Record<string, number | undefined>;
+/** settings that sync one entry at a time: each prefecture's review settings are merged on their own */
+export const NESTED_SETTINGS: (keyof Settings)[] = ['prefReview'];
+const SUB_SEP = ':';
+const entriesOf = (v: unknown): Record<string, unknown> => (v && typeof v === 'object' ? (v as Record<string, unknown>) : {});
 const LS_FIELD_STAMPS = 'kyouchi.settings.fieldStamps';
 let lastSaved: Settings | null = null;
 
@@ -300,6 +305,10 @@ export function effectiveStamps(s: Settings, docStamp: number): FieldStamps {
   for (const k of Object.keys(s) as (keyof Settings)[]) {
     if (LOCAL_ONLY_SETTINGS.includes(k)) continue;
     out[k] = own[k] ?? (JSON.stringify(s[k]) !== JSON.stringify(DEFAULT_SETTINGS[k]) ? docStamp : 0);
+    if (!NESTED_SETTINGS.includes(k)) continue;
+    // each entry: its own time (entries from before per-entry times: the setting's time); removed entries keep theirs
+    for (const e of Object.keys(entriesOf(s[k]))) out[k + SUB_SEP + e] = own[k + SUB_SEP + e] ?? out[k];
+    for (const sk of Object.keys(own)) if (sk.startsWith(k + SUB_SEP) && !(sk in out)) out[sk] = own[sk];
   }
   return out;
 }
@@ -317,6 +326,12 @@ export async function saveSettings(s: Settings, remote?: FieldStamps): Promise<v
     if (JSON.stringify(s[k]) === JSON.stringify(prev[k])) continue;
     stamps[k] = remote?.[k] ?? now;
     changed = true;
+    if (!NESTED_SETTINGS.includes(k)) continue;
+    const a = entriesOf(prev[k]), b = entriesOf(s[k]);
+    for (const e of new Set([...Object.keys(a), ...Object.keys(b)])) {
+      if (JSON.stringify(a[e]) === JSON.stringify(b[e])) continue;
+      stamps[k + SUB_SEP + e] = remote?.[k + SUB_SEP + e] ?? remote?.[k] ?? now;
+    }
   }
   lastSaved = s;
   try {

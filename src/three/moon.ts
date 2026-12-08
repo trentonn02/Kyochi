@@ -1,7 +1,7 @@
 // The night theme's moon: a lit sphere (with maria and a soft halo) that belongs to the sky, not the screen.
 // It sits in a fixed direction "at infinity": every frame it is placed that far from the camera, so turning the
 // view moves it across the screen like a real celestial body, while zooming and panning leave it in place.
-// It is drawn after the sea and before the land (no depth written), so mountains and coasts pass in front of it.
+// It is drawn over the sea and the land (no depth test), so it always stays up in the sky, never under the islands.
 import * as THREE from 'three';
 
 /** distance from the camera (inside the camera's far plane) and the radius that gives ~1.7° on screen */
@@ -85,10 +85,10 @@ export class NightMoon {
     const mat = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, uniforms: { uLight: { value: this.light } }, depthWrite: false, depthTest: false });
     this.sphere = new THREE.Mesh(new THREE.SphereGeometry(RADIUS, 48, 32), mat);
     this.sphere.rotation.set(0.4, 2.2, 0.1); // which side of the "moon" faces us
-    this.sphere.renderOrder = -0.5; // after the sea (-1), before the land
+    this.sphere.renderOrder = 6; // after the land, borders, outlines and city lights
     const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTexture(), blending: THREE.AdditiveBlending, depthWrite: false, depthTest: false, transparent: true }));
     halo.scale.setScalar(RADIUS * 7);
-    halo.renderOrder = -0.6;
+    halo.renderOrder = 5.9;
     this.group.add(halo, this.sphere);
     this.group.visible = false;
     this.group.frustumCulled = false;

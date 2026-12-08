@@ -57,27 +57,62 @@ export function combineNotes(local: string, remote: string): string {
  * Settings, one setting at a time: a remote value replaces the local one only when it was changed later
  * (`mine` / `theirs` = change time per setting; missing = never changed). `skip` = settings that stay per device.
  * `localNewer`: this device has a change the remote copy lacks (so it should upload its merged copy).
+ * `nested` = settings that are records merged one entry at a time (e.g. per-prefecture review settings): each entry
+ * has its own change time under "<setting>:<entry>" (a removed entry keeps its time, so the removal syncs too).
+ * Copies from older versions have only the setting's time, which then counts for every entry.
  */
 export function mergeSettingFields<S extends object>(
   current: S,
-  mine: Partial<Record<keyof S, number>>,
+  mine: Record<string, number | undefined>,
   remote: Partial<S>,
   theirs: Record<string, unknown>,
-  skip: readonly (keyof S)[] = []
-): { next: S; taken: Partial<Record<keyof S, number>>; localNewer: boolean } {
+  skip: readonly (keyof S)[] = [],
+  nested: readonly (keyof S)[] = []
+): { next: S; taken: Record<string, number>; localNewer: boolean } {
   const time = (k: PropertyKey) => (typeof theirs[k as string] === 'number' ? (theirs[k as string] as number) : 0);
+  const subTime = (field: string, sk: string) => (typeof theirs[sk] === 'number' ? time(sk) : time(field));
   const next = { ...current };
-  const taken: Partial<Record<keyof S, number>> = {};
+  const taken: Record<string, number> = {};
   for (const k of Object.keys(remote) as (keyof S)[]) {
     if (skip.includes(k) || !(k in current)) continue;
-    if (time(k) > (mine[k] ?? 0)) {
+    if (nested.includes(k)) {
+      const field = k as string;
+      const cur = (current[k] ?? {}) as Record<string, unknown>;
+      const rem = (remote[k] ?? {}) as Record<string, unknown>;
+      const entries = new Set([...Object.keys(cur), ...Object.keys(rem)]);
+      for (const sk of [...Object.keys(theirs), ...Object.keys(mine)]) if (sk.startsWith(field + SUB_SEP)) entries.add(sk.slice(field.length + 1));
+      const out = { ...cur };
+      let latest = 0;
+      for (const e of entries) {
+        const sk = field + SUB_SEP + e;
+        const t = subTime(field, sk);
+        if (t <= (mine[sk] ?? 0)) continue;
+        if (e in rem) out[e] = rem[e];
+        else delete out[e];
+        taken[sk] = t;
+        latest = Math.max(latest, t);
+      }
+      if (latest) {
+        next[k] = out as S[keyof S];
+        taken[field] = latest;
+      }
+      continue;
+    }
+    if (time(k) > (mine[k as string] ?? 0)) {
       next[k] = remote[k] as S[keyof S];
-      taken[k] = time(k);
+      taken[k as string] = time(k);
     }
   }
-  const localNewer = (Object.keys(mine) as (keyof S)[]).some((k) => !skip.includes(k) && (mine[k] ?? 0) > time(k));
+  const localNewer = Object.keys(mine).some((k) => {
+    const field = k.split(SUB_SEP)[0];
+    if (skip.includes(field as keyof S)) return false;
+    if (nested.includes(field as keyof S)) return k !== field && (mine[k] ?? 0) > subTime(field, k);
+    return (mine[k] ?? 0) > time(k);
+  });
   return { next, taken, localNewer };
 }
+/** separator between a nested setting and its entry in change-time keys ("prefReview:13") */
+export const SUB_SEP = ':';
 
 /** Group log entries by day (document per day in the cloud). */
 export function logsByDay(logs: ReviewLog[], dayOf: (ts: number) => string): Map<string, ReviewLog[]> {

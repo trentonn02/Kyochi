@@ -111,6 +111,19 @@ describe('settings', () => {
     expect(r.next.activePrefs).toEqual(['01']);
     expect(r.next.theme).toBe('washi'); // never changed there (time 0): stays this device's own
   });
+  it('merges per-prefecture settings one prefecture at a time (removals too)', () => {
+    type P = { prefReview: Record<string, { newPerDay: number }> };
+    // here: Tokyo changed at 300, Osaka removed at 250; there: Hokkaido added at 200, Tokyo changed at 100, Osaka kept (50)
+    const mine: P = { prefReview: { '13': { newPerDay: 5 } } };
+    const theirs: P = { prefReview: { '01': { newPerDay: 3 }, '13': { newPerDay: 9 }, '27': { newPerDay: 7 } } };
+    const r = mergeSettingFields(mine, { prefReview: 300, 'prefReview:13': 300, 'prefReview:27': 250 }, theirs, { prefReview: 200, 'prefReview:01': 200, 'prefReview:13': 100, 'prefReview:27': 50 }, [], ['prefReview']);
+    expect(r.next.prefReview).toEqual({ '01': { newPerDay: 3 }, '13': { newPerDay: 5 } });
+    expect(r.taken).toEqual({ 'prefReview:01': 200, prefReview: 200 });
+    expect(r.localNewer).toBe(true);
+    // a copy from an older version (one time for the whole setting) still replaces it when newer
+    const old = mergeSettingFields(mine, { prefReview: 100, 'prefReview:13': 100 }, theirs, { prefReview: 400 }, [], ['prefReview']);
+    expect(old.next.prefReview).toEqual(theirs.prefReview);
+  });
 });
 
 describe('notes', () => {
