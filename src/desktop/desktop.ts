@@ -86,6 +86,11 @@ export function openDataFolder(): Promise<void> {
   return invoke<void>('open_data_folder');
 }
 
+/** Open the newest release's download page in the default browser. */
+export function openReleasesPage(): Promise<void> {
+  return invoke<void>('open_releases_page');
+}
+
 /**
  * F11: fullscreen on / off. Desktop: the native window (WebView2 has no F11 of its own); browser: the Fullscreen API
  * (where the browser hands F11 to the page at all — otherwise its own F11 fullscreen applies, which is just as good).

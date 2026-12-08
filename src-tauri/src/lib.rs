@@ -135,6 +135,15 @@ fn open_login_page(app: AppHandle, url: String) -> Result<(), String> {
   app.opener().open_url(url, None::<&str>).map_err(|e| e.to_string())
 }
 
+/// Open the download page of the newest release (for a manual reinstall when an update can't be verified).
+#[tauri::command]
+fn open_releases_page(app: AppHandle) -> Result<(), String> {
+  app
+    .opener()
+    .open_url("https://github.com/trentonn02/Kyochi/releases/latest", None::<&str>)
+    .map_err(|e| e.to_string())
+}
+
 fn respond(stream: &mut TcpStream, status: &str, body: &str) {
   let page = format!(
     "<!doctype html><html lang=\"ja\"><meta charset=\"utf-8\"><title>Kyōchi</title>\
@@ -265,7 +274,8 @@ pub fn run() {
       open_data_folder,
       auth_listen,
       auth_stop,
-      open_login_page
+      open_login_page,
+      open_releases_page
     ])
     .run(tauri::generate_context!())
     .expect("error while building tauri application");

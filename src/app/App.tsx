@@ -8,7 +8,7 @@ import { TravelLogView } from '../views/TravelLogView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
-import { isDesktop, toggleFullscreen } from '../desktop/desktop';
+import { isDesktop, openReleasesPage, toggleFullscreen } from '../desktop/desktop';
 import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
 export function App() {
@@ -133,6 +133,18 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
 function UpdateBanner() {
   const u = useUpdates();
   const t = useT();
+  if (!u.dismissed && u.status === 'error' && u.manual)
+    return (
+      <div className="update-banner" role="status">
+        <span>{t('updManualShort')}</span>
+        <button className="btn primary small" onClick={() => void openReleasesPage()}>
+          {t('updManualOpen')}
+        </button>
+        <button className="update-close" aria-label="×" onClick={dismissUpdateBanner}>
+          ×
+        </button>
+      </div>
+    );
   if (u.dismissed || !['available', 'downloading', 'installing'].includes(u.status)) return null;
   const busy = u.status !== 'available';
   return (

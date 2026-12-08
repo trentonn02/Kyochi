@@ -258,6 +258,10 @@ const ja = {
   updDownloading: 'ダウンロード中… {pct}',
   updInstalling: 'インストールしています。アプリが自動で再起動します…',
   updError: 'アップデートを確認できませんでした: {e}',
+  updManual:
+    'このアップデートはアプリ内で自動インストールできません（署名キーが変わったため）。リリースページから最新のインストーラー（Kyochi_…_x64-setup.exe）をダウンロードして、一度だけ手動でインストールしてください。学習記録はそのまま残り、次回からは通常どおりアプリ内で更新できます。',
+  updManualShort: '新しいバージョンは一度だけ手動でのインストールが必要です。',
+  updManualOpen: 'ダウンロードページを開く',
   updNote: '更新しても学習記録はそのまま残ります。',
   updWhatsNew: '新しい内容',
   reviewAutoZoom: '出題時に地図を自動ズーム',
@@ -709,6 +713,10 @@ const en: typeof ja = {
   updDownloading: 'Downloading… {pct}',
   updInstalling: 'Installing — the app will restart by itself…',
   updError: 'Could not check for updates: {e}',
+  updManual:
+    "This update can't be installed from inside the app (the signing key changed). Download the newest installer (Kyochi_…_x64-setup.exe) from the releases page and install it once by hand. Your progress is kept, and later updates install in the app as usual.",
+  updManualShort: 'The new version needs a one-time manual install.',
+  updManualOpen: 'Open download page',
   updNote: 'Updating keeps all your progress.',
   updWhatsNew: 'What’s new',
   reviewAutoZoom: 'Auto-zoom the map for each question',

@@ -18,6 +18,7 @@ export interface UpdateState {
   error?: string;
   checkedAt?: number;
   dismissed?: boolean; // banner closed for this session
+  manual?: boolean; // the update couldn't be verified: reinstall by hand from the releases page
 }
 
 type Update = Awaited<ReturnType<typeof import('@tauri-apps/plugin-updater').check>>;
@@ -52,7 +53,7 @@ export async function currentVersion(): Promise<string | undefined> {
 /** Ask GitHub whether a newer signed release exists. `quiet` = don't surface network errors (startup check). */
 export async function checkForUpdates(quiet = false): Promise<void> {
   if (!isDesktop || state.status === 'checking' || state.status === 'downloading' || state.status === 'installing') return;
-  set({ status: 'checking', error: undefined });
+  set({ status: 'checking', error: undefined, manual: false });
   try {
     await currentVersion();
     const { check } = await import('@tauri-apps/plugin-updater');
@@ -82,7 +83,9 @@ export async function installUpdate(): Promise<void> {
     const { relaunch } = await import('@tauri-apps/plugin-process');
     await relaunch();
   } catch (e) {
-    set({ status: 'error', error: String((e as Error)?.message ?? e) });
+    const error = String((e as Error)?.message ?? e);
+    // a release signed with a different key than this copy trusts can only be installed by hand
+    set({ status: 'error', error, manual: /signature|verify|pubkey|public key/i.test(error), dismissed: false });
   }
 }
 

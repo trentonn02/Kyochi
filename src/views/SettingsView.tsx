@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { deviceTimeZone, nextDayStart } from '../srs/day';
-import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
+import { isDesktop, openDataFolder, openReleasesPage, progressFilePath, saveProgressFile } from '../desktop/desktop';
 import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../desktop/updates';
 import { useApp, useT } from '../app/context';
 import type { Category } from '../data/types';
@@ -514,6 +514,19 @@ function AppVersion() {
   return <p className="small muted">郷知 Kyōchi {u.current ?? ''}</p>;
 }
 
+/** An update that this copy can't verify (new signing key): ask for a one-time manual reinstall. */
+export function ManualReinstall() {
+  const t = useT();
+  return (
+    <div className="update-card">
+      <p className="small">{t('updManual')}</p>
+      <button className="btn primary" onClick={() => void openReleasesPage()}>
+        {t('updManualOpen')}
+      </button>
+    </div>
+  );
+}
+
 /** Desktop app only: current version, check for updates, install. */
 function UpdatesPanel({ autoCheck, onAutoCheck }: { autoCheck: boolean; onAutoCheck: (v: boolean) => void }) {
   const t = useT();
@@ -532,7 +545,8 @@ function UpdatesPanel({ autoCheck, onAutoCheck }: { autoCheck: boolean; onAutoCh
       </div>
       {u.status === 'checking' && <p className="small muted">{t('updChecking')}</p>}
       {u.status === 'none' && <p className="small">{t('updNone')} ✓</p>}
-      {u.status === 'error' && <p className="small danger-text">{t('updError', { e: u.error ?? '' })}</p>}
+      {u.status === 'error' && !u.manual && <p className="small danger-text">{t('updError', { e: u.error ?? '' })}</p>}
+      {u.status === 'error' && u.manual && <ManualReinstall />}
       {(u.status === 'available' || u.status === 'downloading' || u.status === 'installing') && (
         <div className="update-card">
           <div className="update-title">{t('updAvailable', { v: u.version ?? '' })}</div>
