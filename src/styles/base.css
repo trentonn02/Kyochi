@@ -216,6 +216,46 @@ ruby rt {
   letter-spacing: 0.04em;
   color: var(--ink-faint);
   font-variant-numeric: tabular-nums;
+  pointer-events: auto; /* the bar itself ignores the pointer; this one explains itself on hover */
+  cursor: help;
+  outline: none;
+}
+.nav-cap-tip {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, -4px);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  max-width: 280px;
+  white-space: normal;
+  padding: 9px 13px;
+  background: color-mix(in srgb, var(--card) 97%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-family: var(--sans, inherit);
+  font-size: 12.5px;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+.nav-cap-tip strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.nav-now-cap:hover .nav-cap-tip,
+.nav-now-cap:focus-visible .nav-cap-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
 }
 .nav-now-mode {
   font-size: 11px;

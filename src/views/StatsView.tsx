@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Category, Scope } from '../data/types';
@@ -12,8 +12,11 @@ import { LEVEL_COLORS } from '../srs/mastery';
 import { play } from '../sound/sound';
 import { Heatmap, HeatPalettePicker, useWidth } from '../components/Heatmap';
 import {
+  activityFromDays,
   activitySeries,
   difficultyFromLogs,
+  difficultyRanking,
+  mostReviewed,
   filteredUnits,
   logsInPeriod,
   mostReviewedFromLogs,
@@ -34,6 +37,9 @@ import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscrib
 import type { ReviewLog } from '../srs/types';
 import type { Snapshot } from '../storage/store';
 import { usePhone } from '../app/install';
+import type { ProgressStore } from '../srs/progress';
+import type { SharedProgress } from '../social/profile';
+import { ProfileBadge, SocialIcon, TravelIcon } from '../social/ProfileBadge';
 
 /** phones: the Progress page shows one section at a time, picked from a tab bar */
 type PhoneTab = 'map' | 'summary' | 'activity' | 'ranks';
@@ -42,10 +48,22 @@ const PHONE_TABS: PhoneTab[] = ['map', 'summary', 'activity', 'ranks'];
 const ALL_CATS: CatFilter = { city: true, town: true, village: true, specialWard: true, cityWard: true };
 const EXCLUDED_FILL = '#ece8df';
 
-export function StatsView() {
-  const { db, progress, settings, setSettings } = useApp();
+/** someone else's shared progress, shown read-only on this screen (Social) */
+export interface SharedStats {
+  progress: SharedProgress;
+  /** replaces the top line (their name, the way back, their travel log) */
+  header: ReactNode;
+}
+
+export function StatsView({ shared }: { shared?: SharedStats } = {}) {
+  const app = useApp();
+  const { db, settings, setSettings } = app;
+  // a shared profile answers the same questions as the own progress store (get / level / score)
+  const progress = useMemo(() => (shared ? (shared.progress as unknown as ProgressStore) : app.progress), [shared?.progress, app.progress]); // eslint-disable-line react-hooks/exhaustive-deps
   const t = useT();
-  const version = useProgressVersion();
+  const ownVersion = useProgressVersion();
+  const version = shared ? 0 : ownVersion;
+  const sp = shared?.progress; // stable while the same profile is shown (the header is rebuilt every render)
   const [scope, setScope] = useState<Scope>({ type: 'japan' });
   const [cats, setCats] = useState<CatFilter>(ALL_CATS);
   const [national, setNational] = useState<UnitGeometry | null>(null);
@@ -100,12 +118,13 @@ export function StatsView() {
   const [time, setTime] = useState<StudyTime>({});
   const [timeVer, setTimeVer] = useState(0);
   useEffect(() => {
+    if (sp) return setTime(sp.share.time ?? {});
     void flushStudyTime().then(loadStudyTime).then((d) => setTime({ ...d }));
     return subscribeStudyTime(() => {
       setTimeVer((v) => v + 1);
       void loadStudyTime().then((d) => setTime({ ...d }));
     });
-  }, []);
+  }, [sp]);
 
   useEffect(() => {
     loadNational(db).then(setNational);
@@ -121,9 +140,14 @@ export function StatsView() {
     };
   }, [db, scope, prefCodes]);
   useEffect(() => {
+    if (sp) {
+      setLogs([]);
+      setSnaps(sp.snapshots());
+      return;
+    }
     progress.logs().then(setLogs);
     progress.snapshots().then(setSnaps);
-  }, [progress, version]);
+  }, [progress, version, sp]);
 
   const units = useMemo(() => filteredUnits(db, prefCodes, cats), [db, prefCodes, cats]);
   const unitSet = useMemo(() => new Set(units.map((u) => u.code)), [units]);
@@ -153,9 +177,11 @@ export function StatsView() {
 
   const prefRankAll = useMemo(() => prefRanking(db, cats, progress), [db, cats, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const prefRank = useMemo(() => prefRankAll.filter((r) => prefCodes.includes(r.id)), [prefRankAll, prefCodes]);
-  // "actively studying" prefectures (shown on the study screen)
-  const isActive = (c: string) => settings.activePrefs.includes(c);
+  // "actively studying" prefectures (shown on the study screen); a shared profile shows its owner's, read-only
+  const activePrefs = shared ? shared.progress.share.activePrefs ?? [] : settings.activePrefs;
+  const isActive = (c: string) => activePrefs.includes(c);
   const toggleActive = (c: string) => {
+    if (shared) return;
     play('tap');
     setSettings({ ...settings, activePrefs: isActive(c) ? settings.activePrefs.filter((x) => x !== c) : [...settings.activePrefs, c] });
   };
@@ -166,13 +192,29 @@ export function StatsView() {
   const from = periodStart(period);
   const prefSet = useMemo(() => new Set(prefCodes), [prefCodes]);
   const plogs = useMemo(() => logsInPeriod(logs, unitSet, from), [logs, unitSet, from]);
-  const ps = useMemo(() => periodSummary(plogs), [plogs]);
+  // a shared profile has no review log, only answers counted per day and prefecture (and its cards' totals)
+  const sharedDays = useMemo(() => (sp ? sp.dayCounts(prefSet) : null), [sp, prefSet]);
+  const ps = useMemo(() => {
+    if (!sharedDays) return periodSummary(plogs);
+    let reviews = 0, correct = 0;
+    for (const [d, e] of sharedDays) if (!from || d >= from) (reviews += e.n), (correct += e.ok);
+    return { reviews, correct, accuracy: reviews ? correct / reviews : null };
+  }, [plogs, sharedDays, from]);
   const timeByDay = useMemo(() => studyTimeByDay(time, prefSet), [time, prefSet, timeVer]); // eslint-disable-line react-hooks/exhaustive-deps
   const timeTotal = useMemo(() => totalStudyTime(time, prefSet, from), [time, prefSet, from, timeVer]); // eslint-disable-line react-hooks/exhaustive-deps
-  const difficult = useMemo(() => difficultyFromLogs(db, plogs).filter((r) => prefCodes.includes(r.id)).slice(0, 5), [db, plogs, prefCodes]);
-  const reviewed = useMemo(() => mostReviewedFromLogs(plogs, 8), [plogs]);
-  const activity = useMemo(() => activitySeries(plogs, period, timeByDay), [plogs, period, timeByDay]);
-  const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
+  const difficult = useMemo(
+    () => (sp ? difficultyRanking(db, cats, progress) : difficultyFromLogs(db, plogs)).filter((r) => prefCodes.includes(r.id)).slice(0, 5),
+    [db, plogs, prefCodes, sp, cats, progress]
+  );
+  const reviewed = useMemo(() => (sp ? mostReviewed(units, progress, 8) : mostReviewedFromLogs(plogs, 8)), [plogs, sp, units, progress]);
+  const activity = useMemo(
+    () => (sharedDays ? activityFromDays(sharedDays, period, timeByDay) : activitySeries(plogs, period, timeByDay)),
+    [plogs, sharedDays, period, timeByDay]
+  );
+  const heat = useMemo(
+    () => (sharedDays ? new Map([...sharedDays].map(([d, e]) => [d, e.n] as [string, number])) : reviewsByDay(logs, unitSet)),
+    [logs, unitSet, sharedDays]
+  );
   const dueDays = useMemo(() => dueByDay(units, progress), [units, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const ja = settings.lang === 'ja';
@@ -219,7 +261,7 @@ export function StatsView() {
             <div className="tooltip-wrap">
               <UnitTooltip unit={hu} x={hover.x} y={hover.y}>
                 <span className="swatch" style={{ background: LEVEL_COLORS[progress.level(hu.code)] }} /> {t(`level${progress.level(hu.code)}` as any)}
-                <NextDue code={hu.code} />
+                <NextDue code={hu.code} progress={progress} />
               </UnitTooltip>
             </div>
           )}
@@ -248,7 +290,7 @@ export function StatsView() {
     </>
   );
   // the side column: a picked place's details, else the numbers. Phones: details under the map, numbers in their own tab
-  const unitInfo = su ? <UnitInfo unit={su} onClose={() => setSelected(null)} onSelect={setSelected} compact /> : null;
+  const unitInfo = su ? <UnitInfo unit={su} onClose={() => setSelected(null)} onSelect={setSelected} compact source={shared ? progress : undefined} /> : null;
   const sideContent = !phone ? unitInfo ?? kpiSummary : tab === 'map' ? unitInfo : tab === 'summary' ? kpiSummary : null;
   // a place picked from a ranking list is shown on the map (phones switch to the map tab)
   const pickUnit = (c: string) => {
@@ -257,10 +299,29 @@ export function StatsView() {
   };
 
   return (
-    <div ref={viewRef} className={`stats-view enter${phone ? ` phone tab-${tab}` : ''}`}>
+    <div ref={viewRef} className={`stats-view enter${phone ? ` phone tab-${tab}` : ''}${shared ? ' shared' : ''}`}>
+      {/* the top line: whose progress this is, then Social and the travel log */}
+      <div className="stats-top">
+        {shared ? (
+          shared.header
+        ) : (
+          <>
+            <ProfileBadge name={settings.profileName} code={settings.profileCode} own />
+            <button className="travel-open" onClick={() => (play('tap'), navigate({ name: 'social' }))} title={t('socialTitle')}>
+              <SocialIcon />
+              <span>{t('socialTitle')}</span>
+            </button>
+            {/* the personal travel log: a small side feature, opened from here */}
+            <button className="travel-open" onClick={() => (play('tap'), navigate({ name: 'travel' }))} title={t('progressTravel')}>
+              <TravelIcon />
+              <span>{t('progressTravel')}</span>
+            </button>
+          </>
+        )}
+      </div>
       <div className="stats-filters">
         <ScopePicker scope={scope} onChange={(s) => { setScope(s); setSelected(null); }} />
-        {scope.type === 'pref' && (
+        {scope.type === 'pref' && !shared && (
           <button className={`active-toggle ${isActive(scope.code) ? 'on' : ''}`} onClick={() => toggleActive(scope.code)} aria-pressed={isActive(scope.code)}>
             <span aria-hidden>{isActive(scope.code) ? '★' : '☆'}</span> {isActive(scope.code) ? t('activeMarked') : t('activeMark')}
           </button>
@@ -284,14 +345,6 @@ export function StatsView() {
             </label>
           ))}
         </div>
-        {/* the personal travel log: a small side feature, opened from here */}
-        <button className="travel-open" onClick={() => (play('tap'), navigate({ name: 'travel' }))} title={t('progressTravel')} aria-label={t('progressTravel')}>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
-            <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" />
-            <circle cx="12" cy="10" r="2.3" />
-          </svg>
-          <span>{t('progressTravel')}</span>
-        </button>
       </div>
 
       {phone && (
@@ -345,11 +398,11 @@ export function StatsView() {
         {show('ranks') && (
         <div className="stats-panels">
         <Panel title={t('activePrefs')} className="active-panel">
-          {settings.activePrefs.length === 0 ? (
-            <p className="muted small">{t('activeNoneStats')}</p>
+          {activePrefs.length === 0 ? (
+            <p className="muted small">{shared ? t('none') : t('activeNoneStats')}</p>
           ) : (
             <ol className="rank">
-              {settings.activePrefs.filter((c) => db.pref(c)).map((c) => {
+              {activePrefs.filter((c) => db.pref(c)).map((c) => {
                 const r = prefRankAll.find((x) => x.id === c);
                 return (
                   <li key={c} className="click" onClick={() => setScope({ type: 'pref', code: c })}>
@@ -357,15 +410,18 @@ export function StatsView() {
                     <span className="rank-bar"><span style={{ width: `${(r?.score ?? 0) * 100}%` }} /></span>
                     <span className="rank-val">
                       {Math.round((r?.score ?? 0) * 100)}%
-                      <button className="mini" title={t('presetDelete')} aria-label={t('presetDelete')} onClick={(e) => (e.stopPropagation(), toggleActive(c))}>
-                        ×
-                      </button>
+                      {!shared && (
+                        <button className="mini" title={t('presetDelete')} aria-label={t('presetDelete')} onClick={(e) => (e.stopPropagation(), toggleActive(c))}>
+                          ×
+                        </button>
+                      )}
                     </span>
                   </li>
                 );
               })}
             </ol>
           )}
+          {!shared && (
           <select className="select small" value="" onChange={(e) => e.target.value && toggleActive(e.target.value)}>
             <option value="">{t('activeAdd')}</option>
             {db.regions.map((rg) => (
@@ -378,6 +434,7 @@ export function StatsView() {
               </optgroup>
             ))}
           </select>
+          )}
         </Panel>
         {!phone && (
           <Panel title={t('history')}>
@@ -413,8 +470,8 @@ export function StatsView() {
 }
 
 /** "Next review: Dec 3" for a hovered place (nothing for places not studied yet). */
-function NextDue({ code }: { code: string }) {
-  const { progress, settings } = useApp();
+function NextDue({ code, progress }: { code: string; progress: Pick<ProgressStore, 'get'> }) {
+  const { settings } = useApp();
   const t = useT();
   const due = nextDue(code, progress);
   if (due == null) return null;

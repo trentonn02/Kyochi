@@ -75,6 +75,18 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           </button>
         ))}
       </div>
+      <div className="set-row">
+        <span title={t('menuTiersNote')}>{t('menuTiers')}</span>
+        <button
+          className={`toggle ${settings.menuTiers ? 'on' : ''}`}
+          role="switch"
+          aria-checked={settings.menuTiers}
+          aria-label={t('menuTiers')}
+          onClick={() => (play('tap'), setSettings({ ...settings, menuTiers: !settings.menuTiers }))}
+        >
+          <span />
+        </button>
+      </div>
       <label className="set-row">
         <span>
           {t('terrainExaggeration')} <b className="val">×{settings.terrainExaggeration}</b>

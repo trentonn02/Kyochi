@@ -1,7 +1,8 @@
 // Travel Log (旅行記録): a personal map of the places the user has lived in, stayed at, explored or passed
 // through, with a journal note per place. Opened from a small button on the Progress page (#/travel); its data
 // is independent of learning.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import type { SharedTravel } from '../social/profile';
 import { navigate, useApp, useT } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { loadNational, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
@@ -49,10 +50,19 @@ function readScope(): Scope {
 const kataToHira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 const norm = (s: string) => kataToHira(s.normalize('NFKC').toLowerCase()).replace(/[\s\-ー’'ōūāīē]/g, (c) => ({ ō: 'o', ū: 'u', ā: 'a', ī: 'i', ē: 'e' } as Record<string, string>)[c] ?? '');
 
-export function TravelLogView({ active = true }: { active?: boolean }) {
+/** someone else's shared travel log, shown read-only (Social) */
+export interface SharedTravelView {
+  travel: SharedTravel;
+  /** replaces the way back (their name, back to Social, their progress) */
+  header: ReactNode;
+}
+
+export function TravelLogView({ active = true, shared }: { active?: boolean; shared?: SharedTravelView }) {
   const { db, settings, setSettings } = useApp();
   const t = useT();
-  const { travel, version } = useTravel();
+  const own = useTravel();
+  const travel = shared ? shared.travel : own.travel;
+  const version = shared ? 0 : own.version;
   const rail = useOverlayData(settings.travelRail, loadRail);
   const highways = useOverlayData(settings.travelHighways, loadHighways);
   const toggle = (k: 'travelRail' | 'travelHighways' | 'travelOutlines' | 'travelNames') => {
@@ -60,7 +70,8 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
     setSettings({ ...settings, [k]: !settings[k] });
   };
   const ja = settings.lang === 'ja';
-  const colors = settings.travelColors;
+  // a shared travel log keeps its owner's colors
+  const colors: TravelColors = shared ? { ...DEFAULT_TRAVEL_COLORS, ...(shared.travel.share.colors ?? {}) } : settings.travelColors;
 
   const [scope, setScopeState] = useState<Scope>(readScope);
   const setScope = (s: Scope) => {
@@ -178,12 +189,12 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
 
   const setStatus = useCallback(
     (code: string, s: TravelStatus | null) => {
-      if (travel.get(code) === s) return;
-      void travel.set(code, s);
+      if (shared || own.travel.get(code) === s) return;
+      void own.travel.set(code, s);
       play('tap');
       setPulse((p) => p + 1);
     },
-    [travel]
+    [own.travel, shared]
   );
   const select = useCallback((code: string | null) => {
     setSelected(code);
@@ -244,6 +255,13 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
       const el = e.target as HTMLElement;
       if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'SELECT' || el.isContentEditable)) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (shared) {
+        // read-only: only moving between places
+        if (e.key === 'Escape') select(null);
+        else if (e.key === 'ArrowRight') step(1);
+        else if (e.key === 'ArrowLeft') step(-1);
+        return;
+      }
       if (e.key === 'b' || e.key === 'B') return void toggleBrush();
       if (e.key === 'Escape') return void (mode !== 'select' ? setMode('select') : select(null));
       if (e.key === 'ArrowRight') return void step(1);
@@ -274,13 +292,17 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
   const pct = summary.total ? Math.round((summary.visited / summary.total) * 100) : 0;
 
   return (
-    <div className="travel-view enter">
+    <div className={'travel-view enter' + (shared ? ' shared' : '')}>
+      {shared && <div className="stats-top">{shared.header}</div>}
       <div className="travel-bar">
-        <button className="back-link travel-back" onClick={() => (play('tap'), navigate({ name: 'stats' }))}>
-          ← {t('backToStats')}
-        </button>
+        {!shared && (
+          <button className="back-link travel-back" onClick={() => (play('tap'), navigate({ name: 'stats' }))}>
+            ← {t('backToStats')}
+          </button>
+        )}
         <ScopePicker scope={scope} onChange={(s) => setScope(s)} />
         <TravelSearch units={trackable} onPick={goTo} />
+        {!shared && (
         <div className={'travel-brush' + (mode !== 'select' ? ' on' : '')}>
           <button className="brush-btn" aria-pressed={mode !== 'select'} onClick={() => toggleBrush()} title={`${t('travelBrush')} (B)`}>
             <BrushIcon />
@@ -301,6 +323,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
             </div>
           )}
         </div>
+        )}
         <div className="layer-btns" role="group" aria-label={t('layers')}>
           <button className={'rail-btn' + (settings.travelOutlines ? ' on' : '')} aria-pressed={settings.travelOutlines} onClick={() => toggle('travelOutlines')} title={t('outlineToggleHint')}>
             <OutlineIcon />
@@ -319,7 +342,7 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
             <span>{t('highwayToggle')}</span>
           </button>
         </div>
-        <TravelColorsButton />
+        {!shared && <TravelColorsButton />}
       </div>
 
       <div className="travel-main">
@@ -397,11 +420,13 @@ export function TravelLogView({ active = true }: { active?: boolean }) {
                 onStep={step}
                 index={recorded.indexOf(su.code)}
                 count={recorded.length}
+                readOnly={!!shared}
+                colors={colors}
               />
             ) : (
               <div className="travel-empty">
-                <p>{t('travelPick')}</p>
-                <p className="muted small">{t('travelKeys')}</p>
+                <p>{shared ? t('travelPickShared') : t('travelPick')}</p>
+                {!shared && <p className="muted small">{t('travelKeys')}</p>}
                 {recorded.length > 0 && (
                   <div className="travel-step">
                     <button className="btn ghost small" onClick={() => step(-1)} aria-label={t('travelPrev')} title={t('travelPrev')}>‹</button>
@@ -547,7 +572,7 @@ function StatusChip({ s, colors }: { s: TravelStatus | null; colors: TravelColor
 }
 
 /** The selected place: name, status buttons and its journal note. */
-function PlaceCard({ unit, status, pulse, onStatus, onClose, onStep, index, count }: {
+function PlaceCard({ unit, status, pulse, onStatus, onClose, onStep, index, count, readOnly, colors: colorsIn }: {
   unit: Unit;
   status: TravelStatus | null;
   pulse: number;
@@ -556,10 +581,13 @@ function PlaceCard({ unit, status, pulse, onStatus, onClose, onStep, index, coun
   onStep: (d: 1 | -1) => void;
   index: number;
   count: number;
+  /** someone else's travel log: the status is shown, not edited, and there are no notes */
+  readOnly?: boolean;
+  colors?: TravelColors;
 }) {
   const { db, settings } = useApp();
   const t = useT();
-  const colors = settings.travelColors;
+  const colors = colorsIn ?? settings.travelColors;
   const pref = db.pref(unit.pref)!;
   const parent = unit.parent ? db.unit(unit.parent) : null;
   const accent = status ? colors[status] : 'transparent';
@@ -592,6 +620,12 @@ function PlaceCard({ unit, status, pulse, onStatus, onClose, onStep, index, coun
         </h2>
         {(settings.showEnglish || settings.lang === 'en') && <div className="tc-en"><EnName unit={unit} /></div>}
       </div>
+      {readOnly ? (
+        <div className="tc-readonly">
+          <StatusChip s={status} colors={colors} />
+        </div>
+      ) : (
+      <>
       <div className="tc-status" role="radiogroup" aria-label={t('travelVisited')}>
         {TRAVEL_STATUSES.map((s, i) => (
           <button key={s} role="radio" aria-checked={status === s} className={status === s ? 'on' : ''} style={{ '--sc': colors[s] } as React.CSSProperties} onClick={() => onStatus(status === s ? null : s)}>
@@ -607,6 +641,8 @@ function PlaceCard({ unit, status, pulse, onStatus, onClose, onStep, index, coun
         </button>
       </div>
       <PlaceNotes code={unit.code} prefix={NOTE_KEY} label={t('travelNotes')} placeholder={t('travelNotesPlaceholder')} minHeight={150} maxHeight={460} className="travel-notes" />
+      </>
+      )}
     </div>
   );
 }

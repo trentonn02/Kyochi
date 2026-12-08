@@ -15,6 +15,8 @@ import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
+import { cleanName, formatCode, MAX_NAME, newProfileCode } from '../social/profile';
+import { copyText } from '../social/ProfileBadge';
 
 export function SettingsView() {
   const { settings, setSettings, progress, db } = useApp();
@@ -293,6 +295,10 @@ export function SettingsView() {
         <Section {...sec('app')} title={t('secApp')}>
           <Group title={t('syncTitle')}>
             <SyncPanel />
+          </Group>
+
+          <Group title={t('profileTitle')}>
+            <ProfileSettings />
           </Group>
 
           <Group title={t('dayTitle')}>
@@ -618,6 +624,80 @@ function zoneLabel(z: string): string {
 }
 
 /** Time zone and hour at which the study day starts (daily limits reset, "today" moves on). Synced between devices. */
+/** Social: the name and code others use to find this learner, and what the shared profile includes. */
+function ProfileSettings() {
+  const { settings, setSettings } = useApp();
+  const t = useT();
+  const s = useSync();
+  const [name, setName] = useState(settings.profileName);
+  useEffect(() => setName(settings.profileName), [settings.profileName]);
+  const [copied, setCopied] = useState(false);
+  const code = settings.profileCode;
+  // a code is made the first time it's needed (a name is set, or sharing is switched on), then kept
+  const withCode = (s2: Settings): Settings => (s2.profileCode ? s2 : { ...s2, profileCode: newProfileCode() });
+  const saveName = () => {
+    const n = cleanName(name);
+    setName(n);
+    if (n !== settings.profileName) setSettings(withCode({ ...settings, profileName: n }));
+  };
+  const copy = () => {
+    void copyText(code).then((ok) => {
+      if (!ok) return;
+      play('tap');
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 1500);
+    });
+  };
+  return (
+    <div className="profile-settings">
+      <Row label={t('profileName')}>
+        <input
+          className="input"
+          value={name}
+          maxLength={MAX_NAME}
+          placeholder={t('profileNamePlaceholder')}
+          onChange={(e) => setName(e.target.value)}
+          onBlur={saveName}
+          onKeyDown={(e) => e.key === 'Enter' && (e.currentTarget as HTMLInputElement).blur()}
+        />
+      </Row>
+      <Row label={t('profileCode')}>
+        {code ? (
+          <span className="row-gap">
+            <code className="profile-code">{formatCode(code)}</code>
+            <button className="btn ghost small-btn" onClick={copy}>
+              {copied ? t('copied') : t('copy')}
+            </button>
+          </span>
+        ) : (
+          <span className="muted small">{t('profileCodeNone')}</span>
+        )}
+      </Row>
+      <Row label={t('shareProfile')}>
+        <Toggle on={settings.shareProfile} onChange={(v) => setSettings(withCode({ ...settings, shareProfile: v }))} />
+      </Row>
+      {settings.shareProfile && (
+        <>
+          <Row label={t('shareProgress')}>
+            <Toggle on={settings.shareProgress} onChange={(v) => setSettings({ ...settings, shareProgress: v })} />
+          </Row>
+          <Row label={t('shareTravel')}>
+            <Toggle on={settings.shareTravel} onChange={(v) => setSettings({ ...settings, shareTravel: v })} />
+          </Row>
+          {!s.user ? (
+            <p className="small danger-text">{t('shareNeedsSync')}</p>
+          ) : s.profileError ? (
+            <p className="small danger-text">{s.profileError === 'permission' ? t('sharePermission') : t('shareError', { e: s.profileError })}</p>
+          ) : (
+            <p className="small muted">{t('shareLive')}</p>
+          )}
+        </>
+      )}
+      <p className="small muted">{t('profileNote')}</p>
+    </div>
+  );
+}
+
 function DayStartSetting() {
   const { settings, setSettings } = useApp();
   const t = useT();

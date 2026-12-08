@@ -38,14 +38,12 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
   // days are study days (time zone + start hour, see day.ts); the calendar itself is laid out on plain dates
   const todayKey = localDate(Date.now());
   const today = keyToDate(todayKey);
-  // the calendar starts with the week of the first answer (at most a year back)
+  // the calendar keeps its full size; days before the first answer are left blank and aren't counted
   let first = todayKey;
   for (const [d, n] of counts) if (n > 0 && d < first) first = d;
   const weeksBack = due ? 52 - FUTURE_WEEKS : 52;
-  const earliest = addDays(today, -7 * weeksBack - today.getUTCDay());
-  const firstDate = keyToDate(first);
-  const start = firstDate > earliest ? addDays(firstDate, -firstDate.getUTCDay()) : earliest; // a Sunday
-  const startKey = dateToKey(firstDate > earliest ? firstDate : earliest); // counting starts here
+  const start = addDays(today, -7 * weeksBack - today.getUTCDay()); // a Sunday
+  const startKey = first > dateToKey(start) ? first : dateToKey(start); // counting starts here
   const end = due ? addDays(today, 7 * FUTURE_WEEKS + (6 - today.getUTCDay())) : today; // through the Saturday
   const days: { d: string; n: number; future: boolean; before: boolean; col: number; row: number; month: number; date: number }[] = [];
   for (let i = 0, cur = start; cur <= end; i++, cur = addDays(cur, 1)) {
@@ -104,8 +102,7 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
       <div className="heatmap-scroll">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
           {days
-            // month names over each month's first week (and over the first column when it starts mid-month)
-            .filter((x) => x.row === 0 && (x.col > 0 ? x.date <= 7 : x.date <= 21))
+            .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
             .map((x) => (
               <text key={'m' + x.d} x={L + x.col * C} y={T - 6} className="tick">
                 {monthNames[x.month]}

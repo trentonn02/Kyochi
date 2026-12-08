@@ -22,6 +22,7 @@ import { nationalProjection } from '../geo/projection';
 import { loadWater, type Lake } from '../geo/water';
 import type { Mountain } from '../geo/mountains';
 import type { ThemeStyle } from './menuThemes';
+import { TIER_COLORS } from '../srs/tiers';
 
 type NationalTopo = Topology<{ units: GeometryCollection<{ code: string }>; prefs: GeometryCollection<{ pref: string }> }>;
 
@@ -129,7 +130,13 @@ export class JapanRelief {
     uContourColor: { value: new THREE.Color('#8a5f3c') },
     uThick: { value: 0 },
     uVs: { value: 0.005 },
+    // mastery tiers per prefecture id (0 none, 1 bronze, 2 silver, 3 gold): the hover tint/outline takes the tier's
+    // color, and with uTierAlways every tiered prefecture is tinted all the time
+    uTier: { value: new Array<number>(48).fill(0) },
+    uTierColors: { value: [new THREE.Color(), new THREE.Color(TIER_COLORS.bronze), new THREE.Color(TIER_COLORS.silver), new THREE.Color(TIER_COLORS.gold)] },
+    uTierAlways: { value: 0 },
   };
+  private tierLines = new Map<number, THREE.LineSegments>();
   private lakeRT: THREE.WebGLRenderTarget | null = null;
   private lakeScene: THREE.Scene | null = null;
   private lakes: Lake[] = [];
@@ -223,6 +230,7 @@ export class JapanRelief {
     this.attachEvents();
     this.resize();
     this.ready = true;
+    this.buildTierLines(); // tiers set before the terrain was ready
     this.loop();
     this.opts.onReady?.();
   }
@@ -472,6 +480,7 @@ varying float vYw;
 uniform float uContour; uniform vec3 uContourColor; uniform float uThick; uniform float uVs;
 uniform sampler2D uIdTex; uniform vec2 uIdSize; uniform vec4 uExtent;
 uniform float uHover; uniform float uHoverT; uniform float uSelected; uniform vec3 uHoverColor;
+uniform float uTier[48]; uniform vec3 uTierColors[4]; uniform float uTierAlways;
 uniform sampler2D uLakeTex; uniform vec3 uLakeColor; uniform float uLakeHL;`
         )
         .replace(
@@ -481,7 +490,9 @@ vec2 idUv = vec2((vXZ.x - uExtent.x) / (uExtent.z - uExtent.x), 1.0 - (vXZ.y - u
 float lake = texture2D(uLakeTex, idUv).g;
 if (texture2D(uIdTex, idUv).g < 0.5 && lake < 0.5) discard;
 float pid = floor(texelFetch(uIdTex, ivec2(idUv * uIdSize), 0).r * 255.0 + 0.5);
-if (abs(pid - uHover) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.42 * uHoverT);
+int tierI = (pid > 0.5 && pid < 47.5) ? int(uTier[int(pid + 0.5)] + 0.5) : 0;
+if (uTierAlways > 0.5 && tierI > 0) diffuseColor.rgb = mix(diffuseColor.rgb, uTierColors[tierI], 0.32);
+if (abs(pid - uHover) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, tierI > 0 ? uTierColors[tierI] : uHoverColor, 0.42 * uHoverT);
 if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.55);
 // contour lines (topographic theme): thin lines every uContour m, a stronger index line every 5th
 if (uContour > 0.0) {
@@ -656,15 +667,29 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.applyBorderOpacity();
   }
 
-  private outlineFor(id: number): THREE.LineSegments {
-    let l = this.hoverLines.get(id);
-    if (l) return l;
+  /** A prefecture's outline draped on the terrain (lift = height above the surface). */
+  private outlineGeometry(id: number, lift: number): THREE.BufferGeometry {
     const g = this.topo.objects.prefs.geometries.find((x) => parseInt((x.properties as { pref: string }).pref, 10) === id)!;
     const f = merge(this.topo, [g as any]) as MultiPolygon | Polygon;
     const rings: Position[][] = f.type === 'Polygon' ? f.coordinates : f.coordinates.flat();
     const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(this.drapePaths(rings.map((r) => this.densify(r)), 0.6), 3));
-    l = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: this.outlineColor.clone(), transparent: true, opacity: 0, depthWrite: false }));
+    geo.setAttribute('position', new THREE.BufferAttribute(this.drapePaths(rings.map((r) => this.densify(r)), lift), 3));
+    return geo;
+  }
+
+  /** hover outline color: the prefecture's tier color if it has one, else the theme's */
+  private lineColor(id: number): THREE.Color {
+    const tier = Math.round(this.uniforms.uTier.value[id] ?? 0);
+    return tier > 0 ? this.uniforms.uTierColors.value[tier] : this.outlineColor;
+  }
+
+  private outlineFor(id: number): THREE.LineSegments {
+    let l = this.hoverLines.get(id);
+    if (l) {
+      (l.material as THREE.LineBasicMaterial).color.copy(this.lineColor(id));
+      return l;
+    }
+    l = new THREE.LineSegments(this.outlineGeometry(id, 0.6), new THREE.LineBasicMaterial({ color: this.lineColor(id).clone(), transparent: true, opacity: 0, depthWrite: false }));
     l.renderOrder = 3;
     this.hoverLines.set(id, l);
     this.scene.add(l);
@@ -682,6 +707,47 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.hovered = 0;
     this.uniforms.uHover.value = 0;
     this.uniforms.uHoverT.value = 0;
+    this.buildTierLines();
+  }
+
+  /** Always-on outlines of the tiered prefectures (only while "always show tiers" is on). */
+  private buildTierLines() {
+    for (const l of this.tierLines.values()) {
+      this.scene.remove(l);
+      l.geometry.dispose();
+      (l.material as THREE.Material).dispose();
+    }
+    this.tierLines.clear();
+    if (!this.ready || this.uniforms.uTierAlways.value < 0.5) return;
+    this.uniforms.uTier.value.forEach((tier, id) => {
+      if (!tier) return;
+      const l = new THREE.LineSegments(
+        this.outlineGeometry(id, 0.5),
+        new THREE.LineBasicMaterial({ color: this.uniforms.uTierColors.value[tier].clone(), transparent: true, opacity: 0.85, depthWrite: false })
+      );
+      l.renderOrder = 2;
+      this.tierLines.set(id, l);
+      this.scene.add(l);
+    });
+  }
+
+  /**
+   * Mastery tier of each prefecture ('01'…'47' → 0 none … 3 gold) and whether to show them all the time; the hovered
+   * prefecture always takes its tier's color.
+   */
+  setTiers(tiers: Record<string, number>, always: boolean) {
+    const next = new Array<number>(48).fill(0);
+    for (const [code, tier] of Object.entries(tiers)) {
+      const id = parseInt(code, 10);
+      if (id > 0 && id < 48) next[id] = tier;
+    }
+    const a = always ? 1 : 0;
+    const cur = this.uniforms.uTier.value;
+    if (a === this.uniforms.uTierAlways.value && next.every((v, i) => v === cur[i])) return;
+    this.uniforms.uTier.value = next;
+    this.uniforms.uTierAlways.value = a;
+    if (this.hoverLine && this.hovered) (this.hoverLine.material as THREE.LineBasicMaterial).color.copy(this.lineColor(this.hovered));
+    this.buildTierLines();
   }
 
   // ---------------------------------------------------------------- lights, floor
@@ -724,7 +790,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
     this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35);
-    for (const l of this.hoverLines.values()) (l.material as THREE.LineBasicMaterial).color.copy(this.outlineColor);
+    for (const [id, l] of this.hoverLines) (l.material as THREE.LineBasicMaterial).color.copy(this.lineColor(id));
     if (this.borderMat) this.borderMat.color.set(look.border);
   }
 

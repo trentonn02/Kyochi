@@ -88,6 +88,8 @@ export type Route =
   | { name: 'study'; scope?: string }
   | { name: 'stats' }
   | { name: 'travel' }
+  | { name: 'social' }
+  | { name: 'friend'; code: string; part: 'progress' | 'travel' }
   | { name: 'settings' };
 
 export function parseHash(h: string): Route {
@@ -101,6 +103,10 @@ export function parseHash(h: string): Route {
       return { name: 'stats' };
     case 'travel':
       return { name: 'travel' };
+    case 'social':
+      return { name: 'social' };
+    case 'friend':
+      return /^[A-Z0-9]{8}$/.test(parts[1] ?? '') ? { name: 'friend', code: parts[1], part: parts[2] === 'travel' ? 'travel' : 'progress' } : { name: 'social' };
     case 'settings':
       return { name: 'settings' };
     default:
@@ -113,6 +119,8 @@ export function routeHash(r: Route): string {
       return `#/pref/${r.code}${r.unit ? '/' + r.unit : ''}`;
     case 'study':
       return `#/study${r.scope ? '/' + r.scope : ''}`;
+    case 'friend':
+      return `#/friend/${r.code}${r.part === 'travel' ? '/travel' : ''}`;
     default:
       return r.name === 'home' ? '#/' : `#/${r.name}`;
   }

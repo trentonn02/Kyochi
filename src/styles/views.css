@@ -3962,3 +3962,252 @@
   font-size: 17px;
   color: var(--ink-soft);
 }
+
+/* ================= SOCIAL (shared profiles) ================= */
+/* Progress screen's top line: the own name (hover = code, click = copy), then Social and the travel log */
+.stats-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 12px;
+}
+.stats-top .travel-open {
+  margin-left: 0;
+}
+.travel-view.shared .stats-top {
+  flex: none;
+  margin-bottom: 8px;
+}
+.profile-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  cursor: copy;
+  transition: border-color 0.15s, color 0.15s;
+}
+.profile-badge svg {
+  color: var(--ai);
+  flex: none;
+}
+.profile-badge:hover,
+.profile-badge:focus-visible {
+  border-color: var(--ai);
+  outline: none;
+}
+.profile-badge.copied {
+  border-color: var(--matsu, #6f9a63);
+}
+.profile-badge.empty {
+  cursor: pointer;
+  color: var(--ink-soft);
+  border-style: dashed;
+  font-size: 13px;
+}
+.pb-name {
+  max-width: 22ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.pb-tip {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 30;
+  width: max-content;
+  padding: 6px 11px;
+  background: color-mix(in srgb, var(--card) 97%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 12px;
+  color: var(--ink-soft);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-3px);
+  pointer-events: none;
+  transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+.pb-tip b {
+  font-family: var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  font-weight: 600;
+}
+.profile-badge:hover .pb-tip,
+.profile-badge:focus-visible .pb-tip,
+.profile-badge.copied .pb-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.profile-code {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.profile-settings .input,
+.social-add-row .input {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  min-width: 0;
+}
+.profile-settings .input {
+  width: 220px;
+}
+.profile-settings .input:focus,
+.social-add-row .input:focus {
+  outline: none;
+  border-color: var(--ai);
+}
+.mono {
+  font-family: var(--mono, ui-monospace, monospace);
+}
+
+/* the Social screen (looks like the travel log: a bar on top, then the content) */
+.social-view {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  padding: 12px 20px 40px;
+  z-index: 1;
+}
+.social-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  margin: 0;
+}
+.social-title svg {
+  color: var(--ai);
+}
+.social-main {
+  max-width: 720px;
+  margin: 14px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.social-me-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.social-state {
+  color: var(--ink-faint);
+}
+.social-state.on {
+  color: var(--matsu, #6f9a63);
+}
+.social-add-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.social-add-row .input {
+  width: 190px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.social-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.social-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.social-list li.gone {
+  opacity: 0.6;
+}
+.social-person {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: 'icon name code' 'icon parts parts';
+  align-items: center;
+  column-gap: 10px;
+  padding: 10px 6px;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.social-person:hover {
+  background: color-mix(in srgb, var(--ai) 6%, transparent);
+}
+.social-person > svg {
+  grid-area: icon;
+  color: var(--ai);
+}
+.sp-name {
+  grid-area: name;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sp-code {
+  grid-area: code;
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+}
+.sp-parts {
+  grid-area: parts;
+}
+.social-status {
+  margin: 40px auto;
+  text-align: center;
+}
+/* someone else's progress / travel log: their name, the way back, which record */
+.friend-parts button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.friend-parts button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.friend-readonly {
+  margin-left: auto;
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.tc-readonly {
+  margin: 10px 0 4px;
+}

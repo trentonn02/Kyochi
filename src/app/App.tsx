@@ -6,6 +6,7 @@ import { StudyView } from '../views/StudyView';
 import { StatsView } from '../views/StatsView';
 import { TravelLogView } from '../views/TravelLogView';
 import { SettingsView } from '../views/SettingsView';
+import { FriendView, SocialView } from '../views/SocialView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
 import { isDesktop, openReleasesPage, toggleFullscreen } from '../desktop/desktop';
@@ -76,6 +77,8 @@ export function App() {
         )}
         {route.name === 'stats' && <StatsView />}
         {route.name === 'travel' && <TravelLogView />}
+        {route.name === 'social' && <SocialView />}
+        {route.name === 'friend' && <FriendView code={route.code} part={route.part} key={route.code} />}
         {route.name === 'settings' && <SettingsView />}
       </main>
     </div>
@@ -94,7 +97,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
     ['stats', t('navStats'), { name: 'stats' }],
     ['settings', t('navSettings'), { name: 'settings' }],
   ];
-  const active = route.name === 'pref' ? 'home' : route.name === 'travel' ? 'stats' : route.name;
+  const active = route.name === 'pref' ? 'home' : route.name === 'travel' || route.name === 'social' || route.name === 'friend' ? 'stats' : route.name;
   return (
     <header className={`nav${back ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
@@ -106,8 +109,12 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
           {ind!.random && <span className="nav-now-mode">{t('randomMode')}</span>}
           <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
           {ind!.cap != null && (
-            <span className="nav-now-cap" title={t('dailyCapTitle')}>
+            <span className="nav-now-cap" tabIndex={0} aria-describedby="nav-cap-tip">
               {Math.floor(ind!.cap * 100)}%
+              <span className="nav-cap-tip" id="nav-cap-tip" role="tooltip">
+                <strong>{t('dailyCapHead')}</strong>
+                <span>{t('dailyCapTitle')}</span>
+              </span>
             </span>
           )}
         </div>

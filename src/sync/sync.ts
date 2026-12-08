@@ -21,6 +21,8 @@ export interface SyncState {
   user: SyncUser | null;
   lastSync: number | null;
   error: string | null;
+  /** the shared profile couldn't be published (Social) */
+  profileError?: string | null;
 }
 
 /** Persistent per-account sync progress (localStorage). */
@@ -217,6 +219,7 @@ export function syncNow(): Promise<void> {
       acc.lastSync = Date.now();
       saveAccount(user.uid, acc);
       if (state.user?.uid === user.uid) setState({ phase: 'idle', lastSync: acc.lastSync });
+      await publishProfileNow(user.uid);
     } catch (e: any) {
       console.warn('Kyōchi sync failed', e);
       if (state.user) setState({ phase: 'error', error: navigator.onLine ? String(e?.message ?? e) : 'offline' });
@@ -229,6 +232,19 @@ export function syncNow(): Promise<void> {
     }
   });
   return running;
+}
+
+/** Social: bring the shared profile up to date with the settings (after each sync; failures don't fail the sync). */
+async function publishProfileNow(uid: string): Promise<void> {
+  try {
+    const [{ publishProfile }, { normalizeSettings, bootSettings }] = await Promise.all([import('../social/cloud'), import('../settings/settings')]);
+    const settings = normalizeSettings((await getMeta<Partial<Settings>>('settings')) ?? bootSettings());
+    await publishProfile(uid, settings, progressRef!);
+    if (state.profileError) setState({ profileError: null });
+  } catch (e: any) {
+    console.warn('Kyōchi: could not publish the shared profile', e);
+    setState({ profileError: e?.code === 'permission-denied' ? 'permission' : String(e?.message ?? e) });
+  }
 }
 
 /** "Erase progress" while signed in: also erase it in the cloud and on the other devices. */

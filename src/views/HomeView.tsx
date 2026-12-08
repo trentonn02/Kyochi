@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import { loadNational, loadNationalTopo, type UnitGeometry } from '../data/geometry';
 import { CanvasMap } from '../components/CanvasMap';
@@ -12,6 +12,7 @@ import { AppearanceControls, LAND_DEFAULT } from '../components/AppearanceContro
 import { isTouch, usePhone } from '../app/install';
 import { ThemeDecor } from '../components/HomeDecor';
 import { hasSea, themeStyle } from '../three/menuThemes';
+import { metalTier, prefMastery, prefTiers, tierIndex, TIER_COLORS, type MetalTier } from '../srs/tiers';
 
 export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress, facts } = useApp();
@@ -19,7 +20,14 @@ export function HomeView({ active = true }: { active?: boolean }) {
   // night theme: every place lights up by its population (designated cities through their wards)
   const cityData = () => db.units.filter((u) => !u.children && u.kind !== 'unassigned' && !u.northern).map((u) => ({ lon: u.label[0], lat: u.label[1], pop: facts.order[u.code] ?? 0 }));
   const t = useT();
-  useProgressVersion();
+  const version = useProgressVersion();
+  // mastery tier of every prefecture: tints the hovered one (or all of them, with "always show tiers")
+  const tiers = useMemo(
+    () => prefTiers(db, settings, progress),
+    [db, progress, version, settings.categories, settings.includeNorthern, settings.includeTokyoIslands] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  const tiersRef = useRef(tiers);
+  tiersRef.current = tiers;
   // phones get a flat 2D map instead of the 3D relief (no mountains & lakes mode, no 3D appearance panel)
   const phone = usePhone();
   const [picked, setPicked] = useState<string | null>(null);
@@ -107,6 +115,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
         reliefRef.current = relief;
         relief.setTheme(themeStyle(settingsRef.current.menuTheme));
         relief.setCityData(cityData());
+        relief.setTiers(tierIndices(tiersRef.current), settingsRef.current.menuTiers);
         // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
         return relief.init().then(() => {
           if (!wasActive.current) relief?.setActive(false);
@@ -160,13 +169,18 @@ export function HomeView({ active = true }: { active?: boolean }) {
     r.resetView();
   }, [active]);
   useEffect(() => {
+    reliefRef.current?.setTiers(tierIndices(tiers), settings.menuTiers);
+  }, [tiers, settings.menuTiers]);
+  useEffect(() => {
     reliefRef.current?.setLook(look);
   }, [look.hover, look.border]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const hp = hover ? db.pref(hover.pref) : null;
   const region = hp ? db.regionOfPref(hp.code) : null;
   const prefUnits = hp ? db.units.filter((u) => u.pref === hp.code && u.kind !== 'unassigned' && !u.northern && u.kind !== 'designated-city') : [];
-  const mastery = hp && prefUnits.length ? prefUnits.reduce((s, u) => s + progress.level(u.code), 0) / (prefUnits.length * 5) : 0;
+  // same figure as the study screen's prefecture boxes (and so the same tier)
+  const mastery = hp ? prefMastery(db, settings, progress, hp.code) : 0;
+  const hoverTier = metalTier(mastery);
 
   return (
     <div className={`home ${leaving ? 'leaving' : ''} theme-${mt}${hasSea(mt) ? ' sea' : ''}${phone ? ' flat' : ''}${mt !== 'paper' && mt !== 'lush' ? ' decor' : ''}`}>
@@ -200,7 +214,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
       </div>
       <ThemeDecor theme={mt} />
       {phone ? (
-        <HomeMap2D selected={picked} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />
+        <HomeMap2D selected={picked} hovered={hover?.pref ?? null} tiers={tiers} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />
       ) : (
         <>
           <div className="relief-host" ref={hostRef} />
@@ -236,7 +250,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
           </div>
           {mastery > 0 && (
             <div className="tt-bar">
-              <span style={{ width: `${Math.round(mastery * 100)}%` }} />
+              <span style={{ width: `${Math.round(mastery * 100)}%`, ...(hoverTier ? { background: TIER_COLORS[hoverTier] } : {}) }} />
             </div>
           )}
         </div>
@@ -250,7 +264,19 @@ export function HomeView({ active = true }: { active?: boolean }) {
 const HOME_BBOX: [number, number, number, number] = [127.5, 26.0, 145.9, 45.6];
 
 /** Phones: flat map of the prefectures. Tap (or click) a prefecture to open it, like the 3D map. */
-function HomeMap2D({ selected, onHover, onPick }: { selected: string | null; onHover: (pref: string | null, c?: { x: number; y: number }) => void; onPick: (pref: string) => void }) {
+function HomeMap2D({
+  selected,
+  hovered,
+  tiers,
+  onHover,
+  onPick,
+}: {
+  selected: string | null;
+  hovered: string | null;
+  tiers: Record<string, MetalTier>;
+  onHover: (pref: string | null, c?: { x: number; y: number }) => void;
+  onPick: (pref: string) => void;
+}) {
   const { db, settings } = useApp();
   const t = useT();
   const [geo, setGeo] = useState<UnitGeometry | null>(null);
@@ -267,7 +293,16 @@ function HomeMap2D({ selected, onHover, onPick }: { selected: string | null; onH
   // same land color as the 3D map (Appearance → land), so both menus look alike
   const style = themeStyle(settings.menuTheme);
   const land = style ? style.flat.land : settings.menuLook.land ?? LAND_DEFAULT[settings.menuTheme === 'lush' ? 'lush' : 'paper'];
-  const fill = useCallback(() => land, [land]);
+  // tiered prefectures take their tier's color when hovered (or always, with "always show tiers")
+  const always = settings.menuTiers;
+  const fill = useCallback(
+    (code: string) => {
+      const tier = tiers[code];
+      if (!tier || (!always && code !== hovered)) return land;
+      return mix(TIER_COLORS[tier], land, code === hovered ? 0.5 : 0.65);
+    },
+    [land, tiers, always, hovered]
+  );
   if (!geo) return <div className={`relief-loading ${error ? 'error' : ''}`}>{error ? t('loadFailed') : t('loading')}</div>;
   return (
     <div className="home-map2d">
@@ -276,7 +311,9 @@ function HomeMap2D({ selected, onHover, onPick }: { selected: string | null; onH
   );
 }
 
-const sameFeatureRef = (a: Feature, b: Feature) => a.kind === b.kind && a.index === b.index;
+const tierIndices = (tiers: Record<string, MetalTier>): Record<string, number> => Object.fromEntries(Object.entries(tiers).map(([c, t]) => [c, tierIndex(t)]));
+
+const sameFeatureRef =(a: Feature, b: Feature) => a.kind === b.kind && a.index === b.index;
 const fmtM = (m: number) => `${m.toLocaleString(undefined, { maximumFractionDigits: 1 })} m`;
 
 /** Details of a clicked mountain or lake (mountains & lakes mode). */

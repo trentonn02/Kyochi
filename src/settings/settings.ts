@@ -37,6 +37,8 @@ export interface Settings {
   menuDecor: boolean;
   /** main-menu theme (one at a time); lushMenu / menuDecor mirror it for older app versions */
   menuTheme: MenuTheme;
+  /** main-menu map: always tint prefectures by their mastery tier (bronze / silver / gold), not only on hover */
+  menuTiers: boolean;
   /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
@@ -104,6 +106,17 @@ export interface Settings {
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
   dayStartHour: number;
+  /** Social: the name others see on this learner's shared profile */
+  profileName: string;
+  /** Social: this learner's profile code (random, made once; '' = none yet) */
+  profileCode: string;
+  /** Social: publish the profile (name + whatever is shared below) — needs cloud sync */
+  shareProfile: boolean;
+  /** Social: what the shared profile includes */
+  shareProgress: boolean;
+  shareTravel: boolean;
+  /** Social: profiles added by code (name as last seen) */
+  friends: { code: string; name: string }[];
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -198,6 +211,7 @@ export const DEFAULT_SETTINGS: Settings = {
   // a device's first start uses the topographic theme (see merge() for older saved settings)
   menuDecor: false,
   menuTheme: 'topo',
+  menuTiers: false,
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
   studySide: 'right',
@@ -233,6 +247,12 @@ export const DEFAULT_SETTINGS: Settings = {
   funFacts: true,
   dayTimeZone: '',
   dayStartHour: 0,
+  profileName: '',
+  profileCode: '',
+  shareProfile: false,
+  shareProgress: true,
+  shareTravel: true,
+  friends: [],
   settingsVersion: 3,
 };
 
@@ -327,8 +347,17 @@ function merge(s: Partial<Settings>): Settings {
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
+    menuTiers: s.menuTiers === true,
     dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
     dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
+    profileName: typeof s.profileName === 'string' ? s.profileName.slice(0, 40) : '',
+    profileCode: typeof s.profileCode === 'string' && /^[A-Z0-9]{8}$/.test(s.profileCode) ? s.profileCode : '',
+    shareProfile: s.shareProfile === true,
+    shareProgress: s.shareProgress !== false,
+    shareTravel: s.shareTravel !== false,
+    friends: Array.isArray(s.friends)
+      ? s.friends.filter((f) => f && typeof f.code === 'string' && /^[A-Z0-9]{8}$/.test(f.code)).map((f) => ({ code: f.code, name: typeof f.name === 'string' ? f.name : '' }))
+      : [],
     // a removed theme (old map, ukiyo-e, sumi-e) becomes the default; settings from before themes were presets
     // follow their Lush Menu toggle
     menuTheme: isMenuTheme(s.menuTheme) ? s.menuTheme : s.menuTheme == null && s.lushMenu ? 'lush' : DEFAULT_SETTINGS.menuTheme,

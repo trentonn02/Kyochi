@@ -23,6 +23,7 @@ import { dueByDay, reviewsByDay } from '../stats/stats';
 import { setStudyIndicator } from '../app/studyIndicator';
 import { isTouch, usePhone } from '../app/install';
 import { nextDayStart } from '../srs/day';
+import { metalTier } from '../srs/tiers';
 import type { ReviewLog } from '../srs/types';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -146,10 +147,6 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
 }
 
 /** Prefectures marked as "actively studying" (Progress screen), each with its reviews due now. Click = study it. */
-/** metal tier of a prefecture's mastery (bronze > 50 %, silver > 80 %, gold > 90 %) */
-export function metalTier(mastery: number): '' | 'bronze' | 'silver' | 'gold' {
-  return mastery > 0.9 ? 'gold' : mastery > 0.8 ? 'silver' : mastery > 0.5 ? 'bronze' : '';
-}
 /** from this many active prefectures on, the boxes get smaller (and smaller again from DENSE_2) */
 const DENSE_1 = 9, DENSE_2 = 18;
 

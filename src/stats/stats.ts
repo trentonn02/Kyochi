@@ -147,6 +147,25 @@ export interface ActivityBucket {
 }
 /** 30d → one bucket per day; 12m → 12 months; all → every month from the first review (at least 12). */
 export function activitySeries(logs: ReviewLog[], period: Period, timeByDay: Map<string, number>, now = Date.now()): ActivityBucket[] {
+  return activityFromDays(answersByDay(logs), period, timeByDay, now);
+}
+
+/** Answers and correct answers per study day. */
+export type DayCounts = Map<string, { n: number; ok: number }>;
+export function answersByDay(logs: ReviewLog[]): DayCounts {
+  const m: DayCounts = new Map();
+  for (const l of logs) {
+    const d = localDate(l.ts);
+    const e = m.get(d) ?? { n: 0, ok: 0 };
+    e.n++;
+    if (l.correct) e.ok++;
+    m.set(d, e);
+  }
+  return m;
+}
+
+/** activitySeries from answers already counted per day (a shared profile carries only these counts). */
+export function activityFromDays(days: DayCounts, period: Period, timeByDay: Map<string, number>, now = Date.now()): ActivityBucket[] {
   const daily = period === '30d';
   const keyOf = (date: string) => (daily ? date : date.slice(0, 7));
   const map = new Map<string, ActivityBucket>();
@@ -155,10 +174,12 @@ export function activitySeries(logs: ReviewLog[], period: Period, timeByDay: Map
     if (!b) map.set(k, (b = { key: k, reviews: 0, correct: 0, ms: 0 }));
     return b;
   };
-  for (const l of logs) {
-    const b = get(keyOf(localDate(l.ts)));
-    b.reviews++;
-    if (l.correct) b.correct++;
+  const from0 = periodStart(period, now);
+  for (const [day, e] of days) {
+    if (from0 && day < from0) continue;
+    const b = get(keyOf(day));
+    b.reviews += e.n;
+    b.correct += e.ok;
   }
   const from = periodStart(period, now);
   for (const [day, ms] of timeByDay) if (!from || day >= from) get(keyOf(day)).ms += ms;

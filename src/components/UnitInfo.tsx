@@ -6,10 +6,26 @@ import { renderFact } from '../facts/facts';
 import { PlaceNotes } from './PlaceNotes';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { CardStats } from './CardStats';
+import type { ProgressStore } from '../srs/progress';
 
 /** Information panel for a selected unit (prefecture map, statistics map). */
-export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onClose?: () => void; onSelect?: (code: string) => void; compact?: boolean }) {
-  const { db, settings, facts, progress } = useApp();
+export function UnitInfo({
+  unit,
+  onClose,
+  onSelect,
+  compact,
+  source,
+}: {
+  unit: Unit;
+  onClose?: () => void;
+  onSelect?: (code: string) => void;
+  compact?: boolean;
+  /** someone else's progress (Social): shown instead of one's own, and no notes */
+  source?: Pick<ProgressStore, 'get' | 'level'>;
+}) {
+  const app = useApp();
+  const { db, settings, facts } = app;
+  const progress = source ?? app.progress;
   const t = useT();
   const pref = db.pref(unit.pref)!;
   const region = db.regionOfPref(unit.pref);
@@ -116,7 +132,7 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
             <span className="swatch" style={{ background: LEVEL_COLORS[level] }} />
             {t(`level${level}` as any)}
           </div>
-          <CardStats unit={unit.code} />
+          <CardStats unit={unit.code} source={source} />
         </div>
       )}
       {!compact && list.length > 0 && (
@@ -138,7 +154,7 @@ export function UnitInfo({ unit, onClose, onSelect, compact }: { unit: Unit; onC
           </ul>
         </div>
       )}
-      {!compact && unit.kind !== 'unassigned' && <PlaceNotes code={unit.code} />}
+      {!compact && !source && unit.kind !== 'unassigned' && <PlaceNotes code={unit.code} />}
     </div>
   );
 }
