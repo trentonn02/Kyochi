@@ -8,6 +8,7 @@ import { configureSound } from '../sound/sound';
 import { fmt, STRINGS, type StringKey } from '../i18n/strings';
 import type { FactsDB } from '../facts/facts';
 import { onRemoteSettings } from '../sync/sync';
+import { setDayConfig } from '../srs/day';
 
 interface AppCtx {
   db: AtlasDB;
@@ -21,6 +22,8 @@ const Ctx = createContext<AppCtx | null>(null);
 
 export function AppProvider({ db, progress, facts, initialSettings, children }: { db: AtlasDB; progress: ProgressStore; facts: FactsDB; initialSettings: Settings; children: ReactNode }) {
   const [settings, setS] = useState(initialSettings);
+  // the study day (time zone + start hour) applies before anything below renders
+  setDayConfig(settings.dayTimeZone, settings.dayStartHour);
   const setSettings = useCallback((s: Settings) => {
     setS(s);
     void saveSettings(s);

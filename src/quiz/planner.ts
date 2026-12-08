@@ -13,6 +13,7 @@ import type { Card, Direction } from '../srs/types';
 import { currentRetrievability } from '../srs/scheduler';
 import { cardLevel } from '../srs/mastery';
 import { subprefRank } from '../geo/subprefs';
+import { studyDay } from '../srs/day';
 
 /**
  * Can practicing this skill still raise its learning stage today? Learning steps always can; a learned skill can
@@ -21,7 +22,23 @@ import { subprefRank } from '../geo/subprefs';
 export function canGrowToday(c: Card, now: number): boolean {
   if (c.state !== 'review') return true;
   if (cardLevel(c, now) >= 5) return false;
-  return c.boostDay !== new Date(now).toDateString();
+  return c.boostDay !== studyDay(now);
+}
+
+/**
+ * How far the day's progress cap has been reached for these places: the share of their learned skills (both
+ * directions, every place studied at least once) that can't grow any more today (see canGrowToday). 1 = the cap.
+ */
+export function dailyCapProgress(units: readonly { code: string }[], cards: Pick<CardSource, 'get'>, now = Date.now()): number {
+  let total = 0, done = 0;
+  for (const u of units)
+    for (const dir of ['recognize', 'locate'] as Direction[]) {
+      const c = cards.get(u.code, dir);
+      if (!c || c.reps === 0) continue;
+      total++;
+      if (!canGrowToday(c, now)) done++;
+    }
+  return total ? done / total : 0;
 }
 
 /** Recognition level (per unit) at which multiple choice gives way to typed answers: the first green tier. */
@@ -198,6 +215,10 @@ export class Planner {
 
   noteAnswered() {
     this.answered++;
+  }
+  /** an answer was undone (the same question is asked again) */
+  noteUndone() {
+    this.answered = Math.max(0, this.answered - 1);
   }
 
   private make(code: string, dir: Direction, now: number): QuizItem {

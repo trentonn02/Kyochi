@@ -26,8 +26,15 @@ export interface Card {
   incorrect: number;
   streak: number; // consecutive correct
   intervalDays: number; // current scheduled interval
-  /** local day (Date#toDateString) on which a same-day correct review last strengthened this card */
+  /** study day (YYYY-MM-DD, see day.ts; older versions: Date#toDateString) on which a same-day correct review last
+   *  strengthened this card */
   boostDay?: string;
+  /** highest stability (days) this skill has had as a learned (review) card */
+  peakStability?: number;
+  /** forgotten after being well learned (not after a long dormant gap): the stability to recover from (see applyReview) */
+  recoverFrom?: number;
+  /** set when the card was changed without a review (an undone answer), so cloud sync sees the change as new */
+  updatedAt?: number;
 }
 
 export interface ReviewLog {

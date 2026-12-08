@@ -1,9 +1,10 @@
 // Learning progress store: in-memory mirror of IndexedDB cards + review log writes.
-import { addLog, getAllCards, getAllLogs, getSnapshots, putCard, putSnapshot, type Snapshot } from '../storage/store';
+import { addLog, deleteLog, getAllCards, getAllLogs, getSnapshots, noteUndoneLog, putCard, putSnapshot, type Snapshot } from '../storage/store';
 import { applyReview, newCard, type SchedulerOptions } from './scheduler';
 import { unitLevel, unitScore, type Level } from './mastery';
 import type { Card, Direction, Grade, ReviewLog } from './types';
 import { cardId } from './types';
+import { studyDay } from './day';
 
 type Listener = () => void;
 
@@ -69,9 +70,33 @@ export class ProgressStore {
       responseMs: meta.responseMs,
       scope: meta.scope,
     };
-    await Promise.all([putCard(after), addLog(log)]);
+    const [, logId] = await Promise.all([putCard(after), addLog(log)]);
+    this.last = { before, log: { ...log, id: logId } };
     this.bump();
     return after;
+  }
+
+  /** The most recent answer, as long as it can still be undone. */
+  private last: { before: Card; log: ReviewLog } | null = null;
+
+  /** Can the latest answer (for this card) still be undone? */
+  canUndo(unit: string, dir: Direction): boolean {
+    return this.last?.log.unit === unit && this.last.log.dir === dir;
+  }
+
+  /**
+   * Undo the latest answer: the card goes back to exactly how it was before (schedule, stability, counts) and the
+   * review log entry is removed. The card is stamped so cloud sync treats the restored version as the newest one.
+   */
+  async undoLast(now = Date.now()): Promise<boolean> {
+    const l = this.last;
+    if (!l) return false;
+    this.last = null;
+    const restored: Card = { ...l.before, updatedAt: now };
+    this.cards.set(restored.id, restored);
+    await Promise.all([putCard(restored), deleteLog(l.log.id!), noteUndoneLog(l.log)]);
+    this.bump();
+    return true;
   }
 
   logs(): Promise<ReviewLog[]> {
@@ -105,11 +130,10 @@ export class ProgressStore {
 
   async reload(): Promise<void> {
     this.cards.clear();
+    this.last = null;
     await this.load();
   }
 }
 
-export function localDate(ts: number): string {
-  const d = new Date(ts);
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
+/** The study day (YYYY-MM-DD) of a moment: in the chosen time zone, starting at the chosen hour (see day.ts). */
+export const localDate = studyDay;

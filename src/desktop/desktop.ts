@@ -86,6 +86,21 @@ export function openDataFolder(): Promise<void> {
   return invoke<void>('open_data_folder');
 }
 
+/**
+ * F11: fullscreen on / off. Desktop: the native window (WebView2 has no F11 of its own); browser: the Fullscreen API
+ * (where the browser hands F11 to the page at all — otherwise its own F11 fullscreen applies, which is just as good).
+ */
+export async function toggleFullscreen(): Promise<void> {
+  if (isDesktop) {
+    const { getCurrentWindow } = await import('@tauri-apps/api/window');
+    const w = getCurrentWindow();
+    await w.setFullscreen(!(await w.isFullscreen()));
+    return;
+  }
+  if (document.fullscreenElement) await document.exitFullscreen();
+  else await document.documentElement.requestFullscreen?.();
+}
+
 /** Save now (used by the Settings button) and resolve when the file is written. */
 export function saveProgressFile(): Promise<void> {
   clearTimeout(timer);

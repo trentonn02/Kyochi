@@ -204,6 +204,19 @@ ruby rt {
   letter-spacing: 0.14em;
   color: var(--ink);
 }
+/* extra practice: how much of the prefecture's daily progress cap is reached (faint, right of the name, which stays
+   centered) */
+.nav-now-cap {
+  position: absolute;
+  left: 100%;
+  bottom: 0.2em;
+  margin-left: 10px;
+  font-family: var(--serif-en);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
 .nav-now-mode {
   font-size: 11px;
   letter-spacing: 0.08em;

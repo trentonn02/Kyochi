@@ -3,7 +3,7 @@ import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
 import { loadNational, loadPrefGeometry, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
-import { Planner, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { Planner, dailyCapProgress, mapPrefsFor, type QuizItem } from '../quiz/planner';
 import { Course, type QuizSource } from '../quiz/course';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
@@ -22,6 +22,7 @@ import { Heatmap } from '../components/Heatmap';
 import { dueByDay, reviewsByDay } from '../stats/stats';
 import { setStudyIndicator } from '../app/studyIndicator';
 import { isTouch, usePhone } from '../app/install';
+import { nextDayStart } from '../srs/day';
 import type { ReviewLog } from '../srs/types';
 
 export function parseScope(s: string | undefined): Scope | null {
@@ -111,7 +112,7 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
           {/* Anki-style: only what is left for today */}
           <Stat n={s.newLeft} label={t('newToday')} />
           <Stat n={s.learning} label={t('learning')} />
-          <Stat n={s.due} label={t('dueNow')} accent />
+          <Stat n={s.due} label={t('dueNow')} accent sub={<ResetCountdown />} />
         </div>
         <div className="lobby-bar" title={`${Math.round(mastery * 100)}%`}>
           <span style={{ width: `${mastery * 100}%` }} />
@@ -137,7 +138,7 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
           <div className="label-small">
             {t('heatmap')} · {areaName}
           </div>
-          <Heatmap counts={heat} due={due} />
+          <Heatmap counts={heat} due={due} center />
         </section>
       </div>
     </div>
@@ -145,9 +146,9 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
 }
 
 /** Prefectures marked as "actively studying" (Progress screen), each with its reviews due now. Click = study it. */
-/** metal tier of a prefecture's mastery (bronze > 50 %, silver > 80 %, gold > 95 %) */
+/** metal tier of a prefecture's mastery (bronze > 50 %, silver > 80 %, gold > 90 %) */
 export function metalTier(mastery: number): '' | 'bronze' | 'silver' | 'gold' {
-  return mastery > 0.95 ? 'gold' : mastery > 0.8 ? 'silver' : mastery > 0.5 ? 'bronze' : '';
+  return mastery > 0.9 ? 'gold' : mastery > 0.8 ? 'silver' : mastery > 0.5 ? 'bronze' : '';
 }
 /** from this many active prefectures on, the boxes get smaller (and smaller again from DENSE_2) */
 const DENSE_1 = 9, DENSE_2 = 18;
@@ -214,12 +215,34 @@ function ActivePrefs({ selected, onPick }: { selected: string | null; onPick: (c
     </section>
   );
 }
-function Stat({ n, label, accent }: { n: number; label: string; accent?: boolean }) {
+function Stat({ n, label, accent, sub }: { n: number; label: string; accent?: boolean; sub?: React.ReactNode }) {
   return (
     <div className={`stat ${accent ? 'accent' : ''}`}>
       <div className="stat-n">{n.toLocaleString()}</div>
-      <div className="stat-l">{label}</div>
+      <div className="stat-l">
+        {label}
+        {sub}
+      </div>
     </div>
+  );
+}
+
+/** "(updates in 5 hours)": time until the next study day starts (daily limits reset), refreshed every minute. */
+function ResetCountdown() {
+  const t = useT();
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => {
+    const id = window.setInterval(() => setNow(Date.now()), 30_000);
+    return () => clearInterval(id);
+  }, []);
+  const at = nextDayStart(now);
+  const min = Math.max(1, Math.round((at - now) / 60_000));
+  const when = min < 60 ? t('inMinutes', { n: min }) : t('inHours', { n: Math.floor(min / 60) });
+  const time = new Date(at).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+  return (
+    <span className="stat-sub" title={t('resetAtTitle', { t: time })}>
+      {t('resetIn', { when })}
+    </span>
   );
 }
 
@@ -397,6 +420,24 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     [phase, db, progress, planner, facts, scope, settings, random]
   );
 
+  // undo a wrong answer (a misclick): the card and the review log go back to how they were, and the same
+  // question is asked again (a typed question that had moved on to its options stays at the options)
+  const canUndo = !!phase?.answer && !phase.answer.correct && phase.item.kind !== 'intro' && progress.canUndo(phase.item.unit, phase.item.kind === 'locate' ? 'locate' : 'recognize');
+  const undo = useCallback(async () => {
+    if (!phase?.answer || phase.answer.correct || phase.item.kind === 'intro' || busy.current) return;
+    if (!progress.canUndo(phase.item.unit, phase.item.kind === 'locate' ? 'locate' : 'recognize')) return;
+    busy.current = true;
+    try {
+      if (!(await progress.undoLast())) return;
+      planner.noteUndone();
+      setCount((c) => ({ answered: Math.max(0, c.answered - 1), correct: c.correct }));
+      play('tap');
+      setPhase({ item: phase.item, shownAt: Date.now(), fallback: phase.fallback });
+    } finally {
+      busy.current = false;
+    }
+  }, [phase, progress, planner]);
+
   const next = useCallback(() => {
     if (!phase) return;
     if (phase.item.kind === 'intro') {
@@ -430,9 +471,12 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   // session is on screen, the window is visible and focused, and there was input in the last 2 minutes.
   const timePref = unit?.pref ?? null;
   // the prefecture on screen, shown centered in the top bar
+  // extra practice (the day's reviews in this prefecture are done): how much of its daily progress cap is reached
+  const capUnits = useMemo(() => (timePref ? planner.units.filter((u) => u.pref === timePref) : []), [planner, timePref]);
+  const cap = practice && !random && timePref ? dailyCapProgress(capUnits, progress) : undefined;
   useEffect(() => {
-    setStudyIndicator(active && timePref ? { pref: timePref, random } : null);
-  }, [active, timePref, random]);
+    setStudyIndicator(active && timePref ? { pref: timePref, random, cap } : null);
+  }, [active, timePref, random, cap]);
   useEffect(() => () => setStudyIndicator(null), []);
   useEffect(() => {
     if (!active || !timePref) return;
@@ -459,13 +503,22 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     };
   }, [active, timePref]);
 
-  // keyboard: 1-4 to answer, Enter/Space to continue
+  // keyboard: 1-4 to answer, Enter/Space to continue, Ctrl+Z to undo a wrong answer
   useEffect(() => {
     if (!active) return; // session kept alive in the background while Settings is open
     const on = (e: KeyboardEvent) => {
       if (!phase || limit) return;
-      // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
       const tg = e.target as HTMLElement;
+      // (checked before the focus rule below: after answering, the 次へ button has the focus; a note being typed
+      // keeps its own Ctrl+Z)
+      if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'z') {
+        if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable)) return;
+        if (!canUndo) return;
+        e.preventDefault();
+        void undo();
+        return;
+      }
+      // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
       if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'BUTTON' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT')) return;
       if ((e.key === 'Enter' || e.key === ' ') && (phase.answer || phase.item.kind === 'intro')) {
         e.preventDefault();
@@ -476,7 +529,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [phase, next, submit, active, limit]);
+  }, [phase, next, submit, active, limit, canUndo, undo]);
 
   if (done)
     return (
@@ -549,7 +602,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
-          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onFallback={(typed) => {
+          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onUndo={canUndo ? () => void undo() : undefined} onFallback={(typed) => {
             if (phase.answer) return;
             play('incorrect'); // a wrong typed answer (or giving up with 分からない) sounds like any wrong answer
             setPhase({ ...phase, fallback: { typed } });
@@ -738,7 +791,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
 }
 
 // ------------------------------------------------------------------ question panel
-function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onFallback: (typed: string) => void }) {
+function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onUndo?: () => void; onFallback: (typed: string) => void }) {
   const { db, settings } = useApp();
   const t = useT();
   const item = phase.item;
@@ -857,7 +910,7 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onFallback }: { pha
       )}
 
       {/* phones: 次へ appears where the answer controls were (top of the feedback), not at the bottom of the page */}
-      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} next={!phone ? 'bottom' : showOptions || item.kind !== 'recognize' ? 'top' : 'none'} />}
+      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} onUndo={onUndo} next={!phone ? 'bottom' : showOptions || item.kind !== 'recognize' ? 'top' : 'none'} />}
     </div>
   );
 }
@@ -867,7 +920,7 @@ function suffixEn(u: Unit): string {
 }
 
 /** next: where the 次へ button goes — 'bottom' (desktop), 'top' (phones: right under the question), 'none' (shown elsewhere) */
-function Feedback({ unit, answer, item, onNext, next = 'bottom' }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void; next?: 'bottom' | 'top' | 'none' }) {
+function Feedback({ unit, answer, item, onNext, onUndo, next = 'bottom' }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void; onUndo?: () => void; next?: 'bottom' | 'top' | 'none' }) {
   const { db, settings } = useApp();
   const t = useT();
   const picked = answer.picked ? db.unit(answer.picked) : null;
@@ -893,7 +946,15 @@ function Feedback({ unit, answer, item, onNext, next = 'bottom' }: { unit: Unit;
   return (
     <div className={`feedback ${answer.correct ? 'ok' : 'ng'}`}>
       {next === 'top' && nextBtn}
-      <div className="fb-verdict">{answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}</div>
+      <div className="fb-verdict">
+        {answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}
+        {/* misclicked? take the answer back (also Ctrl+Z) */}
+        {!answer.correct && onUndo && (
+          <button className="fb-undo" onClick={onUndo} title={t('undoAnswerTitle')}>
+            <span aria-hidden>↶</span> {t('undoAnswer')}
+          </button>
+        )}
+      </div>
       {answer.correct && answer.viaOptions && <div className="muted small fb-via">{t('fallbackCorrect')}</div>}
       {!answer.correct && answer.typed != null && (
         <div className="fb-yours">

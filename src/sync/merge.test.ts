@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cardsToApply, cardTime, combineNotes, logKey, logsByDay, logsToAdd, snapshotsToApply } from './merge';
+import { cardsToApply, cardTime, combineNotes, logKey, logsByDay, logsToAdd, mergeSettingFields, snapshotsToApply } from './merge';
 import type { Card, ReviewLog } from '../srs/types';
 
 const card = (id: string, p: Partial<Card> = {}): Card => ({
@@ -86,6 +86,30 @@ describe('snapshots', () => {
       { date: '2026-01-01', introduced: 0, familiar: 0, mastered: 0, score: 3 },
     ];
     expect(snapshotsToApply(local, remote).map((s) => s.score)).toEqual([9, 1]);
+  });
+});
+
+describe('settings', () => {
+  type S = { activePrefs: string[]; travelColors: Record<string, string>; theme: string; sideWidth: number };
+  const local: S = { activePrefs: ['13'], travelColors: { lived: '#111' }, theme: 'washi', sideWidth: 400 };
+  it('takes each setting from whichever device changed it last', () => {
+    // this device changed the colors later; the other device chose the studying prefectures later
+    const remote: S = { activePrefs: ['13', '27'], travelColors: { lived: '#999' }, theme: 'washi', sideWidth: 500 };
+    const r = mergeSettingFields(local, { activePrefs: 100, travelColors: 300 }, remote, { activePrefs: 200, travelColors: 250, sideWidth: 900 }, ['sideWidth']);
+    expect(r.next).toEqual({ activePrefs: ['13', '27'], travelColors: { lived: '#111' }, theme: 'washi', sideWidth: 400 });
+    expect(r.taken).toEqual({ activePrefs: 200 });
+    expect(r.localNewer).toBe(true); // the colors still need uploading
+  });
+  it('keeps local values when the remote copy has no newer change', () => {
+    const r = mergeSettingFields(local, { theme: 50 }, { ...local, theme: 'sumi' }, { theme: 50 });
+    expect(r.next.theme).toBe('washi');
+    expect(r.taken).toEqual({});
+    expect(r.localNewer).toBe(false);
+  });
+  it('a fresh device takes every setting that was ever changed elsewhere', () => {
+    const r = mergeSettingFields(local, {}, { ...local, activePrefs: ['01'], theme: 'sumi' }, { activePrefs: 10, theme: 0 });
+    expect(r.next.activePrefs).toEqual(['01']);
+    expect(r.next.theme).toBe('washi'); // never changed there (time 0): stays this device's own
   });
 });
 

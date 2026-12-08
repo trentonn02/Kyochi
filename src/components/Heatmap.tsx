@@ -20,31 +20,41 @@ export function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] 
 /** weeks of the future shown when due counts are given */
 const FUTURE_WEEKS = 8;
 
+// calendar arithmetic on plain dates (UTC noon, so no time zone or daylight-saving shift can move a day)
+const keyToDate = (k: string) => new Date(`${k}T12:00:00Z`);
+const dateToKey = (d: Date) => d.toISOString().slice(0, 10);
+const addDays = (d: Date, n: number) => new Date(d.getTime() + n * 86_400_000);
+
 /**
  * Anki-style study calendar: one cell per day (columns = weeks, Sunday on top), colored by the number of answers
  * that day. With `due`, the coming weeks are shown too: a day with reviews scheduled is a slightly darker gray than an
  * empty day (just whether there are any; hovering shows how many). Colors follow the chosen palette.
  */
-export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Map<string, number> }) {
+export function Heatmap({ counts, due, center = false }: { counts: Map<string, number>; due?: Map<string, number>; center?: boolean }) {
   const { settings } = useApp();
   const t = useT();
   const [hov, setHov] = useState<{ d: string; n: number; future: boolean; x: number; y: number } | null>(null);
   const ja = settings.lang === 'ja';
-  const today = new Date();
-  today.setHours(12, 0, 0, 0);
-  const todayKey = localDate(today.getTime());
+  // days are study days (time zone + start hour, see day.ts); the calendar itself is laid out on plain dates
+  const todayKey = localDate(Date.now());
+  const today = keyToDate(todayKey);
+  // the calendar starts with the week of the first answer (at most a year back)
+  let first = todayKey;
+  for (const [d, n] of counts) if (n > 0 && d < first) first = d;
   const weeksBack = due ? 52 - FUTURE_WEEKS : 52;
-  const start = new Date(today);
-  start.setDate(start.getDate() - 7 * weeksBack - today.getDay()); // a Sunday
-  const end = new Date(today);
-  if (due) end.setDate(end.getDate() + 7 * FUTURE_WEEKS + (6 - today.getDay())); // through the Saturday
-  const days: { d: string; n: number; future: boolean; col: number; row: number; month: number; date: number }[] = [];
-  for (let i = 0, cur = new Date(start); cur <= end; i++, cur.setDate(cur.getDate() + 1)) {
-    const d = localDate(cur.getTime());
+  const earliest = addDays(today, -7 * weeksBack - today.getUTCDay());
+  const firstDate = keyToDate(first);
+  const start = firstDate > earliest ? addDays(firstDate, -firstDate.getUTCDay()) : earliest; // a Sunday
+  const startKey = dateToKey(firstDate > earliest ? firstDate : earliest); // counting starts here
+  const end = due ? addDays(today, 7 * FUTURE_WEEKS + (6 - today.getUTCDay())) : today; // through the Saturday
+  const days: { d: string; n: number; future: boolean; before: boolean; col: number; row: number; month: number; date: number }[] = [];
+  for (let i = 0, cur = start; cur <= end; i++, cur = addDays(cur, 1)) {
+    const d = dateToKey(cur);
     const future = d > todayKey;
-    days.push({ d, n: future ? due?.get(d) ?? 0 : counts.get(d) ?? 0, future, col: Math.floor(i / 7), row: cur.getDay(), month: cur.getMonth(), date: cur.getDate() });
+    days.push({ d, n: future ? due?.get(d) ?? 0 : counts.get(d) ?? 0, future, before: d < startKey, col: Math.floor(i / 7), row: cur.getUTCDay(), month: cur.getUTCMonth(), date: cur.getUTCDate() });
   }
-  const past = days.filter((x) => !x.future);
+  // "days studied" and streaks count from the first answer on
+  const past = days.filter((x) => !x.future && !x.before);
   const studied = past.filter((x) => x.n > 0);
   const max = Math.max(1, ...past.map((x) => x.n));
   // 4 intensity steps scaled to this learner's busiest day
@@ -94,7 +104,8 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
       <div className="heatmap-scroll">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
           {days
-            .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
+            // month names over each month's first week (and over the first column when it starts mid-month)
+            .filter((x) => x.row === 0 && (x.col > 0 ? x.date <= 7 : x.date <= 21))
             .map((x) => (
               <text key={'m' + x.d} x={L + x.col * C} y={T - 6} className="tick">
                 {monthNames[x.month]}
@@ -107,7 +118,7 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
               </text>
             ) : null
           )}
-          {days.map((x) => (
+          {days.filter((x) => !x.before).map((x) => (
             <rect
               key={x.d}
               x={L + x.col * C}
@@ -133,7 +144,7 @@ export function Heatmap({ counts, due }: { counts: Map<string, number>; due?: Ma
           </div>
         )}
       </div>
-      <div className="heatmap-foot small" style={{ paddingLeft: insetL, paddingRight: insetR }}>
+      <div className="heatmap-foot small" style={center ? undefined : { paddingLeft: insetL, paddingRight: insetR }}>
         <span>{t('daysStudied', { n: studied.length, of: past.length, pct: `${Math.round((studied.length / past.length) * 100)}%` })}</span>
         <span>{t('streakNow', { n: now })}</span>
         <span>{t('streakBest', { n: best })}</span>

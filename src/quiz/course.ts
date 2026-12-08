@@ -5,7 +5,7 @@ import type { Unit } from '../data/types';
 import { Planner, type QuizItem } from './planner';
 
 /** What a study session needs from its question source: one Planner, or a Course of several. */
-export type QuizSource = Pick<Planner, 'summary' | 'next' | 'noteAnswered' | 'options' | 'dailyLimitReached' | 'randomNext'> & { readonly units: Unit[] };
+export type QuizSource = Pick<Planner, 'summary' | 'next' | 'noteAnswered' | 'noteUndone' | 'options' | 'dailyLimitReached' | 'randomNext'> & { readonly units: Unit[] };
 
 type Summary = ReturnType<Planner['summary']>;
 
@@ -59,6 +59,9 @@ export class Course implements QuizSource {
 
   noteAnswered(): void {
     this.current?.noteAnswered();
+  }
+  noteUndone(): void {
+    this.current?.noteUndone();
   }
 
   options(code: string): string[] {

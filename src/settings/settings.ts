@@ -100,6 +100,10 @@ export interface Settings {
   travelNames: boolean;
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
+  /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
+  dayTimeZone: string;
+  /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
+  dayStartHour: number;
   /** settings schema version, for one-time migrations */
   settingsVersion: number;
 }
@@ -191,8 +195,9 @@ export const DEFAULT_SETTINGS: Settings = {
   theme: { preset: 'washi', custom: {} },
   sideWidth: SIDE_WIDTH_DEFAULT,
   lushMenu: false,
-  menuDecor: true,
-  menuTheme: 'oldmap',
+  // a device's first start uses the topographic theme (see merge() for older saved settings)
+  menuDecor: false,
+  menuTheme: 'topo',
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
   studySide: 'right',
@@ -226,6 +231,8 @@ export const DEFAULT_SETTINGS: Settings = {
   travelOutlines: true,
   travelNames: true,
   funFacts: true,
+  dayTimeZone: '',
+  dayStartHour: 0,
   settingsVersion: 3,
 };
 
@@ -244,12 +251,57 @@ export function bootSettings(): Settings {
 
 export async function loadSettings(): Promise<Settings> {
   const s = await getMeta<Partial<Settings>>('settings');
-  return s ? merge(s) : bootSettings();
+  lastSaved = s ? merge(s) : bootSettings();
+  return lastSaved;
 }
 
-export async function saveSettings(s: Settings): Promise<void> {
+// ---- per-setting change times (cloud sync merges settings one setting at a time, newest change wins) ----
+/** When each setting was last changed on this device (or received from another one), epoch ms. */
+export type FieldStamps = Partial<Record<keyof Settings, number>>;
+const LS_FIELD_STAMPS = 'kyouchi.settings.fieldStamps';
+let lastSaved: Settings | null = null;
+
+export function fieldStamps(): FieldStamps {
+  try {
+    const raw = localStorage.getItem(LS_FIELD_STAMPS);
+    return raw ? (JSON.parse(raw) as FieldStamps) : {};
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Change time of every synced setting. A setting changed before per-setting times existed has no time of its own:
+ * if it differs from the default it counts as changed when the settings were last saved (`docStamp`), else never (0).
+ */
+export function effectiveStamps(s: Settings, docStamp: number): FieldStamps {
+  const own = fieldStamps();
+  const out: FieldStamps = {};
+  for (const k of Object.keys(s) as (keyof Settings)[]) {
+    if (LOCAL_ONLY_SETTINGS.includes(k)) continue;
+    out[k] = own[k] ?? (JSON.stringify(s[k]) !== JSON.stringify(DEFAULT_SETTINGS[k]) ? docStamp : 0);
+  }
+  return out;
+}
+
+/**
+ * Save the settings. Each setting that changed gets a change time: now for a local edit, or — for settings received
+ * by cloud sync — the time it was changed on the other device (`remote`).
+ */
+export async function saveSettings(s: Settings, remote?: FieldStamps): Promise<void> {
+  const prev = lastSaved ?? bootSettings();
+  const stamps = fieldStamps();
+  const now = Date.now();
+  let changed = false;
+  for (const k of Object.keys(s) as (keyof Settings)[]) {
+    if (JSON.stringify(s[k]) === JSON.stringify(prev[k])) continue;
+    stamps[k] = remote?.[k] ?? now;
+    changed = true;
+  }
+  lastSaved = s;
   try {
     localStorage.setItem(LS_KEY, JSON.stringify(s));
+    if (changed) localStorage.setItem(LS_FIELD_STAMPS, JSON.stringify(stamps));
   } catch {
     /* ignore */
   }
@@ -275,8 +327,11 @@ function merge(s: Partial<Settings>): Settings {
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
-    // before themes were presets: the Lush Menu and old-map toggles (old map was on by default)
-    menuTheme: isMenuTheme(s.menuTheme) ? s.menuTheme : s.lushMenu ? 'lush' : s.menuDecor === false ? 'paper' : 'oldmap',
+    dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
+    dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
+    // a removed theme (old map, ukiyo-e, sumi-e) becomes the default; settings from before themes were presets
+    // follow their Lush Menu toggle
+    menuTheme: isMenuTheme(s.menuTheme) ? s.menuTheme : s.menuTheme == null && s.lushMenu ? 'lush' : DEFAULT_SETTINGS.menuTheme,
   };
   const v = s.settingsVersion ?? 1;
   // v1/v2 → v3: terrain default is now 5× (users still on an old default — ×14 or ×10 — move to it),
@@ -296,5 +351,5 @@ function merge(s: Partial<Settings>): Settings {
 
 /** Switch the main-menu theme, keeping the older lushMenu / menuDecor flags in step (other devices on older versions). */
 export function withMenuTheme(s: Settings, menuTheme: MenuTheme): Settings {
-  return { ...s, menuTheme, lushMenu: menuTheme === 'lush', menuDecor: menuTheme === 'oldmap' };
+  return { ...s, menuTheme, lushMenu: menuTheme === 'lush', menuDecor: false };
 }

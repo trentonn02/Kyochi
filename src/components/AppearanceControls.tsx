@@ -1,6 +1,6 @@
 import { useApp, useT } from '../app/context';
 import { DEFAULT_MENU_LOOK, SHELF_RANGE, TERRAIN_DEFAULT, TERRAIN_RANGE, THICKNESS_DEFAULT, THICKNESS_RANGE, withMenuTheme, type MenuLook, type MenuPreset } from '../settings/settings';
-import { MENU_THEMES, THEME_SWATCH, themeStyle } from '../three/menuThemes';
+import { isMenuTheme, MENU_THEMES, THEME_SWATCH, themeStyle } from '../three/menuThemes';
 import { play } from '../sound/sound';
 import { DEFAULT_BORDER_OPACITY, DEFAULT_OCEAN, DEFAULT_SHALLOW, LAKE_DEFAULT, OCEAN_HORIZON } from '../three/JapanRelief';
 import { resolveTheme } from '../theme/theme';
@@ -22,7 +22,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
   const look = settings.menuLook;
   const lush = settings.menuTheme === 'lush';
   const mode = lush ? 'lush' : 'paper';
-  // ukiyo-e / night / sumi-e / topographic bring their own colors: the color settings below don't apply to them
+  // night / topographic bring their own colors: the color settings below don't apply to them
   const fixed = !!themeStyle(settings.menuTheme);
   const setLook = (patch: Partial<MenuLook>) => setSettings({ ...settings, menuLook: { ...look, ...patch } });
   const unset = (k: keyof MenuLook) => {
@@ -145,7 +145,7 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           items={settings.savedMenuLooks.map((p) => ({ name: p.name, value: p.look }))}
           current={() => ({ lushMenu: lush, menuTheme: settings.menuTheme, terrainExaggeration: settings.terrainExaggeration, islandThickness: settings.islandThickness, menuLook: { ...look } })}
           onChange={(items) => setSettings({ ...settings, savedMenuLooks: items.map((i) => ({ name: i.name, look: i.value })) })}
-          onApply={(p) => setSettings({ ...withMenuTheme(settings, p.menuTheme ?? (p.lushMenu ? 'lush' : 'paper')), terrainExaggeration: p.terrainExaggeration, islandThickness: p.islandThickness, menuLook: { ...DEFAULT_MENU_LOOK, ...p.menuLook } })}
+          onApply={(p) => setSettings({ ...withMenuTheme(settings, isMenuTheme(p.menuTheme) ? p.menuTheme : p.lushMenu ? 'lush' : 'paper'), terrainExaggeration: p.terrainExaggeration, islandThickness: p.islandThickness, menuLook: { ...DEFAULT_MENU_LOOK, ...p.menuLook } })}
           swatches={(p) => {
             const m = p.lushMenu ? 'lush' : 'paper';
             return [p.menuLook.land ?? LAND_DEFAULT[m], p.menuLook.side ?? SIDE_DEFAULT[m], p.menuLook.sky ?? (p.lushMenu ? OCEAN_HORIZON : paperSky), ...(p.lushMenu ? [p.menuLook.ocean ?? DEFAULT_OCEAN] : [])];

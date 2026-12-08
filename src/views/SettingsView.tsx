@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { deviceTimeZone, nextDayStart } from '../srs/day';
 import { isDesktop, openDataFolder, progressFilePath, saveProgressFile } from '../desktop/desktop';
 import { checkForUpdates, currentVersion, installUpdate, useUpdates } from '../desktop/updates';
 import { useApp, useT } from '../app/context';
@@ -294,6 +295,10 @@ export function SettingsView() {
             <SyncPanel />
           </Group>
 
+          <Group title={t('dayTitle')}>
+            <DayStartSetting />
+          </Group>
+
           {isDesktop && (
             <Group title={t('updates')}>
               <UpdatesPanel autoCheck={settings.autoCheckUpdates} onAutoCheck={(v) => set('autoCheckUpdates', v)} />
@@ -581,6 +586,57 @@ function DesktopFile({ onMsg }: { onMsg: (m: string) => void }) {
       </div>
       <p className="muted small">{t('progressFileNote')}</p>
     </div>
+  );
+}
+
+/** "Asia/Tokyo · JST (UTC+9)": a zone with its short name and current offset. */
+function zoneLabel(z: string): string {
+  const part = (style: 'short' | 'shortOffset') => {
+    try {
+      return new Intl.DateTimeFormat('en-US', { timeZone: z, timeZoneName: style }).formatToParts(Date.now()).find((p) => p.type === 'timeZoneName')?.value ?? '';
+    } catch {
+      return '';
+    }
+  };
+  const short = part('short'), off = part('shortOffset').replace('GMT', 'UTC');
+  const abbr = z === 'Asia/Tokyo' ? 'JST' : short && !/^(GMT|UTC)/.test(short) ? short : '';
+  return `${z.replace(/_/g, ' ')}${abbr ? ` · ${abbr}` : ''}${off ? ` (${off === 'UTC' ? 'UTC±0' : off})` : ''}`;
+}
+
+/** Time zone and hour at which the study day starts (daily limits reset, "today" moves on). Synced between devices. */
+function DayStartSetting() {
+  const { settings, setSettings } = useApp();
+  const t = useT();
+  const device = deviceTimeZone();
+  // Tokyo and UTC first, then every zone the browser knows (labels built once)
+  const zones = useMemo(() => {
+    const all: string[] = (Intl as any).supportedValuesOf?.('timeZone') ?? ['UTC', 'Asia/Tokyo', device];
+    return [...new Set(['Asia/Tokyo', 'UTC', ...all])].map((z) => [z, zoneLabel(z)] as const);
+  }, [device]);
+  const hh = (h: number) => `${h}:00`;
+  return (
+    <>
+      <Row label={t('dayTimeZone')}>
+        <select className="select" value={settings.dayTimeZone} onChange={(e) => setSettings({ ...settings, dayTimeZone: e.target.value })}>
+          <option value="">{t('dayTzDevice', { tz: zoneLabel(device) })}</option>
+          {zones.map(([z, label]) => (
+            <option key={z} value={z}>
+              {label}
+            </option>
+          ))}
+        </select>
+      </Row>
+      <Row label={t('dayStartHour')}>
+        <select className="select" value={settings.dayStartHour} onChange={(e) => setSettings({ ...settings, dayStartHour: Number(e.target.value) })}>
+          {Array.from({ length: 24 }, (_, h) => (
+            <option key={h} value={h}>
+              {hh(h)}
+            </option>
+          ))}
+        </select>
+      </Row>
+      <p className="muted small">{t('dayNote', { at: new Date(nextDayStart()).toLocaleString(settings.lang === 'ja' ? 'ja-JP' : 'en-US', { weekday: 'short', hour: 'numeric', minute: '2-digit' }) })}</p>
+    </>
   );
 }
 

@@ -17,6 +17,7 @@ import {
   signOut as fbSignOut,
 } from 'firebase/auth';
 import {
+  arrayRemove,
   arrayUnion,
   collection,
   doc,
@@ -33,13 +34,14 @@ import {
   type Firestore,
 } from 'firebase/firestore';
 import { fb } from './firebase';
-import { cardTime, cardsToApply, combineNotes, logKey, logsByDay, logsToAdd, snapshotsToApply } from './merge';
+import { cardTime, cardsToApply, combineNotes, logKey, logsByDay, logsToAdd, mergeSettingFields, snapshotsToApply } from './merge';
 import { deviceId, emitRemoteSettings, isSyncedMetaKey, progressStore, quietly, saveStamps, stamps, type AccountState, type SyncUser } from './sync';
-import { addLogs, clearAll, deleteMeta, getAllCards, getAllLogs, getMeta, getMetaKeys, getSnapshots, putCards, putSnapshots, setMeta, type Snapshot } from '../storage/store';
+import { addLogs, clearAll, deleteMeta, getAllCards, getAllLogs, getMeta, getMetaKeys, getSnapshots, putCards, putSnapshots, setMeta, UNDONE_LOGS_KEY, type Snapshot } from '../storage/store';
 import { localDate } from '../srs/progress';
+import { calendarDate } from '../srs/day';
 import type { Card, ReviewLog } from '../srs/types';
 import { OTHERS_KEY, ownStudyTime, reloadStudyTime, setOtherStudyTime, type StudyTime } from '../stats/studyTime';
-import { bootSettings, LOCAL_ONLY_SETTINGS, normalizeSettings, saveSettings, type Settings } from '../settings/settings';
+import { bootSettings, effectiveStamps, LOCAL_ONLY_SETTINGS, normalizeSettings, saveSettings, type FieldStamps, type Settings } from '../settings/settings';
 
 const COLLS = ['cards', 'logs', 'snaps', 'meta', 'time'] as const;
 type Coll = (typeof COLLS)[number];
@@ -91,13 +93,32 @@ function syncedSettings(s: Settings): Partial<Settings> {
   return out;
 }
 
-async function applyRemoteSettings(remote: Partial<Settings>): Promise<void> {
-  const current = (await getMeta<Settings>('settings')) ?? bootSettings();
+/** Settings from an older app version (one change time for the whole document): take all of them. */
+async function applyRemoteSettings(remote: Partial<Settings>, at: number): Promise<void> {
+  const current = normalizeSettings((await getMeta<Partial<Settings>>('settings')) ?? bootSettings());
   const keep: Partial<Settings> = {};
   for (const k of LOCAL_ONLY_SETTINGS) (keep as any)[k] = (current as any)[k];
   const merged = normalizeSettings({ ...current, ...remote, ...keep });
-  await saveSettings(merged);
+  const times: FieldStamps = {};
+  for (const k of Object.keys(merged) as (keyof Settings)[]) times[k] = at;
+  await saveSettings(merged, times);
   emitRemoteSettings(merged);
+}
+
+/**
+ * Settings with a change time per setting: each one takes whichever side changed it last, so e.g. the studying
+ * prefectures chosen on one device and the travel-log colors chosen on another both survive.
+ * Returns true when this device has changes the cloud copy lacks (it then uploads its merged copy).
+ */
+async function applyRemoteSettingsByField(remote: Partial<Settings>, times: Record<string, number>, docStamp: number): Promise<boolean> {
+  const current = normalizeSettings((await getMeta<Partial<Settings>>('settings')) ?? bootSettings());
+  const { next, taken, localNewer } = mergeSettingFields(current, effectiveStamps(current, docStamp), remote, times, LOCAL_ONLY_SETTINGS);
+  if (Object.keys(taken).length) {
+    const merged = normalizeSettings(next);
+    await saveSettings(merged, taken);
+    emitRemoteSettings(merged);
+  }
+  return localNewer;
 }
 
 async function eraseLocal(): Promise<void> {
@@ -150,8 +171,10 @@ export async function syncOnce(uid: string, acc: AccountState): Promise<void> {
       progressChanged = true;
     }
   }
+  // answers undone on this device: never pulled back in (they may have been uploaded before the undo)
+  const undone = (await getMeta<ReviewLog[]>(UNDONE_LOGS_KEY)) ?? [];
   if (pulled.logs.length) {
-    const localKeys = new Set((await getAllLogs()).map(logKey));
+    const localKeys = new Set([...(await getAllLogs()).map(logKey), ...undone.map(logKey)]);
     const remote = pulled.logs.flatMap((d) => (Array.isArray(d.data.entries) ? (d.data.entries as ReviewLog[]) : []));
     const add = logsToAdd(localKeys, remote);
     if (add.length) {
@@ -179,9 +202,17 @@ export async function syncOnce(uid: string, acc: AccountState): Promise<void> {
     if (!isSyncedMetaKey(m.key) || typeof m.updatedAt !== 'number') continue;
     const key = m.key;
     const mine = stamps[key];
+    const fields = (d.data as { fields?: unknown }).fields;
+    if (key === 'settings' && !m.deleted && m.value && typeof m.value === 'object' && fields && typeof fields === 'object') {
+      // merged setting by setting (see applyRemoteSettingsByField)
+      const localNewer = await quietly(() => applyRemoteSettingsByField(m.value as Partial<Settings>, fields as Record<string, number>, mine ?? 0));
+      if (localNewer) stamps[key] = Date.now(); // upload the merged copy below
+      else if (mine == null) stamps[key] = m.updatedAt;
+      continue;
+    }
     if (mine != null && m.updatedAt <= mine) continue; // our edit is newer (it gets uploaded below)
     if (key === 'settings') {
-      if (!m.deleted && m.value && typeof m.value === 'object') await quietly(() => applyRemoteSettings(m.value as Partial<Settings>));
+      if (!m.deleted && m.value && typeof m.value === 'object') await quietly(() => applyRemoteSettings(m.value as Partial<Settings>, m.updatedAt!));
       stamps[key] = m.updatedAt;
     } else {
       const local = await getMeta<string>(key);
@@ -214,8 +245,14 @@ export async function syncOnce(uid: string, acc: AccountState): Promise<void> {
   const t = serverTimestamp();
   for (const c of await getAllCards()) if (cardTime(c) >= since) ops.push((b) => b.set(doc(fs, 'users', uid, 'cards', c.id), { ...c, _t: t }));
   const logs = (await getAllLogs()).filter((l) => l.ts >= since);
-  for (const [day, entries] of logsByDay(logs, localDate))
+  for (const [day, entries] of logsByDay(logs, calendarDate))
     ops.push((b) => b.set(doc(fs, 'users', uid, 'logs', day), { entries: arrayUnion(...entries), _t: t }, { merge: true }));
+  // undone answers that may already have been uploaded: remove them in the cloud too (once each). Queued after the
+  // additions, so a day document that gets both ends up without them.
+  const removed = new Set(acc.removedLogs ?? []);
+  const toRemove = since ? undone.filter((l) => !removed.has(logKey(l))) : [];
+  for (const [day, entries] of logsByDay(toRemove, calendarDate))
+    ops.push((b) => b.set(doc(fs, 'users', uid, 'logs', day), { entries: arrayRemove(...entries), _t: t }, { merge: true }));
   const fromDay = since ? localDate(since) : '';
   for (const s of await getSnapshots()) if (s.date >= fromDay) ops.push((b) => b.set(doc(fs, 'users', uid, 'snaps', s.date), { ...s, _t: t }));
   const own = await ownStudyTime();
@@ -224,12 +261,21 @@ export async function syncOnce(uid: string, acc: AccountState): Promise<void> {
   for (const [key, at] of Object.entries(stamps)) {
     if (!isSyncedMetaKey(key) || at < since) continue;
     let value = await getMeta<unknown>(key);
-    if (key === 'settings' && value && typeof value === 'object') value = syncedSettings(value as Settings);
-    ops.push((b) => b.set(doc(fs, 'users', uid, 'meta', key), { key, value: value ?? null, deleted: value === undefined, updatedAt: at, _t: t }));
+    // settings also carry each setting's change time (`fields`), so devices merge them one setting at a time
+    let extra = {};
+    if (key === 'settings' && value && typeof value === 'object') {
+      const full = normalizeSettings(value as Partial<Settings>);
+      extra = { fields: effectiveStamps(full, at) };
+      value = syncedSettings(full);
+    }
+    ops.push((b) => b.set(doc(fs, 'users', uid, 'meta', key), { key, value: value ?? null, deleted: value === undefined, updatedAt: at, ...extra, _t: t }));
   }
   await commit(fs, ops);
   acc.pushedAt = startedAt;
   acc.timeHash = ownHash;
+  // remember which undone answers have been removed in the cloud (only those still on the local list)
+  const stillUndone = new Set(undone.map(logKey));
+  acc.removedLogs = [...removed, ...toRemove.map(logKey)].filter((k) => stillUndone.has(k));
 }
 
 /** Erase all learning progress in the cloud and tell the other devices to do the same. Notes/settings stay. */

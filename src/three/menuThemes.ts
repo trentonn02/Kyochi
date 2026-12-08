@@ -1,13 +1,13 @@
 // Main-menu themes. Exactly one is active (Settings.menuTheme).
 //   paper  — the plain paper table (user colors apply)
-//   oldmap — paper + 古地図 decoration (user colors apply)
 //   lush   — green islands in an animated sea (user colors apply)
-//   ukiyo / night / sumi / topo — complete looks with their own fixed colors: while one of them is on, the user's
-//   main-menu colors are ignored (they are kept, and apply again when switching back to paper / oldmap / lush).
+//   night / topo — complete looks with their own fixed colors: while one of them is on, the user's main-menu colors
+//   are ignored (they are kept, and apply again when switching back to paper / lush).
+// Removed themes (old map, ukiyo-e, sumi-e) saved on any device fall back to the default (see settings.ts).
 import type { ReliefColors } from './JapanRelief';
 
-export type MenuTheme = 'paper' | 'oldmap' | 'lush' | 'ukiyo' | 'night' | 'sumi' | 'topo';
-export const MENU_THEMES: MenuTheme[] = ['paper', 'oldmap', 'lush', 'ukiyo', 'night', 'sumi', 'topo'];
+export type MenuTheme = 'paper' | 'lush' | 'night' | 'topo';
+export const MENU_THEMES: MenuTheme[] = ['topo', 'paper', 'lush', 'night'];
 export const isMenuTheme = (v: unknown): v is MenuTheme => typeof v === 'string' && (MENU_THEMES as string[]).includes(v);
 
 /** A fixed look for the 3D map (see JapanRelief.setTheme). */
@@ -35,19 +35,6 @@ export interface ThemeStyle {
 }
 
 const STYLES: Partial<Record<MenuTheme, ThemeStyle>> = {
-  // 浮世絵: Prussian-blue sea lightening toward the coasts (bokashi), cream land, indigo outlines, vermilion accents
-  ukiyo: {
-    sea: true,
-    stops: ['#efe2bf', '#f0e4c3', '#e9dcb3', '#d9d09f', '#bfc08f', '#9aa47e', '#7d8a72', '#cfd3d2', '#ffffff'],
-    colors: { ocean: '#1d4a78', shallow: '#5d8fb5', shelfKm: 22, sky: '#efe4c8', lake: '#4d7fa8', borderOpacity: 0.7 },
-    walls: ['#4b4636', '#2c3f5c', '#1d4a78'],
-    border: '#1f2d4d',
-    hover: '#c9452c',
-    light: { sky: '#fff8e8', ground: '#d9cfb4', hemi: 1.55, sun: '#fff1d8', sunI: 1.6, exposure: 1.02 },
-    floorShadow: 0,
-    sheen: 0.06,
-    flat: { land: '#f0e4c3', sea: '#1d4a78' },
-  },
   // 夜景: dark land and sea under moonlight; every town glows by its population
   night: {
     sea: true,
@@ -61,19 +48,6 @@ const STYLES: Partial<Record<MenuTheme, ThemeStyle>> = {
     sheen: 0.07,
     cityLights: '#ffd38a',
     flat: { land: '#1d2430', sea: '#08111f' },
-  },
-  // 墨絵: ink-wash grays on paper, darker on the mountains; the only color is vermilion
-  sumi: {
-    sea: false,
-    stops: ['#eeebe4', '#ebe8e0', '#dcd9d1', '#c6c3bb', '#a9a59e', '#88847e', '#6a6661', '#4f4c48', '#3c3a37'],
-    colors: { shelfKm: 0, lake: '#d5d7d6', borderOpacity: 0.45 },
-    walls: ['#8f8b85', '#bdb9b2', '#dedad3'],
-    border: '#34322f',
-    hover: '#b8432f',
-    light: { sky: '#ffffff', ground: '#dad7d0', hemi: 1.35, sun: '#ffffff', sunI: 2.1, exposure: 1.04 },
-    floorShadow: 0.12,
-    sheen: 0.2,
-    flat: { land: '#ebe8e0', sea: '#f3f1ec' },
   },
   // 地形図: survey-map elevation tints with contour lines on a pale blue sea
   topo: {
@@ -91,7 +65,7 @@ const STYLES: Partial<Record<MenuTheme, ThemeStyle>> = {
   },
 };
 
-/** The fixed look of a theme, or null for the themes that follow the user's colors (paper, oldmap, lush). */
+/** The fixed look of a theme, or null for the themes that follow the user's colors (paper, lush). */
 export function themeStyle(t: MenuTheme): ThemeStyle | null {
   return STYLES[t] ?? null;
 }
@@ -100,10 +74,7 @@ export const hasSea = (t: MenuTheme): boolean => t === 'lush' || !!STYLES[t]?.se
 /** Swatches for the theme picker. */
 export const THEME_SWATCH: Record<MenuTheme, [string, string, string]> = {
   paper: ['#f6f2e9', '#e3e2c9', '#c8bb9c'],
-  oldmap: ['#f3ecdc', '#e6c878', '#c0392b'],
   lush: ['#3f8199', '#9cc082', '#6b9459'],
-  ukiyo: ['#1d4a78', '#f0e4c3', '#c9452c'],
   night: ['#08111f', '#1d2430', '#ffd38a'],
-  sumi: ['#f3f1ec', '#88847e', '#3c3a37'],
   topo: ['#dcecf3', '#dcebad', '#dcae78'],
 };

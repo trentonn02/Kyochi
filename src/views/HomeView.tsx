@@ -10,7 +10,7 @@ import { mix, resolveTheme } from '../theme/theme';
 import { play } from '../sound/sound';
 import { AppearanceControls, LAND_DEFAULT } from '../components/AppearanceControls';
 import { isTouch, usePhone } from '../app/install';
-import { HomeDecorBack, HomeDecorClouds, HomeSeal, ThemeDecor } from '../components/HomeDecor';
+import { ThemeDecor } from '../components/HomeDecor';
 import { hasSea, themeStyle } from '../three/menuThemes';
 
 export function HomeView({ active = true }: { active?: boolean }) {
@@ -193,16 +193,11 @@ export function HomeView({ active = true }: { active?: boolean }) {
       )}
       <div className="home-intro">
         <h1 className="home-title">
-          <span className="ja">
-            郷知
-            {(mt === 'oldmap' || mt === 'ukiyo' || mt === 'sumi') && <HomeSeal />}
-          </span>
+          <span className="ja">郷知</span>
           <span className="en">{settings.lang === 'ja' ? '日本の市区町村を覚える地図帳' : 'An atlas of Japan’s municipalities'}</span>
         </h1>
         <p className="home-hint">{t('homeHint')}</p>
       </div>
-      {mt === 'oldmap' && <HomeDecorBack />}
-      {mt === 'oldmap' && <HomeDecorClouds />}
       <ThemeDecor theme={mt} />
       {phone ? (
         <HomeMap2D selected={picked} onHover={(pref, c) => setHover(pref && c ? { pref, x: c.x, y: c.y } : null)} onPick={pick2d} />

@@ -8,7 +8,7 @@ import { TravelLogView } from '../views/TravelLogView';
 import { SettingsView } from '../views/SettingsView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
-import { isDesktop } from '../desktop/desktop';
+import { isDesktop, toggleFullscreen } from '../desktop/desktop';
 import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
 export function App() {
@@ -47,6 +47,16 @@ export function App() {
     const id = window.setTimeout(() => void checkForUpdates(true), 4000);
     return () => clearTimeout(id);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  // F11 = fullscreen, on every screen
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (e.key !== 'F11' || e.repeat) return;
+      e.preventDefault();
+      toggleFullscreen().catch((err) => console.warn('Kyōchi: fullscreen not available', err));
+    };
+    window.addEventListener('keydown', on);
+    return () => window.removeEventListener('keydown', on);
+  }, []);
   return (
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
@@ -95,6 +105,11 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
         <div className="nav-now" aria-live="polite">
           {ind!.random && <span className="nav-now-mode">{t('randomMode')}</span>}
           <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
+          {ind!.cap != null && (
+            <span className="nav-now-cap" title={t('dailyCapTitle')}>
+              {Math.floor(ind!.cap * 100)}%
+            </span>
+          )}
         </div>
       )}
       <nav>

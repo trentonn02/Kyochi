@@ -30,6 +30,8 @@ export interface AccountState {
   timeHash: string; // own study-time record as last uploaded
   resetSeen: number | null; // last "erase everything" (resetAt) this device has applied; null = never synced
   lastSync: number | null;
+  /** undone answers already removed from the cloud review log (logKey) */
+  removedLogs?: string[];
 }
 
 const LS_USER = 'kyouchi.sync.user';

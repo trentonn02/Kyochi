@@ -86,12 +86,6 @@ export function TypedAnswer({ unit, done, onDone, onNext }: { unit: Unit; done: 
       ) : (
         !done && <div className="muted small">{t('typeHint')}</div>
       )}
-      {!done && (
-        <div className="attempts" aria-hidden>
-          <i className={attempt >= 1 ? 'used' : ''} />
-          <i className={attempt >= 2 ? 'used' : ''} />
-        </div>
-      )}
     </div>
   );
 }

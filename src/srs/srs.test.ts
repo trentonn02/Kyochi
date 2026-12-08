@@ -81,6 +81,31 @@ describe('scheduler', () => {
     expect(c.streak).toBe(0);
   });
 
+  it('a forgotten place that was well learned recovers faster, unless it lay dormant', () => {
+    // a card in long-term memory (stability ≥ 30 days)
+    let c = newCard('12204', 'locate', T0);
+    for (let i = 0; i < 9; i++) c = applyReview(c, 3, i === 0 ? T0 : c.due);
+    expect(c.stability).toBeGreaterThanOrEqual(30);
+    expect(c.peakStability).toBe(c.stability);
+    // a fresh card that lapses after its first real review (never well learned)
+    let weak = newCard('12205', 'locate', T0);
+    weak = applyReview(weak, 3, T0);
+    weak = applyReview(weak, 3, T0 + 600_000);
+
+    const relearn = (x: typeof c, at: number) => applyReview(applyReview(x, 1, at), 3, at + 10 * 60_000);
+    const quick = relearn(c, c.due); // missed on time: forgotten while still being reviewed
+    const late = relearn(c, c.lastReview! + Math.max(60, 2 * c.intervalDays + 1) * DAY); // after a long dormant gap
+    const plain = relearn(weak, weak.due);
+
+    expect(quick.state).toBe('review');
+    expect(quick.recoverFrom).toBeUndefined();
+    expect(quick.stability).toBeCloseTo(c.stability * 0.35, 5);
+    expect(quick.intervalDays).toBeGreaterThan(late.intervalDays);
+    expect(late.stability).toBeLessThan(c.stability * 0.35); // dormant: no head start
+    expect(plain.stability).toBeLessThan(10 * 0.35); // never well learned: no head start
+    expect(quick.peakStability).toBe(c.peakStability); // the best stability is remembered
+  });
+
   it('tracks counters', () => {
     let c = newCard('x', 'recognize', T0);
     c = applyReview(c, 1, T0);

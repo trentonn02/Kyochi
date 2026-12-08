@@ -794,8 +794,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   }
 
   /**
-   * Main-menu theme with fixed colors (ukiyo-e, night, sumi-e, topographic), or null for the themes that follow the
-   * user's colors (paper / old map / lush). Applied live: palette, sea, walls, sky, lights, borders, contours, lights.
+   * Main-menu theme with fixed colors (night, topographic), or null for the themes that follow the
+   * user's colors (paper / lush). Applied live: palette, sea, walls, sky, lights, borders, contours, lights.
    */
   setTheme(style: ThemeStyle | null) {
     this.style = style;

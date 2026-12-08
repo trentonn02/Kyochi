@@ -166,110 +166,10 @@
   transition: opacity 0.25s ease 0.15s;
 }
 
-/* ---------- old-map decoration (古地図): washi, gold flecks, 青海波, 金雲, 落款 ---------- */
-.home-decor {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-/* 青海波: drawn two-tone, then made very faint; stronger toward the edges, almost gone behind the islands */
-.decor-waves {
-  position: absolute;
-  inset: 0;
-  --w1: var(--paper);
-  --w2: #2f5f7a;
-  background-image:
-    radial-gradient(circle at 100% 150%, var(--w1) 24%, var(--w2) 24%, var(--w2) 26%, var(--w1) 26%, var(--w1) 36%, var(--w2) 36%, var(--w2) 38%, transparent 38%, transparent),
-    radial-gradient(circle at 0 150%, var(--w1) 24%, var(--w2) 24%, var(--w2) 26%, var(--w1) 26%, var(--w1) 36%, var(--w2) 36%, var(--w2) 38%, transparent 38%, transparent),
-    radial-gradient(circle at 50% 100%, var(--w2) 10%, var(--w1) 10%, var(--w1) 23%, var(--w2) 23%, var(--w2) 25%, var(--w1) 25%, var(--w1) 43%, var(--w2) 43%, var(--w2) 45%, var(--w1) 45%, var(--w1) 63%, var(--w2) 63%, var(--w2) 65%, transparent 65%, transparent),
-    radial-gradient(circle at 100% 50%, var(--w2) 5%, var(--w1) 5%, var(--w1) 15%, var(--w2) 15%, var(--w2) 17%, var(--w1) 17%, var(--w1) 29%, var(--w2) 29%, var(--w2) 31%, var(--w1) 31%, var(--w1) 44%, var(--w2) 44%, var(--w2) 46%, transparent 46%, transparent),
-    radial-gradient(circle at 0 50%, var(--w2) 5%, var(--w1) 5%, var(--w1) 15%, var(--w2) 15%, var(--w2) 17%, var(--w1) 17%, var(--w1) 29%, var(--w2) 29%, var(--w2) 31%, var(--w1) 31%, var(--w1) 44%, var(--w2) 44%, var(--w2) 46%, transparent 46%, transparent);
-  background-color: var(--w1);
-  background-size: 64px 32px;
-  opacity: 0.075;
-  -webkit-mask-image: radial-gradient(ellipse 70% 65% at 58% 52%, rgba(0, 0, 0, 0.25), #000 80%);
-  mask-image: radial-gradient(ellipse 70% 65% at 58% 52%, rgba(0, 0, 0, 0.25), #000 80%);
-}
-/* washi fibers + 金砂子, and gently aged edges */
-.decor-paper {
-  position: absolute;
-  inset: 0;
-  background-size: 480px 480px, 100% 100%;
-  background-repeat: repeat, no-repeat;
-  opacity: 0.7;
-}
-.home-decor::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(120, 90, 40, 0.13) 100%);
-}
-
-/* 金雲: drifting slowly along the edges, above the map but never in the way of it */
-.home-clouds {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  overflow: hidden;
-}
+/* themes with decoration layers: the title and hint stay above them */
 .home.decor .home-intro,
 .home.decor .relief-help {
   z-index: 3;
-}
-.kin-cloud {
-  position: absolute;
-  opacity: 0.82;
-  filter: drop-shadow(0 2px 3px rgba(120, 90, 30, 0.18));
-  animation: kin-drift 90s ease-in-out infinite alternate;
-}
-.kin-cloud.kc-1 {
-  width: min(34vw, 460px);
-  right: -7%;
-  top: 15%;
-}
-.kin-cloud.kc-2 {
-  width: min(40vw, 540px);
-  left: -10%;
-  bottom: 10%;
-  animation-duration: 110s;
-  animation-delay: -40s;
-}
-.kin-cloud.kc-3 {
-  width: min(30vw, 400px);
-  right: -8%;
-  bottom: 16%;
-  opacity: 0.6;
-  animation-duration: 130s;
-  animation-delay: -70s;
-}
-@keyframes kin-drift {
-  from {
-    transform: translateX(-3vw);
-  }
-  to {
-    transform: translateX(3vw);
-  }
-}
-:root[data-anim='reduced'] .kin-cloud {
-  animation: none;
-}
-/* phones (flat 2D map): bigger clouds, clear of the title and hint */
-.home.flat .kin-cloud.kc-1 {
-  width: 52vw;
-  top: 27%;
-}
-.home.flat .kin-cloud.kc-2 {
-  width: 62vw;
-  bottom: 9%;
-}
-.home.flat .kin-cloud.kc-3 {
-  width: 48vw;
-  bottom: 24%;
-}
-.home.sea .kin-cloud {
-  opacity: 0.9;
 }
 
 /* main-menu theme picker (Appearance): one card per theme, with a three-color swatch */
@@ -333,38 +233,6 @@
   position: absolute;
 }
 
-/* 浮世絵: indigo bokashi band at the top, a vermilion sun, a great wave in the corner, print grain */
-.uk-bokashi {
-  inset: 0;
-  background: linear-gradient(to bottom, rgba(16, 36, 72, 0.62), rgba(16, 36, 72, 0) 17%), linear-gradient(to top, rgba(16, 36, 72, 0.35), rgba(16, 36, 72, 0) 12%);
-}
-.uk-sun {
-  width: min(12vmin, 110px);
-  aspect-ratio: 1;
-  right: 9%;
-  bottom: 20%;
-  border-radius: 50%;
-  background: radial-gradient(circle at 42% 40%, #d9563a, #c03f27 70%, #a93520);
-  box-shadow: 0 0 0 1px rgba(80, 20, 10, 0.25);
-  opacity: 0.92;
-}
-.uk-wave {
-  left: 0;
-  bottom: 0;
-  width: min(42vw, 540px);
-  height: auto;
-  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.18));
-}
-.uk-grain {
-  inset: 0;
-  background-size: 100% 100%;
-  mix-blend-mode: multiply;
-  opacity: 0.35;
-}
-.home.theme-ukiyo .home-hint {
-  border-left-color: #c9452c;
-}
-
 /* 夜景: a band of stars at the top, the moon, darker edges */
 .nt-stars {
   inset: 0 0 auto 0;
@@ -401,53 +269,6 @@
   inset: 0;
   background: radial-gradient(ellipse at 50% 55%, transparent 55%, rgba(0, 2, 10, 0.5) 100%);
 }
-
-/* 墨絵: washi, one faint ensō, ink bleeding in at the edges, mist drifting over the map's edges */
-.sm-paper {
-  inset: 0;
-  background-size: 100% 100%;
-  opacity: 0.8;
-}
-.sm-enso {
-  width: min(36vmin, 340px);
-  right: 6%;
-  bottom: 8%;
-  opacity: 0.07;
-}
-.sm-bleed {
-  inset: 0;
-  background: radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(40, 38, 34, 0.14) 100%);
-}
-.sm-mist {
-  border-radius: 50%;
-  background: radial-gradient(ellipse at 50% 50%, rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0) 70%);
-  filter: blur(6px);
-  animation: kin-drift 80s ease-in-out infinite alternate;
-}
-.sm-mist.m1 {
-  width: 55vw;
-  height: 22vh;
-  left: -14vw;
-  bottom: 6%;
-}
-.sm-mist.m2 {
-  width: 48vw;
-  height: 18vh;
-  right: -12vw;
-  top: 18%;
-  animation-duration: 100s;
-  animation-delay: -30s;
-}
-.sm-mist.m3 {
-  width: 40vw;
-  height: 14vh;
-  right: 4vw;
-  bottom: 22%;
-  opacity: 0.7;
-  animation-duration: 120s;
-  animation-delay: -60s;
-}
-:root[data-anim='reduced'] .sm-mist,
 :root[data-anim='reduced'] .nt-stars {
   animation: none;
 }
@@ -495,20 +316,6 @@
 .home.theme-topo .home-intro {
   left: 48px;
   top: 40px;
-}
-
-/* 落款: the seal beside the title */
-.home-title .ja {
-  display: inline-flex;
-  align-items: flex-end;
-}
-.home-seal {
-  width: 36px;
-  height: 36px;
-  margin: 0 0 6px 2px;
-  transform: rotate(-4deg);
-  opacity: 0.92;
-  flex: none;
 }
 
 /* ================= PREFECTURE ================= */
@@ -848,6 +655,14 @@
   color: var(--ink-soft);
   letter-spacing: 0.08em;
 }
+/* "(updates in 5 hours)" after 復習待ち: when the study day rolls over */
+.stat-sub {
+  margin-left: 6px;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
 .lobby-bar {
   height: 3px;
   background: var(--line-soft);
@@ -1029,6 +844,31 @@
 }
 .feedback.ng .fb-verdict {
   color: var(--shu);
+}
+/* undo a misclicked answer: small and quiet, to the right of 不正解 */
+.fb-verdict {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.fb-undo {
+  margin-left: auto;
+  padding: 2px 9px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-2);
+  font: 12px/1.6 var(--sans-ja);
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.15s, border-color 0.15s, color 0.15s;
+}
+.fb-undo:hover,
+.fb-undo:focus-visible {
+  opacity: 1;
+  color: var(--ink-2);
+  border-color: var(--line);
 }
 .fb-yours {
   font-size: 13.5px;
@@ -2469,23 +2309,6 @@
   color: var(--ink-soft);
   letter-spacing: 0.04em;
 }
-.attempts {
-  display: flex;
-  gap: 5px;
-  font-size: 11.5px;
-  color: var(--ink-faint);
-  align-items: center;
-}
-.attempts i {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  border: 1px solid var(--ink-faint);
-}
-.attempts i.used {
-  background: var(--kin);
-  border-color: var(--kin);
-}
 
 /* ================= APPEARANCE (main-menu map) ================= */
 .appearance {
@@ -2632,9 +2455,6 @@
 /* Lush Menu: the home screen sits on the ocean (only the main menu) */
 .home.theme-lush {
   background: #a7cbd2;
-}
-.home.theme-ukiyo {
-  background: #1d4a78;
 }
 .home.theme-night {
   background: #08111f;
@@ -2870,10 +2690,10 @@
   cursor: default;
 }
 
-/* "I don't know": quiet, below the answers */
+/* "I don't know": quiet, below the answers, on the left edge of the question box */
 .dont-know {
   display: block;
-  margin: 12px 0 0 auto;
+  margin: 12px auto 0 0;
   padding: 5px 14px;
   font-size: 13px;
   color: var(--ink-soft);
@@ -3031,7 +2851,7 @@
   opacity: 0.55;
 }
 
-/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 95 %. A metallic gradient border (two background
+/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 90 %. A metallic gradient border (two background
    layers: the card on the padding box, the metal on the border box), a faint tinted wash, a metal meter, a small
    medal by the name, and a light sheen that sweeps across on hover (gold also catches the light now and then). */
 .active-pref.metal {
@@ -3457,9 +3277,15 @@
 .lobby-heatmap .label-small {
   margin-bottom: 8px;
 }
-/* the calendar title starts where the squares start (inset published by the Heatmap) */
-.lobby-heatmap.heat-aligned > .label-small {
-  padding-left: var(--heat-l, 0px);
+/* study screen: the calendar's title and the totals under it are centered */
+.lobby-heatmap > .label-small {
+  text-align: center;
+}
+.lobby-heatmap .heatmap-foot {
+  justify-content: center;
+}
+.lobby-heatmap .heatmap-foot .heatmap-legend {
+  margin-left: 0;
 }
 
 /* Progress page: the small way into the Travel Log (right end of the filter row) */

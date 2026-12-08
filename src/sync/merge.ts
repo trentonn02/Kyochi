@@ -8,8 +8,8 @@
 import type { Card, ReviewLog } from '../srs/types';
 import type { Snapshot } from '../storage/store';
 
-/** When a card last changed. */
-export const cardTime = (c: Card): number => Math.max(c.lastReview ?? 0, c.firstSeen ?? 0);
+/** When a card last changed (a review, its creation, or an undone answer). */
+export const cardTime = (c: Card): number => Math.max(c.lastReview ?? 0, c.firstSeen ?? 0, c.updatedAt ?? 0);
 
 /** Remote cards that should replace (or add to) the local ones. */
 export function cardsToApply(local: Map<string, Card>, remote: Card[]): Card[] {
@@ -51,6 +51,32 @@ export function combineNotes(local: string, remote: string): string {
   if (!b || b.includes(a)) return b;
   if (a.includes(b)) return a;
   return `${b}\n\n${a}`;
+}
+
+/**
+ * Settings, one setting at a time: a remote value replaces the local one only when it was changed later
+ * (`mine` / `theirs` = change time per setting; missing = never changed). `skip` = settings that stay per device.
+ * `localNewer`: this device has a change the remote copy lacks (so it should upload its merged copy).
+ */
+export function mergeSettingFields<S extends object>(
+  current: S,
+  mine: Partial<Record<keyof S, number>>,
+  remote: Partial<S>,
+  theirs: Record<string, unknown>,
+  skip: readonly (keyof S)[] = []
+): { next: S; taken: Partial<Record<keyof S, number>>; localNewer: boolean } {
+  const time = (k: PropertyKey) => (typeof theirs[k as string] === 'number' ? (theirs[k as string] as number) : 0);
+  const next = { ...current };
+  const taken: Partial<Record<keyof S, number>> = {};
+  for (const k of Object.keys(remote) as (keyof S)[]) {
+    if (skip.includes(k) || !(k in current)) continue;
+    if (time(k) > (mine[k] ?? 0)) {
+      next[k] = remote[k] as S[keyof S];
+      taken[k] = time(k);
+    }
+  }
+  const localNewer = (Object.keys(mine) as (keyof S)[]).some((k) => !skip.includes(k) && (mine[k] ?? 0) > time(k));
+  return { next, taken, localNewer };
 }
 
 /** Group log entries by day (document per day in the cloud). */

@@ -57,9 +57,27 @@ export async function putCard(c: Card): Promise<void> {
   await (await db()).put('cards', c);
   wrote({ store: 'cards' });
 }
-export async function addLog(l: ReviewLog): Promise<void> {
+/** Adds a review log entry; returns its local id. */
+export async function addLog(l: ReviewLog): Promise<number> {
   const { id: _omit, ...rest } = l;
-  await (await db()).add('log', rest as ReviewLog);
+  const id = await (await db()).add('log', rest as ReviewLog);
+  wrote({ store: 'log' });
+  return id;
+}
+/**
+ * Review log entries removed by "undo", kept so cloud sync can remove them there too (if they were already
+ * uploaded) and never pulls them back. Device-local; old entries are dropped after a month.
+ */
+export const UNDONE_LOGS_KEY = 'sync:undoneLogs';
+export async function noteUndoneLog(l: ReviewLog, now = Date.now()): Promise<void> {
+  const { id: _omit, ...rest } = l;
+  const list = ((await getMeta<ReviewLog[]>(UNDONE_LOGS_KEY)) ?? []).filter((x) => now - x.ts < 30 * 86_400_000);
+  list.push(rest as ReviewLog);
+  await setMeta(UNDONE_LOGS_KEY, list.slice(-500));
+}
+/** Removes one review log entry (an undone answer). */
+export async function deleteLog(id: number): Promise<void> {
+  await (await db()).delete('log', id);
   wrote({ store: 'log' });
 }
 export async function getAllLogs(): Promise<ReviewLog[]> {

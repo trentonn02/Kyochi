@@ -7,6 +7,7 @@ import { Planner, UNLIMITED } from './planner';
 import { applyReview, newCard } from '../srs/scheduler';
 import type { Card, Direction } from '../srs/types';
 import { cardId } from '../srs/types';
+import { studyDay } from '../srs/day';
 
 const raw = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../public/data/units.json'), 'utf8'));
 const db = new AtlasDB(raw);
@@ -30,7 +31,7 @@ class MemCards {
 describe('daily progression limit', () => {
   it('extra practice prefers places that can still grow; the limit is reached when none can', () => {
     const now = Date.now();
-    const today = new Date(now).toDateString();
+    const today = studyDay(now);
     const villages = { city: false, town: false, village: true, specialWard: false, cityWard: false };
     const cards = new MemCards();
     const p = new Planner(db, { type: 'pref', code: '13' }, { ...settings, categories: villages }, cards);

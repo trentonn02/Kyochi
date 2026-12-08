@@ -40,6 +40,6 @@ export function unitScore(rec: Card | undefined, loc: Card | undefined, now: num
 }
 
 // each stage a clearer step from the last: warm yellow → yellow-green → light green → green → deep green
-// (よく覚えている and 長期記憶 a little more saturated, so learned places stand out)
-export const LEVEL_COLORS = ['#fbf9f3', '#f7ebb2', '#e5eaa4', '#cde49c', '#a6d68a', '#79c073'] as const;
-export const LEVEL_STROKES = ['#d8d1c1', '#e0cd7c', '#c6cf78', '#a9c777', '#84ba6c', '#5aa355'] as const;
+// (学び始め and 見覚えあり softer, よく覚えている and 長期記憶 a little more saturated, so learned places stand out)
+export const LEVEL_COLORS = ['#fbf9f3', '#f4ecc6', '#e3e6bb', '#cde49c', '#a6d68a', '#79c073'] as const;
+export const LEVEL_STROKES = ['#d8d1c1', '#d9cc95', '#c3c88f', '#a9c777', '#84ba6c', '#5aa355'] as const;
