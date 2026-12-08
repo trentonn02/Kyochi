@@ -26,6 +26,7 @@ import {
   countedMunicipalities,
   luminance,
   summarizeTravel,
+  withoutPassed,
   topPrefs,
   trackableUnits,
   useTravel,
@@ -282,8 +283,13 @@ export function TravelLogView({ active = true, shared }: { active?: boolean; sha
 
   // statistics for the current scope
   const munis = useMemo(() => countedMunicipalities(db, settings.includeNorthern, scope.type === 'japan' ? undefined : prefSet), [db, settings.includeNorthern, scope, prefSet]);
-  const { summary, prefs } = useMemo(() => summarizeTravel(db, munis, (c) => travel.get(c)), [db, munis, travel, version]); // eslint-disable-line react-hooks/exhaustive-deps
-  const top = useMemo(() => topPrefs(prefs, 5), [prefs]);
+  // every status (for the per-status counts) and without "passed through" (for the most-visited ranking, and for the
+  // visited share and prefecture count unless the user includes passed-through places)
+  const all = useMemo(() => summarizeTravel(db, munis, (c) => travel.get(c)), [db, munis, travel, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const strong = useMemo(() => summarizeTravel(db, munis, withoutPassed((c) => travel.get(c))), [db, munis, travel, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const includePassed = !!settings.travelIncludePassed;
+  const summary = includePassed ? all.summary : strong.summary;
+  const top = useMemo(() => topPrefs(strong.prefs, 5), [strong]);
 
   const su = selected ? db.unit(selected) : null;
   const hu = hover ? db.unit(hover.code) : null;
@@ -447,6 +453,10 @@ export function TravelLogView({ active = true, shared }: { active?: boolean; sha
                   <div className="kpi-l">
                     {t('travelVisited')} · {summary.visited.toLocaleString()} / {summary.total.toLocaleString()}
                   </div>
+                  <label className="travel-passed-opt">
+                    <input type="checkbox" checked={includePassed} onChange={(e) => setSettings({ ...settings, travelIncludePassed: e.target.checked })} />
+                    {t('travelIncludePassed')}
+                  </label>
                 </div>
               </div>
               <div className="level-bar travel-bar-chart" role="img" aria-label={t('travelVisited')}>
@@ -458,7 +468,7 @@ export function TravelLogView({ active = true, shared }: { active?: boolean; sha
                   <li key={s}>
                     <i style={{ background: colors[s] }} />
                     <span>{t(`travel_${s}`)}</span>
-                    <b>{summary.byStatus[s].toLocaleString()}</b>
+                    <b>{all.summary.byStatus[s].toLocaleString()}</b>
                   </li>
                 ))}
               </ul>

@@ -100,6 +100,8 @@ export interface Settings {
   travelOutlines: boolean;
   /** Travel Log: place names on the maps */
   travelNames: boolean;
+  /** travel log: count passed-through places in the visited share and prefecture count (off by default) */
+  travelIncludePassed: boolean;
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
@@ -244,6 +246,7 @@ export const DEFAULT_SETTINGS: Settings = {
   travelHighways: false,
   travelOutlines: true,
   travelNames: true,
+  travelIncludePassed: false,
   funFacts: true,
   dayTimeZone: '',
   dayStartHour: 0,

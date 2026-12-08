@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { AtlasDB } from '../data/db';
 import type { GeoDB, Unit } from '../data/types';
-import { countedMunicipalities, luminance, summarizeTravel, topPrefs, trackableUnits, type TravelStatus } from './travel';
+import { countedMunicipalities, luminance, summarizeTravel, topPrefs, trackableUnits, withoutPassed, type TravelStatus } from './travel';
 
 const u = (code: string, pref: string, kind: Unit['kind'], extra: Partial<Unit> = {}): Unit =>
   ({ code, code6: null, pref, kind, name: code, fullName: code, kana: null, stemKana: null, suffixKana: null, en: null, romaji: null, gun: null, subpref: null, parent: null, parts: 1, areaKm2: 1, label: [0, 0], bbox: [0, 0, 0, 0], neighbors: [], ...extra }) as Unit;
@@ -36,6 +36,17 @@ describe('travel log', () => {
     expect(summary.byStatus).toEqual({ lived: 1, stayed: 1, walked: 0, passed: 0 });
     expect(summary.prefsVisited).toBe(2);
     expect(prefs.find((p) => p.code === '01')).toMatchObject({ visited: 1, total: 2 });
+  });
+
+  it('can leave passed-through places out of the visited counts', () => {
+    const munis = countedMunicipalities(db, false);
+    const st: Record<string, TravelStatus> = { '01101': 'passed', '01102': 'walked', '01202': 'passed', '13362': 'passed' };
+    const { summary, prefs } = summarizeTravel(db, munis, withoutPassed((c) => st[c] ?? null));
+    // the city still counts through its walked ward; places only passed through do not
+    expect(summary.visited).toBe(1);
+    expect(summary.byStatus).toEqual({ lived: 0, stayed: 0, walked: 1, passed: 0 });
+    expect(summary.prefsVisited).toBe(1);
+    expect(prefs.find((p) => p.code === '13')).toMatchObject({ visited: 0 });
   });
 
   it('ranks prefectures by visited share, then by how strongly', () => {

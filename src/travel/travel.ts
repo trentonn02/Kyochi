@@ -167,6 +167,14 @@ export function summarizeTravel(db: AtlasDB, munis: Unit[], get: (code: string) 
   return { summary: { total: munis.length, visited, byStatus, prefsVisited: list.filter((p) => p.visited > 0).length }, prefs: list };
 }
 
+/** The same statuses with "passed through" treated as not visited (for counts that leave passed-through places out). */
+export function withoutPassed(get: (code: string) => TravelStatus | null): (code: string) => TravelStatus | null {
+  return (code) => {
+    const s = get(code);
+    return s === 'passed' ? null : s;
+  };
+}
+
 /** Most-visited prefectures: by visited share, then by how strongly (lived > stayed > walked > passed). */
 export function topPrefs(prefs: PrefTravel[], n: number): PrefTravel[] {
   return prefs
