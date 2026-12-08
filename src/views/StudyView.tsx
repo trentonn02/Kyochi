@@ -309,6 +309,7 @@ function useFloatCard(enabled: boolean) {
 /** fallback: a typed name question that was missed (or given up) continues as multiple choice; `typed` = what was entered */
 type Phase = { item: QuizItem; shownAt: number; fallback?: { typed: string }; answer?: { picked: string | null; correct: boolean; fact: Fact | null; typed?: string; viaOptions?: boolean } };
 type PickExtra = { typed?: string; secondAttempt?: boolean; viaOptions?: boolean };
+const dirOf = (item: QuizItem): 'locate' | 'recognize' => (item.kind === 'locate' ? 'locate' : 'recognize');
 
 function Session({ scope: chosenScope, random = false, prefs, active, onExit }: { scope: Scope; random?: boolean; prefs?: string[]; active: boolean; onExit: () => void }) {
   const { db, progress, settings, facts } = useApp();
@@ -419,24 +420,45 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
 
   // undo a wrong answer (a misclick): the card and the review log go back to how they were, and the same
   // question is asked again (a typed question that had moved on to its options stays at the options)
-  const canUndo = !!phase?.answer && !phase.answer.correct && phase.item.kind !== 'intro' && progress.canUndo(phase.item.unit, phase.item.kind === 'locate' ? 'locate' : 'recognize');
+  const canUndo = !!phase?.answer && !phase.answer.correct && phase.item.kind !== 'intro' && progress.canUndo(phase.item.unit, dirOf(phase.item));
+  // the question before this one, if it was answered wrong (Ctrl+Z on the next question still takes that answer back,
+  // for when 次へ was hit instead of 取り消す)
+  const prev = useRef<Phase | null>(null);
+  const takeBack = useCallback(
+    async (p: Phase, skipped?: QuizItem) => {
+      if (!p.answer || p.answer.correct || p.item.kind === 'intro' || busy.current) return;
+      if (!progress.canUndo(p.item.unit, dirOf(p.item))) return;
+      busy.current = true;
+      try {
+        if (!(await progress.undoLast())) return;
+        planner.noteUndone();
+        setCount((c) => ({ answered: Math.max(0, c.answered - 1), correct: c.correct }));
+        play('tap');
+        prev.current = null;
+        // random study: the question that was skipped over comes next again
+        if (skipped && random) queued.current = skipped;
+        setPhase({ item: p.item, shownAt: Date.now(), fallback: p.fallback });
+      } finally {
+        busy.current = false;
+      }
+    },
+    [progress, planner, random]
+  );
   const undo = useCallback(async () => {
-    if (!phase?.answer || phase.answer.correct || phase.item.kind === 'intro' || busy.current) return;
-    if (!progress.canUndo(phase.item.unit, phase.item.kind === 'locate' ? 'locate' : 'recognize')) return;
-    busy.current = true;
-    try {
-      if (!(await progress.undoLast())) return;
-      planner.noteUndone();
-      setCount((c) => ({ answered: Math.max(0, c.answered - 1), correct: c.correct }));
-      play('tap');
-      setPhase({ item: phase.item, shownAt: Date.now(), fallback: phase.fallback });
-    } finally {
-      busy.current = false;
-    }
-  }, [phase, progress, planner]);
+    if (phase) await takeBack(phase);
+  }, [phase, takeBack]);
+  // a missed typed answer that moved on to the options: back to typing (nothing was recorded yet)
+  const canUndoFallback = !!phase?.fallback && !phase.answer;
+  const undoFallback = useCallback(() => {
+    if (!phase?.fallback || phase.answer) return;
+    play('tap');
+    setPhase({ item: phase.item, shownAt: Date.now() });
+  }, [phase]);
+  const canGoBack = !!phase && !phase.answer && !phase.fallback && !!prev.current?.answer && progress.canUndo(prev.current.item.unit, dirOf(prev.current.item));
 
   const next = useCallback(() => {
     if (!phase) return;
+    prev.current = phase.answer && !phase.answer.correct ? phase : null;
     if (phase.item.kind === 'intro') {
       // the introduction is immediately followed by a recognition question for the same unit
       setPhase({ item: { kind: 'recognize', unit: phase.item.unit, options: planner.options(phase.item.unit), firstTime: true, typed: false }, shownAt: Date.now() });
@@ -509,10 +531,14 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       // (checked before the focus rule below: after answering, the 次へ button has the focus; a note being typed
       // keeps its own Ctrl+Z)
       if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'z') {
-        if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable)) return;
-        if (!canUndo) return;
+        // (an empty answer box has nothing of its own to undo: there it goes back to the previous question)
+        const editing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
+        if (editing && !(canGoBack && tg.tagName === 'INPUT' && !(tg as HTMLInputElement).value)) return;
+        if (canUndo) void undo();
+        else if (canUndoFallback) undoFallback();
+        else if (canGoBack && prev.current) void takeBack(prev.current, phase.item);
+        else return;
         e.preventDefault();
-        void undo();
         return;
       }
       // focused controls handle their own keys (prevents a double 'next' and typing digits into the answer box)
@@ -526,7 +552,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, [phase, next, submit, active, limit, canUndo, undo]);
+  }, [phase, next, submit, active, limit, canUndo, undo, canUndoFallback, undoFallback, canGoBack, takeBack]);
 
   if (done)
     return (
@@ -599,7 +625,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
-          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onUndo={canUndo ? () => void undo() : undefined} onFallback={(typed) => {
+          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onUndo={canUndo ? () => void undo() : undefined} onUndoFallback={canUndoFallback ? undoFallback : undefined} onFallback={(typed) => {
             if (phase.answer) return;
             play('incorrect'); // a wrong typed answer (or giving up with 分からない) sounds like any wrong answer
             setPhase({ ...phase, fallback: { typed } });
@@ -788,7 +814,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
 }
 
 // ------------------------------------------------------------------ question panel
-function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onUndo?: () => void; onFallback: (typed: string) => void }) {
+function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onUndoFallback, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onUndo?: () => void; onUndoFallback?: () => void; onFallback: (typed: string) => void }) {
   const { db, settings } = useApp();
   const t = useT();
   const item = phase.item;
@@ -849,6 +875,12 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onFallback 
                   ×
                 </span>
                 <span className="place-name">{fallback.typed || t('dontKnow')}</span>
+                {/* mistyped? back to the typed question (also Ctrl+Z) */}
+                {onUndoFallback && (
+                  <button className="fb-undo" onClick={onUndoFallback} title={t('undoAnswerTitle')}>
+                    <span aria-hidden>↶</span> {t('undoAnswer')}
+                  </button>
+                )}
               </div>
               <div className="muted small">{t('fallbackPrompt')}</div>
             </div>

@@ -17,11 +17,7 @@ export function useWidth<T extends HTMLElement>(): [React.RefObject<T>, number] 
   return [ref, w];
 }
 
-/** weeks of the future shown when due counts are given */
-const FUTURE_WEEKS = 8;
-
 // calendar arithmetic on plain dates (UTC noon, so no time zone or daylight-saving shift can move a day)
-const keyToDate = (k: string) => new Date(`${k}T12:00:00Z`);
 const dateToKey = (d: Date) => d.toISOString().slice(0, 10);
 const addDays = (d: Date, n: number) => new Date(d.getTime() + n * 86_400_000);
 
@@ -37,20 +33,29 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
   const ja = settings.lang === 'ja';
   // days are study days (time zone + start hour, see day.ts); the calendar itself is laid out on plain dates
   const todayKey = localDate(Date.now());
-  const today = keyToDate(todayKey);
-  // the calendar keeps its full size; days before the first answer are left blank and aren't counted
+  // one year, starting with the month of the first answer (first answer in July: July on the left, June on the
+  // right); once that year is over it moves on a whole year. Days before the first answer are left blank and
+  // aren't counted; days still to come are empty squares (or, with `due`, show whether reviews are scheduled).
   let first = todayKey;
   for (const [d, n] of counts) if (n > 0 && d < first) first = d;
-  const weeksBack = due ? 52 - FUTURE_WEEKS : 52;
-  const start = addDays(today, -7 * weeksBack - today.getUTCDay()); // a Sunday
-  const startKey = first > dateToKey(start) ? first : dateToKey(start); // counting starts here
-  const end = due ? addDays(today, 7 * FUTURE_WEEKS + (6 - today.getUTCDay())) : today; // through the Saturday
+  const fy = Number(first.slice(0, 4)), fm = Number(first.slice(5, 7)) - 1;
+  const ty = Number(todayKey.slice(0, 4)), tm = Number(todayKey.slice(5, 7)) - 1;
+  const year0 = ty - (tm < fm ? 1 : 0); // the latest anniversary of the first month that isn't after today
+  const winStart = new Date(Date.UTC(Math.max(fy, year0), fm, 1, 12));
+  const winEnd = addDays(new Date(Date.UTC(winStart.getUTCFullYear() + 1, fm, 1, 12)), -1);
+  const winStartKey = dateToKey(winStart), winEndKey = dateToKey(winEnd);
+  const startKey = first > winStartKey ? first : winStartKey; // counting starts here
+  const start = addDays(winStart, -winStart.getUTCDay()); // a Sunday
+  const end = addDays(winEnd, 6 - winEnd.getUTCDay()); // through the Saturday
   const days: { d: string; n: number; future: boolean; before: boolean; col: number; row: number; month: number; date: number }[] = [];
   for (let i = 0, cur = start; cur <= end; i++, cur = addDays(cur, 1)) {
     const d = dateToKey(cur);
     const future = d > todayKey;
-    days.push({ d, n: future ? due?.get(d) ?? 0 : counts.get(d) ?? 0, future, before: d < startKey, col: Math.floor(i / 7), row: cur.getUTCDay(), month: cur.getUTCMonth(), date: cur.getUTCDate() });
+    // outside the year (the first and last weeks' spare days) nothing is drawn
+    const before = d < startKey || d > winEndKey;
+    days.push({ d, n: future ? due?.get(d) ?? 0 : counts.get(d) ?? 0, future, before, col: Math.floor(i / 7), row: cur.getUTCDay(), month: cur.getUTCMonth(), date: cur.getUTCDate() });
   }
+  const firstLabelEnd = dateToKey(addDays(winStart, 7)); // the first month is labelled over column 0 already
   // "days studied" and streaks count from the first answer on
   const past = days.filter((x) => !x.future && !x.before);
   const studied = past.filter((x) => x.n > 0);
@@ -101,8 +106,12 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
     <div className="heatmap" ref={wrap} style={vars}>
       <div className="heatmap-scroll">
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} onMouseLeave={() => setHov(null)}>
+          {/* the first month over the first column, then each month over its first Sunday */}
+          <text x={L} y={T - 6} className="tick">
+            {monthNames[fm]}
+          </text>
           {days
-            .filter((x) => x.date <= 7 && x.row === 0 && x.col > 0)
+            .filter((x) => x.date <= 7 && x.row === 0 && x.d >= firstLabelEnd && x.d <= winEndKey)
             .map((x) => (
               <text key={'m' + x.d} x={L + x.col * C} y={T - 6} className="tick">
                 {monthNames[x.month]}
@@ -126,6 +135,7 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
               fill={x.future ? (x.n > 0 ? 'var(--heat-due)' : fills[0]) : fills[shade(x.n)]}
               className={x.d === todayKey ? 'today' : x.future ? 'future' : ''}
               onMouseEnter={(e) => {
+                if (x.future && !due) return setHov(null);
                 const r = (e.currentTarget.ownerSVGElement as SVGSVGElement).getBoundingClientRect();
                 const b = e.currentTarget.getBoundingClientRect();
                 const k = r.width / W || 1; // screen px per layout px (the study tab is shown zoomed)

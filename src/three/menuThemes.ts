@@ -30,6 +30,8 @@ export interface ThemeStyle {
   contours?: { every: number; color: string };
   /** city lights by population (night) */
   cityLights?: string;
+  /** a 3D moon in the sky (night) */
+  moon?: boolean;
   /** land color for the flat 2D map on phones, and the 2D map's sea (page background) */
   flat: { land: string; sea: string };
 }
@@ -47,6 +49,7 @@ const STYLES: Partial<Record<MenuTheme, ThemeStyle>> = {
     floorShadow: 0,
     sheen: 0.07,
     cityLights: '#ffd38a',
+    moon: true,
     flat: { land: '#1d2430', sea: '#08111f' },
   },
   // 地形図: survey-map elevation tints with contour lines on a pale blue sea

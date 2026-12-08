@@ -259,6 +259,10 @@
   background: radial-gradient(circle at 38% 36%, #fffbe9, #f3ebcd 60%, #e2d6ae);
   box-shadow: 0 0 24px 8px rgba(255, 244, 205, 0.28), 0 0 80px 30px rgba(190, 210, 255, 0.12);
 }
+/* the 3D map has its own moon in the sky (three/moon.ts); this one is for the flat phone map */
+.home:not(.flat) .nt-moon {
+  display: none;
+}
 .home.flat .nt-moon {
   top: 30%;
   right: 8%;
@@ -3957,6 +3961,9 @@
   }
 }
 
+.typed-wrong .fb-undo {
+  align-self: center;
+}
 .typed-wrong.gave-up .place-name {
   font-family: var(--sans-ja);
   font-size: 17px;

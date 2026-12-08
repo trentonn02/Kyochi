@@ -402,8 +402,12 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
             <p className="muted small">{shared ? t('none') : t('activeNoneStats')}</p>
           ) : (
             <ol className="rank">
-              {activePrefs.filter((c) => db.pref(c)).map((c) => {
-                const r = prefRankAll.find((x) => x.id === c);
+              {activePrefs
+                .filter((c) => db.pref(c))
+                .map((c) => ({ c, r: prefRankAll.find((x) => x.id === c) }))
+                // furthest along first
+                .sort((a, b) => (b.r?.score ?? 0) - (a.r?.score ?? 0))
+                .map(({ c, r }) => {
                 return (
                   <li key={c} className="click" onClick={() => setScope({ type: 'pref', code: c })}>
                     <span className="rank-name">★ {prefName(c)}</span>
