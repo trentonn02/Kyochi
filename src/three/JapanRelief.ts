@@ -819,7 +819,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     if (this.style) look = { ...look, hover: this.style.hover, border: this.style.border };
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
-    this.outlineColor.set(look.hover).lerp(new THREE.Color(look.border), 0.35).multiplyScalar(0.6); // darker, so the plain outline reads
+    // plain (untiered) hover outline: dark gray (a lighter gray on the night map, where dark gray would vanish)
+    this.outlineColor.set(this.style?.cityLights ? '#8d9099' : '#3a3a3a');
     for (const [id, l] of this.hoverLines) l.material.color.copy(this.lineColor(id));
     if (this.borderMat) this.borderMat.color.set(look.border);
   }

@@ -36,11 +36,11 @@ describe('scheduler', () => {
     while (cardLevel(c, c.due) < 3) c = applyReview(c, 3, c.due); // up to the stage where answers are typed
     const at = c.due;
     const before = cardLevel(c, at);
-    expect(gradeAnswer(true, { hinted: true, responseMs: 4000, dir: 'recognize' })).toBe(2);
+    expect(gradeAnswer(true, { hinted: true })).toBe(2);
     const hard = applyReview(c, 2, at);
     expect(hard.state).toBe('review');
     expect(cardLevel(hard, at)).toBeGreaterThanOrEqual(before);
-    const miss = applyReview(c, gradeAnswer(false, { responseMs: 4000, dir: 'recognize' }), at);
+    const miss = applyReview(c, gradeAnswer(false), at);
     expect(cardLevel(miss, at)).toBe(1);
   });
 

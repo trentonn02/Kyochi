@@ -158,15 +158,12 @@ export function currentRetrievability(card: Card | undefined, now: number): numb
   return retrievability((now - card.lastReview) / DAY, card.stability);
 }
 
-/** a correct answer slower than this counts as Hard (name question / map question) */
-export const SLOW_RECOGNIZE_MS = 15_000;
-export const SLOW_LOCATE_MS = 25_000;
-
-/** Grade an answer from correctness and context. (Explained to the user in components/SrsGuide.tsx: keep it in step.) */
-export function gradeAnswer(correct: boolean, opts: { hinted?: boolean; responseMs: number; dir: Direction }): Grade {
+/**
+ * Grade an answer. Only what happened counts, never how long it took: wrong (or 分からない) = Again; right with help
+ * (a guided map question, the 惜しい second try, or found among the options after a typed miss) = Hard; else Good.
+ * (Explained to the user in components/SrsGuide.tsx: keep it in step.)
+ */
+export function gradeAnswer(correct: boolean, opts: { hinted?: boolean } = {}): Grade {
   if (!correct) return 1;
-  if (opts.hinted) return 2;
-  const slow = opts.dir === 'locate' ? SLOW_LOCATE_MS : SLOW_RECOGNIZE_MS;
-  if (opts.responseMs > slow) return 2;
-  return 3;
+  return opts.hinted ? 2 : 3;
 }

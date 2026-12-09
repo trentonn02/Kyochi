@@ -102,6 +102,10 @@ export interface Settings {
   travelNames: boolean;
   /** travel log: count passed-through places in the visited share and prefecture count (off by default) */
   travelIncludePassed: boolean;
+  /** random study: each question on its own prefecture's map, or every active prefecture on one map */
+  randomLayout: 'separate' | 'combined';
+  /** random study with separate maps: questions in a row from one prefecture before moving to another (1–10) */
+  randomPerPref: number;
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
@@ -247,6 +251,8 @@ export const DEFAULT_SETTINGS: Settings = {
   travelOutlines: true,
   travelNames: true,
   travelIncludePassed: false,
+  randomLayout: 'separate',
+  randomPerPref: 1,
   funFacts: true,
   dayTimeZone: '',
   dayStartHour: 0,
@@ -352,6 +358,10 @@ export const LOCAL_ONLY_SETTINGS: (keyof Settings)[] = ['sideWidth', 'studySide'
 /** Fill in defaults / migrate (used for settings received from another device). */
 export const normalizeSettings = (s: Partial<Settings>): Settings => merge(s);
 
+export const RANDOM_PER_PREF_RANGE: [number, number] = [1, 10];
+export const clampPerPref = (n: unknown): number =>
+  typeof n === 'number' && isFinite(n) ? Math.min(RANDOM_PER_PREF_RANGE[1], Math.max(RANDOM_PER_PREF_RANGE[0], Math.round(n))) : 1;
+
 function merge(s: Partial<Settings>): Settings {
   const out: Settings = {
     ...DEFAULT_SETTINGS,
@@ -366,6 +376,8 @@ function merge(s: Partial<Settings>): Settings {
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
     menuTiers: s.menuTiers === true,
+    randomLayout: s.randomLayout === 'combined' ? 'combined' : 'separate',
+    randomPerPref: clampPerPref(s.randomPerPref),
     dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
     dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
     profileName: typeof s.profileName === 'string' ? s.profileName.slice(0, 40) : '',

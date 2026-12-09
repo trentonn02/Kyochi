@@ -2855,31 +2855,48 @@
   opacity: 0.55;
 }
 
-/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 90 %. A metallic gradient border (two background
-   layers: the card on the padding box, the metal on the border box), a faint tinted wash, a metal meter, a small
-   medal by the name, and a light sheen that sweeps across on hover (gold also catches the light now and then). */
+/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 90 %. The whole box is a sheet of its metal: a
+   soft diagonal gradient blended into the card color (so text stays readable on light and dark themes), fine
+   brushed lines, a brighter band where the light catches it, and a metallic gradient border. Plus a metal meter, a
+   small medal by the name, and a sheen that sweeps across on hover (gold also catches the light now and then). */
 .active-pref.metal {
   --m1: #a0673a;
   --m2: #e2ac7c;
   --m3: #7a4a26;
-  --mt: rgba(184, 115, 51, 0.09);
+  --f1: #d9a477;
+  --f2: #b87a4b;
+  --mix: 34%;
   border-color: transparent;
   background:
-    linear-gradient(135deg, var(--mt), transparent 55%) padding-box,
-    linear-gradient(var(--card), var(--card)) padding-box,
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 3px) padding-box,
+    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.22) 44%, transparent 58%) padding-box,
+    linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--f1) var(--mix), var(--card)),
+        color-mix(in srgb, var(--f2) calc(var(--mix) + 8%), var(--card)) 55%,
+        color-mix(in srgb, var(--f1) calc(var(--mix) - 10%), var(--card))
+      )
+      padding-box,
     linear-gradient(135deg, var(--m1), var(--m2) 30%, var(--m3) 52%, var(--m2) 75%, var(--m1)) border-box;
 }
 .active-pref.metal.silver {
   --m1: #7d858e;
   --m2: #f2f4f7;
   --m3: #5b626a;
-  --mt: rgba(160, 172, 186, 0.16);
+  --f1: #e3e8ee;
+  --f2: #9aa4b0;
+  --mix: 42%;
 }
 .active-pref.metal.gold {
   --m1: #b8860b;
   --m2: #ffe08a;
   --m3: #8f6508;
-  --mt: rgba(230, 180, 40, 0.12);
+  --f1: #f6d77a;
+  --f2: #d9a520;
+  --mix: 38%;
+}
+.active-pref.metal .ap-name {
+  color: color-mix(in srgb, var(--m3) 45%, var(--ink));
 }
 .active-pref.metal .ap-meter span {
   opacity: 1;

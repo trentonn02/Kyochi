@@ -12,16 +12,13 @@ import {
   RECOVER_MIN_STABILITY,
   RECOVER_SHARE,
   RELEARNING_STEPS_MIN,
-  SLOW_LOCATE_MS,
-  SLOW_RECOGNIZE_MS,
 } from '../srs/scheduler';
 import { LEVEL_COLORS } from '../srs/mastery';
 import { TIER_COLORS } from '../srs/tiers';
 import { MAX_IN_FLIGHT, NEW_GAP } from '../quiz/planner';
-import { DEFAULT_SETTINGS } from '../settings/settings';
+import { DEFAULT_SETTINGS, RANDOM_PER_PREF_RANGE } from '../settings/settings';
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
-const sec = (ms: number) => Math.round(ms / 1000);
 
 /** A forgetting curve with four reviews: recall drops to the target, each review resets it, and the gaps grow. */
 function CurveFigure({ target, ja }: { target: number; ja: boolean }) {
@@ -142,8 +139,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     <tr>
                       <th className="g-hard">難しい</th>
                       <td>
-                        正解だが時間がかかった（名前 {sec(SLOW_RECOGNIZE_MS)} 秒超・場所 {sec(SLOW_LOCATE_MS)}{' '}
-                        秒超）、ガイド付きの場所問題、「惜しい！」の後の二回目で正解、または入力で間違えて選択肢から正解した場合。
+                        助けを借りて正解した場合：ガイド付きの場所問題、「惜しい！」の後の二回目で正解、または入力で間違えて選択肢から正解した場合。
                       </td>
                     </tr>
                     <tr>
@@ -152,6 +148,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     </tr>
                   </tbody>
                 </table>
+                <p>答えるまでにかかった時間は評価に影響しません。ゆっくり考えても、正解なら「正解」です。</p>
                 <p className="muted small">「元に戻す」（Ctrl+Z）で取り消した解答は、記録ごと元の状態に戻ります。</p>
               </Section>
 
@@ -203,12 +200,45 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                   <li>新しい区域：復習の合間に混ぜて紹介します（紹介の間に最低 {NEW_GAP} 問、練習段階中の区域は最大 {MAX_IN_FLIGHT} つまで）</li>
                 </ol>
                 <p>
-                  新しい区域は1日に都道府県ごと {newPerDay} 件まで（標準）。上の数字は「新規・学習中・期限」の残りです。1日の区切りの時刻とタイムゾーンは設定で変えられます。
+                  新しい区域は1日に都道府県ごと {newPerDay} 件まで（標準）。上の数字は「今日（新しい区域）・学習中・期限」の残りです。1日の区切りの時刻とタイムゾーンは設定で変えられます。
                 </p>
                 <p>名前の問題は、その区域が「{t('level3')}」に達すると4択から入力式に変わります。入力で間違えると選択肢が出ますが、そこで正解しても評価は「難しい」です。</p>
               </Section>
 
-              <Section title="7. 学習段階と色">
+              <Section title="7. 追加練習（さらに練習する）">
+                <p>今日の新しい区域と期限の来た復習がすべて終わると、学習はいったん完了です。そこから「さらに練習する」で続けられます。</p>
+                <ul>
+                  <li>
+                    <b>出題</b>：今日まだ段階が上がる余地のある区域を優先し、その中で想起確率の低い（忘れかけている）ものから出します。余地のある区域がなくなると、残りの区域を練習します。
+                  </li>
+                  <li>
+                    <b>記録</b>：追加練習の解答も本当の復習として記録され、FSRS の計算に入ります。間違えた区域は覚え直しになり、正解すれば次の復習日が延びることがあります。
+                  </li>
+                  <li>
+                    <b>1日1回まで</b>：覚えた区域（練習段階を終えたもの）が追加練習で強くなるのは、名前・場所それぞれ1日1回目の正解だけです。2回目以降の正解は回数として数えますが、記憶の強さと復習日は変わりません。何度も繰り返して段階を水増しできないようにするためです。練習段階中の区域は、いつでも先に進めます。
+                  </li>
+                  <li>
+                    <b>今日の上達上限</b>：追加練習中は、画面上部の都道府県名の横に、その都道府県で今日これ以上上がらない区域の割合（%）が出ます。今日これ以上上達できない都道府県（期限の復習も新しい区域も残っていない）の箱には ★ が付きます。範囲全体が上限に達すると知らせが出ますが、そのまま練習を続けることもできます。
+                  </li>
+                  <li>
+                    <b>学習中の都道府県をまとめて</b>学習しているときは、復習と同じ順に、まだ上達できる都道府県から追加練習します。
+                  </li>
+                </ul>
+              </Section>
+
+              <Section title="8. ランダム学習">
+                <p>一度でも学習した区域から、ランダムに出題します（新しい区域は出ません）。今日まだ段階が上がる区域が優先され、解答は通常の復習と同じように各都道府県に記録されます。上部で地図の表示を選べます。</p>
+                <ul>
+                  <li>
+                    <b>県ごと</b>：全国から出題し、問題ごとにその都道府県の地図を表示します。同じ都道府県から続けて出す問題数を {RANDOM_PER_PREF_RANGE[0]}〜{RANDOM_PER_PREF_RANGE[1]} 問で選べます。
+                  </li>
+                  <li>
+                    <b>まとめて</b>：学習中の都道府県だけから出題し、それらを1枚の地図に表示します。問題の都道府県が変わると、地図が自動でそこへ移動します。
+                  </li>
+                </ul>
+              </Section>
+
+              <Section title="9. 学習段階と色">
                 <dl className="guide-levels">
                   {LEVEL_COLORS.map((c, i) => (
                     <div key={i}>
@@ -255,8 +285,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     <tr>
                       <th className="g-hard">Hard</th>
                       <td>
-                        Correct but slow (over {sec(SLOW_RECOGNIZE_MS)} s for a name, {sec(SLOW_LOCATE_MS)} s for a location), a guided location question, right on the second try after “Close!”, or a typed miss that you
-                        then found among the options.
+                        Correct with help: a guided location question, right on the second try after “Close!”, or a typed miss that you then found among the options.
                       </td>
                     </tr>
                     <tr>
@@ -265,6 +294,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     </tr>
                   </tbody>
                 </table>
+                <p>How long you take to answer never affects the grade: a correct answer is Good however long you think about it.</p>
                 <p className="muted small">Undo (or Ctrl+Z) takes an answer back completely, as if it had never been given.</p>
               </Section>
 
@@ -322,14 +352,53 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                   </li>
                 </ol>
                 <p>
-                  New places are limited to {newPerDay} per prefecture per day by default. The numbers at the top show what’s left: new · learning · due. When a new study day starts (hour and time zone) is in Settings.
+                  New places are limited to {newPerDay} per prefecture per day by default. The numbers at the top show what’s left: today (new places) · learning · due. When a new study day starts (hour and time zone) is in Settings.
                 </p>
                 <p>
                   Once a place reaches “{t('level3')}”, its name question switches from multiple choice to typing. If you miss a typed answer the options appear, but a correct pick there is graded Hard.
                 </p>
               </Section>
 
-              <Section title="7. Learning stages and colors">
+              <Section title="7. Extra practice (Keep practicing)">
+                <p>Once today’s new places and due reviews are all done, the session is complete. “Keep practicing” lets you go on.</p>
+                <ul>
+                  <li>
+                    <b>What comes up</b>: places that can still move up a stage today come first, the ones you’re closest to forgetting (lowest recall probability) first. When none are left, it practices the rest.
+                  </li>
+                  <li>
+                    <b>It counts</b>: extra practice answers are real reviews and go into FSRS. A miss sends the place back to relearning; a correct answer can push its next review further out.
+                  </li>
+                  <li>
+                    <b>Once a day</b>: a learned place (past its practice steps) is strengthened only by the first correct answer of the day, for its name and its location separately. Later correct answers that day are
+                    counted but leave its memory strength and schedule alone, so drilling a place over and over can’t inflate its stage. Places still in their practice steps can always move on.
+                  </li>
+                  <li>
+                    <b>Today’s progress cap</b>: during extra practice, the % next to the prefecture’s name at the top is the share of its places that can’t move up any more today. A prefecture that can’t improve any more today
+                    (nothing due, no new places left) gets a ★ on its box. When the whole area reaches the cap you’re told so, and can still keep practicing.
+                  </li>
+                  <li>
+                    <b>Studying all your active prefectures</b>: extra practice goes through them in the same order as the reviews, starting with those that can still improve.
+                  </li>
+                </ul>
+              </Section>
+
+              <Section title="8. Random study">
+                <p>
+                  Questions at random from every place you have studied at least once (never new places). Places that can still move up today come first, and answers are recorded under each prefecture like any
+                  other review. Choose the map layout at the top:
+                </p>
+                <ul>
+                  <li>
+                    <b>Separate</b>: questions from all of Japan, each on its own prefecture’s map. Choose how many questions in a row come from one prefecture ({RANDOM_PER_PREF_RANGE[0]}–{RANDOM_PER_PREF_RANGE[1]}) before
+                    it moves on.
+                  </li>
+                  <li>
+                    <b>One map</b>: questions only from your active prefectures, all drawn on one map. When the next question is in another prefecture, the view moves there by itself.
+                  </li>
+                </ul>
+              </Section>
+
+              <Section title="9. Learning stages and colors">
                 <dl className="guide-levels">
                   {LEVEL_COLORS.map((c, i) => (
                     <div key={i}>

@@ -9,6 +9,7 @@ import { SettingsView } from '../views/SettingsView';
 import { FriendView, SocialView } from '../views/SocialView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
+import { RANDOM_PER_PREF_RANGE, clampPerPref } from '../settings/settings';
 import { isDesktop, openReleasesPage, toggleFullscreen } from '../desktop/desktop';
 import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
@@ -85,6 +86,41 @@ export function App() {
   );
 }
 
+/** Random study, next to the prefecture's name: one map or a map per prefecture, and (per prefecture) how many
+ *  questions in a row come from one prefecture before moving on. */
+function RandomControls() {
+  const t = useT();
+  const { db, settings, setSettings } = useApp();
+  const hasActive = settings.activePrefs.some((c) => db.pref(c));
+  const combined = settings.randomLayout === 'combined' && hasActive;
+  const n = settings.randomPerPref;
+  const [lo, hi] = RANDOM_PER_PREF_RANGE;
+  const set = (patch: Partial<typeof settings>) => (play('tap'), setSettings({ ...settings, ...patch }));
+  return (
+    <span className="nav-now-random">
+      <span className="nr-seg" role="group" aria-label={t('randomLayout')}>
+        <button className={combined ? '' : 'on'} aria-pressed={!combined} title={t('randomSeparateHint')} onClick={() => set({ randomLayout: 'separate' })}>
+          {t('randomSeparate')}
+        </button>
+        <button className={combined ? 'on' : ''} aria-pressed={combined} disabled={!hasActive} title={hasActive ? t('randomCombinedHint') : t('randomCombinedNone')} onClick={() => set({ randomLayout: 'combined' })}>
+          {t('randomCombined')}
+        </button>
+      </span>
+      {!combined && (
+        <span className="nr-step" role="group" aria-label={t('randomPerPrefHint')} title={t('randomPerPrefHint')}>
+          <button onClick={() => set({ randomPerPref: clampPerPref(n - 1) })} disabled={n <= lo} aria-label={t('randomPerPrefLess')}>
+            −
+          </button>
+          <span className="nr-n">{t('randomPerPref', { n })}</span>
+          <button onClick={() => set({ randomPerPref: clampPerPref(n + 1) })} disabled={n >= hi} aria-label={t('randomPerPrefMore')}>
+            +
+          </button>
+        </span>
+      )}
+    </span>
+  );
+}
+
 function Nav({ route, back }: { route: Route; back: Route | null }) {
   const t = useT();
   const { db, settings } = useApp();
@@ -106,8 +142,9 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
       </a>
       {indPref && (
         <div className="nav-now" aria-live="polite">
-          {ind!.random && <span className="nav-now-mode">{t('randomMode')}</span>}
+          {ind!.random && <span className="nav-now-mode">{t(settings.randomLayout === 'combined' && settings.activePrefs.some((c) => db.pref(c)) ? 'randomModeActive' : 'randomMode')}</span>}
           <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
+          {ind!.random && <RandomControls />}
           {ind!.cap != null && (
             <span className="nav-now-cap" tabIndex={0} aria-describedby="nav-cap-tip">
               {Math.floor(ind!.cap * 100)}%

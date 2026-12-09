@@ -275,6 +275,21 @@ describe('random study', () => {
     }
     expect(seen.size).toBe(studied.length);
   });
+  it('can keep to one prefecture, move away from it, or stay within the active prefectures', () => {
+    const cards = new MemCards();
+    const now = Date.now();
+    const studied = ['13101', '13102', '27100', '01100', '47201'].filter((c) => db.unit(c));
+    for (const c of studied) cards.answer(c, 'recognize', 3, now);
+    const p = new Planner(db, { type: 'japan' }, settings, cards, 5);
+    const pref = (c: string) => db.unit(c)!.pref;
+    for (let i = 0; i < 20; i++) {
+      expect(pref(p.randomNext(now, { stay: '13' })!.unit)).toBe('13');
+      expect(pref(p.randomNext(now, { leave: '13' })!.unit)).not.toBe('13');
+      expect(['27', '47']).toContain(pref(p.randomNext(now, { only: new Set(['27', '47']) })!.unit));
+    }
+    // nothing studied in the prefecture to keep to: anywhere instead
+    expect(p.randomNext(now, { stay: '02' })).not.toBeNull();
+  });
   it('returns nothing when no place has been studied', () => {
     const p = new Planner(db, { type: 'japan' }, settings, new MemCards(), 3);
     expect(p.randomNext()).toBeNull();

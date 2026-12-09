@@ -339,16 +339,37 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   // Random study picks the NEXT question while the current one is on screen and loads that prefecture's map in
   // the background, so moving to another prefecture doesn't wait for its (large) border data.
   const queued = useRef<QuizItem | null>(null);
+  // Random study's layout: one map of every active prefecture (questions only from those, the view moving to each
+  // question's prefecture), or each question on its own prefecture's map, a set number of questions in a row from
+  // one prefecture before moving to another.
+  const activeList = useMemo(() => settings.activePrefs.filter((c) => db.pref(c)), [settings.activePrefs, db]);
+  const activeSet = useMemo(() => new Set(activeList), [activeList]);
+  const combined = random && settings.randomLayout === 'combined' && activeList.length > 0;
+  const perPref = settings.randomPerPref;
+  const rule = `${combined}|${perPref}|${activeList.join()}`;
+  /** questions in a row from the prefecture on screen (and the count before the current question, for undo) */
+  const streak = useRef<{ pref: string; n: number } | null>(null);
+  const streakBefore = useRef<{ pref: string; n: number } | null>(null);
+  /** the rule the queued question was picked under: picked again if the layout or count changes meanwhile */
+  const queuedRule = useRef('');
+  const pickRandom = useCallback(() => {
+    const now = Date.now();
+    if (combined) return planner.randomNext(now, { only: activeSet });
+    const s = streak.current;
+    if (!s) return planner.randomNext(now);
+    return planner.randomNext(now, s.n < perPref ? { stay: s.pref } : { leave: s.pref });
+  }, [planner, combined, activeSet, perPref]);
   const queueNext = useCallback(() => {
     if (!random) return;
-    const nx = planner.randomNext(Date.now());
+    const nx = pickRandom();
     queued.current = nx;
-    if (nx) {
+    queuedRule.current = rule;
+    if (nx && !combined) {
       const pref = db.unit(nx.unit)!.pref;
       const idle = (window as any).requestIdleCallback ?? ((f: () => void) => window.setTimeout(f, 200));
       idle(() => void loadPrefGeometry(db, pref));
     }
-  }, [random, planner, db]);
+  }, [random, pickRandom, rule, combined, db]);
   const advance = useCallback(
     (practiceAhead = practice) => {
       if (!limitShown.current && planner.dailyLimitReached(Date.now())) {
@@ -358,8 +379,13 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       }
       let item: QuizItem | null;
       if (random) {
-        item = queued.current ?? planner.randomNext(Date.now());
+        item = queued.current && queuedRule.current === rule ? queued.current : pickRandom();
         queued.current = null;
+        if (item) {
+          const pf = db.unit(item.unit)!.pref;
+          streakBefore.current = streak.current;
+          streak.current = streak.current?.pref === pf ? { pref: pf, n: streak.current.n + 1 } : { pref: pf, n: 1 };
+        }
       } else item = planner.next(Date.now(), { practiceAhead });
       if (!item) {
         setDone(true);
@@ -373,7 +399,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       setPhase({ item, shownAt: Date.now() });
       queueNext();
     },
-    [planner, progress, practice, random, queueNext]
+    [planner, progress, practice, random, queueNext, pickRandom, rule, db]
   );
   useEffect(() => advance(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -382,7 +408,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const prefScope = useMemo<Scope | null>(() => (prefs && unit ? { type: 'pref', code: unit.pref } : null), [prefs, unit?.pref]); // eslint-disable-line react-hooks/exhaustive-deps
   const scope = prefScope ?? chosenScope;
   // random study shows each question's own prefecture
-  const mapPrefs = unit ? (random ? [unit.pref] : mapPrefsFor(db, scope, unit)) : null;
+  const mapPrefs = unit ? (random ? (combined && activeSet.has(unit.pref) ? activeList : [unit.pref]) : mapPrefsFor(db, scope, unit)) : null;
   const mapKey = mapPrefs?.join(',');
   useEffect(() => {
     if (!mapPrefs) return;
@@ -405,7 +431,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       const dir = item.kind === 'locate' ? 'locate' : 'recognize';
       // a guided map question, a typed answer that needed the 惜しい second try, or a name that was only found among the
       // options after a missed typed answer, counts as 'Hard' at best (no lapse: the place keeps its level)
-      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt || !!extra.viaOptions, responseMs: Date.now() - phase.shownAt, dir });
+      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt || !!extra.viaOptions });
       const levelBefore = progress.level(item.unit);
       // extra practice is real recall too, so it is recorded and scheduled like any other review
       // each prefecture can have its own retention target
@@ -439,13 +465,17 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
         play('tap');
         prev.current = null;
         // random study: the question that was skipped over comes next again
-        if (skipped && random) queued.current = skipped;
+        if (skipped && random) {
+          queued.current = skipped;
+          queuedRule.current = rule;
+          streak.current = streakBefore.current; // as it was while this question was on screen
+        }
         setPhase({ item: p.item, shownAt: Date.now(), fallback: p.fallback });
       } finally {
         busy.current = false;
       }
     },
-    [progress, planner, random]
+    [progress, planner, random, rule]
   );
   const undo = useCallback(async () => {
     if (phase) await takeBack(phase);
@@ -597,7 +627,7 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}`}>
       <div className="session-map">
         {geo && geo.prefs.join(',') === mapKey ? (
-          <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} onPick={(c) => submit(c)} />
+          <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} prefFocus={combined && geo.prefs.length > 1} onPick={(c) => submit(c)} />
         ) : (
           <div className="map-loading">{t('loading')}</div>
         )}
@@ -699,7 +729,8 @@ function UiScale() {
 }
 
 // ------------------------------------------------------------------ map for a question
-function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit; geo: UnitGeometry; prefs: string[]; onPick: (c: string | null) => void }) {
+/** `prefFocus`: a map of several prefectures that moves to each question's own prefecture (one-map random study) */
+function QuizMap({ phase, unit, geo, prefs, prefFocus = false, onPick }: { phase: Phase; unit: Unit; geo: UnitGeometry; prefs: string[]; prefFocus?: boolean; onPick: (c: string | null) => void }) {
   const { db, settings } = useApp();
   const item = phase.item;
   const answered = !!phase.answer;
@@ -757,6 +788,12 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
       if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 2.5 };
       return { codes: [target], key: 'r' + target + phase.shownAt, maxZoom: 2.5 };
     }
+    // one map of several prefectures: fit the question's prefecture, moving there whenever the prefecture changes
+    // (and after a remote island); auto-zoom still closes in on the place itself as usual
+    if (prefFocus && (!settings.reviewAutoZoom || (item.kind === 'locate' && !answered && !item.guided))) {
+      const codes = db.units.filter((u) => u.pref === unit.pref && u.kind !== 'unassigned' && !u.parent && !islandGroupOf(u.code) && !u.northern).map((u) => u.code);
+      return { codes, key: 'pref' + unit.pref + (fromIsland || settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 8 };
+    }
     // back from a remote island to a mainland question: return to the mainland (home) view
     if (fromIsland && !(settings.reviewAutoZoom && (item.kind !== 'locate' || item.guided)))
       return { codes: [] as string[], key: 'home' + target + phase.shownAt, maxZoom: 1 };
@@ -770,7 +807,7 @@ function QuizMap({ phase, unit, geo, prefs, onPick }: { phase: Phase; unit: Unit
     if (item.kind === 'locate' && answered && phase.answer!.picked && !phase.answer!.correct) return { codes: [target, phase.answer!.picked], key: 'w' + target + phase.shownAt, maxZoom: 5 };
     // recognition / intro: show the unit in its surroundings
     return { codes: [target, ...unit.neighbors.filter((n) => db.unit(n)?.pref === unit.pref)], key: 'r' + target + phase.shownAt, maxZoom: 5 };
-  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom, island, fromIsland]);
+  }, [item, answered, phase, target, unit, db, prefs, settings.reviewAutoZoom, island, fromIsland, prefFocus]);
 
   // When a new place is introduced, and after answering, only that place is named on the map (the other
   // names would give away later questions). A designated city is drawn as its wards, so its single label

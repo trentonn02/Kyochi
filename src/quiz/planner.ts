@@ -48,6 +48,16 @@ export const NEW_GAP = 2;
 /** at most this many places in their first learning steps before another one is introduced */
 export const MAX_IN_FLIGHT = 6;
 
+/** Random study: which places a question may come from. */
+export interface RandomOpts {
+  /** only these prefectures (one-map random study: the active prefectures) */
+  only?: Set<string>;
+  /** keep to this prefecture if it has studied places */
+  stay?: string;
+  /** move away from this prefecture if any other has studied places */
+  leave?: string;
+}
+
 export interface PlannerSettings {
   categories: Record<Category, boolean>;
   includeNorthern: boolean;
@@ -240,8 +250,12 @@ export class Planner {
    * Random study: a random studied place (anywhere in scope) in a random direction it has been practiced in.
    * Never new places; answers are recorded and scheduled like any other review.
    */
-  randomNext(now = Date.now()): QuizItem | null {
-    const pool = this.studied();
+  randomNext(now = Date.now(), opts: RandomOpts = {}): QuizItem | null {
+    const all = this.studied().filter((u) => !opts.only || opts.only.has(u.pref));
+    // keep to one prefecture (opts.stay) or move to another (opts.leave), as long as there is something to ask there
+    const stay = opts.stay ? all.filter((u) => u.pref === opts.stay) : [];
+    const leave = opts.leave ? all.filter((u) => u.pref !== opts.leave) : [];
+    const pool = stay.length ? stay : leave.length ? leave : all;
     if (!pool.length) return null;
     // places that can still grow today come first (any direction), then everything else
     const growDirs = (code: string) => (['recognize', 'locate'] as Direction[]).filter((d) => {
