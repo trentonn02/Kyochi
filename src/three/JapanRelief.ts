@@ -506,7 +506,6 @@ if (abs(pid - uHover) < 0.5) {
   if (tierI > 0) diffuseColor.rgb = mix(diffuseColor.rgb, uTierColors[tierI] * 1.12, 0.68 * uHoverT);
   else diffuseColor.rgb *= 1.0 - 0.28 * uHoverT;
 }
-if (abs(pid - uSelected) < 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, uHoverColor, 0.55);
 // contour lines (topographic theme): thin lines every uContour m, a stronger index line every 5th
 if (uContour > 0.0) {
   float em = (vYw - uThick) / max(uVs, 1e-6);
@@ -819,8 +818,8 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     if (this.style) look = { ...look, hover: this.style.hover, border: this.style.border };
     this.uniforms.uHoverColor.value.set(look.hover);
     this.marker?.children.forEach((c) => ((c as THREE.Mesh).material as THREE.MeshBasicMaterial).color.set(look.hover));
-    // plain (untiered) hover outline: dark gray (a lighter gray on the night map, where dark gray would vanish)
-    this.outlineColor.set(this.style?.cityLights ? '#8d9099' : '#3a3a3a');
+    // plain (untiered) hover outline: a soft dark gray rather than black (lighter on the night map, where it would vanish)
+    this.outlineColor.set(this.style?.cityLights ? '#8d9099' : '#5f6368');
     for (const [id, l] of this.hoverLines) l.material.color.copy(this.lineColor(id));
     if (this.borderMat) this.borderMat.color.set(look.border);
   }

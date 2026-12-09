@@ -160,7 +160,8 @@ export function currentRetrievability(card: Card | undefined, now: number): numb
 
 /**
  * Grade an answer. Only what happened counts, never how long it took: wrong (or 分からない) = Again; right with help
- * (a guided map question, the 惜しい second try, or found among the options after a typed miss) = Hard; else Good.
+ * (a guided map question, or found among the options after a typed miss) = Hard; else Good. A typed answer that is
+ * right on the 惜しい second try (a near-miss, usually a typo) counts as Good, like a first-try answer.
  * (Explained to the user in components/SrsGuide.tsx: keep it in step.)
  */
 export function gradeAnswer(correct: boolean, opts: { hinted?: boolean } = {}): Grade {

@@ -142,7 +142,6 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
       </a>
       {indPref && (
         <div className="nav-now" aria-live="polite">
-          {ind!.random && <span className="nav-now-mode">{t(settings.randomLayout === 'combined' && settings.activePrefs.some((c) => db.pref(c)) ? 'randomModeActive' : 'randomMode')}</span>}
           <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
           {ind!.random && <RandomControls />}
           {ind!.cap != null && (

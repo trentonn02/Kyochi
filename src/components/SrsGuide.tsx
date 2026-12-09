@@ -139,7 +139,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     <tr>
                       <th className="g-hard">難しい</th>
                       <td>
-                        助けを借りて正解した場合：ガイド付きの場所問題、「惜しい！」の後の二回目で正解、または入力で間違えて選択肢から正解した場合。
+                        助けを借りて正解した場合：ガイド付きの場所問題、または入力で間違えて選択肢から正解した場合。
                       </td>
                     </tr>
                     <tr>
@@ -149,6 +149,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                   </tbody>
                 </table>
                 <p>答えるまでにかかった時間は評価に影響しません。ゆっくり考えても、正解なら「正解」です。</p>
+                <p>入力した名前が1文字違いのときは「惜しい！」と出て、もう一度入力できます。打ち間違いを防ぐためのもので、二回目で正解すれば一回目の正解と同じ「正解」になります。</p>
                 <p className="muted small">「元に戻す」（Ctrl+Z）で取り消した解答は、記録ごと元の状態に戻ります。</p>
               </Section>
 
@@ -285,7 +286,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     <tr>
                       <th className="g-hard">Hard</th>
                       <td>
-                        Correct with help: a guided location question, right on the second try after “Close!”, or a typed miss that you then found among the options.
+                        Correct with help: a guided location question, or a typed miss that you then found among the options.
                       </td>
                     </tr>
                     <tr>
@@ -295,6 +296,7 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                   </tbody>
                 </table>
                 <p>How long you take to answer never affects the grade: a correct answer is Good however long you think about it.</p>
+                <p>If a typed name is one character off, you get “Close!” and another try. It’s there to catch typos, so getting it right on that second try counts as Good, just like a first-try answer.</p>
                 <p className="muted small">Undo (or Ctrl+Z) takes an answer back completely, as if it had never been given.</p>
               </Section>
 

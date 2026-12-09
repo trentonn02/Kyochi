@@ -429,9 +429,10 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
       const target = db.unit(item.unit)!;
       const correct = picked != null && (picked === target.code || (target.kind === 'designated-city' && db.unit(picked)?.parent === target.code));
       const dir = item.kind === 'locate' ? 'locate' : 'recognize';
-      // a guided map question, a typed answer that needed the 惜しい second try, or a name that was only found among the
+      // a guided map question, or a name that was only found among the
       // options after a missed typed answer, counts as 'Hard' at best (no lapse: the place keeps its level)
-      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.secondAttempt || !!extra.viaOptions });
+      const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.viaOptions });
+      // (a typed answer that needed the 惜しい second try is a typo caught, not help: graded like a first-try answer)
       const levelBefore = progress.level(item.unit);
       // extra practice is real recall too, so it is recorded and scheduled like any other review
       // each prefecture can have its own retention target
