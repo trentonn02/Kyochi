@@ -88,7 +88,8 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
     [db, scope, settings, progress, facts, all, activeList]
   );
   // random study: every place studied at least once, anywhere in Japan
-  const randomCount = useMemo(() => new Planner(db, JAPAN, settings, progress, 1, facts.order).studied().length, [db, settings, progress, facts, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const randomPlaces = useMemo(() => new Planner(db, JAPAN, settings, progress, 1, facts.order).studied(), [db, settings, progress, facts, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const randomCount = randomPlaces.filter((u) => !settings.randomOff.includes(u.pref)).length || randomPlaces.length;
   // study calendar for the chosen area: answers so far, and reviews scheduled for the coming weeks
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   useEffect(() => {
@@ -339,14 +340,13 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   // Random study picks the NEXT question while the current one is on screen and loads that prefecture's map in
   // the background, so moving to another prefecture doesn't wait for its (large) border data.
   const queued = useRef<QuizItem | null>(null);
-  // Random study's layout: one map of every active prefecture (questions only from those, the view moving to each
-  // question's prefecture), or each question on its own prefecture's map, a set number of questions in a row from
-  // one prefecture before moving to another.
-  const activeList = useMemo(() => settings.activePrefs.filter((c) => db.pref(c)), [settings.activePrefs, db]);
-  const activeSet = useMemo(() => new Set(activeList), [activeList]);
-  const combined = random && settings.randomLayout === 'combined' && activeList.length > 0;
+  // Random study (settings in the cog menu at the top): questions from every prefecture that hasn't been switched
+  // off, a set number in a row from one prefecture before moving to another; shown on the whole map of Japan (the
+  // view moving to each question's prefecture) or on each question's own prefecture map.
+  const randomPool = useMemo(() => new Set(db.prefectures.map((p) => p.code).filter((c) => !settings.randomOff.includes(c))), [db, settings.randomOff]);
+  const combined = random && settings.randomLayout === 'combined';
   const perPref = settings.randomPerPref;
-  const rule = `${combined}|${perPref}|${activeList.join()}`;
+  const rule = `${combined}|${perPref}|${settings.randomOff.join()}`;
   /** questions in a row from the prefecture on screen (and the count before the current question, for undo) */
   const streak = useRef<{ pref: string; n: number } | null>(null);
   const streakBefore = useRef<{ pref: string; n: number } | null>(null);
@@ -354,11 +354,11 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const queuedRule = useRef('');
   const pickRandom = useCallback(() => {
     const now = Date.now();
-    if (combined) return planner.randomNext(now, { only: activeSet });
     const s = streak.current;
-    if (!s) return planner.randomNext(now);
-    return planner.randomNext(now, s.n < perPref ? { stay: s.pref } : { leave: s.pref });
-  }, [planner, combined, activeSet, perPref]);
+    const turn = s ? (s.n < perPref ? { stay: s.pref } : { leave: s.pref }) : {};
+    // (every studied prefecture switched off, e.g. from another device: then any studied place)
+    return planner.randomNext(now, { only: randomPool, ...turn }) ?? planner.randomNext(now, turn);
+  }, [planner, randomPool, perPref]);
   const queueNext = useCallback(() => {
     if (!random) return;
     const nx = pickRandom();
@@ -408,13 +408,15 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const prefScope = useMemo<Scope | null>(() => (prefs && unit ? { type: 'pref', code: unit.pref } : null), [prefs, unit?.pref]); // eslint-disable-line react-hooks/exhaustive-deps
   const scope = prefScope ?? chosenScope;
   // random study shows each question's own prefecture
-  const mapPrefs = unit ? (random ? (combined && activeSet.has(unit.pref) ? activeList : [unit.pref]) : mapPrefsFor(db, scope, unit)) : null;
+  const allPrefs = useMemo(() => db.prefectures.map((p) => p.code), [db]);
+  const mapPrefs = unit ? (random ? (combined ? allPrefs : [unit.pref]) : mapPrefsFor(db, scope, unit)) : null;
   const mapKey = mapPrefs?.join(',');
   useEffect(() => {
     if (!mapPrefs) return;
     if (geo && geo.prefs.join(',') === mapKey) return;
     let alive = true;
-    loadPrefsGeometry(db, mapPrefs).then((g) => alive && setGeo({ prefs: mapPrefs, g }));
+    // the whole of Japan (random study's map of Japan): the national map; otherwise the detailed prefecture maps
+    (mapPrefs.length === allPrefs.length ? loadNational(db) : loadPrefsGeometry(db, mapPrefs)).then((g) => alive && setGeo({ prefs: mapPrefs, g }));
     return () => {
       alive = false;
     };
@@ -793,7 +795,7 @@ function QuizMap({ phase, unit, geo, prefs, prefFocus = false, onPick }: { phase
     // (and after a remote island); auto-zoom still closes in on the place itself as usual
     if (prefFocus && (!settings.reviewAutoZoom || (item.kind === 'locate' && !answered && !item.guided))) {
       const codes = db.units.filter((u) => u.pref === unit.pref && u.kind !== 'unassigned' && !u.parent && !islandGroupOf(u.code) && !u.northern).map((u) => u.code);
-      return { codes, key: 'pref' + unit.pref + (fromIsland || settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 8 };
+      return { codes, key: 'pref' + unit.pref + (fromIsland || settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 40 }; // (zoom relative to the whole map)
     }
     // back from a remote island to a mainland question: return to the mainland (home) view
     if (fromIsland && !(settings.reviewAutoZoom && (item.kind !== 'locate' || item.guided)))

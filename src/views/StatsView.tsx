@@ -180,6 +180,11 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
   // "actively studying" prefectures (shown on the study screen); a shared profile shows its owner's, read-only
   const activePrefs = shared ? shared.progress.share.activePrefs ?? [] : settings.activePrefs;
   const isActive = (c: string) => activePrefs.includes(c);
+  // each active prefecture's mastery, the same figure as its own 習熟度 (mean learning stage of its places)
+  const activeMastery = useMemo(
+    () => new Map(activePrefs.filter((c) => db.pref(c)).map((c) => [c, summarize(filteredUnits(db, [c], cats), progress).masteryPct])),
+    [db, activePrefs, cats, progress, version] // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const toggleActive = (c: string) => {
     if (shared) return;
     play('tap');
@@ -404,16 +409,16 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
             <ol className="rank">
               {activePrefs
                 .filter((c) => db.pref(c))
-                .map((c) => ({ c, r: prefRankAll.find((x) => x.id === c) }))
+                .map((c) => ({ c, m: activeMastery.get(c) ?? 0 }))
                 // furthest along first
-                .sort((a, b) => (b.r?.score ?? 0) - (a.r?.score ?? 0))
-                .map(({ c, r }) => {
+                .sort((a, b) => b.m - a.m)
+                .map(({ c, m }) => {
                 return (
                   <li key={c} className="click" onClick={() => setScope({ type: 'pref', code: c })}>
                     <span className="rank-name">★ {prefName(c)}</span>
-                    <span className="rank-bar"><span style={{ width: `${(r?.score ?? 0) * 100}%` }} /></span>
+                    <span className="rank-bar"><span style={{ width: `${m * 100}%` }} /></span>
                     <span className="rank-val">
-                      {Math.round((r?.score ?? 0) * 100)}%
+                      {Math.round(m * 100)}%
                       {!shared && (
                         <button className="mini" title={t('presetDelete')} aria-label={t('presetDelete')} onClick={(e) => (e.stopPropagation(), toggleActive(c))}>
                           ×

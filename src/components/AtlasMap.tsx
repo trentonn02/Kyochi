@@ -11,8 +11,10 @@
 //
 // Zoom: the d3-zoom behavior is created once per *layout* (size + prefectures), never on ordinary re-renders, and the
 // current transform is kept in a ref, so hovering (which re-renders parents for tooltips) can never reset the zoom.
-import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useWater, type Lake } from '../geo/water';
+import { useRivers, type River } from '../geo/rivers';
+import { inBox, type LonLatBox } from '../geo/codec';
 import { geoMercator, geoPath, type GeoProjection } from 'd3-geo';
 import { select } from 'd3-selection';
 import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom';
@@ -137,6 +139,7 @@ const detailFor = (k: number) => (k < 2.5 ? 1 : k < 8 ? 4 : k < 24 ? 16 : 48);
 export function AtlasMap(props: AtlasMapProps) {
   const { db, settings, setSettings } = useApp();
   const lakes = useWater();
+  const rivers = useRivers(settings.showRivers);
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
   const mainRef = useRef<SVGGElement>(null);
@@ -406,6 +409,7 @@ export function AtlasMap(props: AtlasMapProps) {
             {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
             {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} subprefBorders={settings.subprefBorders} />
+            {rivers && !satellite && <RiverLayer panel={panel} rivers={rivers} prefs={geometry.prefs} />}
             {lakes && !satellite && <WaterLayer panel={panel} lakes={lakes} />}
             <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
             {props.overlay && (
@@ -671,6 +675,57 @@ function toneFor(code: string): string {
   for (let i = 0; i < code.length; i++) h = (h * 31 + code.charCodeAt(i)) >>> 0;
   return `var(--map-tone-${h % 4})`;
 }
+
+/** Rivers on screen (scenery, under the lakes): the shorter ones only on maps small enough for them to matter —
+ *  about 1/80 of the map's width, so a prefecture map shows its small rivers and the map of Japan only the long ones. */
+const RiverLayer = memo(function RiverLayer({ panel, rivers, prefs }: { panel: Panel; rivers: River[]; prefs: UnitGeometry['prefs'] }) {
+  const clipId = 'rivclip' + useId().replace(/:/g, '');
+  // masked to the prefectures on this map (with a few pixels to spare, so a river along the border stays whole),
+  // so rivers don't run on through the empty sea-colored surroundings
+  const clip = useMemo(() => {
+    const gp = geoPath(panel.proj);
+    return [...prefs.values()].map((f) => gp(f) ?? '').join('');
+  }, [panel, prefs]);
+  const paths = useMemo(() => {
+    const lonLatBox = ([ex0, ey0, ex1, ey1]: Box): LonLatBox | null => {
+      const corners = [
+        [ex0, ey0],
+        [ex1, ey0],
+        [ex0, ey1],
+        [ex1, ey1],
+      ].map((c) => panel.proj.invert?.(c as [number, number]));
+      if (corners.some((c) => !c)) return null;
+      const lons = corners.map((c) => c![0]), lats = corners.map((c) => c![1]);
+      return [Math.min(...lons) - 0.05, Math.min(...lats) - 0.05, Math.max(...lons) + 0.05, Math.max(...lats) + 0.05];
+    };
+    // everything drawn (for culling) and the home view (for the size: remote islands don't make it a bigger map)
+    const box = lonLatBox(panel.extent), home = lonLatBox(panel.home);
+    if (!box || !home) return [];
+    const midLat = ((home[1] + home[3]) / 2) * (Math.PI / 180);
+    const spanKm = Math.max((home[2] - home[0]) * 111 * Math.cos(midLat), (home[3] - home[1]) * 111);
+    const minKm = spanKm / 80;
+    const gp = geoPath(panel.proj);
+    const out: { key: string; d: string; cls: number }[] = [];
+    rivers.forEach((r, i) => {
+      if (r.km < minKm || !inBox(box, r.bbox)) return;
+      const d = gp(r.geometry);
+      if (d) out.push({ key: i + r.name, d, cls: r.cls });
+    });
+    return out;
+  }, [panel, rivers]);
+  return (
+    <g className="river-layer" pointerEvents="none" aria-hidden mask={clip ? `url(#${clipId})` : undefined}>
+      {clip && (
+        <mask id={clipId} maskUnits="userSpaceOnUse" x={-1e5} y={-1e5} width={2e5} height={2e5}>
+          <path d={clip} className="river-mask" />
+        </mask>
+      )}
+      {paths.map((p) => (
+        <path key={p.key} d={p.d} className={p.cls === 1 ? 'river major' : 'river'} />
+      ))}
+    </g>
+  );
+});
 
 /** Lakes on screen: scenery only (pointer events pass through to the municipalities underneath). */
 const WaterLayer = memo(function WaterLayer({ panel, lakes }: { panel: Panel; lakes: Lake[] }) {

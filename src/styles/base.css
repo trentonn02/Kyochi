@@ -562,6 +562,26 @@ select.select {
   vector-effect: non-scaling-stroke;
   pointer-events: none;
 }
+/* rivers (国土数値情報 河川): thin blue lines under the lakes; the 一級河川 with a national section a little wider */
+.atlas-map .river {
+  fill: none;
+  stroke: #6b9cba;
+  stroke-width: 1px;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.atlas-map .river-mask {
+  fill: #fff;
+  stroke: #fff;
+  stroke-width: 5px;
+  vector-effect: non-scaling-stroke;
+}
+.atlas-map .river.major {
+  stroke: #5089ad;
+  stroke-width: 1.8px;
+}
 /* lakes (国土数値情報 湖沼): the sea's color with a faint shore line; islands stay land (even-odd) */
 .atlas-map .lake {
   fill: var(--sea);
@@ -814,5 +834,119 @@ select.select {
     transform: none;
     margin: 2px 0 0;
     font-size: 11px;
+  }
+}
+
+/* random study: the cog and its settings menu */
+.nav-now-random .nr-cog {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  color: var(--ink-soft);
+  transition: color 0.2s, transform 0.4s ease, border-color 0.2s;
+}
+.nav-now-random .nr-cog:hover,
+.nav-now-random .nr-cog.on {
+  color: var(--ai);
+  background: var(--paper-2);
+  border-color: var(--line);
+}
+.nav-now-random .nr-cog.on {
+  transform: rotate(60deg);
+}
+.nr-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 70;
+  width: min(380px, calc(100vw - 24px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  white-space: normal;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+}
+.nr-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.nr-label {
+  color: var(--ink);
+  font-weight: 600;
+}
+.nr-pool {
+  border-top: 1px solid var(--line-soft, var(--line));
+  padding-top: 10px;
+}
+.nr-pool-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-now-random .nr-all {
+  border: 0;
+  padding: 0;
+  color: var(--ai);
+  font-size: 12px;
+}
+.nav-now-random .nr-all:hover {
+  background: none;
+  text-decoration: underline;
+}
+.nr-note {
+  margin: 4px 0 8px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+.nr-prefs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.nav-now-random .nr-prefs button {
+  border-radius: 999px;
+  padding: 3px 11px;
+  color: var(--ink-faint);
+  border-style: dashed;
+}
+.nav-now-random .nr-prefs button.on {
+  color: var(--ink);
+  border-style: solid;
+  border-color: var(--ai);
+  background: color-mix(in srgb, var(--ai) 10%, var(--card));
+}
+.nav-now-random .nr-prefs button.on::before {
+  content: '✓ ';
+  color: var(--ai);
+}
+.nav-now-random .nr-prefs button:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
+@media (max-width: 860px) {
+  .nr-menu {
+    position: fixed;
+    top: 56px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+    transform: none;
   }
 }

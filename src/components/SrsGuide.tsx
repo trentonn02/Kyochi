@@ -228,13 +228,16 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
               </Section>
 
               <Section title="8. ランダム学習">
-                <p>一度でも学習した区域から、ランダムに出題します（新しい区域は出ません）。今日まだ段階が上がる区域が優先され、解答は通常の復習と同じように各都道府県に記録されます。上部で地図の表示を選べます。</p>
+                <p>一度でも学習した区域から、ランダムに出題します。まだ紹介されていない区域は出ません。今日まだ段階が上がる区域が優先され、解答は通常の復習と同じように各都道府県に記録されます。画面上部の ⚙ で次の設定を変えられます。</p>
                 <ul>
                   <li>
-                    <b>県ごと</b>：全国から出題し、問題ごとにその都道府県の地図を表示します。同じ都道府県から続けて出す問題数を {RANDOM_PER_PREF_RANGE[0]}〜{RANDOM_PER_PREF_RANGE[1]} 問で選べます。
+                    <b>地図</b>：「日本全体」は日本全体の地図を表示し、問題の都道府県が変わると地図が自動でそこへ移動します。「都道府県ごと」は問題ごとにその都道府県の地図を表示します。
                   </li>
                   <li>
-                    <b>まとめて</b>：学習中の都道府県だけから出題し、それらを1枚の地図に表示します。問題の都道府県が変わると、地図が自動でそこへ移動します。
+                    <b>同じ都道府県から</b>：別の都道府県に移るまでに、同じ都道府県から続けて出す問題数（{RANDOM_PER_PREF_RANGE[0]}〜{RANDOM_PER_PREF_RANGE[1]} 問）。
+                  </li>
+                  <li>
+                    <b>出題する都道府県</b>：一度でも復習した都道府県が並び、クリックでオン・オフを切り替えられます。オンの都道府県だけが出題されます（「学習中」の設定とは別です）。
                   </li>
                 </ul>
               </Section>
@@ -386,16 +389,18 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
 
               <Section title="8. Random study">
                 <p>
-                  Questions at random from every place you have studied at least once (never new places). Places that can still move up today come first, and answers are recorded under each prefecture like any
-                  other review. Choose the map layout at the top:
+                  Questions at random from places you have studied; places not introduced yet never come up. Places that can still move up today come first, and answers are recorded under each prefecture like any
+                  other review. The ⚙ at the top holds its settings:
                 </p>
                 <ul>
                   <li>
-                    <b>Separate</b>: questions from all of Japan, each on its own prefecture’s map. Choose how many questions in a row come from one prefecture ({RANDOM_PER_PREF_RANGE[0]}–{RANDOM_PER_PREF_RANGE[1]}) before
-                    it moves on.
+                    <b>Map</b>: “All of Japan” shows the whole map of Japan and moves the view to each question’s prefecture when it changes; “Each prefecture” shows each question on its own prefecture’s map.
                   </li>
                   <li>
-                    <b>One map</b>: questions only from your active prefectures, all drawn on one map. When the next question is in another prefecture, the view moves there by itself.
+                    <b>From one prefecture</b>: how many questions in a row ({RANDOM_PER_PREF_RANGE[0]}–{RANDOM_PER_PREF_RANGE[1]}) come from one prefecture before it moves to another.
+                  </li>
+                  <li>
+                    <b>Prefectures in the mix</b>: every prefecture you have reviewed at least once, each switched on or off with a click. Only those switched on come up (separate from your active prefectures).
                   </li>
                 </ul>
               </Section>

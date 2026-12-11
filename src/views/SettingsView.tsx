@@ -167,6 +167,16 @@ export function SettingsView() {
             </div>
           </Group>
 
+          <Group title={t('groupWater')}>
+            <label className="set-row check-row">
+              <span>
+                {t('showRivers')}
+                <small className="muted block">{t('showRiversNote')}</small>
+              </span>
+              <input type="checkbox" checked={settings.showRivers} onChange={(e) => set('showRivers', e.target.checked)} />
+            </label>
+          </Group>
+
           <Group title={t('outlines')}>
             <div className="outline-block">
               <Row label={t('studyContext')}>

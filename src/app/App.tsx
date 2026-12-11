@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { navigate, useApp, useRoute, useT, type Route } from './context';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { navigate, useApp, useProgressVersion, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
 import { StudyView } from '../views/StudyView';
@@ -86,28 +86,81 @@ export function App() {
   );
 }
 
-/** Random study, next to the prefecture's name: one map or a map per prefecture, and (per prefecture) how many
- *  questions in a row come from one prefecture before moving on. */
+/** Random study: a cog next to the prefecture's name opens its settings — the map (all of Japan or each question's
+ *  prefecture), questions in a row per prefecture, and which studied prefectures may come up. */
 function RandomControls() {
   const t = useT();
-  const { db, settings, setSettings } = useApp();
-  const hasActive = settings.activePrefs.some((c) => db.pref(c));
-  const combined = settings.randomLayout === 'combined' && hasActive;
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const away = (e: PointerEvent) => !ref.current?.contains(e.target as Node) && setOpen(false);
+    const esc = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopPropagation();
+      setOpen(false);
+    };
+    document.addEventListener('pointerdown', away);
+    window.addEventListener('keydown', esc, true);
+    return () => {
+      document.removeEventListener('pointerdown', away);
+      window.removeEventListener('keydown', esc, true);
+    };
+  }, [open]);
+  return (
+    <span className="nav-now-random" ref={ref}>
+      <button className={'nr-cog' + (open ? ' on' : '')} aria-expanded={open} aria-haspopup="dialog" title={t('randomSettings')} aria-label={t('randomSettings')} onClick={() => (play('tap'), setOpen((o) => !o))}>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden>
+          <path
+            fill="currentColor"
+            d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6a.5.5 0 0 0 .1-.6l-2-3.5a.5.5 0 0 0-.6-.2l-2.5 1a7.4 7.4 0 0 0-1.7-1L14.4 2.4a.5.5 0 0 0-.5-.4h-4a.5.5 0 0 0-.5.4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1a.5.5 0 0 0-.6.2l-2 3.5a.5.5 0 0 0 .1.6L4.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6a.5.5 0 0 0-.1.6l2 3.5a.5.5 0 0 0 .6.2l2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7a.5.5 0 0 0 .5.4h4a.5.5 0 0 0 .5-.4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1a.5.5 0 0 0 .6-.2l2-3.5a.5.5 0 0 0-.1-.6ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"
+          />
+        </svg>
+      </button>
+      {open && <RandomMenu />}
+    </span>
+  );
+}
+
+function RandomMenu() {
+  const t = useT();
+  const { db, settings, setSettings, progress } = useApp();
+  const version = useProgressVersion();
+  const ja = settings.lang === 'ja';
+  const combined = settings.randomLayout === 'combined';
   const n = settings.randomPerPref;
   const [lo, hi] = RANDOM_PER_PREF_RANGE;
   const set = (patch: Partial<typeof settings>) => (play('tap'), setSettings({ ...settings, ...patch }));
+  // prefectures with at least one completed review (in prefecture-code order)
+  const studied = useMemo(() => {
+    const has = new Set<string>();
+    for (const u of db.units) if (!has.has(u.pref) && ((progress.get(u.code, 'recognize')?.reps ?? 0) > 0 || (progress.get(u.code, 'locate')?.reps ?? 0) > 0)) has.add(u.pref);
+    return db.prefectures.filter((p) => has.has(p.code));
+  }, [db, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const off = new Set(settings.randomOff);
+  const onCount = studied.filter((p) => !off.has(p.code)).length;
+  const toggle = (code: string) => {
+    if (off.has(code)) set({ randomOff: settings.randomOff.filter((c) => c !== code) });
+    else if (onCount > 1) set({ randomOff: [...settings.randomOff, code] });
+  };
   return (
-    <span className="nav-now-random">
-      <span className="nr-seg" role="group" aria-label={t('randomLayout')}>
-        <button className={combined ? '' : 'on'} aria-pressed={!combined} title={t('randomSeparateHint')} onClick={() => set({ randomLayout: 'separate' })}>
-          {t('randomSeparate')}
-        </button>
-        <button className={combined ? 'on' : ''} aria-pressed={combined} disabled={!hasActive} title={hasActive ? t('randomCombinedHint') : t('randomCombinedNone')} onClick={() => set({ randomLayout: 'combined' })}>
-          {t('randomCombined')}
-        </button>
-      </span>
-      {!combined && (
-        <span className="nr-step" role="group" aria-label={t('randomPerPrefHint')} title={t('randomPerPrefHint')}>
+    <div className="nr-menu" role="dialog" aria-label={t('randomSettings')}>
+      <div className="nr-row">
+        <span className="nr-label">{t('randomLayout')}</span>
+        <span className="nr-seg" role="group" aria-label={t('randomLayout')}>
+          <button className={combined ? 'on' : ''} aria-pressed={combined} title={t('randomCombinedHint')} onClick={() => set({ randomLayout: 'combined' })}>
+            {t('randomCombined')}
+          </button>
+          <button className={combined ? '' : 'on'} aria-pressed={!combined} title={t('randomSeparateHint')} onClick={() => set({ randomLayout: 'separate' })}>
+            {t('randomSeparate')}
+          </button>
+        </span>
+      </div>
+      <div className="nr-row">
+        <span className="nr-label" title={t('randomPerPrefHint')}>
+          {t('randomPerPrefLabel')}
+        </span>
+        <span className="nr-step" role="group" aria-label={t('randomPerPrefHint')}>
           <button onClick={() => set({ randomPerPref: clampPerPref(n - 1) })} disabled={n <= lo} aria-label={t('randomPerPrefLess')}>
             −
           </button>
@@ -116,8 +169,30 @@ function RandomControls() {
             +
           </button>
         </span>
-      )}
-    </span>
+      </div>
+      <div className="nr-pool">
+        <div className="nr-pool-head">
+          <span className="nr-label">{t('randomPrefs')}</span>
+          {settings.randomOff.some((c) => studied.some((p) => p.code === c)) && (
+            <button className="nr-all" onClick={() => set({ randomOff: [] })}>
+              {t('randomAllOn')}
+            </button>
+          )}
+        </div>
+        <p className="nr-note">{t('randomPrefsNote')}</p>
+        <div className="nr-prefs">
+          {studied.map((p) => {
+            const on = !off.has(p.code);
+            const last = on && onCount <= 1;
+            return (
+              <button key={p.code} className={on ? 'on' : ''} aria-pressed={on} disabled={last} title={last ? t('randomLastOn') : undefined} onClick={() => toggle(p.code)}>
+                {ja ? p.name : p.en}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
   );
 }
 

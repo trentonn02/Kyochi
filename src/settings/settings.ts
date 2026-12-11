@@ -70,6 +70,8 @@ export interface Settings {
   satPrefBorderColor: string;
   /** draw the borders between sub-prefectures (振興局・支庁) like prefecture borders */
   subprefBorders: boolean;
+  /** draw the rivers (一級・二級河川) on the 2D maps (the 3D main menu always shows them) */
+  showRivers: boolean;
   /** study map: draw the surrounding prefectures darkened around the studied area */
   studyContext: boolean;
   /** how dark the surrounding prefectures are: 0 = invisible … 1 = black */
@@ -102,10 +104,12 @@ export interface Settings {
   travelNames: boolean;
   /** travel log: count passed-through places in the visited share and prefecture count (off by default) */
   travelIncludePassed: boolean;
-  /** random study: each question on its own prefecture's map, or every active prefecture on one map */
+  /** random study: each question on its own prefecture's map ('separate'), or the whole map of Japan ('combined') */
   randomLayout: 'separate' | 'combined';
-  /** random study with separate maps: questions in a row from one prefecture before moving to another (1–10) */
+  /** random study: questions in a row from one prefecture before moving to another (1–10) */
   randomPerPref: number;
+  /** random study: prefectures switched off (left out of the question pool); newly studied ones are in by default */
+  randomOff: string[];
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
@@ -235,6 +239,7 @@ export const DEFAULT_SETTINGS: Settings = {
   satBorderColor: '#d9d3c3',
   satPrefBorderColor: '#f4f1ea',
   subprefBorders: false,
+  showRivers: true,
   studyContext: false,
   contextOpacity: 0.3,
   satellite: false,
@@ -253,6 +258,7 @@ export const DEFAULT_SETTINGS: Settings = {
   travelIncludePassed: false,
   randomLayout: 'separate',
   randomPerPref: 1,
+  randomOff: [],
   funFacts: true,
   dayTimeZone: '',
   dayStartHour: 0,
@@ -378,6 +384,7 @@ function merge(s: Partial<Settings>): Settings {
     menuTiers: s.menuTiers === true,
     randomLayout: s.randomLayout === 'combined' ? 'combined' : 'separate',
     randomPerPref: clampPerPref(s.randomPerPref),
+    randomOff: Array.isArray(s.randomOff) ? s.randomOff.filter((c) => typeof c === 'string') : [],
     dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
     dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
     profileName: typeof s.profileName === 'string' ? s.profileName.slice(0, 40) : '',

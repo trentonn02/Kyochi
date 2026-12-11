@@ -50,7 +50,7 @@ export const MAX_IN_FLIGHT = 6;
 
 /** Random study: which places a question may come from. */
 export interface RandomOpts {
-  /** only these prefectures (one-map random study: the active prefectures) */
+  /** only these prefectures (random study: those not switched off) */
   only?: Set<string>;
   /** keep to this prefecture if it has studied places */
   stay?: string;

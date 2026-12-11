@@ -23,6 +23,7 @@ import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { MultiPolygon, Polygon, Position } from 'geojson';
 import { nationalProjection } from '../geo/projection';
 import { loadWater, type Lake } from '../geo/water';
+import { loadRivers, type River } from '../geo/rivers';
 import type { Mountain } from '../geo/mountains';
 import type { ThemeStyle } from './menuThemes';
 import { NightMoon } from './moon';
@@ -161,6 +162,10 @@ export class JapanRelief {
   private walls: THREE.Mesh | null = null;
   private coastRings: { ring: [number, number][]; flip: number }[] = [];
   private borderLines: THREE.LineSegments | null = null;
+  // rivers (always shown on the main menu): projected paths, cut where they cross a lake
+  private riverPaths: [number, number][][] = [];
+  private riverLines: THREE.LineSegments | null = null;
+  private riverMat: THREE.LineBasicMaterial | null = null;
   private borderPaths: [number, number][][] = [];
   private borderMat: THREE.LineBasicMaterial | null = null;
   private outlineColor = new THREE.Color('#8a6526');
@@ -240,6 +245,10 @@ export class JapanRelief {
     this.ready = true;
     this.buildTierLines(); // tiers set before the terrain was ready
     this.applyMoon(); // needs the overview camera
+    // rivers are scenery and a large file: drawn once they arrive, without holding up the map
+    loadRivers()
+      .then((r) => !this.disposed && this.prepareRivers(r))
+      .catch((e) => console.warn('Kyōchi: rivers not shown', e));
     this.loop();
     this.opts.onReady?.();
   }
@@ -664,6 +673,54 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.borderPaths = borders.coordinates.map((l) => this.densify(l));
   }
 
+  // ---------------------------------------------------------------- rivers
+  /** The rivers long enough to read on the overview (≥ 25 km), projected and split where they enter a lake. */
+  private prepareRivers(rivers: River[]) {
+    const { x0, y0, res, width: W, height: H } = this.meta;
+    const inLake = (x: number, y: number) => {
+      const i = Math.floor((x - x0) / res), j = Math.floor((y - y0) / res);
+      return i >= 0 && j >= 0 && i < W && j < H && this.lakeIds[j * W + i] > 0;
+    };
+    const paths: [number, number][][] = [];
+    for (const r of rivers) {
+      if (r.km < 25) continue;
+      for (const line of r.geometry.coordinates) {
+        let cur: [number, number][] = [];
+        for (const [x, y] of this.densify(line)) {
+          if (inLake(x, y)) {
+            if (cur.length > 1) paths.push(cur);
+            cur = [];
+          } else cur.push([x, y]);
+        }
+        if (cur.length > 1) paths.push(cur);
+      }
+    }
+    this.riverPaths = paths;
+    this.buildRivers();
+  }
+
+  private buildRivers() {
+    if (!this.riverPaths.length) return;
+    if (!this.riverMat) this.riverMat = new THREE.LineBasicMaterial({ transparent: true, opacity: 0.6, depthWrite: false });
+    this.applyRiverColor();
+    if (this.riverLines) {
+      this.scene.remove(this.riverLines);
+      this.riverLines.geometry.dispose();
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(this.drapePaths(this.riverPaths, 0.3), 3));
+    const lines = new THREE.LineSegments(geo, this.riverMat);
+    lines.renderOrder = 1;
+    this.scene.add(lines);
+    this.riverLines = lines;
+  }
+
+  /** rivers take the lake color, deepened toward a river blue so a 1px line still reads on the land */
+  private riverDeep = new THREE.Color('#2f6f99');
+  private applyRiverColor() {
+    this.riverMat?.color.copy(this.uniforms.uLakeColor.value).lerp(this.riverDeep, 0.6);
+  }
+
   private buildBorders() {
     if (!this.borderMat) this.borderMat = new THREE.LineBasicMaterial({ color: '#5e5344', transparent: true, opacity: DEFAULT_BORDER_OPACITY, depthWrite: false });
     if (this.borderLines) {
@@ -838,6 +895,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     this.updateTerrainHeights();
     this.buildWalls();
     this.buildBorders();
+    this.buildRivers();
     this.clearOutlines();
     if (this.cityLights) this.setCityData(this.cityData); // they sit on the (now higher/lower) surface
     if (this.water) this.water.position.y = this.waterY;
@@ -879,6 +937,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     else if (c.sky) this.renderer.setClearColor(c.sky, 1);
     else this.renderer.setClearColor(0x000000, 0); // the page shows through (paper + ambient light)
     this.uniforms.uLakeColor.value.set(c.lake ?? LAKE_DEFAULT[this.lush ? 'lush' : 'paper']);
+    this.applyRiverColor();
     const u = this.waterUniforms;
     if (u) {
       (u.uDeep.value as THREE.Color).set(c.ocean ?? DEFAULT_OCEAN);
