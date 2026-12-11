@@ -175,6 +175,12 @@ export function SettingsView() {
               </span>
               <input type="checkbox" checked={settings.showRivers} onChange={(e) => set('showRivers', e.target.checked)} />
             </label>
+            <div className={`set-row ${settings.showRivers ? '' : 'disabled'}`}>
+              <span>
+                {t('riverOpacity')}: {Math.round(settings.riverOpacity * 100)}%
+              </span>
+              <input type="range" min={0.1} max={1} step={0.05} value={settings.riverOpacity} disabled={!settings.showRivers} onChange={(e) => set('riverOpacity', Number(e.target.value))} />
+            </div>
           </Group>
 
           <Group title={t('outlines')}>

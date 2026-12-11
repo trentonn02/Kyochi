@@ -166,6 +166,9 @@ export class JapanRelief {
   private riverPaths: [number, number][][] = [];
   private riverLines: THREE.LineSegments | null = null;
   private riverMat: THREE.LineBasicMaterial | null = null;
+  /** user switches (Main menu appearance): prefecture outlines, rivers and their opacity */
+  private overlays = { outlines: true, rivers: true, riverOpacity: 0.6 };
+  private riversLoading = false;
   private borderPaths: [number, number][][] = [];
   private borderMat: THREE.LineBasicMaterial | null = null;
   private outlineColor = new THREE.Color('#8a6526');
@@ -245,10 +248,7 @@ export class JapanRelief {
     this.ready = true;
     this.buildTierLines(); // tiers set before the terrain was ready
     this.applyMoon(); // needs the overview camera
-    // rivers are scenery and a large file: drawn once they arrive, without holding up the map
-    loadRivers()
-      .then((r) => !this.disposed && this.prepareRivers(r))
-      .catch((e) => console.warn('Kyōchi: rivers not shown', e));
+    this.loadRiversIfWanted();
     this.loop();
     this.opts.onReady?.();
   }
@@ -674,6 +674,29 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   }
 
   // ---------------------------------------------------------------- rivers
+  /** Main menu appearance switches: prefecture outlines, rivers (on/off) and the rivers' opacity. */
+  setOverlays(o: { outlines: boolean; rivers: boolean; riverOpacity: number }) {
+    this.overlays = { ...o };
+    this.applyBorderOpacity();
+    this.applyRiverLook();
+    this.loadRiversIfWanted();
+  }
+
+  /** rivers are scenery and a large file: fetched only when shown, drawn once they arrive without holding up the map */
+  private loadRiversIfWanted() {
+    if (!this.ready || !this.overlays.rivers || this.riverPaths.length || this.riversLoading) return;
+    this.riversLoading = true;
+    loadRivers()
+      .then((r) => !this.disposed && this.prepareRivers(r))
+      .catch((e) => console.warn('Kyōchi: rivers not shown', e))
+      .finally(() => (this.riversLoading = false));
+  }
+
+  private applyRiverLook() {
+    if (this.riverMat) this.riverMat.opacity = Math.max(0.05, Math.min(1, this.overlays.riverOpacity));
+    if (this.riverLines) this.riverLines.visible = this.overlays.rivers;
+  }
+
   /** The rivers long enough to read on the overview (≥ 25 km), projected and split where they enter a lake. */
   private prepareRivers(rivers: River[]) {
     const { x0, y0, res, width: W, height: H } = this.meta;
@@ -713,6 +736,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     lines.renderOrder = 1;
     this.scene.add(lines);
     this.riverLines = lines;
+    this.applyRiverLook();
   }
 
   /** rivers take the lake color, deepened toward a river blue so a 1px line still reads on the land */
@@ -1075,7 +1099,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   private applyBorderOpacity() {
     const o = Math.max(0, Math.min(1, this.colors.borderOpacity ?? DEFAULT_BORDER_OPACITY));
     if (this.borderMat) this.borderMat.opacity = o;
-    if (this.borderLines) this.borderLines.visible = o > 0;
+    if (this.borderLines) this.borderLines.visible = o > 0 && this.overlays.outlines;
   }
 
   /** Live color changes from Settings → Main menu appearance. */

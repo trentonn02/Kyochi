@@ -409,7 +409,7 @@ export function AtlasMap(props: AtlasMapProps) {
             {satellite && <SatelliteLayer panel={panel} t={settings.satelliteFixed ? zoomIdentity : transform} fixed={settings.satelliteFixed} dim={settings.satelliteDim} />}
             {context && <ContextLayer panel={panel} context={context} exclude={prefKey} detail={detail} />}
             <BaseLayer panel={panel} detail={detail} geometry={geometry} fill={props.fill} showWardBoundaries={props.showWardBoundaries !== false} outlineAlways={!!props.context} subprefBorders={settings.subprefBorders} />
-            {rivers && !satellite && <RiverLayer panel={panel} rivers={rivers} prefs={geometry.prefs} />}
+            {rivers && !satellite && <RiverLayer panel={panel} rivers={rivers} prefs={geometry.prefs} opacity={settings.riverOpacity} />}
             {lakes && !satellite && <WaterLayer panel={panel} lakes={lakes} />}
             <HighlightLayer panel={panel} detail={detail} geometry={geometry} highlights={highlights} />
             {props.overlay && (
@@ -678,7 +678,7 @@ function toneFor(code: string): string {
 
 /** Rivers on screen (scenery, under the lakes): the shorter ones only on maps small enough for them to matter —
  *  about 1/80 of the map's width, so a prefecture map shows its small rivers and the map of Japan only the long ones. */
-const RiverLayer = memo(function RiverLayer({ panel, rivers, prefs }: { panel: Panel; rivers: River[]; prefs: UnitGeometry['prefs'] }) {
+const RiverLayer = memo(function RiverLayer({ panel, rivers, prefs, opacity }: { panel: Panel; rivers: River[]; prefs: UnitGeometry['prefs']; opacity: number }) {
   const clipId = 'rivclip' + useId().replace(/:/g, '');
   // masked to the prefectures on this map (with a few pixels to spare, so a river along the border stays whole),
   // so rivers don't run on through the empty sea-colored surroundings
@@ -714,7 +714,7 @@ const RiverLayer = memo(function RiverLayer({ panel, rivers, prefs }: { panel: P
     return out;
   }, [panel, rivers]);
   return (
-    <g className="river-layer" pointerEvents="none" aria-hidden mask={clip ? `url(#${clipId})` : undefined}>
+    <g className="river-layer" pointerEvents="none" aria-hidden opacity={opacity} mask={clip ? `url(#${clipId})` : undefined}>
       {clip && (
         <mask id={clipId} maskUnits="userSpaceOnUse" x={-1e5} y={-1e5} width={2e5} height={2e5}>
           <path d={clip} className="river-mask" />

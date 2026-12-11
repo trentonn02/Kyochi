@@ -14,6 +14,9 @@ import { ThemeDecor } from '../components/HomeDecor';
 import { hasSea, themeStyle } from '../three/menuThemes';
 import { metalTier, prefMastery, prefTiers, tierIndex, TIER_COLORS, type MetalTier } from '../srs/tiers';
 
+/** the main menu appearance switches the 3D map takes */
+const overlaysOf = (s: { menuOutlines: boolean; menuRivers: boolean; menuRiverOpacity: number }) => ({ outlines: s.menuOutlines, rivers: s.menuRivers, riverOpacity: s.menuRiverOpacity });
+
 export function HomeView({ active = true }: { active?: boolean }) {
   const { db, settings, progress, facts } = useApp();
   const mt = settings.menuTheme;
@@ -116,6 +119,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
         relief.setTheme(themeStyle(settingsRef.current.menuTheme));
         relief.setCityData(cityData());
         relief.setTiers(tierIndices(tiersRef.current), settingsRef.current.menuTiers);
+        relief.setOverlays(overlaysOf(settingsRef.current));
         // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
         return relief.init().then(() => {
           if (!wasActive.current) relief?.setActive(false);
@@ -171,6 +175,9 @@ export function HomeView({ active = true }: { active?: boolean }) {
   useEffect(() => {
     reliefRef.current?.setTiers(tierIndices(tiers), settings.menuTiers);
   }, [tiers, settings.menuTiers]);
+  useEffect(() => {
+    reliefRef.current?.setOverlays(overlaysOf(settings));
+  }, [settings.menuOutlines, settings.menuRivers, settings.menuRiverOpacity]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     reliefRef.current?.setLook(look);
   }, [look.hover, look.border]); // eslint-disable-line react-hooks/exhaustive-deps

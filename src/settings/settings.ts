@@ -39,6 +39,11 @@ export interface Settings {
   menuTheme: MenuTheme;
   /** main-menu map: always tint prefectures by their mastery tier (bronze / silver / gold), not only on hover */
   menuTiers: boolean;
+  /** main menu: prefecture outlines (separate from the tier colors) */
+  menuOutlines: boolean;
+  /** main menu: rivers, and how strongly they're drawn (0.1–1) */
+  menuRivers: boolean;
+  menuRiverOpacity: number;
   /** main-menu 3D map: vertical thickness of the island slab (world units ≈ km), independent of terrain exaggeration */
   islandThickness: number;
   /** study/review: zoom the map to each question's municipality (off = the map keeps the whole prefecture/region and your own zoom) */
@@ -72,6 +77,8 @@ export interface Settings {
   subprefBorders: boolean;
   /** draw the rivers (一級・二級河川) on the 2D maps (the 3D main menu always shows them) */
   showRivers: boolean;
+  /** 2D maps (study, prefecture maps): rivers' opacity (0.1–1) */
+  riverOpacity: number;
   /** study map: draw the surrounding prefectures darkened around the studied area */
   studyContext: boolean;
   /** how dark the surrounding prefectures are: 0 = invisible … 1 = black */
@@ -222,6 +229,9 @@ export const DEFAULT_SETTINGS: Settings = {
   menuDecor: false,
   menuTheme: 'topo',
   menuTiers: false,
+  menuOutlines: true,
+  menuRivers: true,
+  menuRiverOpacity: 0.6,
   islandThickness: THICKNESS_DEFAULT,
   reviewAutoZoom: false,
   studySide: 'right',
@@ -240,6 +250,7 @@ export const DEFAULT_SETTINGS: Settings = {
   satPrefBorderColor: '#f4f1ea',
   subprefBorders: false,
   showRivers: true,
+  riverOpacity: 1,
   studyContext: false,
   contextOpacity: 0.3,
   satellite: false,
@@ -382,6 +393,10 @@ function merge(s: Partial<Settings>): Settings {
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
     menuTiers: s.menuTiers === true,
+    menuOutlines: s.menuOutlines !== false,
+    menuRivers: s.menuRivers !== false,
+    menuRiverOpacity: typeof s.menuRiverOpacity === 'number' && isFinite(s.menuRiverOpacity) ? Math.min(1, Math.max(0.1, s.menuRiverOpacity)) : 0.6,
+    riverOpacity: typeof s.riverOpacity === 'number' && isFinite(s.riverOpacity) ? Math.min(1, Math.max(0.1, s.riverOpacity)) : 1,
     randomLayout: s.randomLayout === 'combined' ? 'combined' : 'separate',
     randomPerPref: clampPerPref(s.randomPerPref),
     randomOff: Array.isArray(s.randomOff) ? s.randomOff.filter((c) => typeof c === 'string') : [],

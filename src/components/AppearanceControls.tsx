@@ -87,6 +87,36 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           <span />
         </button>
       </div>
+      <div className="set-row">
+        <span title={t('menuOutlinesNote')}>{t('menuOutlines')}</span>
+        <button
+          className={`toggle ${settings.menuOutlines ? 'on' : ''}`}
+          role="switch"
+          aria-checked={settings.menuOutlines}
+          aria-label={t('menuOutlines')}
+          onClick={() => (play('tap'), setSettings({ ...settings, menuOutlines: !settings.menuOutlines }))}
+        >
+          <span />
+        </button>
+      </div>
+      <div className="set-row">
+        <span>{t('menuRivers')}</span>
+        <button
+          className={`toggle ${settings.menuRivers ? 'on' : ''}`}
+          role="switch"
+          aria-checked={settings.menuRivers}
+          aria-label={t('menuRivers')}
+          onClick={() => (play('tap'), setSettings({ ...settings, menuRivers: !settings.menuRivers }))}
+        >
+          <span />
+        </button>
+      </div>
+      <label className={`set-row ${settings.menuRivers ? '' : 'disabled'}`}>
+        <span>
+          {t('menuRiverOpacity')} <b className="val">{Math.round(settings.menuRiverOpacity * 100)}%</b>
+        </span>
+        <input type="range" min={0.1} max={1} step={0.05} value={settings.menuRiverOpacity} disabled={!settings.menuRivers} onChange={(e) => setSettings({ ...settings, menuRiverOpacity: Number(e.target.value) })} />
+      </label>
       <label className="set-row">
         <span>
           {t('terrainExaggeration')} <b className="val">×{settings.terrainExaggeration}</b>
