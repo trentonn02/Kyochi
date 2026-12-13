@@ -56,7 +56,11 @@ export interface RandomOpts {
   stay?: string;
   /** move away from this prefecture if any other has studied places */
   leave?: string;
+  /** question formats switched off: 'choice' (pick the name from options), 'typed' (type the name), 'locate' (find it on the map) */
+  formatsOff?: Set<RandomFormat>;
 }
+export type RandomFormat = 'choice' | 'typed' | 'locate';
+export const RANDOM_FORMATS: RandomFormat[] = ['choice', 'typed', 'locate'];
 
 export interface PlannerSettings {
   categories: Record<Category, boolean>;
@@ -251,7 +255,11 @@ export class Planner {
    * Never new places; answers are recorded and scheduled like any other review.
    */
   randomNext(now = Date.now(), opts: RandomOpts = {}): QuizItem | null {
-    const all = this.studied().filter((u) => !opts.only || opts.only.has(u.pref));
+    const off = opts.formatsOff;
+    // directions still allowed by the formats (naming a place is either format: options or typing)
+    const okDir = (d: Direction) => (d === 'locate' ? !off?.has('locate') : !(off?.has('choice') && off?.has('typed')));
+    const askable = (code: string) => (['recognize', 'locate'] as Direction[]).some((d) => okDir(d) && (this.cards.get(code, d)?.reps ?? 0) > 0);
+    const all = this.studied().filter((u) => (!opts.only || opts.only.has(u.pref)) && askable(u.code));
     // keep to one prefecture (opts.stay) or move to another (opts.leave), as long as there is something to ask there
     const stay = opts.stay ? all.filter((u) => u.pref === opts.stay) : [];
     const leave = opts.leave ? all.filter((u) => u.pref !== opts.leave) : [];
@@ -260,16 +268,21 @@ export class Planner {
     // places that can still grow today come first (any direction), then everything else
     const growDirs = (code: string) => (['recognize', 'locate'] as Direction[]).filter((d) => {
       const c = this.cards.get(code, d);
-      return !!c && c.reps > 0 && canGrowToday(c, now);
+      return okDir(d) && !!c && c.reps > 0 && canGrowToday(c, now);
     });
     const growing = pool.filter((u) => growDirs(u.code).length > 0);
     const base = growing.length ? growing : pool;
     const fresh = base.filter((u) => !this.recent.includes(u.code));
     const from = fresh.length ? fresh : base;
     const u = from[Math.floor(this.rng() * from.length)];
-    const dirs = growing.length ? growDirs(u.code) : (['recognize', 'locate'] as Direction[]).filter((d) => (this.cards.get(u.code, d)?.reps ?? 0) > 0);
+    const dirs = growing.length ? growDirs(u.code) : (['recognize', 'locate'] as Direction[]).filter((d) => okDir(d) && (this.cards.get(u.code, d)?.reps ?? 0) > 0);
     const dir = dirs[Math.floor(this.rng() * dirs.length)] ?? 'recognize';
     const item = this.make(u.code, dir, now);
+    // naming: the place's own format (options until it's well known, then typing) unless that one is switched off
+    if (item.kind === 'recognize' && off) {
+      if (item.typed && off.has('typed')) item.typed = false;
+      else if (!item.typed && off.has('choice')) item.typed = true;
+    }
     this.recent.push(u.code);
     if (this.recent.length > 6) this.recent.shift();
     return item;

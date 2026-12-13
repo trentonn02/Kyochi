@@ -24,6 +24,7 @@ import {
   periodSummary,
   prefRanking,
   regionRanking,
+  firstReviewDay,
   reviewsByDay,
   dueByDay,
   nextDue,
@@ -216,6 +217,7 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
     () => (sharedDays ? activityFromDays(sharedDays, period, timeByDay) : activitySeries(plogs, period, timeByDay)),
     [plogs, sharedDays, period, timeByDay]
   );
+  const firstDay = useMemo(() => firstReviewDay(logs), [logs]);
   const heat = useMemo(
     () => (sharedDays ? new Map([...sharedDays].map(([d, e]) => [d, e.n] as [string, number])) : reviewsByDay(logs, unitSet)),
     [logs, unitSet, sharedDays]
@@ -385,7 +387,7 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
         >
           {actView === 'heatmap' ? (
             <>
-              <Heatmap counts={heat} due={dueDays} />
+              <Heatmap counts={heat} due={dueDays} since={sharedDays ? undefined : firstDay} />
               <HeatPalettePicker />
             </>
           ) : (

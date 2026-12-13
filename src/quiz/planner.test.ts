@@ -290,6 +290,24 @@ describe('random study', () => {
     // nothing studied in the prefecture to keep to: anywhere instead
     expect(p.randomNext(now, { stay: '02' })).not.toBeNull();
   });
+  it('asks only in the question formats left on', () => {
+    const cards = new MemCards();
+    const now = Date.now();
+    const both = ['13101', '13102'].filter((c) => db.unit(c));
+    const nameOnly = ['27100', '47201'].filter((c) => db.unit(c));
+    for (const c of [...both, ...nameOnly]) cards.answer(c, 'recognize', 3, now);
+    for (const c of both) cards.answer(c, 'locate', 3, now);
+    const p = new Planner(db, { type: 'japan' }, settings, cards, 5);
+    for (let i = 0; i < 30; i++) {
+      const loc = p.randomNext(now, { formatsOff: new Set(['choice', 'typed']) })!;
+      expect(loc.kind).toBe('locate');
+      expect(both).toContain(loc.unit); // places without a map skill yet can't be asked this way
+      const typed = p.randomNext(now, { formatsOff: new Set(['choice', 'locate']) })!;
+      expect(typed.kind === 'recognize' && typed.typed).toBe(true);
+      const choice = p.randomNext(now, { formatsOff: new Set(['typed', 'locate']) })!;
+      expect(choice.kind === 'recognize' && !choice.typed).toBe(true);
+    }
+  });
   it('returns nothing when no place has been studied', () => {
     const p = new Planner(db, { type: 'japan' }, settings, new MemCards(), 3);
     expect(p.randomNext()).toBeNull();

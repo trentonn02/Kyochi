@@ -203,6 +203,13 @@ export function activityFromDays(days: DayCounts, period: Period, timeByDay: Map
 }
 
 /** Reviews per local day (for the heatmap). */
+/** The study day of the very first answer (any place), or null before any. */
+export function firstReviewDay(logs: ReviewLog[]): string | null {
+  let ts = Infinity;
+  for (const l of logs) if (l.ts < ts) ts = l.ts;
+  return ts === Infinity ? null : localDate(ts);
+}
+
 export function reviewsByDay(logs: ReviewLog[], unitFilter: Set<string>): Map<string, number> {
   const m = new Map<string, number>();
   for (const l of logs) {

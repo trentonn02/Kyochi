@@ -3,7 +3,7 @@ import { navigate, useApp, useT, useProgressVersion } from '../app/context';
 import type { Scope, Unit } from '../data/types';
 import { scopeKey } from '../data/types';
 import { loadNational, loadPrefGeometry, loadPrefsGeometry, type UnitGeometry } from '../data/geometry';
-import { Planner, dailyCapProgress, mapPrefsFor, type QuizItem } from '../quiz/planner';
+import { Planner, dailyCapProgress, mapPrefsFor, type QuizItem, type RandomFormat } from '../quiz/planner';
 import { Course, type QuizSource } from '../quiz/course';
 import { AtlasMap, type Highlight } from '../components/AtlasMap';
 import { PlaceName, EnName } from '../components/PlaceName';
@@ -20,7 +20,7 @@ import { ReviewLimits } from '../components/ReviewLimits';
 import { SrsGuide } from '../components/SrsGuide';
 import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
 import { Heatmap } from '../components/Heatmap';
-import { dueByDay, reviewsByDay } from '../stats/stats';
+import { dueByDay, firstReviewDay, reviewsByDay } from '../stats/stats';
 import { setStudyIndicator } from '../app/studyIndicator';
 import { isTouch, usePhone } from '../app/install';
 import { nextDayStart } from '../srs/day';
@@ -101,6 +101,8 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
   }, [progress, version]);
   const unitSet = useMemo(() => new Set(planner.units.map((u) => u.code)), [planner]);
   const heat = useMemo(() => reviewsByDay(logs, unitSet), [logs, unitSet]);
+  // the calendar's range follows the first answer anywhere, whichever prefecture's numbers are shown
+  const firstDay = useMemo(() => firstReviewDay(logs), [logs]);
   const due = useMemo(() => dueByDay(planner.units, progress), [planner, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const ja = settings.lang === 'ja';
   const areaName = all ? t('activePrefs') : scope.type === 'pref' ? (ja ? db.pref(scope.code)!.name : db.pref(scope.code)!.en) : scope.type === 'region' ? (ja ? db.region(scope.id)!.name : db.region(scope.id)!.en) : ja ? '全国' : 'All of Japan';
@@ -141,7 +143,7 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
           <div className="label-small">
             {t('heatmap')} · {areaName}
           </div>
-          <Heatmap counts={heat} due={due} center />
+          <Heatmap counts={heat} due={due} since={firstDay} center />
         </section>
       </div>
     </div>
@@ -346,7 +348,8 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const randomPool = useMemo(() => new Set(db.prefectures.map((p) => p.code).filter((c) => !settings.randomOff.includes(c))), [db, settings.randomOff]);
   const combined = random && settings.randomLayout === 'combined';
   const perPref = settings.randomPerPref;
-  const rule = `${combined}|${perPref}|${settings.randomOff.join()}`;
+  const formatsOff = useMemo(() => new Set(settings.randomFormatsOff as RandomFormat[]), [settings.randomFormatsOff]);
+  const rule = `${combined}|${perPref}|${settings.randomOff.join()}|${settings.randomFormatsOff.join()}`;
   /** questions in a row from the prefecture on screen (and the count before the current question, for undo) */
   const streak = useRef<{ pref: string; n: number } | null>(null);
   const streakBefore = useRef<{ pref: string; n: number } | null>(null);
@@ -356,9 +359,15 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     const now = Date.now();
     const s = streak.current;
     const turn = s ? (s.n < perPref ? { stay: s.pref } : { leave: s.pref }) : {};
-    // (every studied prefecture switched off, e.g. from another device: then any studied place)
-    return planner.randomNext(now, { only: randomPool, ...turn }) ?? planner.randomNext(now, turn);
-  }, [planner, randomPool, perPref]);
+    // (every studied prefecture switched off, e.g. from another device: then any studied prefecture; and if the
+    // formats left on have nothing to ask at all, any format rather than an empty session)
+    return (
+      planner.randomNext(now, { only: randomPool, formatsOff, ...turn }) ??
+      planner.randomNext(now, { formatsOff, ...turn }) ??
+      planner.randomNext(now, { only: randomPool, ...turn }) ??
+      planner.randomNext(now, turn)
+    );
+  }, [planner, randomPool, formatsOff, perPref]);
   const queueNext = useCallback(() => {
     if (!random) return;
     const nx = pickRandom();

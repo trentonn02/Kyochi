@@ -26,7 +26,7 @@ const addDays = (d: Date, n: number) => new Date(d.getTime() + n * 86_400_000);
  * that day. With `due`, the coming weeks are shown too: a day with reviews scheduled is a slightly darker gray than an
  * empty day (just whether there are any; hovering shows how many). Colors follow the chosen palette.
  */
-export function Heatmap({ counts, due, center = false }: { counts: Map<string, number>; due?: Map<string, number>; center?: boolean }) {
+export function Heatmap({ counts, due, since, center = false }: { counts: Map<string, number>; due?: Map<string, number>; since?: string | null; center?: boolean }) {
   const { settings } = useApp();
   const t = useT();
   const [hov, setHov] = useState<{ d: string; n: number; future: boolean; x: number; y: number } | null>(null);
@@ -36,8 +36,9 @@ export function Heatmap({ counts, due, center = false }: { counts: Map<string, n
   // one year, starting with the month of the first answer (first answer in July: July on the left, June on the
   // right); once that year is over it moves on a whole year. Days before the first answer are left blank and
   // aren't counted; days still to come are empty squares (or, with `due`, show whether reviews are scheduled).
-  let first = todayKey;
-  for (const [d, n] of counts) if (n > 0 && d < first) first = d;
+  // `since`: the learner's very first answer anywhere, so a filtered calendar (one prefecture) keeps the same range
+  let first = since && since < todayKey ? since : todayKey;
+  if (!since) for (const [d, n] of counts) if (n > 0 && d < first) first = d;
   const fy = Number(first.slice(0, 4)), fm = Number(first.slice(5, 7)) - 1;
   const ty = Number(todayKey.slice(0, 4)), tm = Number(todayKey.slice(5, 7)) - 1;
   const year0 = ty - (tm < fm ? 1 : 0); // the latest anniversary of the first month that isn't after today

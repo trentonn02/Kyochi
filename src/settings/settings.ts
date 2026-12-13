@@ -117,6 +117,8 @@ export interface Settings {
   randomPerPref: number;
   /** random study: prefectures switched off (left out of the question pool); newly studied ones are in by default */
   randomOff: string[];
+  /** random study: question formats switched off ('choice' | 'typed' | 'locate'); at least one stays on */
+  randomFormatsOff: string[];
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
@@ -270,6 +272,7 @@ export const DEFAULT_SETTINGS: Settings = {
   randomLayout: 'separate',
   randomPerPref: 1,
   randomOff: [],
+  randomFormatsOff: [],
   funFacts: true,
   dayTimeZone: '',
   dayStartHour: 0,
@@ -400,6 +403,7 @@ function merge(s: Partial<Settings>): Settings {
     randomLayout: s.randomLayout === 'combined' ? 'combined' : 'separate',
     randomPerPref: clampPerPref(s.randomPerPref),
     randomOff: Array.isArray(s.randomOff) ? s.randomOff.filter((c) => typeof c === 'string') : [],
+    randomFormatsOff: Array.isArray(s.randomFormatsOff) ? [...new Set(s.randomFormatsOff.filter((c) => c === 'choice' || c === 'typed' || c === 'locate'))].slice(0, 2) : [],
     dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
     dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
     profileName: typeof s.profileName === 'string' ? s.profileName.slice(0, 40) : '',

@@ -10,6 +10,7 @@ import { FriendView, SocialView } from '../views/SocialView';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
 import { RANDOM_PER_PREF_RANGE, clampPerPref } from '../settings/settings';
+import { RANDOM_FORMATS } from '../quiz/planner';
 import { isDesktop, openReleasesPage, toggleFullscreen } from '../desktop/desktop';
 import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
 
@@ -138,6 +139,7 @@ function RandomMenu() {
     return db.prefectures.filter((p) => has.has(p.code));
   }, [db, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const off = new Set(settings.randomOff);
+  const fOff = new Set(settings.randomFormatsOff);
   const onCount = studied.filter((p) => !off.has(p.code)).length;
   const toggle = (code: string) => {
     if (off.has(code)) set({ randomOff: settings.randomOff.filter((c) => c !== code) });
@@ -169,6 +171,22 @@ function RandomMenu() {
             +
           </button>
         </span>
+      </div>
+      <div className="nr-pool">
+        <div className="nr-pool-head">
+          <span className="nr-label">{t('randomFormats')}</span>
+        </div>
+        <div className="nr-prefs">
+          {RANDOM_FORMATS.map((f) => {
+            const on = !fOff.has(f);
+            const last = on && fOff.size >= RANDOM_FORMATS.length - 1;
+            return (
+              <button key={f} className={on ? 'on' : ''} aria-pressed={on} disabled={last} title={last ? t('randomLastOn') : t(`randomFormatHint_${f}`)} onClick={() => set({ randomFormatsOff: on ? [...settings.randomFormatsOff, f] : settings.randomFormatsOff.filter((x) => x !== f) })}>
+                {t(`randomFormat_${f}`)}
+              </button>
+            );
+          })}
+        </div>
       </div>
       <div className="nr-pool">
         <div className="nr-pool-head">

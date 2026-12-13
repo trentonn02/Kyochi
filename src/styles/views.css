@@ -233,6 +233,95 @@
   position: absolute;
 }
 
+/* キャンディ: sprinkles drifting down from the top, a lollipop and a wrapped sweet in the corners */
+.cd-sprinkles {
+  inset: 0 0 auto 0;
+  height: 22%;
+  background-size: 400px 300px;
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
+  mask-image: linear-gradient(to bottom, #000, transparent);
+  animation: cd-drift 40s linear infinite;
+}
+@keyframes cd-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 300px;
+  }
+}
+.cd-candy {
+  border-radius: 50%;
+  filter: drop-shadow(0 4px 6px rgba(160, 60, 110, 0.25));
+}
+/* a swirl lollipop, bottom left: the candy (::before) turns slowly, the stick (::after) stays put */
+.cd-lolly {
+  width: 58px;
+  height: 58px;
+  left: 4%;
+  bottom: 12%;
+  border-radius: 0;
+}
+.cd-lolly::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, #ff6fa8 0 30deg, #fff 30deg 60deg, #57d6c3 60deg 90deg, #fff 90deg 120deg);
+  animation: cd-spin 24s linear infinite;
+}
+.cd-lolly::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 88%;
+  width: 6px;
+  height: 46px;
+  margin-left: -3px;
+  border-radius: 3px;
+  background: #fffaf2;
+  box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.08);
+}
+@keyframes cd-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* a striped round sweet in twisted wrapper ends, top right below the corner buttons */
+.cd-wrap {
+  width: 36px;
+  height: 36px;
+  right: 7%;
+  top: 22%;
+  background: repeating-linear-gradient(45deg, #ffd23f 0 7px, #ff9f43 7px 14px);
+  transform: rotate(-18deg);
+}
+.cd-wrap::before,
+.cd-wrap::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  width: 0;
+  height: 0;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+}
+.cd-wrap::before {
+  right: 100%;
+  margin-right: -3px;
+  border-right: 16px solid #ffb4cf;
+}
+.cd-wrap::after {
+  left: 100%;
+  margin-left: -3px;
+  border-left: 16px solid #ffb4cf;
+}
+:root[data-anim='reduced'] .cd-sprinkles,
+:root[data-anim='reduced'] .cd-lolly::before {
+  animation: none;
+}
+
 /* 夜景: a band of stars at the top, the moon, darker edges */
 .nt-stars {
   inset: 0 0 auto 0;
@@ -2462,6 +2551,9 @@
 }
 .home.theme-night {
   background: #08111f;
+}
+.home.theme-candy {
+  background: linear-gradient(#ffd6ec, #c9f1ee);
 }
 .home.sea .home-intro {
   background: color-mix(in srgb, var(--card) 82%, transparent);

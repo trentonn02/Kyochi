@@ -237,6 +237,9 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                     <b>同じ都道府県から</b>：別の都道府県に移るまでに、同じ都道府県から続けて出す問題数（{RANDOM_PER_PREF_RANGE[0]}〜{RANDOM_PER_PREF_RANGE[1]} 問）。
                   </li>
                   <li>
+                    <b>出題形式</b>：選択式・入力式・地図で探すを、それぞれオン・オフできます（1つは必ずオン）。名前を答える問題は、ふだんは区域の段階に合わせて選択式か入力式になりますが、片方をオフにするともう片方で出題されます。地図の練習をまだしていない区域は「地図で探す」では出題されません。
+                  </li>
+                  <li>
                     <b>出題する都道府県</b>：一度でも復習した都道府県が並び、クリックでオン・オフを切り替えられます。オンの都道府県だけが出題されます（「学習中」の設定とは別です）。
                   </li>
                 </ul>
@@ -398,6 +401,9 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
                   </li>
                   <li>
                     <b>From one prefecture</b>: how many questions in a row ({RANDOM_PER_PREF_RANGE[0]}–{RANDOM_PER_PREF_RANGE[1]}) come from one prefecture before it moves to another.
+                  </li>
+                  <li>
+                    <b>Question formats</b>: multiple choice, typed and find-on-the-map can each be switched on or off (one always stays on). Naming a place is normally multiple choice or typed depending on how well you know it; with one of the two off, it is asked the other way. Places whose map skill you haven’t practiced yet don’t come up as find-on-the-map.
                   </li>
                   <li>
                     <b>Prefectures in the mix</b>: every prefecture you have reviewed at least once, each switched on or off with a click. Only those switched on come up (separate from your active prefectures).

@@ -1,13 +1,14 @@
 // Main-menu themes. Exactly one is active (Settings.menuTheme).
 //   paper  — the plain paper table (user colors apply)
 //   lush   — green islands in an animated sea (user colors apply)
-//   night / topo — complete looks with their own fixed colors: while one of them is on, the user's main-menu colors
+//   candy — a playful sweet-shop look: pastel sherbet land, a soda sea under a cotton-candy sky
+//   night / topo / candy — complete looks with their own fixed colors: while one of them is on, the user's main-menu colors
 //   are ignored (they are kept, and apply again when switching back to paper / lush).
 // Removed themes (old map, ukiyo-e, sumi-e) saved on any device fall back to the default (see settings.ts).
 import type { ReliefColors } from './JapanRelief';
 
-export type MenuTheme = 'paper' | 'lush' | 'night' | 'topo';
-export const MENU_THEMES: MenuTheme[] = ['topo', 'paper', 'lush', 'night'];
+export type MenuTheme = 'paper' | 'lush' | 'night' | 'topo' | 'candy';
+export const MENU_THEMES: MenuTheme[] = ['topo', 'paper', 'lush', 'night', 'candy'];
 export const isMenuTheme = (v: unknown): v is MenuTheme => typeof v === 'string' && (MENU_THEMES as string[]).includes(v);
 
 /** A fixed look for the 3D map (see JapanRelief.setTheme). */
@@ -52,6 +53,23 @@ const STYLES: Partial<Record<MenuTheme, ThemeStyle>> = {
     moon: true,
     flat: { land: '#1d2430', sea: '#08111f' },
   },
+  // キャンディ: not a real landscape at all — mint and pistachio lowlands, lemon and peach hills, strawberry and
+  // grape mountains with frosted tops, white sugar stripes for contours, islands cut like a layer cake (strawberry,
+  // vanilla cream, chocolate) in a fizzy soda sea under a cotton-candy sky
+  candy: {
+    sea: true,
+    // (strongly saturated: the scene's filmic tone mapping softens them back to sherbet)
+    stops: ['#3fdcae', '#4fe6b4', '#8ff07a', '#ffe14a', '#ffa95c', '#ff7fa8', '#ee62bf', '#a77cf7', '#fff4fb'],
+    colors: { ocean: '#5cc8d8', shallow: '#a6f2e2', shelfKm: 14, sky: '#ffd6ec', lake: '#86dcf7', borderOpacity: 0.7 },
+    walls: ['#ff9cc3', '#fff1d8', '#86553f'],
+    border: '#e0559b',
+    hover: '#ff9f1c',
+    light: { sky: '#fff2fa', ground: '#ffe0ef', hemi: 1.25, sun: '#fffaf2', sunI: 1.45, exposure: 1.0 },
+    floorShadow: 0,
+    sheen: 0.32,
+    contours: { every: 400, color: '#ffffff' },
+    flat: { land: '#c8f2b0', sea: '#a6e8ec' },
+  },
   // 地形図: survey-map elevation tints with contour lines on a pale blue sea
   topo: {
     sea: false,
@@ -80,4 +98,5 @@ export const THEME_SWATCH: Record<MenuTheme, [string, string, string]> = {
   lush: ['#3f8199', '#9cc082', '#6b9459'],
   night: ['#08111f', '#1d2430', '#ffd38a'],
   topo: ['#dcecf3', '#dcebad', '#dcae78'],
+  candy: ['#ffd6ec', '#aef0d3', '#ff9cc3'],
 };
