@@ -172,9 +172,9 @@ function ActivePrefs({ selected, onPick }: { selected: string | null; onPick: (c
     [db, progress, settings, facts, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
   const ja = settings.lang === 'ja';
-  // regions in their usual north → south order, prefectures in code order within each
+  // regions in their usual north → south order; within each, the most complete prefectures first (ties: code order)
   const groups = db.regions
-    .map((r) => ({ r, rows: rows.filter((x) => db.regionOfPref(x.code).id === r.id).sort((a, b) => a.code.localeCompare(b.code)) }))
+    .map((r) => ({ r, rows: rows.filter((x) => db.regionOfPref(x.code).id === r.id).sort((a, b) => b.mastery - a.mastery || a.code.localeCompare(b.code)) }))
     .filter((g) => g.rows.length);
   const density = rows.length >= DENSE_2 ? 'dense-2' : rows.length >= DENSE_1 ? 'dense-1' : '';
   return (

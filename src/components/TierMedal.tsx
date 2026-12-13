@@ -16,14 +16,14 @@ export function TierMedal({ tier, size = 28 }: { tier: Exclude<MetalTier, ''>; s
       <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden className="tier-medal diamond">
         <defs>
           <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#e9fffb" />
-            <stop offset="0.5" stopColor="#2fd4c4" />
-            <stop offset="1" stopColor="#0b6f69" />
+            <stop offset="0" stopColor="#e9fcff" />
+            <stop offset="0.5" stopColor="#2fc6da" />
+            <stop offset="1" stopColor="#0b6578" />
           </linearGradient>
         </defs>
         {/* a brilliant cut seen from the side: table, crown facets, pavilion */}
-        <path d="M9 6h14l6 8-13 15L3 14Z" fill={`url(#${id})`} stroke="#0b6f69" strokeWidth="1" strokeLinejoin="round" />
-        <path d="M3 14h26M9 6l3 8 4-8 4 8 3-8M12 14l4 15 4-15" fill="none" stroke="#0b6f69" strokeOpacity="0.45" strokeWidth="0.9" strokeLinejoin="round" />
+        <path d="M9 6h14l6 8-13 15L3 14Z" fill={`url(#${id})`} stroke="#0b6578" strokeWidth="1" strokeLinejoin="round" />
+        <path d="M3 14h26M9 6l3 8 4-8 4 8 3-8M12 14l4 15 4-15" fill="none" stroke="#0b6578" strokeOpacity="0.45" strokeWidth="0.9" strokeLinejoin="round" />
         <path d="M11 8.5l1.6 4" stroke="#fff" strokeOpacity="0.85" strokeWidth="1.4" strokeLinecap="round" />
       </svg>
     );

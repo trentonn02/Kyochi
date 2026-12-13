@@ -2897,11 +2897,11 @@
 }
 /* diamond: a teal gem — cool cyan-teal sheet with faceted light, a gem-cut border and a sparkle now and then */
 .active-pref.metal.diamond {
-  --m1: #149e94;
-  --m2: #b9fff4;
-  --m3: #0b6f69;
-  --f1: #8ff3e6;
-  --f2: #2fd4c4;
+  --m1: #1494a8;
+  --m2: #b9f7ff;
+  --m3: #0b6578;
+  --f1: #8feaf3;
+  --f2: #2fc6da;
   --mix: 40%;
   background:
     linear-gradient(60deg, transparent 20%, rgba(255, 255, 255, 0.16) 20% 32%, transparent 32% 58%, rgba(255, 255, 255, 0.12) 58% 66%, transparent 66%) padding-box,
@@ -2946,8 +2946,8 @@
   vertical-align: 0.15em;
   border-radius: 1px;
   transform: rotate(45deg);
-  background: linear-gradient(135deg, #e9fffb, var(--f2) 50%, var(--m3));
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 50%, transparent), 0 0 7px rgba(60, 230, 210, 0.75);
+  background: linear-gradient(135deg, #e9fcff, var(--f2) 50%, var(--m3));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 50%, transparent), 0 0 7px rgba(60, 214, 236, 0.75);
 }
 .active-pref.metal::before {
   content: '';
@@ -2967,7 +2967,7 @@
 }
 .active-pref.metal.diamond::before {
   animation-duration: 4.5s;
-  background: linear-gradient(105deg, transparent 38%, rgba(230, 255, 252, 0.55) 50%, transparent 62%);
+  background: linear-gradient(105deg, transparent 38%, rgba(230, 250, 255, 0.55) 50%, transparent 62%);
 }
 @keyframes ap-glint {
   0%,
@@ -4539,7 +4539,7 @@
   color: var(--ink-faint);
 }
 .tier-medal.diamond {
-  filter: drop-shadow(0 0 3px rgba(47, 212, 196, 0.55));
+  filter: drop-shadow(0 0 3px rgba(47, 198, 218, 0.55));
 }
 
 /* main menu: new version popup (desktop app) */

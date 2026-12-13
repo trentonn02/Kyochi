@@ -18,7 +18,7 @@ export const TIER_COLORS: Record<Exclude<MetalTier, ''>, string> = {
   bronze: '#c07a45',
   silver: '#aab3bf',
   gold: '#e0ac1e',
-  diamond: '#2fd4c4',
+  diamond: '#2fc6da',
 };
 
 /** 0 = none, 1 = bronze, 2 = silver, 3 = gold, 4 = diamond */

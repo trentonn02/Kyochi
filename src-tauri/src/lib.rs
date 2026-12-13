@@ -215,13 +215,13 @@ fn handle_auth_request(mut stream: TcpStream, state: &str) -> Option<AuthTokens>
     }
   }
   if got_state != state || tokens.id_token.is_empty() {
-    respond(&mut stream, "400 Bad Request", "<p>This sign-in link has expired. Please start again from the app.<br>このサインインは無効です。アプリからもう一度お試しください。</p>");
+    respond(&mut stream, "400 Bad Request", "<p>This sign-in link has expired. Please start again from the app.<br>このサインインリンクは有効期限が切れています。アプリからもう一度やり直してください。</p>");
     return None;
   }
   respond(
     &mut stream,
     "200 OK",
-    "<p style=\"font-size:18px\">サインインしました。Kyōchiアプリに戻ってください。<br>Signed in — you can close this tab and return to Kyōchi.</p>",
+    "<p style=\"font-size:18px\">サインインしました。このタブを閉じて、Kyōchiアプリに戻ってください。<br>Signed in — you can close this tab and return to Kyōchi.</p>",
   );
   Some(tokens)
 }
