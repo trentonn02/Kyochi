@@ -58,3 +58,19 @@ describe('friend feed milestones', () => {
     expect(advanceMilestones(prev, { act: [], tiers: {}, pct: 0 }, 91 * day).ev).toEqual([]);
   });
 });
+
+describe('tiers and your own feed', () => {
+  it('needs exactly 100% for diamond', async () => {
+    const { metalTier } = await import('../srs/tiers');
+    expect(metalTier(0.99)).toBe('gold');
+    expect(metalTier(1)).toBe('diamond');
+    expect(metalTier(0.5)).toBe('');
+    expect(metalTier(0.51)).toBe('bronze');
+  });
+  it('merges this device and the shared profile, each milestone once', async () => {
+    const { mergeFeeds } = await import('./milestones');
+    const a = [{ t: 200, k: 'tier' as const, p: '13', v: 2 }];
+    const b = [{ t: 100, k: 'tier' as const, p: '13', v: 2 }, { t: 300, k: 'pct' as const, v: 5 }];
+    expect(mergeFeeds(a, b)).toEqual([{ t: 300, k: 'pct', v: 5 }, { t: 100, k: 'tier', p: '13', v: 2 }]);
+  });
+});

@@ -9,7 +9,7 @@ import type { FetchedProfile } from '../social/cloud';
 import { StatsView } from './StatsView';
 import { TierMedal } from '../components/TierMedal';
 import { TIERS } from '../srs/tiers';
-import type { FeedEvent } from '../social/milestones';
+import { loadSelfFeed, mergeFeeds, onSelfFeed, type FeedEvent } from '../social/milestones';
 import { TravelLogView } from './TravelLogView';
 
 type Loaded = { state: 'loading' } | { state: 'missing' } | { state: 'error'; message: string } | { state: 'ok'; profile: FetchedProfile };
@@ -51,6 +51,21 @@ export function SocialView() {
   const [feeds, setFeeds] = useState<Record<string, FeedEvent[]>>({});
   const friends = settings.friends;
   const friendKey = friends.map((f) => f.code).join();
+  // your own milestones: this device's, plus what your shared profile has from your other devices
+  const [selfLocal, setSelfLocal] = useState(() => loadSelfFeed().ev);
+  const [selfShared, setSelfShared] = useState<FeedEvent[]>([]);
+  useEffect(() => onSelfFeed(() => setSelfLocal(loadSelfFeed().ev)), []);
+  useEffect(() => {
+    if (!settings.profileCode || !settings.shareProgress) return setSelfShared([]);
+    let alive = true;
+    loadProfile(settings.profileCode)
+      .then((p) => alive && setSelfShared(p?.progress?.ev ?? []))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [settings.profileCode, settings.shareProgress]);
+  const selfEvents = useMemo(() => mergeFeeds(selfLocal, selfShared), [selfLocal, selfShared]);
 
   useEffect(() => {
     let alive = true;
@@ -151,7 +166,7 @@ export function SocialView() {
           <p className="small muted">{t('socialAddNote')}</p>
         </section>
 
-        <FriendFeed feeds={feeds} names={Object.fromEntries(friends.map((f) => [f.code, cards[f.code]?.name || f.name || formatCode(f.code)]))} />
+        <FriendFeed self={selfEvents} feeds={feeds} names={Object.fromEntries(friends.map((f) => [f.code, cards[f.code]?.name || f.name || formatCode(f.code)]))} />
 
         <section className="panel social-list">
           <div className="panel-head">
@@ -195,7 +210,8 @@ export function SocialView() {
 }
 
 /** Friend feed: what the people on the list have reached lately, newest first. */
-function FriendFeed({ feeds, names }: { feeds: Record<string, FeedEvent[]>; names: Record<string, string> }) {
+const SELF = '';
+function FriendFeed({ self, feeds, names }: { self: FeedEvent[]; feeds: Record<string, FeedEvent[]>; names: Record<string, string> }) {
   const { db, settings } = useApp();
   const t = useT();
   const ja = settings.lang === 'ja';
@@ -204,9 +220,10 @@ function FriendFeed({ feeds, names }: { feeds: Record<string, FeedEvent[]>; name
       Object.entries(feeds)
         .filter(([code]) => code in names)
         .flatMap(([code, ev]) => ev.map((e) => ({ code, e })))
+        .concat(self.map((e) => ({ code: SELF, e })))
         .sort((a, b) => b.e.t - a.e.t)
         .slice(0, 40),
-    [feeds, names]
+    [self, feeds, names]
   );
   const ago = useMemo(() => {
     const rtf = new Intl.RelativeTimeFormat(ja ? 'ja' : 'en', { numeric: 'auto' });
@@ -223,7 +240,6 @@ function FriendFeed({ feeds, names }: { feeds: Record<string, FeedEvent[]>; name
     const p = c ? db.pref(c) : null;
     return p ? (ja ? p.name : p.en) : '';
   };
-  if (!Object.keys(names).length) return null;
   return (
     <section className="panel social-feed">
       <div className="panel-head">
@@ -235,18 +251,16 @@ function FriendFeed({ feeds, names }: { feeds: Record<string, FeedEvent[]>; name
         <ul>
           {items.map(({ code, e }, i) => {
             const tier = e.k === 'tier' ? TIERS[(e.v ?? 1) - 1] : undefined;
+            const me = code === SELF;
+            const vars = { name: names[code], pref: pref(e.p), tier: tier ? t(`tier_${tier}` as any) : '', pct: e.v ?? 0 };
             const text =
-              e.k === 'study'
-                ? t('feedStudy', { name: names[code], pref: pref(e.p) })
-                : e.k === 'tier'
-                ? t('feedTier', { name: names[code], pref: pref(e.p), tier: t(`tier_${tier}` as any) })
-                : t('feedPct', { name: names[code], pct: e.v ?? 0 });
+              e.k === 'study' ? t(me ? 'feedStudySelf' : 'feedStudy', vars) : e.k === 'tier' ? t(me ? 'feedTierSelf' : 'feedTier', vars) : t(me ? 'feedPctSelf' : 'feedPct', vars);
             return (
-              <li key={code + e.t + e.k + (e.p ?? '') + i} className={`feed-ev ev-${e.k}`}>
-                <button className="feed-item" onClick={() => (play('select'), navigate({ name: 'friend', code, part: 'progress' }))}>
+              <li key={code + e.t + e.k + (e.p ?? '') + i} className={`feed-ev ev-${e.k} ${me ? 'me' : ''}`}>
+                <button className="feed-item" onClick={() => (play('select'), navigate(me ? { name: 'stats' } : { name: 'friend', code, part: 'progress' }))}>
                   <span className="feed-icon" aria-hidden>
                     {tier ? (
-                      <TierMedal tier={tier} size={26} />
+                      <TierMedal tier={tier} size={18} />
                     ) : e.k === 'study' ? (
                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5Z" />

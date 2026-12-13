@@ -1,15 +1,18 @@
-// Tiers of a prefecture's mastery (bronze > 50 %, silver > 75 %, gold > 90 %, diamond > 98 %), shared by the study
+// Tiers of a prefecture's mastery (bronze > 50 %, silver > 75 %, gold > 90 %, diamond = 100 %), shared by the study
 // screen's prefecture boxes, the main-menu map and the Progress tab.
 import type { AtlasDB } from '../data/db';
 import type { Settings } from '../settings/settings';
 
 export type MetalTier = '' | 'bronze' | 'silver' | 'gold' | 'diamond';
-/** the tiers from lowest to highest, with the mastery each needs to exceed */
+/** the tiers from lowest to highest, with the mastery each needs to exceed (diamond: reach — everything at the top level) */
 export const TIERS: Exclude<MetalTier, ''>[] = ['bronze', 'silver', 'gold', 'diamond'];
-export const TIER_MIN: Record<Exclude<MetalTier, ''>, number> = { bronze: 0.5, silver: 0.75, gold: 0.9, diamond: 0.98 };
+export const TIER_MIN: Record<Exclude<MetalTier, ''>, number> = { bronze: 0.5, silver: 0.75, gold: 0.9, diamond: 1 };
 
 export function metalTier(mastery: number): MetalTier {
-  for (let i = TIERS.length - 1; i >= 0; i--) if (mastery > TIER_MIN[TIERS[i]]) return TIERS[i];
+  for (let i = TIERS.length - 1; i >= 0; i--) {
+    const min = TIER_MIN[TIERS[i]];
+    if (min >= 1 ? mastery >= 1 - 1e-9 : mastery > min) return TIERS[i];
+  }
   return '';
 }
 

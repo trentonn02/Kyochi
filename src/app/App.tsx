@@ -68,6 +68,7 @@ export function App() {
   return (
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
+      <SelfMilestones />
       <Nav route={route} back={route.name === 'settings' && settingsFrom ? settingsFrom : null} />
       {route.name === 'home' ? <UpdatePopup /> : <UpdateBanner />}
       <main className="view">
@@ -333,6 +334,19 @@ function UpdatePopup() {
       </div>
     </div>
   );
+}
+
+/** Friend feed, your own part: notice new milestones as you study (a moment after the progress settles). */
+function SelfMilestones() {
+  const { db, settings, progress } = useApp();
+  const version = useProgressVersion();
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      void import('../social/milestones').then(({ currentMilestones, updateSelfFeed }) => updateSelfFeed(currentMilestones(db, settings, progress)));
+    }, 2500);
+    return () => clearTimeout(id);
+  }, [db, progress, version, settings.activePrefs, settings.categories, settings.includeNorthern, settings.includeTokyoIslands]); // eslint-disable-line react-hooks/exhaustive-deps
+  return null;
 }
 
 /** Small notice when a new version is available (desktop app). */

@@ -2855,7 +2855,7 @@
   opacity: 0.55;
 }
 
-/* Tiers by mastery: bronze > 50 %, silver > 75 %, gold > 90 %, diamond > 98 % (teal gem, faceted). The whole box is a sheet of its metal: a
+/* Tiers by mastery: bronze > 50 %, silver > 75 %, gold > 90 %, diamond = 100 % (blue-teal gem, faceted). The whole box is a sheet of its metal: a
    soft diagonal gradient blended into the card color (so text stays readable on light and dark themes), fine
    brushed lines, a brighter band where the light catches it, and a metallic gradient border. Plus a metal meter, a
    small medal by the name, and a sheen that sweeps across on hover (gold also catches the light now and then). */
@@ -4506,40 +4506,99 @@
 
 /* Progress: how many prefectures are in each tier, as medals (a gem for diamond) */
 .tier-counts {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 6px;
-  margin-top: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 1px;
+  font-size: 12px;
 }
 .tier-count {
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
   align-items: center;
-  gap: 1px;
-  padding: 6px 2px 5px;
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--paper-2) 60%, transparent);
+  gap: 4px;
+  color: var(--ink-soft);
 }
 .tier-count .tc-n {
-  font-size: 20px;
-  line-height: 1.1;
   font-variant-numeric: tabular-nums;
+  font-weight: 600;
   color: var(--ink);
-}
-.tier-count .tc-l {
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  color: var(--ink-soft);
 }
 .tier-count.none .tier-medal {
   filter: grayscale(1);
   opacity: 0.35;
 }
-.tier-count.none .tc-n {
+.tier-count.none .tc-n,
+.tier-count.none .tc-l {
   color: var(--ink-faint);
 }
 .tier-medal.diamond {
-  filter: drop-shadow(0 0 3px rgba(47, 198, 218, 0.55));
+  filter: drop-shadow(0 0 2px rgba(47, 198, 218, 0.5));
+}
+.tier-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tier-info-wrap {
+  position: relative;
+  display: inline-flex;
+}
+.tier-info-btn {
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--ink-faint);
+  background: var(--card);
+  color: var(--ink-soft);
+  font: italic 600 10px/13px var(--serif-en, serif);
+  letter-spacing: 0;
+  cursor: pointer;
+}
+.tier-info-btn:hover,
+.tier-info-btn[aria-expanded='true'] {
+  color: var(--ai);
+  border-color: var(--ai);
+}
+.tier-info {
+  position: fixed;
+  z-index: 60;
+  width: min(250px, calc(100vw - 16px));
+  animation: fade-in 0.15s ease both;
+  padding: 10px 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--ink) 16%, transparent);
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink-2);
+}
+.tier-info dl {
+  margin: 6px 0 0;
+}
+.tier-info dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  border-top: 1px solid var(--line-soft);
+}
+.tier-info dt {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.tier-info dd {
+  margin: 0;
+  text-align: right;
+}
+.tier-info p {
+  margin: 6px 0 0;
 }
 
 /* main menu: new version popup (desktop app) */

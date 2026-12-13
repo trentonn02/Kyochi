@@ -302,14 +302,17 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
         <Kpi n={ps.reviews} label={t('reviewsCount')} />
       </div>
       <LevelBar levels={summary.levels} total={summary.total} />
-      <div className="kpi-period-head label-small">{t('tierCountsHead')}</div>
+      <div className="kpi-period-head label-small tier-head">
+        {t('tierCountsHead')}
+        <TierInfo />
+      </div>
       <div className="tier-counts">
         {TIERS.map((tier) => (
-          <div key={tier} className={`tier-count ${tierCounts[tier] ? '' : 'none'}`} title={t('tierCountHint', { tier: t(`tier_${tier}` as any), pct: Math.round(TIER_MIN[tier] * 100) })}>
-            <TierMedal tier={tier} size={30} />
-            <span className="tc-n">{tierCounts[tier]}</span>
+          <span key={tier} className={`tier-count ${tierCounts[tier] ? '' : 'none'}`} title={t(`tier_${tier}` as any)}>
+            <TierMedal tier={tier} size={13} />
             <span className="tc-l">{t(`tier_${tier}` as any)}</span>
-          </div>
+            <span className="tc-n">{tierCounts[tier]}</span>
+          </span>
         ))}
       </div>
     </>
@@ -587,6 +590,60 @@ function Legend() {
         </div>
       )}
     </div>
+  );
+}
+
+/** "i" after 都道府県のランク: a small popout with what each tier needs. */
+function TierInfo() {
+  const t = useT();
+  // where the popout sits (fixed to the window, so the scrolling side column doesn't clip it); null = closed
+  const [at, setAt] = useState<{ top: number; left: number } | null>(null);
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (!at) return;
+    const close = (e: Event) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : e.type !== 'pointerdown' || !ref.current?.contains(e.target as Node)) setAt(null);
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', close);
+    window.addEventListener('resize', close);
+    document.addEventListener('scroll', close, true);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('keydown', close);
+      window.removeEventListener('resize', close);
+      document.removeEventListener('scroll', close, true);
+    };
+  }, [at]);
+  const toggle = (e: React.MouseEvent<HTMLButtonElement>) => {
+    if (at) return setAt(null);
+    const r = e.currentTarget.getBoundingClientRect();
+    const w = Math.min(250, window.innerWidth - 16);
+    setAt({ top: r.bottom + 6, left: Math.max(8, Math.min(r.left - 10, window.innerWidth - w - 8)) });
+  };
+  return (
+    <span className="tier-info-wrap" ref={ref}>
+      <button className="tier-info-btn" aria-expanded={!!at} title={t('tierInfo')} aria-label={t('tierInfo')} onClick={toggle}>
+        i
+      </button>
+      {at && (
+        <div className="tier-info" role="dialog" aria-label={t('tierInfo')} style={at}>
+          <div className="label-small">{t('tierInfo')}</div>
+          <dl>
+            {TIERS.map((tier) => (
+              <div key={tier}>
+                <dt>
+                  <TierMedal tier={tier} size={13} />
+                  {t(`tier_${tier}` as any)}
+                </dt>
+                <dd>{TIER_MIN[tier] >= 1 ? t('tierFull') : t('tierAbove', { pct: Math.round(TIER_MIN[tier] * 100) })}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="muted small">{t('tierInfoNote')}</p>
+        </div>
+      )}
+    </span>
   );
 }
 

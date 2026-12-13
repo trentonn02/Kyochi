@@ -78,3 +78,44 @@ export function advanceMilestones(prev: { ms?: Milestones; ev?: FeedEvent[] } | 
   const ev = [...fresh, ...(prev.ev ?? []).filter((e) => now - e.t < KEEP_MS)].slice(0, KEEP_EVENTS);
   return { ms: { act: cur.act, tiers, pct }, ev, added: fresh.length };
 }
+
+// ---- your own feed: kept on this device, so it shows up even without a shared profile (and before the next sync)
+const SELF_KEY = 'kyouchi.feed.self';
+const SELF_EVENT = 'kyouchi-selffeed';
+
+export function loadSelfFeed(): { ms?: Milestones; ev: FeedEvent[] } {
+  try {
+    const v = JSON.parse(localStorage.getItem(SELF_KEY) ?? 'null');
+    if (v && typeof v === 'object') return { ms: v.ms, ev: Array.isArray(v.ev) ? v.ev : [] };
+  } catch {
+    /* unreadable: start over */
+  }
+  return { ev: [] };
+}
+
+/** Compare what is true now with this device's last state; new milestones become feed events. */
+export function updateSelfFeed(cur: Milestones, now = Date.now()): void {
+  const prev = loadSelfFeed();
+  const next = advanceMilestones(prev.ms ? prev : null, cur, now);
+  const same = prev.ms && JSON.stringify(prev.ms) === JSON.stringify(next.ms) && next.ev.length === prev.ev.length;
+  if (same) return;
+  localStorage.setItem(SELF_KEY, JSON.stringify({ ms: next.ms, ev: next.ev }));
+  if (next.added) window.dispatchEvent(new Event(SELF_EVENT));
+}
+
+export function onSelfFeed(fn: () => void): () => void {
+  window.addEventListener(SELF_EVENT, fn);
+  return () => window.removeEventListener(SELF_EVENT, fn);
+}
+
+/** Events from two sources about the same person (this device, the shared profile), each milestone once (earliest). */
+export function mergeFeeds(...lists: FeedEvent[][]): FeedEvent[] {
+  const best = new Map<string, FeedEvent>();
+  for (const e of lists.flat()) {
+    // starting a prefecture can happen again after it was removed; keep those apart by day
+    const key = e.k + '|' + (e.p ?? '') + '|' + (e.v ?? '') + (e.k === 'study' ? '|' + Math.floor(e.t / 86_400_000) : '');
+    const b = best.get(key);
+    if (!b || e.t < b.t) best.set(key, e);
+  }
+  return [...best.values()].sort((a, b) => b.t - a.t);
+}
