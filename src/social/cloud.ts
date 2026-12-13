@@ -8,6 +8,8 @@ import { localDate } from '../srs/progress';
 import { travelStore } from '../travel/travel';
 import type { Settings } from '../settings/settings';
 import type { ProgressStore } from '../srs/progress';
+import { loadDB } from '../data/db';
+import { advanceMilestones, currentMilestones } from './milestones';
 import {
   cleanName,
   packCard,
@@ -50,7 +52,27 @@ const dataRef = (fs: Firestore, code: string, part: 'progress' | 'travel') => do
 /** Firestore keeps a document under 1 MiB; leave room for the envelope */
 const MAX_JSON = 900_000;
 
-async function progressPayload(progress: ProgressStore, settings: Settings): Promise<string> {
+/** The milestones part of a published progress JSON (null if none or unreadable). */
+function milestonesOf(json: string | null | undefined): Pick<ProgressShare, 'ms' | 'ev'> | null {
+  if (!json) return null;
+  try {
+    const p = JSON.parse(json) as ProgressShare;
+    return p.ms ? { ms: p.ms, ev: p.ev ?? [] } : null;
+  } catch {
+    return null;
+  }
+}
+/** a published progress JSON without its milestones, to tell whether anything else changed */
+const withoutMilestones = (json: string) => {
+  try {
+    const { ms: _m, ev: _e, ...rest } = JSON.parse(json) as ProgressShare;
+    return JSON.stringify(rest);
+  } catch {
+    return '';
+  }
+};
+
+async function progressPayload(progress: ProgressStore, settings: Settings, code: string, prevJson: string): Promise<string> {
   const cards: ProgressShare['cards'] = {};
   for (const c of progress.all()) if (c.reps > 0) cards[c.id] = packCard(c);
   const from = localDate(Date.now() - SHARE_DAYS * 86_400_000);
@@ -72,6 +94,21 @@ async function progressPayload(progress: ProgressStore, settings: Settings): Pro
     snaps: snapsForShare(await getSnapshots()),
     activePrefs: settings.activePrefs,
   };
+  // friend feed: compare with what was published last — the server's copy whenever something changed (another device
+  // may have published since, with events this one doesn't know about); this device's copy otherwise
+  const cur = currentMilestones(await loadDB(), settings, progress);
+  let prev = milestonesOf(prevJson);
+  if (!prev || withoutMilestones(prevJson) !== JSON.stringify(share) || advanceMilestones(prev, cur).added > 0) {
+    try {
+      const snap = await getDocFromServer(dataRef(fb().fs, code, 'progress'));
+      prev = snap.exists() ? milestonesOf(String(snap.data().data)) : null;
+    } catch {
+      /* offline or not shared yet: this device's copy */
+    }
+  }
+  const { ms, ev } = advanceMilestones(prev, cur);
+  share.ms = ms;
+  share.ev = ev;
   let json = JSON.stringify(share);
   // very long histories: keep the most recent months only
   if (json.length > MAX_JSON) {
@@ -106,7 +143,7 @@ export async function publishProfile(uid: string, settings: Settings, progress: 
   const prev = before && before.code === code ? before : { code, card: '', progress: '', travel: '' };
   const card = { uid, name: cleanName(settings.profileName), progress: settings.shareProgress, travel: settings.shareTravel };
   const cardJson = JSON.stringify(card);
-  const progressJson = settings.shareProgress ? await progressPayload(progress, settings) : '';
+  const progressJson = settings.shareProgress ? await progressPayload(progress, settings, code, prev.progress) : '';
   const travelJson = settings.shareTravel ? await travelPayload(settings) : '';
   if (cardJson === prev.card && progressJson === prev.progress && travelJson === prev.travel) return;
 

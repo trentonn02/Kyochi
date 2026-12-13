@@ -13,6 +13,7 @@ import type { Snapshot } from '../storage/store';
 import type { StudyTime } from '../stats/studyTime';
 import type { DayCounts } from '../stats/stats';
 import type { TravelColors, TravelStatus } from '../travel/travel';
+import type { FeedEvent, Milestones } from './milestones';
 
 /** code alphabet: no 0/O, 1/I/L (easy to read out and type) */
 const ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
@@ -61,6 +62,9 @@ export interface ProgressShare {
   /** daily mastery snapshots (history chart): [date, introduced, familiar, mastered] */
   snaps: [string, number, number, number][];
   activePrefs: string[];
+  /** friend feed: milestones reached so far, and the latest events (newest first) — see milestones.ts */
+  ms?: Milestones;
+  ev?: FeedEvent[];
 }
 
 const r2 = (x: number) => Math.round(x * 100) / 100;

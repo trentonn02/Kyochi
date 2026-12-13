@@ -233,95 +233,6 @@
   position: absolute;
 }
 
-/* キャンディ: sprinkles drifting down from the top, a lollipop and a wrapped sweet in the corners */
-.cd-sprinkles {
-  inset: 0 0 auto 0;
-  height: 22%;
-  background-size: 400px 300px;
-  -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
-  mask-image: linear-gradient(to bottom, #000, transparent);
-  animation: cd-drift 40s linear infinite;
-}
-@keyframes cd-drift {
-  from {
-    background-position: 0 0;
-  }
-  to {
-    background-position: 0 300px;
-  }
-}
-.cd-candy {
-  border-radius: 50%;
-  filter: drop-shadow(0 4px 6px rgba(160, 60, 110, 0.25));
-}
-/* a swirl lollipop, bottom left: the candy (::before) turns slowly, the stick (::after) stays put */
-.cd-lolly {
-  width: 58px;
-  height: 58px;
-  left: 4%;
-  bottom: 12%;
-  border-radius: 0;
-}
-.cd-lolly::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  border-radius: 50%;
-  background: repeating-conic-gradient(from 0deg, #ff6fa8 0 30deg, #fff 30deg 60deg, #57d6c3 60deg 90deg, #fff 90deg 120deg);
-  animation: cd-spin 24s linear infinite;
-}
-.cd-lolly::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 88%;
-  width: 6px;
-  height: 46px;
-  margin-left: -3px;
-  border-radius: 3px;
-  background: #fffaf2;
-  box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.08);
-}
-@keyframes cd-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-/* a striped round sweet in twisted wrapper ends, top right below the corner buttons */
-.cd-wrap {
-  width: 36px;
-  height: 36px;
-  right: 7%;
-  top: 22%;
-  background: repeating-linear-gradient(45deg, #ffd23f 0 7px, #ff9f43 7px 14px);
-  transform: rotate(-18deg);
-}
-.cd-wrap::before,
-.cd-wrap::after {
-  content: '';
-  position: absolute;
-  top: 6px;
-  width: 0;
-  height: 0;
-  border-top: 12px solid transparent;
-  border-bottom: 12px solid transparent;
-}
-.cd-wrap::before {
-  right: 100%;
-  margin-right: -3px;
-  border-right: 16px solid #ffb4cf;
-}
-.cd-wrap::after {
-  left: 100%;
-  margin-left: -3px;
-  border-left: 16px solid #ffb4cf;
-}
-:root[data-anim='reduced'] .cd-sprinkles,
-:root[data-anim='reduced'] .cd-lolly::before {
-  animation: none;
-}
-
 /* 夜景: a band of stars at the top, the moon, darker edges */
 .nt-stars {
   inset: 0 0 auto 0;
@@ -2552,9 +2463,6 @@
 .home.theme-night {
   background: #08111f;
 }
-.home.theme-candy {
-  background: linear-gradient(#ffd6ec, #c9f1ee);
-}
 .home.sea .home-intro {
   background: color-mix(in srgb, var(--card) 82%, transparent);
   backdrop-filter: blur(4px);
@@ -2947,7 +2855,7 @@
   opacity: 0.55;
 }
 
-/* Metal tiers by mastery: bronze > 50 %, silver > 80 %, gold > 90 %. The whole box is a sheet of its metal: a
+/* Tiers by mastery: bronze > 50 %, silver > 75 %, gold > 90 %, diamond > 98 % (teal gem, faceted). The whole box is a sheet of its metal: a
    soft diagonal gradient blended into the card color (so text stays readable on light and dark themes), fine
    brushed lines, a brighter band where the light catches it, and a metallic gradient border. Plus a metal meter, a
    small medal by the name, and a sheen that sweeps across on hover (gold also catches the light now and then). */
@@ -2987,6 +2895,26 @@
   --f2: #d9a520;
   --mix: 38%;
 }
+/* diamond: a teal gem — cool cyan-teal sheet with faceted light, a gem-cut border and a sparkle now and then */
+.active-pref.metal.diamond {
+  --m1: #149e94;
+  --m2: #b9fff4;
+  --m3: #0b6f69;
+  --f1: #8ff3e6;
+  --f2: #2fd4c4;
+  --mix: 40%;
+  background:
+    linear-gradient(60deg, transparent 20%, rgba(255, 255, 255, 0.16) 20% 32%, transparent 32% 58%, rgba(255, 255, 255, 0.12) 58% 66%, transparent 66%) padding-box,
+    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.3) 44%, transparent 58%) padding-box,
+    linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--f1) var(--mix), var(--card)),
+        color-mix(in srgb, var(--f2) calc(var(--mix) + 6%), var(--card)) 55%,
+        color-mix(in srgb, var(--f1) calc(var(--mix) - 8%), var(--card))
+      )
+      padding-box,
+    conic-gradient(from 45deg, var(--m1), var(--m2), var(--m3), var(--m2), var(--m1), var(--m2), var(--m3), var(--m2), var(--m1)) border-box;
+}
 .active-pref.metal .ap-name {
   color: color-mix(in srgb, var(--m3) 45%, var(--ink));
 }
@@ -3011,6 +2939,16 @@
   vertical-align: 0.12em;
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 40%, transparent), 0 0 6px rgba(255, 210, 90, 0.7);
 }
+/* the diamond's mark is a small cut gem (a rotated square) with a teal glow */
+.active-pref.metal.diamond .ap-name::after {
+  width: 8px;
+  height: 8px;
+  vertical-align: 0.15em;
+  border-radius: 1px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #e9fffb, var(--f2) 50%, var(--m3));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--m3) 50%, transparent), 0 0 7px rgba(60, 230, 210, 0.75);
+}
 .active-pref.metal::before {
   content: '';
   position: absolute;
@@ -3023,8 +2961,13 @@
   transition: transform 0.7s ease;
   transform: translateX(120%);
 }
-.active-pref.metal.gold::before {
+.active-pref.metal.gold::before,
+.active-pref.metal.diamond::before {
   animation: ap-glint 7s ease-in-out infinite;
+}
+.active-pref.metal.diamond::before {
+  animation-duration: 4.5s;
+  background: linear-gradient(105deg, transparent 38%, rgba(230, 255, 252, 0.55) 50%, transparent 62%);
 }
 @keyframes ap-glint {
   0%,
@@ -4559,4 +4502,184 @@
   margin: 0;
   accent-color: var(--ai);
   cursor: pointer;
+}
+
+/* Progress: how many prefectures are in each tier, as medals (a gem for diamond) */
+.tier-counts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 2px;
+}
+.tier-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 6px 2px 5px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--paper-2) 60%, transparent);
+}
+.tier-count .tc-n {
+  font-size: 20px;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.tier-count .tc-l {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+.tier-count.none .tier-medal {
+  filter: grayscale(1);
+  opacity: 0.35;
+}
+.tier-count.none .tc-n {
+  color: var(--ink-faint);
+}
+.tier-medal.diamond {
+  filter: drop-shadow(0 0 3px rgba(47, 212, 196, 0.55));
+}
+
+/* main menu: new version popup (desktop app) */
+.upd-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: color-mix(in srgb, var(--ink) 28%, transparent);
+  animation: fade-in 0.25s ease both;
+}
+.upd-dialog {
+  position: relative;
+  width: min(440px, 100%);
+  max-height: min(82vh, 640px);
+  overflow-y: auto;
+  padding: 26px 26px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--ai);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 50px -18px rgba(var(--shadow-ink), 0.45);
+  animation: float-in 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.upd-badge {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  color: var(--ai);
+  background: color-mix(in srgb, var(--ai) 12%, var(--card));
+}
+.upd-dialog h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+.upd-ver {
+  margin: 4px 0 14px;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.upd-ver b {
+  color: var(--ai);
+  font-weight: 600;
+}
+.upd-notes {
+  margin: 6px 0 16px;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+.upd-notes li + li {
+  margin-top: 4px;
+}
+.upd-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.upd-keep {
+  margin: 12px 0 0;
+  text-align: right;
+}
+.upd-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+}
+.upd-bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--paper-2);
+  overflow: hidden;
+}
+.upd-bar i {
+  display: block;
+  height: 100%;
+  background: var(--ai);
+  transition: width 0.3s ease;
+}
+
+/* Social: friend feed */
+.social-feed ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 420px;
+  overflow-y: auto;
+}
+.social-feed li + li {
+  border-top: 1px solid var(--line);
+}
+.feed-item {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 6px;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius);
+}
+.feed-item:hover {
+  background: var(--paper-2);
+}
+.feed-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  color: var(--ai);
+}
+.feed-pct {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--ai);
+  background: color-mix(in srgb, var(--ai) 12%, var(--card));
+}
+.feed-text {
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.feed-when {
+  white-space: nowrap;
 }

@@ -37,7 +37,7 @@ export interface Settings {
   menuDecor: boolean;
   /** main-menu theme (one at a time); lushMenu / menuDecor mirror it for older app versions */
   menuTheme: MenuTheme;
-  /** main-menu map: always tint prefectures by their mastery tier (bronze / silver / gold), not only on hover */
+  /** main-menu map: always tint prefectures by their mastery tier (bronze / silver / gold / diamond), not only on hover */
   menuTiers: boolean;
   /** main menu: prefecture outlines (separate from the tier colors) */
   menuOutlines: boolean;

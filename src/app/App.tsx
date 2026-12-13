@@ -12,7 +12,7 @@ import { useStudyIndicator } from './studyIndicator';
 import { RANDOM_PER_PREF_RANGE, clampPerPref } from '../settings/settings';
 import { RANDOM_FORMATS } from '../quiz/planner';
 import { isDesktop, openReleasesPage, toggleFullscreen } from '../desktop/desktop';
-import { checkForUpdates, dismissUpdateBanner, installUpdate, useUpdates } from '../desktop/updates';
+import { checkForUpdates, dismissUpdateBanner, installUpdate, notesFor, useUpdates } from '../desktop/updates';
 
 export function App() {
   const route = useRoute();
@@ -48,7 +48,12 @@ export function App() {
   useEffect(() => {
     if (!isDesktop || !settings.autoCheckUpdates) return;
     const id = window.setTimeout(() => void checkForUpdates(true), 4000);
-    return () => clearTimeout(id);
+    // and again every few hours, for an app left open for days
+    const again = window.setInterval(() => void checkForUpdates(true), 6 * 3_600_000);
+    return () => {
+      clearTimeout(id);
+      clearInterval(again);
+    };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // F11 = fullscreen, on every screen
   useEffect(() => {
@@ -64,7 +69,7 @@ export function App() {
     <div className={`app route-${route.name}`} data-lang={settings.lang}>
       <Ambient />
       <Nav route={route} back={route.name === 'settings' && settingsFrom ? settingsFrom : null} />
-      <UpdateBanner />
+      {route.name === 'home' ? <UpdatePopup /> : <UpdateBanner />}
       <main className="view">
         {(homeBuilt || route.name === 'home') && (
           <div className="view-keep" hidden={route.name !== 'home'}>
@@ -262,6 +267,71 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
         ))}
       </nav>
     </header>
+  );
+}
+
+/** On the main menu: a popup when a new version is available (desktop app) — what's new, update now or later.
+ *  "Later" closes it (and the small banner on the other screens) until the next start. */
+function UpdatePopup() {
+  const u = useUpdates();
+  const t = useT();
+  const { settings } = useApp();
+  useEffect(() => {
+    if (u.dismissed || u.status !== 'available') return;
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && dismissUpdateBanner();
+    window.addEventListener('keydown', esc);
+    return () => window.removeEventListener('keydown', esc);
+  }, [u.dismissed, u.status]);
+  // a failed verification keeps its own small notice
+  if (!u.dismissed && u.status === 'error' && u.manual) return <UpdateBanner />;
+  if (u.dismissed || !['available', 'downloading', 'installing'].includes(u.status)) return null;
+  const busy = u.status !== 'available';
+  const notes = notesFor(u.notes, settings.lang);
+  return (
+    <div className="upd-overlay" onPointerDown={(e) => !busy && e.target === e.currentTarget && dismissUpdateBanner()}>
+      <div className="upd-dialog" role="dialog" aria-modal="true" aria-labelledby="upd-title">
+        <div className="upd-badge" aria-hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5" />
+            <path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17" />
+          </svg>
+        </div>
+        <h2 id="upd-title">{t('updPopupTitle')}</h2>
+        <p className="upd-ver">
+          {u.current ? <span>{u.current}</span> : null}
+          {u.current ? ' → ' : ''}
+          <b>{u.version}</b>
+        </p>
+        {notes.length > 0 && (
+          <>
+            <div className="label-small">{t('updWhatsNew')}</div>
+            <ul className="upd-notes">
+              {notes.map((n, i) => (
+                <li key={i}>{n}</li>
+              ))}
+            </ul>
+          </>
+        )}
+        {busy ? (
+          <div className="upd-progress" role="status">
+            <span>{u.status === 'installing' ? t('updInstalling') : t('updDownloading', { pct: u.progress != null ? Math.round(u.progress * 100) + '%' : '…' })}</span>
+            <div className="upd-bar">
+              <i style={{ width: `${Math.round((u.progress ?? 0.1) * 100)}%` }} />
+            </div>
+          </div>
+        ) : (
+          <div className="upd-actions">
+            <button className="btn ghost" onClick={dismissUpdateBanner}>
+              {t('updLater')}
+            </button>
+            <button className="btn primary" autoFocus onClick={() => void installUpdate()}>
+              {t('updInstall')}
+            </button>
+          </div>
+        )}
+        {!busy && <p className="upd-keep muted small">{t('updKeepsProgress')}</p>}
+      </div>
+    </div>
   );
 }
 

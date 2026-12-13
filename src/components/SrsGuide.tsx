@@ -94,9 +94,11 @@ export function SrsGuide({ retention, onClose }: { retention: number; onClose: (
       <i style={{ background: TIER_COLORS.bronze }} />
       {ja ? '銅 50%超' : 'bronze > 50%'}
       <i style={{ background: TIER_COLORS.silver }} />
-      {ja ? '銀 80%超' : 'silver > 80%'}
+      {ja ? '銀 75%超' : 'silver > 75%'}
       <i style={{ background: TIER_COLORS.gold }} />
       {ja ? '金 90%超' : 'gold > 90%'}
+      <i style={{ background: TIER_COLORS.diamond }} />
+      {ja ? 'ダイヤ 98%超' : 'diamond > 98%'}
     </span>
   );
 

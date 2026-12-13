@@ -41,6 +41,8 @@ import { usePhone } from '../app/install';
 import type { ProgressStore } from '../srs/progress';
 import type { SharedProgress } from '../social/profile';
 import { ProfileBadge, SocialIcon, TravelIcon } from '../social/ProfileBadge';
+import { TierMedal } from '../components/TierMedal';
+import { prefTiers, TIERS, TIER_MIN } from '../srs/tiers';
 
 /** phones: the Progress page shows one section at a time, picked from a tab bar */
 type PhoneTab = 'map' | 'summary' | 'activity' | 'ranks';
@@ -153,6 +155,12 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
   const units = useMemo(() => filteredUnits(db, prefCodes, cats), [db, prefCodes, cats]);
   const unitSet = useMemo(() => new Set(units.map((u) => u.code)), [units]);
   const summary = useMemo(() => summarize(units, progress), [units, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  // prefectures in each tier, across all of Japan (the same mastery and tiers as the study screen and the main menu)
+  const tierCounts = useMemo(() => {
+    const n = { bronze: 0, silver: 0, gold: 0, diamond: 0 };
+    for (const tier of Object.values(prefTiers(db, settings, progress))) if (tier) n[tier]++;
+    return n;
+  }, [db, settings, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** color of a drawn map code: its own level, or its designated city's level when only 市 are shown */
   const fill = useCallback(
@@ -294,6 +302,16 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
         <Kpi n={ps.reviews} label={t('reviewsCount')} />
       </div>
       <LevelBar levels={summary.levels} total={summary.total} />
+      <div className="kpi-period-head label-small">{t('tierCountsHead')}</div>
+      <div className="tier-counts">
+        {TIERS.map((tier) => (
+          <div key={tier} className={`tier-count ${tierCounts[tier] ? '' : 'none'}`} title={t('tierCountHint', { tier: t(`tier_${tier}` as any), pct: Math.round(TIER_MIN[tier] * 100) })}>
+            <TierMedal tier={tier} size={30} />
+            <span className="tc-n">{tierCounts[tier]}</span>
+            <span className="tc-l">{t(`tier_${tier}` as any)}</span>
+          </div>
+        ))}
+      </div>
     </>
   );
   // the side column: a picked place's details, else the numbers. Phones: details under the map, numbers in their own tab

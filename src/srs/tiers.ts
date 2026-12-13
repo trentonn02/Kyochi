@@ -1,12 +1,16 @@
-// Metal tiers of a prefecture's mastery (bronze > 50 %, silver > 80 %, gold > 90 %), shared by the study screen's
-// prefecture boxes and the main-menu map.
+// Tiers of a prefecture's mastery (bronze > 50 %, silver > 75 %, gold > 90 %, diamond > 98 %), shared by the study
+// screen's prefecture boxes, the main-menu map and the Progress tab.
 import type { AtlasDB } from '../data/db';
 import type { Settings } from '../settings/settings';
 
-export type MetalTier = '' | 'bronze' | 'silver' | 'gold';
+export type MetalTier = '' | 'bronze' | 'silver' | 'gold' | 'diamond';
+/** the tiers from lowest to highest, with the mastery each needs to exceed */
+export const TIERS: Exclude<MetalTier, ''>[] = ['bronze', 'silver', 'gold', 'diamond'];
+export const TIER_MIN: Record<Exclude<MetalTier, ''>, number> = { bronze: 0.5, silver: 0.75, gold: 0.9, diamond: 0.98 };
 
 export function metalTier(mastery: number): MetalTier {
-  return mastery > 0.9 ? 'gold' : mastery > 0.8 ? 'silver' : mastery > 0.5 ? 'bronze' : '';
+  for (let i = TIERS.length - 1; i >= 0; i--) if (mastery > TIER_MIN[TIERS[i]]) return TIERS[i];
+  return '';
 }
 
 /** map tint / outline color of each tier (the middle tone of the study screen's metal borders) */
@@ -14,10 +18,11 @@ export const TIER_COLORS: Record<Exclude<MetalTier, ''>, string> = {
   bronze: '#c07a45',
   silver: '#aab3bf',
   gold: '#e0ac1e',
+  diamond: '#2fd4c4',
 };
 
-/** 0 = none, 1 = bronze, 2 = silver, 3 = gold */
-export const tierIndex = (t: MetalTier): number => (t === 'gold' ? 3 : t === 'silver' ? 2 : t === 'bronze' ? 1 : 0);
+/** 0 = none, 1 = bronze, 2 = silver, 3 = gold, 4 = diamond */
+export const tierIndex = (t: MetalTier): number => (t ? TIERS.indexOf(t) + 1 : 0);
 
 type TierSettings = Pick<Settings, 'categories' | 'includeNorthern' | 'includeTokyoIslands'>;
 

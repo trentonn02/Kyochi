@@ -92,3 +92,20 @@ export async function installUpdate(): Promise<void> {
 export function dismissUpdateBanner(): void {
   set({ dismissed: true });
 }
+
+/** The release notes in one language: they're written Japanese first, then "■ What's new" in English. */
+export function notesFor(notes: string | undefined, lang: string): string[] {
+  if (!notes) return [];
+  const i = notes.search(/■\s*What's new/i);
+  const part = i < 0 ? notes : lang === 'en' ? notes.slice(i) : notes.slice(0, i);
+  return part
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith('■'))
+    .map((l) => l.replace(/^[・\-*]\s*/, ''));
+}
+
+// development only: preview the update popup in a browser (window.__kyouchiFakeUpdate('9.9.9', notes))
+if (import.meta.env.DEV)
+  (window as unknown as Record<string, unknown>).__kyouchiFakeUpdate = (version: string, notes?: string) =>
+    set({ status: 'available', version, notes, dismissed: false, checkedAt: Date.now() });

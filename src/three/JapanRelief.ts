@@ -139,10 +139,10 @@ export class JapanRelief {
     uContourColor: { value: new THREE.Color('#8a5f3c') },
     uThick: { value: 0 },
     uVs: { value: 0.005 },
-    // mastery tiers per prefecture id (0 none, 1 bronze, 2 silver, 3 gold): the hover tint/outline takes the tier's
+    // mastery tiers per prefecture id (0 none, 1 bronze, 2 silver, 3 gold, 4 diamond): the hover tint/outline takes the tier's
     // color, and with uTierAlways every tiered prefecture is tinted all the time
     uTier: { value: new Array<number>(48).fill(0) },
-    uTierColors: { value: [new THREE.Color(), new THREE.Color(TIER_COLORS.bronze), new THREE.Color(RELIEF_SILVER), new THREE.Color(TIER_COLORS.gold)] },
+    uTierColors: { value: [new THREE.Color(), new THREE.Color(TIER_COLORS.bronze), new THREE.Color(RELIEF_SILVER), new THREE.Color(TIER_COLORS.gold), new THREE.Color(TIER_COLORS.diamond)] },
     uTierAlways: { value: 0 },
   };
   private tierLines = new Map<number, LineSegments2>();
@@ -498,7 +498,7 @@ varying float vYw;
 uniform float uContour; uniform vec3 uContourColor; uniform float uThick; uniform float uVs;
 uniform sampler2D uIdTex; uniform vec2 uIdSize; uniform vec4 uExtent;
 uniform float uHover; uniform float uHoverT; uniform float uSelected; uniform vec3 uHoverColor;
-uniform float uTier[48]; uniform vec3 uTierColors[4]; uniform float uTierAlways;
+uniform float uTier[48]; uniform vec3 uTierColors[5]; uniform float uTierAlways;
 uniform sampler2D uLakeTex; uniform vec3 uLakeColor; uniform float uLakeHL;`
         )
         .replace(
@@ -784,7 +784,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
     return tier > 0 ? this.tierLineColor(tier) : this.outlineColor;
   }
   /** tier outlines: the tier color a little darker, so the edge reads against its own tint */
-  private tierLineCols = [1, 2, 3].map(() => new THREE.Color());
+  private tierLineCols = [1, 2, 3, 4].map(() => new THREE.Color());
   private tierLineColor(tier: number): THREE.Color {
     return this.tierLineCols[tier - 1].copy(this.uniforms.uTierColors.value[tier]).multiplyScalar(0.8);
   }
@@ -839,7 +839,7 @@ diffuseColor.rgb = mix(diffuseColor.rgb, lakeCol, smoothstep(0.25, 0.75, lake));
   }
 
   /**
-   * Mastery tier of each prefecture ('01'…'47' → 0 none … 3 gold) and whether to show them all the time; the hovered
+   * Mastery tier of each prefecture ('01'…'47' → 0 none … 4 diamond) and whether to show them all the time; the hovered
    * prefecture always takes its tier's color.
    */
   setTiers(tiers: Record<string, number>, always: boolean) {
