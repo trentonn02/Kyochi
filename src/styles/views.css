@@ -2830,9 +2830,27 @@
 .active-pref:hover {
   border-color: var(--ai);
 }
+/* the selected prefecture: a ring around the box, lifted a little, with the others stepping back */
+.active-pref {
+  transition: opacity 0.2s ease, transform 0.2s ease, outline-color 0.2s ease;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
 .active-pref.on {
   border-color: var(--ai);
   box-shadow: inset 3px 0 0 var(--ai);
+  outline-color: var(--ai);
+  transform: translateY(-1px);
+}
+.active-pref.on .ap-name {
+  font-weight: 600;
+}
+.active-prefs:has(.active-pref.on) .active-pref:not(.on) {
+  opacity: 0.62;
+}
+.active-prefs:has(.active-pref.on) .active-pref:not(.on):hover,
+.active-prefs:has(.active-pref.on) .active-pref:not(.on):focus-visible {
+  opacity: 1;
 }
 .ap-name {
   font-family: var(--serif-ja);
@@ -4563,9 +4581,9 @@
 .tier-info {
   position: fixed;
   z-index: 60;
-  width: min(250px, calc(100vw - 16px));
   animation: fade-in 0.15s ease both;
-  padding: 10px 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
   background: var(--card);
   border: 1px solid var(--line);
   box-shadow: 0 6px 20px color-mix(in srgb, var(--ink) 16%, transparent);
@@ -4581,8 +4599,9 @@
 .tier-info dl > div {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   gap: 10px;
-  padding: 4px 0;
+  padding: 5px 0;
   border-top: 1px solid var(--line-soft);
 }
 .tier-info dt {
@@ -4596,9 +4615,14 @@
 .tier-info dd {
   margin: 0;
   text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
 }
 .tier-info p {
-  margin: 6px 0 0;
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-soft);
+  line-height: 1.6;
 }
 
 /* main menu: new version popup (desktop app) */
@@ -4741,4 +4765,9 @@
 }
 .feed-when {
   white-space: nowrap;
+}
+
+/* appearance: a setting that has no effect right now (e.g. tiers on hover while tiers are always shown) */
+.set-row.dim > span {
+  opacity: 0.5;
 }

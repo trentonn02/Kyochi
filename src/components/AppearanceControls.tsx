@@ -75,6 +75,18 @@ export function AppearanceControls({ compact }: { compact?: boolean }) {
           </button>
         ))}
       </div>
+      <div className={`set-row ${settings.menuTiers ? 'dim' : ''}`}>
+        <span title={t('menuTiersHoverNote')}>{t('menuTiersHover')}</span>
+        <button
+          className={`toggle ${settings.menuTiersHover ? 'on' : ''}`}
+          role="switch"
+          aria-checked={settings.menuTiersHover}
+          aria-label={t('menuTiersHover')}
+          onClick={() => (play('tap'), setSettings({ ...settings, menuTiersHover: !settings.menuTiersHover }))}
+        >
+          <span />
+        </button>
+      </div>
       <div className="set-row">
         <span title={t('menuTiersNote')}>{t('menuTiers')}</span>
         <button

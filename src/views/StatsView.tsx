@@ -597,12 +597,13 @@ function Legend() {
 function TierInfo() {
   const t = useT();
   // where the popout sits (fixed to the window, so the scrolling side column doesn't clip it); null = closed
-  const [at, setAt] = useState<{ top: number; left: number } | null>(null);
+  const [at, setAt] = useState<{ top?: number; bottom?: number; left: number; width: number } | null>(null);
   const ref = useRef<HTMLSpanElement>(null);
+  const pop = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!at) return;
     const close = (e: Event) => {
-      if (e instanceof KeyboardEvent ? e.key === 'Escape' : e.type !== 'pointerdown' || !ref.current?.contains(e.target as Node)) setAt(null);
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : e.type !== 'pointerdown' || !(ref.current?.contains(e.target as Node) || pop.current?.contains(e.target as Node))) setAt(null);
     };
     document.addEventListener('pointerdown', close);
     document.addEventListener('keydown', close);
@@ -618,16 +619,21 @@ function TierInfo() {
   const toggle = (e: React.MouseEvent<HTMLButtonElement>) => {
     if (at) return setAt(null);
     const r = e.currentTarget.getBoundingClientRect();
-    const w = Math.min(250, window.innerWidth - 16);
-    setAt({ top: r.bottom + 6, left: Math.max(8, Math.min(r.left - 10, window.innerWidth - w - 8)) });
+    // as wide as the side column it belongs to (within the window), under the button — or above it near the bottom
+    const col = e.currentTarget.closest('.stats-side, .stats-summary, section')?.getBoundingClientRect();
+    const width = Math.min(300, window.innerWidth - 24, col ? Math.max(240, col.width - 16) : 300);
+    const left = Math.max(12, Math.min(r.left - 12, (col ? col.right : window.innerWidth - 12) - width, window.innerWidth - width - 12));
+    const below = window.innerHeight - r.bottom > 300;
+    setAt(below ? { top: r.bottom + 8, left, width } : { bottom: window.innerHeight - r.top + 8, left, width });
   };
   return (
     <span className="tier-info-wrap" ref={ref}>
       <button className="tier-info-btn" aria-expanded={!!at} title={t('tierInfo')} aria-label={t('tierInfo')} onClick={toggle}>
         i
       </button>
-      {at && (
-        <div className="tier-info" role="dialog" aria-label={t('tierInfo')} style={at}>
+      {at &&
+        createPortal(
+        <div className="tier-info" role="dialog" aria-label={t('tierInfo')} style={at} ref={pop}>
           <div className="label-small">{t('tierInfo')}</div>
           <dl>
             {TIERS.map((tier) => (
@@ -641,7 +647,8 @@ function TierInfo() {
             ))}
           </dl>
           <p className="muted small">{t('tierInfoNote')}</p>
-        </div>
+        </div>,
+        document.body
       )}
     </span>
   );

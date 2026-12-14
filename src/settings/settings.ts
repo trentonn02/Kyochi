@@ -39,6 +39,8 @@ export interface Settings {
   menuTheme: MenuTheme;
   /** main-menu map: always tint prefectures by their mastery tier (bronze / silver / gold / diamond), not only on hover */
   menuTiers: boolean;
+  /** main-menu map: the hovered prefecture shows its tier color (when tiers aren't always shown) */
+  menuTiersHover: boolean;
   /** main menu: prefecture outlines (separate from the tier colors) */
   menuOutlines: boolean;
   /** main menu: rivers, and how strongly they're drawn (0.1–1) */
@@ -231,6 +233,7 @@ export const DEFAULT_SETTINGS: Settings = {
   menuDecor: false,
   menuTheme: 'topo',
   menuTiers: false,
+  menuTiersHover: true,
   menuOutlines: true,
   menuRivers: true,
   menuRiverOpacity: 0.6,
@@ -396,6 +399,7 @@ function merge(s: Partial<Settings>): Settings {
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },
     menuTiers: s.menuTiers === true,
+    menuTiersHover: s.menuTiersHover !== false,
     menuOutlines: s.menuOutlines !== false,
     menuRivers: s.menuRivers !== false,
     menuRiverOpacity: typeof s.menuRiverOpacity === 'number' && isFinite(s.menuRiverOpacity) ? Math.min(1, Math.max(0.1, s.menuRiverOpacity)) : 0.6,

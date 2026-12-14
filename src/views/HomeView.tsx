@@ -118,7 +118,7 @@ export function HomeView({ active = true }: { active?: boolean }) {
         reliefRef.current = relief;
         relief.setTheme(themeStyle(settingsRef.current.menuTheme));
         relief.setCityData(cityData());
-        relief.setTiers(tierIndices(tiersRef.current), settingsRef.current.menuTiers);
+        relief.setTiers(shownTiers(tiersRef.current, settingsRef.current), settingsRef.current.menuTiers);
         relief.setOverlays(overlaysOf(settingsRef.current));
         // rebuilt while hidden (e.g. the animation setting changed elsewhere): start paused
         return relief.init().then(() => {
@@ -173,8 +173,8 @@ export function HomeView({ active = true }: { active?: boolean }) {
     r.resetView();
   }, [active]);
   useEffect(() => {
-    reliefRef.current?.setTiers(tierIndices(tiers), settings.menuTiers);
-  }, [tiers, settings.menuTiers]);
+    reliefRef.current?.setTiers(shownTiers(tiers, settings), settings.menuTiers);
+  }, [tiers, settings.menuTiers, settings.menuTiersHover]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     reliefRef.current?.setOverlays(overlaysOf(settings));
   }, [settings.menuOutlines, settings.menuRivers, settings.menuRiverOpacity]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -302,13 +302,14 @@ function HomeMap2D({
   const land = style ? style.flat.land : settings.menuLook.land ?? LAND_DEFAULT[settings.menuTheme === 'lush' ? 'lush' : 'paper'];
   // tiered prefectures take their tier's color when hovered (or always, with "always show tiers")
   const always = settings.menuTiers;
+  const hoverTiers = settings.menuTiersHover;
   const fill = useCallback(
     (code: string) => {
       const tier = tiers[code];
-      if (!tier || (!always && code !== hovered)) return land;
+      if (!tier || (!always && (code !== hovered || !hoverTiers))) return land;
       return mix(TIER_COLORS[tier], land, code === hovered ? 0.5 : 0.65);
     },
-    [land, tiers, always, hovered]
+    [land, tiers, always, hoverTiers, hovered]
   );
   if (!geo) return <div className={`relief-loading ${error ? 'error' : ''}`}>{error ? t('loadFailed') : t('loading')}</div>;
   return (
@@ -319,6 +320,8 @@ function HomeMap2D({
 }
 
 const tierIndices = (tiers: Record<string, MetalTier>): Record<string, number> => Object.fromEntries(Object.entries(tiers).map(([c, t]) => [c, tierIndex(t)]));
+/** the tiers the 3D map may show: all of them (always / on hover), or none when both options are off */
+const shownTiers = (tiers: Record<string, MetalTier>, s: { menuTiers: boolean; menuTiersHover: boolean }) => (s.menuTiers || s.menuTiersHover ? tierIndices(tiers) : {});
 
 const sameFeatureRef =(a: Feature, b: Feature) => a.kind === b.kind && a.index === b.index;
 const fmtM = (m: number) => `${m.toLocaleString(undefined, { maximumFractionDigits: 1 })} m`;
