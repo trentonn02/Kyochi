@@ -1,5 +1,5 @@
 // Learning progress store: in-memory mirror of IndexedDB cards + review log writes.
-import { addLog, deleteLog, getAllCards, getAllLogs, getSnapshots, noteUndoneLog, putCard, putSnapshot, type Snapshot } from '../storage/store';
+import { addLog, deleteLog, getAllCards, getAllLogs, getSnapshots, noteUndoneLog, putCard, putCards, putSnapshot, type Snapshot } from '../storage/store';
 import { applyReview, newCard, type SchedulerOptions } from './scheduler';
 import { unitLevel, unitScore, type Level } from './mastery';
 import type { Card, Direction, Grade, ReviewLog } from './types';
@@ -44,6 +44,14 @@ export class ProgressStore {
   /** Create the card when a unit/skill is first introduced (does not count as a review). */
   async ensureCard(unit: string, dir: Direction, now = Date.now()): Promise<Card> {
     const existing = this.get(unit, dir);
+    if (existing && isResetCard(existing)) {
+      // a reset place introduced again: it counts as new today
+      const c = { ...existing, firstSeen: now, due: now, updatedAt: now };
+      this.cards.set(c.id, c);
+      await putCard(c);
+      this.bump();
+      return c;
+    }
     if (existing) return existing;
     const c = newCard(unit, dir, now);
     this.cards.set(c.id, c);
@@ -53,7 +61,8 @@ export class ProgressStore {
   }
 
   async answer(unit: string, dir: Direction, grade: Grade, meta: { responseMs: number; scope: string }, opts: SchedulerOptions, now = Date.now()): Promise<Card> {
-    const before = this.get(unit, dir) ?? newCard(unit, dir, now);
+    const had = this.get(unit, dir);
+    const before = !had ? newCard(unit, dir, now) : isResetCard(had) ? { ...had, firstSeen: now } : had;
     const after = applyReview(before, grade, now, opts);
     this.cards.set(after.id, after);
     const log: ReviewLog = {
@@ -99,6 +108,23 @@ export class ProgressStore {
     return true;
   }
 
+  /**
+   * Reset a prefecture to "never studied": every card of its places goes back to a fresh new card. The review log is
+   * kept (time studied, number of reviews, the calendar). The fresh cards are stamped now, so cloud sync carries the
+   * reset to the other devices (newest change wins) instead of bringing the old cards back.
+   */
+  async resetPref(pref: string, now = Date.now()): Promise<number> {
+    const fresh: Card[] = [];
+    for (const c of this.cards.values())
+      if (c.unit.slice(0, 2) === pref && !isResetCard(c)) fresh.push({ ...newCard(c.unit, c.dir, now), firstSeen: 0, updatedAt: now });
+    if (!fresh.length) return 0;
+    for (const c of fresh) this.cards.set(c.id, c);
+    if (this.last && this.last.log.unit.slice(0, 2) === pref) this.last = null;
+    await putCards(fresh);
+    this.bump();
+    return fresh.length;
+  }
+
   logs(): Promise<ReviewLog[]> {
     return getAllLogs();
   }
@@ -134,6 +160,9 @@ export class ProgressStore {
     await this.load();
   }
 }
+
+/** a card put back to "never studied" by a prefecture reset (no answers, never introduced) */
+const isResetCard = (c: Card) => c.reps === 0 && !c.firstSeen;
 
 /** The study day (YYYY-MM-DD) of a moment: in the chosen time zone, starting at the chosen hour (see day.ts). */
 export const localDate = studyDay;

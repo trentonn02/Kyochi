@@ -217,7 +217,6 @@ export function HomeView({ active = true }: { active?: boolean }) {
           <span className="ja">郷知</span>
           <span className="en">{settings.lang === 'ja' ? '日本の市区町村を覚える地図帳' : 'An atlas of Japan’s municipalities'}</span>
         </h1>
-        <p className="home-hint">{t('homeHint')}</p>
       </div>
       <ThemeDecor theme={mt} />
       {phone ? (

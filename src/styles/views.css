@@ -2830,7 +2830,7 @@
 .active-pref:hover {
   border-color: var(--ai);
 }
-/* the selected prefecture: a ring around the box, lifted a little, with the others stepping back */
+/* the selected prefecture: a ring around the box, lifted a little */
 .active-pref {
   transition: opacity 0.2s ease, transform 0.2s ease, outline-color 0.2s ease;
   outline: 2px solid transparent;
@@ -2845,13 +2845,7 @@
 .active-pref.on .ap-name {
   font-weight: 600;
 }
-.active-prefs:has(.active-pref.on) .active-pref:not(.on) {
-  opacity: 0.62;
-}
-.active-prefs:has(.active-pref.on) .active-pref:not(.on):hover,
-.active-prefs:has(.active-pref.on) .active-pref:not(.on):focus-visible {
-  opacity: 1;
-}
+
 .ap-name {
   font-family: var(--serif-ja);
   font-size: 16px;
@@ -4770,4 +4764,41 @@
 /* appearance: a setting that has no effect right now (e.g. tiers on hover while tiers are always shown) */
 .set-row.dim > span {
   opacity: 0.5;
+}
+
+/* Progress: reset a prefecture (trash button next to 学習中にする) and its confirmation */
+.pref-reset-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.pref-reset-btn:hover {
+  color: var(--shu);
+  border-color: var(--shu);
+}
+.reset-dialog {
+  border-top-color: var(--shu);
+}
+.reset-dialog h2 {
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+.reset-dialog h2 b {
+  font-weight: 700;
+}
+.reset-dialog p {
+  margin: 10px 0 18px;
+  line-height: 1.6;
+}
+.btn.primary.reset-go {
+  background: var(--shu);
+  border-color: var(--shu);
 }

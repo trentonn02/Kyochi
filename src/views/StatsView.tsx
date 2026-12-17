@@ -36,7 +36,6 @@ import {
 } from '../stats/stats';
 import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscribeStudyTime, totalStudyTime, type StudyTime } from '../stats/studyTime';
 import type { ReviewLog } from '../srs/types';
-import type { Snapshot } from '../storage/store';
 import { usePhone } from '../app/install';
 import type { ProgressStore } from '../srs/progress';
 import type { SharedProgress } from '../social/profile';
@@ -74,7 +73,6 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
   const [selected, setSelected] = useState<string | null>(null);
   const [hover, setHover] = useState<{ code: string; x: number; y: number } | null>(null);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
-  const [snaps, setSnaps] = useState<Snapshot[]>([]);
   const [period, setPeriod] = useState<Period>('all');
   const [mapFull, setMapFull] = useState(false);
   useEffect(() => {
@@ -145,11 +143,9 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
   useEffect(() => {
     if (sp) {
       setLogs([]);
-      setSnaps(sp.snapshots());
       return;
     }
     progress.logs().then(setLogs);
-    progress.snapshots().then(setSnaps);
   }, [progress, version, sp]);
 
   const units = useMemo(() => filteredUnits(db, prefCodes, cats), [db, prefCodes, cats]);
@@ -194,6 +190,8 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
     () => new Map(activePrefs.filter((c) => db.pref(c)).map((c) => [c, summarize(filteredUnits(db, [c], cats), progress).masteryPct])),
     [db, activePrefs, cats, progress, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
+  // prefecture waiting for "reset?" to be confirmed
+  const [resetting, setResetting] = useState<string | null>(null);
   const toggleActive = (c: string) => {
     if (shared) return;
     play('tap');
@@ -354,6 +352,24 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
             <span aria-hidden>{isActive(scope.code) ? '★' : '☆'}</span> {isActive(scope.code) ? t('activeMarked') : t('activeMark')}
           </button>
         )}
+        {scope.type === 'pref' && !shared && (
+          <button className="pref-reset-btn" title={t('prefReset')} aria-label={t('prefReset')} onClick={() => (play('tap'), setResetting(scope.code))}>
+            <TrashIcon />
+          </button>
+        )}
+        {resetting && (
+          <ResetPrefDialog
+            name={prefName(resetting)}
+            en={db.pref(resetting)?.en ?? resetting}
+            onCancel={() => setResetting(null)}
+            onConfirm={() => {
+              const code = resetting;
+              setResetting(null);
+              play('select');
+              void progress.resetPref(code);
+            }}
+          />
+        )}
         <div className="period-filter">
           <span className="label-small">{t('period')}</span>
           <div className="seg">
@@ -416,12 +432,6 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
           )}
         </Panel>
         )}
-        {/* phones: the learning history sits with the other charts over time */}
-        {phone && tab === 'activity' && (
-          <Panel title={t('history')} className="dash-history">
-            <HistoryChart snaps={snaps} />
-          </Panel>
-        )}
 
         {show('ranks') && (
         <div className="stats-panels">
@@ -468,11 +478,6 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
           </select>
           )}
         </Panel>
-        {!phone && (
-          <Panel title={t('history')}>
-            <HistoryChart snaps={snaps} />
-          </Panel>
-        )}
         {scope.type === 'japan' && (
           <Panel title={t('rankRegions')}>
             <RankList items={regions} name={(id) => (ja ? db.region(id)!.name : db.region(id)!.en)} pct />
@@ -654,6 +659,53 @@ function TierInfo() {
   );
 }
 
+function TrashIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M2.5 4h11M6.5 4V2.5h3V4M4 4l.7 9.2a1 1 0 0 0 1 .8h4.6a1 1 0 0 0 1-.8L12 4M6.8 6.8v4.4M9.2 6.8v4.4" />
+    </svg>
+  );
+}
+
+/** "Are you sure you want to reset CHIBA?" — resetting a prefecture's progress (the review log is kept). */
+function ResetPrefDialog({ name, en, onCancel, onConfirm }: { name: string; en: string; onCancel: () => void; onConfirm: () => void }) {
+  const { settings } = useApp();
+  const t = useT();
+  const ja = settings.lang === 'ja';
+  useEffect(() => {
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && onCancel();
+    window.addEventListener('keydown', esc);
+    return () => window.removeEventListener('keydown', esc);
+  }, [onCancel]);
+  return createPortal(
+    <div className="upd-overlay" onPointerDown={(e) => e.target === e.currentTarget && onCancel()}>
+      <div className="upd-dialog reset-dialog" role="alertdialog" aria-modal="true" aria-labelledby="reset-title">
+        <h2 id="reset-title">
+          {ja ? (
+            <>
+              <b>{name}</b>をリセットしてもよろしいですか？
+            </>
+          ) : (
+            <>
+              Are you sure you want to reset <b>{en.toUpperCase()}</b>?
+            </>
+          )}
+        </h2>
+        <p className="muted small">{t('prefResetNote')}</p>
+        <div className="upd-actions">
+          <button className="btn ghost" autoFocus onClick={onCancel}>
+            {t('prefResetCancel')}
+          </button>
+          <button className="btn primary reset-go" onClick={onConfirm}>
+            {t('prefResetGo')}
+          </button>
+        </div>
+      </div>
+    </div>,
+    document.body
+  );
+}
+
 function HeatIcon() {
   return (
     <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden>
@@ -745,38 +797,3 @@ function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean
   );
 }
 
-/** Introduced / familiar / mastered counts over time (from daily snapshots). Three ordered series, legend + direct labels. */
-function HistoryChart({ snaps }: { snaps: Snapshot[] }) {
-  const t = useT();
-  const s = [...snaps].sort((a, b) => a.date.localeCompare(b.date)).slice(-90);
-  if (s.length < 2) return <p className="muted small">{t('none')} — {s.length ? s[0].date : ''}</p>;
-  const W = 420, H = 120, pad = 30;
-  const max = Math.max(5, ...s.map((x) => x.introduced));
-  const x = (i: number) => pad + (i / (s.length - 1)) * (W - pad - 50);
-  const y = (v: number) => H - (v / max) * (H - 10);
-  const series: [keyof Snapshot, string, string][] = [
-    ['introduced', LEVEL_COLORS[2], t('introduced')],
-    ['familiar', LEVEL_COLORS[4], t('familiar')],
-    ['mastered', '#6f9a63', t('mastered')],
-  ];
-  return (
-    <div className="chart">
-      <svg viewBox={`0 0 ${W} ${H + 18}`}>
-        <line x1={pad} x2={W - 50} y1={H} y2={H} className="axis" />
-        <text x={0} y={12} className="tick">{max}</text>
-        {series.map(([k, c, label]) => {
-          const d = s.map((p, i) => `${i ? 'L' : 'M'}${x(i)},${y(p[k] as number)}`).join('');
-          const last = s[s.length - 1][k] as number;
-          return (
-            <g key={k}>
-              <path d={d} fill="none" stroke={c === LEVEL_COLORS[2] ? '#c9cf8a' : c} strokeWidth={2} strokeLinejoin="round" />
-              <text x={W - 46} y={y(last) + 4} className="tick">{label} {last}</text>
-            </g>
-          );
-        })}
-        <text x={pad} y={H + 14} className="tick">{s[0].date.slice(5)}</text>
-        <text x={W - 50} y={H + 14} className="tick" textAnchor="end">{s[s.length - 1].date.slice(5)}</text>
-      </svg>
-    </div>
-  );
-}
