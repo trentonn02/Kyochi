@@ -14,9 +14,13 @@ import { applyTheme } from './theme/theme';
 import { bootSettings } from './settings/settings';
 import { isDesktop } from './desktop/desktop';
 import { DesktopLoginPage, desktopLoginParams } from './sync/DesktopLoginPage';
+import { installKeyboardViewport } from './app/keyboard';
 
 // apply the saved theme before first paint (no flash of the default colors)
 applyTheme(bootSettings().theme);
+
+// phones: keep the app above the on-screen keyboard instead of letting the page scroll away
+installKeyboardViewport();
 
 // ?desktop-login=… : the desktop app's sign-in page (opened in the normal browser), not the app itself
 const login = desktopLoginParams();

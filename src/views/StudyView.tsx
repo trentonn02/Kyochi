@@ -11,7 +11,7 @@ import { kindLabel, suffixWord } from '../components/labels';
 import { gradeAnswer, DEFAULT_OPTIONS } from '../srs/scheduler';
 import { factTitle, renderFact, type Fact } from '../facts/facts';
 import { ScopePicker } from '../components/ScopePicker';
-import { TypedAnswer } from '../components/TypedAnswer';
+import { TypedAnswer, useTypedAnswer } from '../components/TypedAnswer';
 import { PlaceNotes } from '../components/PlaceNotes';
 import { islandGroupOf } from '../geo/islands';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
@@ -23,6 +23,7 @@ import { Heatmap } from '../components/Heatmap';
 import { dueByDay, firstReviewDay, reviewsByDay } from '../stats/stats';
 import { setStudyIndicator } from '../app/studyIndicator';
 import { isTouch, usePhone } from '../app/install';
+import { onKeyboard } from '../app/keyboard';
 import { nextDayStart } from '../srs/day';
 import { metalTier } from '../srs/tiers';
 import type { ReviewLog } from '../srs/types';
@@ -338,6 +339,8 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const [geo, setGeo] = useState<{ prefs: string[]; g: UnitGeometry } | null>(null);
   const busy = useRef(false);
   const card = useFloatCard(settings.studyFloat);
+  // phones: compact panel, the result replaces the answer controls, one answer box that keeps the keyboard up
+  const phone = usePhone();
 
   // Random study picks the NEXT question while the current one is on screen and loads that prefecture's map in
   // the background, so moving to another prefecture doesn't wait for its (large) border data.
@@ -500,6 +503,15 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
     setPhase({ item: phase.item, shownAt: Date.now() });
   }, [phase]);
   const canGoBack = !!phase && !phase.answer && !phase.fallback && !!prev.current?.answer && progress.canUndo(prev.current.item.unit, dirOf(prev.current.item));
+  // a missed typed answer (or 分からない on a typed question): the question continues as multiple choice
+  const toFallback = useCallback(
+    (typed: string) => {
+      if (!phase || phase.answer) return;
+      play('incorrect'); // sounds like any wrong answer
+      setPhase({ ...phase, fallback: { typed } });
+    },
+    [phase]
+  );
 
   const next = useCallback(() => {
     if (!phase) return;
@@ -636,7 +648,13 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
   const left = planner.summary();
 
   return (
-    <div ref={card.hostRef} className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}`}>
+    <div
+      ref={card.hostRef}
+      className={`session side-${settings.studySide}${settings.studyFloat ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`}
+      // phones: tapping a button or the map must not take the focus from the answer box (that would close the keyboard)
+      // (capture: the map's zoom handler stops mousedown from bubbling)
+      onMouseDownCapture={phone ? keepFocus : undefined}
+    >
       <div className="session-map">
         {geo && geo.prefs.join(',') === mapKey ? (
           <QuizMap phase={phase} unit={unit} geo={geo.g} prefs={geo.prefs} prefFocus={combined && geo.prefs.length > 1} onPick={(c) => submit(c)} />
@@ -673,11 +691,8 @@ function Session({ scope: chosenScope, random = false, prefs, active, onExit }: 
           <div className="session-progress">
             <span style={{ width: `${practice || random ? 100 : (count.answered / Math.max(1, count.answered + left.newLeft + left.learning + left.due)) * 100}%` }} />
           </div>
-          <QuestionPanel phase={phase} unit={unit} scope={scope} onPick={submit} onNext={next} onUndo={canUndo ? () => void undo() : undefined} onUndoFallback={canUndoFallback ? undoFallback : undefined} onFallback={(typed) => {
-            if (phase.answer) return;
-            play('incorrect'); // a wrong typed answer (or giving up with 分からない) sounds like any wrong answer
-            setPhase({ ...phase, fallback: { typed } });
-          }} />
+          <QuestionPanel phase={phase} unit={unit} scope={scope} phone={phone} onPick={submit} onNext={next} onUndo={canUndo ? () => void undo() : undefined} onUndoFallback={canUndoFallback ? undoFallback : undefined} onFallback={toFallback} />
+          {phone && <PhoneKeys phase={phase} unit={unit} onPick={submit} onFallback={toFallback} onNext={next} />}
         </div>
         {settings.studyFloat && (
           <div className="float-resize" onPointerDown={card.onResize} title={t('floatResize')} aria-label={t('floatResize')}>
@@ -870,14 +885,39 @@ function QuizMap({ phase, unit, geo, prefs, prefFocus = false, onPick }: { phase
 }
 
 // ------------------------------------------------------------------ question panel
-function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onUndoFallback, onFallback }: { phase: Phase; unit: Unit; scope: Scope; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onUndo?: () => void; onUndoFallback?: () => void; onFallback: (typed: string) => void }) {
+function QuestionPanel({ phase, unit, scope, phone, onPick, onNext, onUndo, onUndoFallback, onFallback }: { phase: Phase; unit: Unit; scope: Scope; phone: boolean; onPick: (c: string | null, extra?: PickExtra) => void; onNext: () => void; onUndo?: () => void; onUndoFallback?: () => void; onFallback: (typed: string) => void }) {
   const { db, settings } = useApp();
   const t = useT();
   const item = phase.item;
   const pref = db.pref(unit.pref)!;
   const showPref = scope.type !== 'pref' || db.isAmbiguousName(unit);
-  const phone = usePhone();
 
+  // phones: the new place in one compact block, 覚えた beside it (the map shows where it is)
+  if (item.kind === 'intro' && phone)
+    return (
+      <div className="qpanel enter">
+        <div className="label-small">{t('introTitle')}</div>
+        <div className="pres intro">
+          <div className="pres-body">
+            <div className="pres-main">
+              <span className="pres-name">
+                <PlaceName unit={unit} furigana={true} />
+              </span>
+              <span className="pres-kind">
+                <EnName unit={unit} />
+              </span>
+            </div>
+            <div className="pres-sub">
+              {kindLabel(unit, t)} · {settings.lang === 'ja' ? pref.name : pref.en}
+              {unit.parent && <> · {t('parentCity', { city: db.unit(unit.parent)!.name })}</>}
+            </div>
+          </div>
+          <button className="btn primary pres-next" onClick={onNext}>
+            {t('introGotIt')}
+          </button>
+        </div>
+      </div>
+    );
   if (item.kind === 'intro')
     return (
       <div className="qpanel enter">
@@ -908,94 +948,139 @@ function QuestionPanel({ phase, unit, scope, onPick, onNext, onUndo, onUndoFallb
   const fbExtra: PickExtra = fallback ? { typed: fallback.typed, viaOptions: true } : {};
   const showOptions = item.kind === 'recognize' && (!item.typed || !!fallback);
   const optionsAllSameSuffix = item.kind === 'recognize' && (item.typed || item.options.every((c) => suffixWord(db.unit(c)!) === suffixWord(unit)));
+  const question =
+    item.kind === 'recognize' ? (
+      <h2 className="question">
+        {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
+        {optionsAllSameSuffix ? t('qRecognize', { suffix: settings.lang === 'ja' ? suffixWord(unit) : suffixEn(unit) }) : t('qRecognizeGeneric')}
+      </h2>
+    ) : (
+      <h2 className="question locate">
+        {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
+        {settings.lang === 'ja' ? (
+          <>
+            <span className="q-name">
+              <PlaceName unit={unit} />
+            </span>
+            はどこ？
+          </>
+        ) : (
+          <>
+            Where is{' '}
+            <span className="q-name">
+              <PlaceName unit={unit} />
+            </span>
+            ?
+          </>
+        )}
+      </h2>
+    );
+  const fallbackNote = fallback && !answer && (
+    <div className="fallback-note" role="status">
+      {/* the wrong typed answer (or 分からない), marked like a wrong option (red, with a shake) */}
+      <div className={'typed-wrong' + (fallback.typed ? '' : ' gave-up')} aria-label={t('yourAnswer')}>
+        <span className="tw-mark" aria-hidden>
+          ×
+        </span>
+        <span className="place-name">{fallback.typed || t('dontKnow')}</span>
+        {/* mistyped? back to the typed question (also Ctrl+Z) */}
+        {onUndoFallback && (
+          <button className="fb-undo" onClick={onUndoFallback} title={t('undoAnswerTitle')}>
+            <span aria-hidden>↶</span> {t('undoAnswer')}
+          </button>
+        )}
+      </div>
+      <div className="muted small fallback-prompt">{t('fallbackPrompt')}</div>
+    </div>
+  );
+  const options = (
+    <div className="options">
+      {item.kind === 'recognize' &&
+        item.options.map((c, i) => {
+          const o = db.unit(c)!;
+          const state = !answer ? '' : c === unit.code ? 'is-correct' : c === answer.picked ? 'is-wrong' : 'is-dim';
+          return (
+            <button key={c} className={`option ${state}`} disabled={!!answer} onClick={() => onPick(c, fbExtra)}>
+              <span className="opt-key">{i + 1}</span>
+              <span className="opt-name">
+                <PlaceName unit={o} />
+                {db.isAmbiguousName(o) && <span className="opt-pref">（{db.pref(o.pref)!.name}）</span>}
+              </span>
+              {answer && settings.lang === 'en' && <span className="opt-en">{o.en}</span>}
+            </button>
+          );
+        })}
+    </div>
+  );
+  // give up without guessing: counts as a wrong answer and shows the solution — except on a typed name
+  // question, where it first offers the options (like a missed typed answer)
+  const dontKnow = !answer && (
+    <button className="btn ghost dont-know" onClick={() => (item.kind === 'recognize' && item.typed && !fallback ? onFallback('') : onPick(null, fbExtra))}>
+      {t('dontKnow')}
+    </button>
+  );
+
+  // phones: question and 分からない on one line; once answered, a one-line result (with 次へ) takes the place of the
+  // options / answer box, so the panel doesn't grow over the map (the map itself shows where the place is).
+  // The typed answer box is PhoneKeys, under this panel.
+  if (phone)
+    return (
+      <div className="qpanel" key={item.unit + phase.shownAt}>
+        {/* (an answered map question: the result names the place, so it takes the question's place too) */}
+        {!(answer && item.kind === 'locate') && (
+          <div className="q-line">
+            {question}
+            {dontKnow}
+          </div>
+        )}
+        {item.kind === 'locate' && settings.lang === 'en' && !answer && (
+          <div className="q-en">
+            <EnName unit={unit} />
+          </div>
+        )}
+        {item.kind === 'locate' && item.guided && !answer && <p className="muted small q-hint">{t('guided')}</p>}
+        {answer ? (
+          <PhoneResult unit={unit} answer={answer} onNext={onNext} onUndo={onUndo} />
+        ) : (
+          showOptions && (
+            <>
+              {fallbackNote}
+              {options}
+            </>
+          )
+        )}
+      </div>
+    );
+
   return (
     <div className="qpanel" key={item.unit + phase.shownAt}>
       {item.kind === 'recognize' ? (
         <>
           {item.firstTime && <div className="label-small">{t('introTitle')}</div>}
-          <h2 className="question">
-            {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
-            {optionsAllSameSuffix ? t('qRecognize', { suffix: settings.lang === 'ja' ? suffixWord(unit) : suffixEn(unit) }) : t('qRecognizeGeneric')}
-          </h2>
+          {question}
           {!showOptions ? (
-            // a missed typed answer doesn't count as a miss yet: the question continues as multiple choice.
-            // Phones: once answered, 次へ takes the place of the 答える button.
-            <TypedAnswer unit={unit} done={!!answer} onNext={phone && answer ? onNext : undefined} onDone={(ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text))} />
+            // a missed typed answer doesn't count as a miss yet: the question continues as multiple choice
+            <TypedAnswer unit={unit} done={!!answer} onDone={(ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text))} />
           ) : (
-          <>
-          {fallback && !answer && (
-            <div className="fallback-note" role="status">
-              {/* the wrong typed answer (or 分からない), marked like a wrong option (red, with a shake) */}
-              <div className={'typed-wrong' + (fallback.typed ? '' : ' gave-up')} aria-label={t('yourAnswer')}>
-                <span className="tw-mark" aria-hidden>
-                  ×
-                </span>
-                <span className="place-name">{fallback.typed || t('dontKnow')}</span>
-                {/* mistyped? back to the typed question (also Ctrl+Z) */}
-                {onUndoFallback && (
-                  <button className="fb-undo" onClick={onUndoFallback} title={t('undoAnswerTitle')}>
-                    <span aria-hidden>↶</span> {t('undoAnswer')}
-                  </button>
-                )}
-              </div>
-              <div className="muted small">{t('fallbackPrompt')}</div>
-            </div>
-          )}
-          <div className="options">
-            {item.options.map((c, i) => {
-              const o = db.unit(c)!;
-              const state = !answer ? '' : c === unit.code ? 'is-correct' : c === answer.picked ? 'is-wrong' : 'is-dim';
-              return (
-                <button key={c} className={`option ${state}`} disabled={!!answer} onClick={() => onPick(c, fbExtra)}>
-                  <span className="opt-key">{i + 1}</span>
-                  <span className="opt-name">
-                    <PlaceName unit={o} />
-                    {db.isAmbiguousName(o) && <span className="opt-pref">（{db.pref(o.pref)!.name}）</span>}
-                  </span>
-                  {answer && settings.lang === 'en' && <span className="opt-en">{o.en}</span>}
-                </button>
-              );
-            })}
-          </div>
-          </>
+            <>
+              {fallbackNote}
+              {options}
+            </>
           )}
         </>
       ) : (
         <>
-          <h2 className="question locate">
-            {showPref && <span className="q-pref">{settings.lang === 'ja' ? pref.name : pref.en}</span>}
-            {settings.lang === 'ja' ? (
-              <>
-                <span className="q-name">
-                  <PlaceName unit={unit} />
-                </span>
-                はどこ？
-              </>
-            ) : (
-              <>
-                Where is{' '}
-                <span className="q-name">
-                  <PlaceName unit={unit} />
-                </span>
-                ?
-              </>
-            )}
-          </h2>
-          {settings.lang === 'en' && <div className="q-en"><EnName unit={unit} /></div>}
+          {question}
+          {settings.lang === 'en' && (
+            <div className="q-en">
+              <EnName unit={unit} />
+            </div>
+          )}
           {!answer && <p className="muted small">{item.guided ? t('guided') : isTouch() ? t('qLocateHintTouch') : t('qLocateHint')}</p>}
         </>
       )}
-
-      {/* give up without guessing: counts as a wrong answer and shows the solution — except on a typed name
-          question, where it first offers the options (like a missed typed answer) */}
-      {!answer && (
-        <button className="btn ghost dont-know" onClick={() => (item.kind === 'recognize' && item.typed && !fallback ? onFallback('') : onPick(null, fbExtra))}>
-          {t('dontKnow')}
-        </button>
-      )}
-
-      {/* phones: 次へ appears where the answer controls were (top of the feedback), not at the bottom of the page */}
-      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} onUndo={onUndo} next={!phone ? 'bottom' : showOptions || item.kind !== 'recognize' ? 'top' : 'none'} />}
+      {dontKnow}
+      {answer && <Feedback unit={unit} answer={answer} item={item} onNext={onNext} onUndo={onUndo} />}
     </div>
   );
 }
@@ -1004,33 +1089,16 @@ function suffixEn(u: Unit): string {
   return u.kind === 'town' ? 'town' : u.kind === 'village' ? 'village' : u.kind === 'special-ward' || u.kind === 'city-ward' ? 'ward' : 'city';
 }
 
-/** next: where the 次へ button goes — 'bottom' (desktop), 'top' (phones: right under the question), 'none' (shown elsewhere) */
-function Feedback({ unit, answer, item, onNext, onUndo, next = 'bottom' }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void; onUndo?: () => void; next?: 'bottom' | 'top' | 'none' }) {
+/** The result of an answer, with the answer card, a fun fact and the place's notes (phones: PhoneResult). */
+function Feedback({ unit, answer, item, onNext, onUndo }: { unit: Unit; answer: NonNullable<Phase['answer']>; item: QuizItem; onNext: () => void; onUndo?: () => void }) {
   const { db, settings } = useApp();
   const t = useT();
   const picked = answer.picked ? db.unit(answer.picked) : null;
   const ref = useRef<HTMLButtonElement>(null);
-  // focused for Enter; on desktop focusing also scrolls it into view (as before), on phones the view stays put
-  useEffect(() => {
-    const b = ref.current;
-    if (!b) return;
-    if (next === 'bottom') return b.focus();
-    b.focus({ preventScroll: true });
-    // phones: the panel stays where it was; it only moves as far as needed for 次へ to be fully visible
-    // (the button is a little taller than the 分からない it replaces; with a large UI size it may start below)
-    const panel = b.closest('.session-panel');
-    if (!panel) return;
-    const over = b.getBoundingClientRect().bottom + 10 - panel.getBoundingClientRect().bottom;
-    if (over > 0) panel.scrollTop += over;
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const nextBtn = (
-    <button ref={ref} className={`btn primary wide${next === 'top' ? ' fb-next-top' : ''}`} onClick={onNext}>
-      {t('next')} <kbd>Enter</kbd>
-    </button>
-  );
+  // focused for Enter (focusing also scrolls it into view)
+  useEffect(() => ref.current?.focus(), []);
   return (
     <div className={`feedback ${answer.correct ? 'ok' : 'ng'}`}>
-      {next === 'top' && nextBtn}
       <div className="fb-verdict">
         {answer.correct ? '○ ' + t('correct') : '× ' + t('incorrect')}
         {/* misclicked? take the answer back (also Ctrl+Z) */}
@@ -1065,7 +1133,137 @@ function Feedback({ unit, answer, item, onNext, onUndo, next = 'bottom' }: { uni
       </div>
       {settings.funFacts && <FactCard unit={unit} fact={answer.fact} />}
       <PlaceNotes code={unit.code} />
-      {next === 'bottom' && nextBtn}
+      <button ref={ref} className="btn primary wide" onClick={onNext}>
+        {t('next')} <kbd>Enter</kbd>
+      </button>
+    </div>
+  );
+}
+
+/**
+ * Phones: the result in one compact block where the answer controls were — ○/× with the right name (and what
+ * was answered instead), 取り消す after a miss, and 次へ. No answer card, fun fact or notes: the map shows the place.
+ */
+function PhoneResult({ unit, answer, onNext, onUndo }: { unit: Unit; answer: NonNullable<Phase['answer']>; onNext: () => void; onUndo?: () => void }) {
+  const { db, settings } = useApp();
+  const t = useT();
+  const picked = answer.picked ? db.unit(answer.picked) : null;
+  const yours = answer.correct ? null : picked ? <PlaceName unit={picked} furigana={false} /> : answer.typed || t('dontKnow');
+  return (
+    <div className={`pres ${answer.correct ? 'ok' : 'ng'}`} role="status">
+      <div className="pres-body">
+        <div className="pres-main">
+          <span className="pres-mark" aria-label={answer.correct ? t('correct') : t('incorrect')}>
+            {answer.correct ? '○' : '×'}
+          </span>
+          <span className="pres-name">
+            <PlaceName unit={unit} furigana={settings.furigana} />
+          </span>
+          {settings.lang === 'en' && (
+            <span className="pres-kind">
+              <EnName unit={unit} />
+            </span>
+          )}
+        </div>
+        {(yours || onUndo) && (
+          <div className="pres-sub">
+            {yours && (
+              <span className="pres-yours">
+                {t('yourAnswer')}: <span className="place-name">{yours}</span>
+              </span>
+            )}
+            {/* misclicked? take the answer back */}
+            {onUndo && (
+              <button className="fb-undo" onClick={onUndo} title={t('undoAnswerTitle')}>
+                <span aria-hidden>↶</span> {t('undoAnswer')}
+              </button>
+            )}
+          </div>
+        )}
+      </div>
+      <button className="btn primary pres-next" onClick={onNext}>
+        {t('next')}
+      </button>
+    </div>
+  );
+}
+
+/** phones: a tap anywhere in the study screen but a text box leaves the focus (and so the keyboard) where it is */
+const keepFocus = (e: React.MouseEvent) => {
+  if (!(e.target as HTMLElement).closest('input, textarea, select, [contenteditable]')) e.preventDefault();
+};
+
+/**
+ * Phones: one answer box for the whole session, at the bottom of the panel (right on top of the keyboard). On a
+ * typed question it is the answer box; on the others it stays focused out of sight, so the keyboard doesn't drop
+ * and pop up again between questions — it stays up until the user closes it. Enter answers, then continues;
+ * 1–4 picks an option.
+ */
+function PhoneKeys({ phase, unit, onPick, onFallback, onNext }: { phase: Phase; unit: Unit; onPick: (c: string | null, extra?: PickExtra) => void; onFallback: (typed: string) => void; onNext: () => void }) {
+  const t = useT();
+  const item = phase.item;
+  const typing = item.kind === 'recognize' && item.typed && !phase.fallback && !phase.answer;
+  const choosing = item.kind === 'recognize' && (!item.typed || !!phase.fallback) && !phase.answer;
+  const ty = useTypedAnswer(unit, !typing, (ok, text, second) => (ok ? onPick(unit.code, { typed: text, secondAttempt: second }) : onFallback(text)));
+  // every question starts with an empty box
+  useLayoutEffect(() => ty.reset(), [item, phase.shownAt]); // eslint-disable-line react-hooks/exhaustive-deps
+  // a typed question takes the focus (opening the keyboard if it isn't up); other questions leave it as it is
+  useLayoutEffect(() => {
+    const el = ty.ref.current;
+    if (typing && el && document.activeElement !== el) el.focus({ preventScroll: true });
+  }, [typing, item, phase.shownAt]); // eslint-disable-line react-hooks/exhaustive-deps
+  // keyboard closed by the user while the box keeps the focus (Android's back button): let go of the focus too, so
+  // the next typed question can bring the keyboard back
+  useEffect(
+    () =>
+      onKeyboard((open) => {
+        if (!open && document.activeElement === ty.ref.current) ty.ref.current?.blur();
+      }),
+    [] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  const answered = !!phase.answer || item.kind === 'intro';
+  return (
+    <div className={`typed pkeys${typing ? '' : ' kb-only'}${typing && ty.close ? ' close-state' : ''}`}>
+      <div className="typed-row">
+        <input
+          ref={ty.ref}
+          lang="ja"
+          value={typing ? ty.text : ''}
+          placeholder={t('typeAnswer')}
+          autoComplete="off"
+          autoCorrect="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          enterKeyHint={typing ? 'go' : 'next'}
+          tabIndex={typing ? 0 : -1}
+          aria-label={t('typeAnswer')}
+          {...ty.imeProps}
+          onChange={(e) => {
+            const v = e.target.value;
+            if (typing) return ty.setText(v);
+            // options on screen: 1–4 picks one
+            const d = Number(v.slice(-1));
+            if (choosing && item.kind === 'recognize' && d >= 1 && d <= item.options.length) onPick(item.options[d - 1], phase.fallback ? { typed: phase.fallback.typed, viaOptions: true } : {});
+          }}
+          onKeyDown={(e) => {
+            if (!ty.isEnter(e)) return;
+            e.preventDefault();
+            if (answered) onNext();
+            else if (typing) ty.submit();
+          }}
+        />
+        {typing && (
+          <button className="btn primary" disabled={!ty.text.trim()} onClick={ty.submit}>
+            {t('submit')}
+          </button>
+        )}
+      </div>
+      {typing && ty.close && (
+        <div className="oshii" role="status">
+          {t('close')}
+          <small>{t('closeBody')}</small>
+        </div>
+      )}
     </div>
   );
 }

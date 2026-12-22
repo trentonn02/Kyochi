@@ -150,21 +150,6 @@
 .pref-tooltip .tt-name {
   font-size: 24px;
 }
-/* phones: flat 2D map below the title instead of the 3D relief */
-.home-map2d {
-  position: absolute;
-  z-index: 1;
-  left: 0;
-  right: 0;
-  top: 120px;
-  bottom: 36px;
-}
-.home-map2d canvas {
-  touch-action: none; /* pinch and drag move the map, not the page */
-}
-.home.flat {
-  transition: opacity 0.25s ease 0.15s;
-}
 
 /* themes with decoration layers: the title and hint stay above them */
 .home.decor .home-intro,
@@ -259,15 +244,9 @@
   background: radial-gradient(circle at 38% 36%, #fffbe9, #f3ebcd 60%, #e2d6ae);
   box-shadow: 0 0 24px 8px rgba(255, 244, 205, 0.28), 0 0 80px 30px rgba(190, 210, 255, 0.12);
 }
-/* the 3D map has its own moon in the sky (three/moon.ts); this one is for the flat phone map */
-.home:not(.flat) .nt-moon {
+/* the 3D map has its own moon in the sky (three/moon.ts) */
+.home .nt-moon {
   display: none;
-}
-.home.flat .nt-moon {
-  top: 30%;
-  right: 8%;
-  width: 48px;
-  height: 48px;
 }
 .nt-vignette {
   inset: 0;
@@ -3161,6 +3140,11 @@
   .atlas-map svg {
     touch-action: none; /* the map handles pinch and drag itself */
   }
+  /* a tap leaves :hover stuck on whatever is under the finger (e.g. the next question's option in the same spot) */
+  .option:hover:not(:disabled) {
+    border-color: var(--line);
+    background: var(--paper);
+  }
 }
 
 /* ---------- phones ---------- */
@@ -3230,10 +3214,6 @@
     flex: 0 0 auto;
     height: max(var(--pre-h, 0px), 45%);
   }
-  /* 次へ where the answer controls were (above the verdict), so it never needs scrolling to */
-  .fb-next-top {
-    margin: 0 0 14px;
-  }
   .session-progress {
     margin: 8px 0 14px;
   }
@@ -3292,6 +3272,206 @@
   }
 }
 
+/* ---------- phones: compact study panel (map gets the room) ---------- */
+@media (max-width: 860px) {
+  .session.phone .session-map {
+    min-height: 0;
+  }
+  .session.phone .session-panel,
+  .session.phone.answered .session-panel {
+    flex: 0 0 auto;
+    height: auto;
+    max-height: 62%;
+    padding: 6px 12px calc(8px + env(safe-area-inset-bottom));
+  }
+  /* keyboard up: the panel's bottom edge sits right on top of it */
+  html.kb-open .session.phone .session-panel {
+    padding-bottom: 6px;
+    max-height: 75%;
+  }
+  .session.phone .session-panel-body {
+    position: relative;
+  }
+  .session.phone .session-top {
+    gap: 8px;
+  }
+  .session.phone .back-link {
+    font-size: 12px;
+    padding: 2px 0;
+  }
+  .session.phone .session-remaining,
+  .session.phone .session-count {
+    font-size: 15px;
+    gap: 8px;
+  }
+  .session.phone .session-progress {
+    margin: 4px 0 6px;
+  }
+  .session.phone .qpanel {
+    animation-duration: 0.2s;
+  }
+  /* question and 分からない on one line */
+  .session.phone .q-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .session.phone .question {
+    flex: 1;
+    min-width: 0;
+    font-size: 17px;
+    line-height: 1.45;
+    margin: 0;
+  }
+  .session.phone .question .q-pref {
+    font-size: 11.5px;
+  }
+  .session.phone .question.locate .q-name {
+    font-size: 24px;
+  }
+  .session.phone .q-en {
+    margin: -6px 0 6px;
+    font-size: 14px;
+  }
+  .session.phone .q-hint {
+    margin: 0 0 6px;
+  }
+  .session.phone .dont-know {
+    flex: none;
+    margin: 0;
+    padding: 4px 11px;
+    font-size: 12px;
+  }
+  /* options: a 2 × 2 grid instead of four rows */
+  .session.phone .options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .session.phone .option {
+    min-height: 46px;
+    padding: 4px 10px;
+    gap: 6px;
+  }
+  .session.phone .opt-name {
+    font-size: 17px;
+    line-height: 1.3;
+  }
+  .session.phone .opt-pref {
+    display: block;
+    font-size: 10.5px;
+  }
+  .session.phone .fallback-note .typed-wrong {
+    font-size: 17px;
+    padding: 4px 10px;
+    margin-bottom: 6px;
+  }
+  .session.phone .fallback-prompt {
+    display: none;
+  }
+  /* the answer box (PhoneKeys): always the last thing in the panel */
+  .session.phone .pkeys .typed-row {
+    gap: 6px;
+  }
+  .session.phone .pkeys input {
+    font-size: 20px; /* (16px or more: iOS doesn't zoom in on focus) */
+    padding: 6px 10px;
+  }
+  .session.phone .pkeys .oshii {
+    font-size: 15px;
+  }
+  .session.phone .pkeys .oshii small {
+    font-size: 11px;
+  }
+  /* not a typed question: the box stays focused (keyboard up) but out of sight */
+  .session.phone .pkeys.kb-only {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+  /* the result, in place of the answer controls */
+  .pres {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 6px 6px 12px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--matcha);
+    border-radius: var(--radius);
+    background: var(--matcha-soft);
+    animation: fade-in 0.2s ease both;
+  }
+  .pres.ng {
+    border-left-color: var(--shu);
+    background: var(--shu-soft);
+  }
+  .pres.intro {
+    margin-top: 4px;
+    border-left-color: var(--ai);
+    background: var(--paper);
+  }
+  .session.phone .qpanel > .label-small {
+    margin-bottom: 0;
+  }
+  .pres-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .pres-main {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0 8px;
+  }
+  .pres-mark {
+    font-family: var(--serif-ja);
+    font-size: 18px;
+    color: var(--matcha);
+  }
+  .pres.ng .pres-mark {
+    color: var(--shu);
+  }
+  .pres-name {
+    font-family: var(--serif-ja);
+    font-size: 21px;
+    line-height: 1.3;
+  }
+  .pres-kind {
+    font-size: 11.5px;
+    color: var(--ink-soft);
+  }
+  .pres-sub {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+  .pres-sub .fb-undo {
+    margin-left: auto;
+    padding: 0 8px;
+    font-size: 11.5px;
+  }
+  .pres-yours {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .pres-next {
+    flex: none;
+    align-self: stretch;
+    min-width: 84px;
+    padding: 0 14px;
+  }
+}
+
 /* phones held sideways: too short to stack map and panel, so they sit side by side again */
 @media (max-width: 860px) and (orientation: landscape) and (max-height: 520px) {
   .session {
@@ -3303,17 +3483,13 @@
     min-height: 0;
   }
   .session-panel,
-  .session.answered .session-panel {
+  .session.answered .session-panel,
+  .session.phone .session-panel,
+  .session.phone.answered .session-panel {
     height: auto;
     max-height: none;
     border-top: 0;
     border-left: 1px solid var(--line);
-  }
-  /* home: the flat map beside the title instead of under it */
-  .home-map2d {
-    top: 8px;
-    left: 36%;
-    bottom: 28px;
   }
 }
 

@@ -151,6 +151,18 @@ ruby rt {
   min-height: 0;
   position: relative;
 }
+/* phones with the on-screen keyboard up: the app fills exactly the visible area above it, instead of the page
+   being scrolled up out of sight (app/keyboard.ts) */
+html.kb-open .app {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: var(--vv-top, 0px);
+  height: var(--vv-h, 100%);
+}
+html.kb-open .view {
+  padding-bottom: 0 !important;
+}
 .nav {
   position: relative;
   z-index: 20;
