@@ -2,13 +2,15 @@ import 'fake-indexeddb/auto';
 import fs from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { AtlasDB } from '../data/db';
-import { Planner } from '../quiz/planner';
+import { Course } from '../quiz/course';
+import { dailyCapProgress, Planner } from '../quiz/planner';
 import { DEFAULT_SETTINGS } from '../settings/settings';
 import { DEFAULT_OPTIONS } from '../srs/scheduler';
 import { getAllCards, getAllLogs } from '../storage/store';
 import { judgeCountry, normName } from './answer';
-import type { Country } from './data';
+import { CONTINENTS, studiedContinents, type Country } from './data';
 import { WorldProgress } from './progress';
+import { WorldStore } from './store';
 
 const COUNTS = { africa: 54, asia: 49, europe: 45, 'north-america': 23, 'south-america': 12, oceania: 16 };
 const files = Object.keys(COUNTS).map((id) => ({ id, ...JSON.parse(fs.readFileSync(`public/data/world/${id}.json`, 'utf8')) }));
@@ -73,6 +75,48 @@ describe('tiny countries', () => {
       expect(options, c.code).toContain(c.code);
       expect(options.every((o) => by(o)?.pref === c.pref), c.code).toBe(true);
     }
+  });
+});
+
+describe('the whole world', () => {
+  const db = new AtlasDB({ meta: {} as any, regions: [], prefectures: files.map((f) => ({ code: f.id }) as any), units: all });
+  const settings = { ...DEFAULT_SETTINGS, newPerDay: 3, prefReview: { asia: { newPerDay: 1, desiredRetention: 0.9 } } };
+  const course = (p: WorldProgress) => new Course(CONTINENTS.map((c) => new Planner(db, { type: 'pref', code: c.id }, settings, p, 1)));
+  it('covers every country, each continent with its own daily allowance', () => {
+    const s = course(new WorldProgress((c) => db.unit(c)?.pref)).summary();
+    expect(s.total).toBe(199);
+    expect(s.newLeft).toBe(5 * 3 + 1);
+    expect(studiedContinents(['asia'])).toHaveLength(5);
+    expect(studiedContinents(CONTINENTS.map((c) => c.id))).toHaveLength(6);
+  });
+  it('extra study ends for a continent once nothing there can move up today', async () => {
+    const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('extra-study-test'));
+    const now = Date.now();
+    const units = [by('FRA'), by('DEU')];
+    for (const u of units) await p.ensureCard(u.code, 'recognize', now);
+    expect(dailyCapProgress(units, p, now)).toBe(0);
+    let n = 0;
+    while (dailyCapProgress(units, p, now) < 1 && n++ < 20) for (const u of units) await p.answer(u.code, 'recognize', 3, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now + n * 1000);
+    expect(dailyCapProgress(units, p, now)).toBe(1);
+    expect(n).toBeGreaterThan(1);
+  });
+  it('keeps asking until the cap even with a single studied country', async () => {
+    const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('one-country-test'));
+    const now = Date.now();
+    const planner = new Planner(db, { type: 'pref', code: 'asia' }, { ...settings, newPerDay: 0, prefReview: {} }, p, 1);
+    await p.ensureCard('JPN', 'recognize', now);
+    let n = 0;
+    for (; n < 30 && !(n && planner.dailyLimitReached(now)); n++) {
+      const item = n ? planner.next(now, { practiceAhead: true }) : { kind: 'recognize' as const };
+      expect(item, `question ${n + 1}`).not.toBeNull();
+      await p.answer('JPN', item!.kind === 'locate' ? 'locate' : 'recognize', 3, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now);
+    }
+    expect(n).toBeLessThan(30);
+    expect(dailyCapProgress([by('JPN')], p, now)).toBe(1);
+    // continents never started, with no new countries allowed, don't hold the limit back
+    const none = { ...settings, newPerDay: 0, prefReview: {} };
+    expect(new Course(CONTINENTS.map((c) => new Planner(db, { type: 'pref', code: c.id }, none, p, 1))).dailyLimitReached(now)).toBe(true);
+    expect(course(p).dailyLimitReached(now)).toBe(false);
   });
 });
 

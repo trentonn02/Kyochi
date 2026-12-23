@@ -1,4 +1,5 @@
-// World mode's progress screen: one continent at a time (never the whole world), with the main progress screen's parts.
+// World mode's progress screen: the whole world's figures or one continent's, with the main progress screen's parts. The
+// map always shows a single continent.
 import { useEffect, useMemo, useState } from 'react';
 import { navigate, useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
@@ -8,7 +9,7 @@ import { TierMedal } from '../components/TierMedal';
 import { play } from '../sound/sound';
 import { LEVEL_COLORS } from '../srs/mastery';
 import type { ProgressStore } from '../srs/progress';
-import { metalTier } from '../srs/tiers';
+import { metalTier, TIERS } from '../srs/tiers';
 import type { ReviewLog } from '../srs/types';
 import { formatDuration } from '../stats/studyTime';
 import { activitySeries, dueByDay, logsInPeriod, mostReviewedFromLogs, periodStart, periodSummary, reviewsByDay, summarize, type Period, type Ranked } from '../stats/stats';
@@ -17,15 +18,22 @@ import { CONTINENTS, continentName, type ContinentId, type World } from './data'
 import { GlobeIcon } from './entry';
 import { subregionName, useW } from './strings';
 import { WorldMap } from './WorldMap';
-import { useWorldVersion } from './WorldStudy';
+import { useWorldVersion, worldMastery } from './WorldStudy';
 
 type Tab = 'map' | 'summary' | 'activity' | 'ranks';
 const TABS: Tab[] = ['map', 'summary', 'activity', 'ranks'];
 
 export function WorldStats({ world, continent, onContinent }: { world: World; continent: ContinentId; onContinent: (c: ContinentId) => void }) {
-  const { settings } = useApp();
+  const { settings, setSettings } = useApp();
   const t = useT();
   const w = useW();
+  /** null: the whole world */
+  const [scope, setScope] = useState<ContinentId | null>(null);
+  const choose = (c: ContinentId | null) => {
+    setScope(c);
+    setSelected(null);
+    if (c) onContinent(c);
+  };
   const ja = settings.lang === 'ja';
   const phone = usePhone();
   const version = useWorldVersion(world);
@@ -47,13 +55,13 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
     };
   }, [world, version]);
 
-  const countries = useMemo(() => world.countries(continent, settings.worldTiny), [world, continent, settings.worldTiny]);
+  const countries = useMemo(() => world.countries(scope ?? undefined, settings.worldTiny), [world, scope, settings.worldTiny]);
   const codes = useMemo(() => new Set(countries.map((c) => c.code)), [countries]);
   const summary = useMemo(() => summarize(countries, progress), [countries, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const from = periodStart(period);
   const plogs = useMemo(() => logsInPeriod(logs, codes, from), [logs, codes, from]);
   const ps = periodSummary(plogs);
-  const timeByDay = world.progress.timeByDay(continent);
+  const timeByDay = world.progress.timeByDay(scope ?? undefined);
   const timeTotal = [...timeByDay].reduce((a, [d, ms]) => a + (!from || d >= from ? ms : 0), 0);
   const heat = useMemo(() => reviewsByDay(logs, codes), [logs, codes]);
   const due = useMemo(() => dueByDay(countries, progress), [countries, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -66,6 +74,10 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
     for (const c of countries) m.set(c.sub, [...(m.get(c.sub) ?? []), progress.level(c.code) / 5]);
     return [...m].map(([id, l]) => ({ id, score: l.reduce((a, b) => a + b, 0) / l.length })).sort((a, b) => b.score - a.score);
   }, [countries, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
+  const continents = CONTINENTS.map((c) => ({ id: c.id as string, score: worldMastery(world, c.id, settings.worldTiny) })).sort((a, b) => b.score - a.score);
+  const tierCount = (k: string) => continents.filter((c) => metalTier(c.score) === k).length;
+  const isActive = (c: string) => !settings.worldOff.includes(c);
+  const toggleActive = (c: string) => (play('tap'), setSettings({ ...settings, worldOff: isActive(c) ? [...settings.worldOff, c] : settings.worldOff.filter((x) => x !== c) }));
   const difficult = useMemo<Ranked[]>(() => {
     const m = new Map<string, { n: number; bad: number }>();
     for (const l of plogs) {
@@ -80,11 +92,13 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
       .sort((a, b) => b.score - a.score)
       .slice(0, 8);
   }, [plogs]);
-  const tier = metalTier(summary.masteryPct);
+  const tier = scope ? metalTier(summary.masteryPct) : '';
+  const areaName = scope ? continentName(scope, ja) : w('wholeWorld');
 
   const pick = (c: string | null) => {
     if (c) play('select');
     setSelected(c);
+    if (c) onContinent(world.country(c)!.pref as ContinentId);
     if (c && phone) setTab('map');
   };
   const sel = selected ? world.country(selected) : null;
@@ -119,7 +133,7 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
         <Kpi n={summary.due} label={t('workload')} />
       </div>
       <div className="kpi-period-head label-small">
-        {t(`p${period}` as 'pall')} · {continentName(continent, ja)}
+        {t(`p${period}` as 'pall')} · {areaName}
         {tier && (
           <>
             {' '}
@@ -133,6 +147,20 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
         <Kpi n={ps.reviews} label={t('reviewsCount')} />
       </div>
       <LevelBar levels={summary.levels} total={summary.total} />
+      {!scope && (
+        <>
+          <div className="kpi-period-head label-small tier-head">{w('tiers')}</div>
+          <div className="tier-counts">
+            {TIERS.map((k) => (
+              <span key={k} className={`tier-count ${tierCount(k) ? '' : 'none'}`} title={t(`tier_${k}`)}>
+                <TierMedal tier={k} size={13} />
+                <span className="tc-l">{t(`tier_${k}`)}</span>
+                <span className="tc-n">{tierCount(k)}</span>
+              </span>
+            ))}
+          </div>
+        </>
+      )}
     </>
   );
   const side = !phone ? info || kpis : tab === 'map' ? info : tab === 'summary' ? kpis : null;
@@ -150,26 +178,34 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
         </button>
       </div>
       <div className="stats-filters">
-        <select className="select" value={continent} aria-label={w('continents')} onChange={(e) => (onContinent(e.target.value as ContinentId), setSelected(null))}>
+        <select className="select" value={scope ?? ''} aria-label={w('continents')} onChange={(e) => choose((e.target.value || null) as ContinentId | null)}>
+          <option value="">{w('wholeWorld')}</option>
           {CONTINENTS.map((c) => (
             <option key={c.id} value={c.id}>
               {ja ? c.ja : c.en}
             </option>
           ))}
         </select>
-        <button className="pref-reset-btn" title={w('reset')} aria-label={w('reset')} onClick={() => (play('tap'), setResetting(true))}>
-          <TrashIcon />
-        </button>
-        {resetting && (
+        {scope && (
+          <>
+            <button className={`active-toggle ${isActive(scope) ? 'on' : ''}`} onClick={() => toggleActive(scope)} aria-pressed={isActive(scope)}>
+              <span aria-hidden>{isActive(scope) ? '★' : '☆'}</span> {isActive(scope) ? t('activeMarked') : t('activeMark')}
+            </button>
+            <button className="pref-reset-btn" title={w('reset')} aria-label={w('reset')} onClick={() => (play('tap'), setResetting(true))}>
+              <TrashIcon />
+            </button>
+          </>
+        )}
+        {resetting && scope && (
           <ResetPrefDialog
-            name={continentName(continent, true)}
-            en={continentName(continent, false)}
+            name={continentName(scope, true)}
+            en={continentName(scope, false)}
             note={w('resetNote')}
             onCancel={() => setResetting(false)}
             onConfirm={() => {
               setResetting(false);
               play('select');
-              void world.progress.reset(continent);
+              void world.progress.reset(scope);
             }}
           />
         )}
@@ -208,6 +244,15 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
                 labels="none"
                 className="theme-borders"
               />
+              {!scope && (
+                <div className="seg small world-map-tabs">
+                  {CONTINENTS.map((c) => (
+                    <button key={c.id} className={continent === c.id ? 'on' : ''} aria-pressed={continent === c.id} onClick={() => (play('tap'), setSelected(null), onContinent(c.id))}>
+                      {ja ? c.ja : c.en}
+                    </button>
+                  ))}
+                </div>
+              )}
               <Legend />
             </div>
             {hovered && hover && (
@@ -246,9 +291,15 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
         )}
         {show('ranks') && (
           <div className="stats-panels">
-            <Panel title={w('subregions')}>
-              <RankList items={subregions} name={(s) => subregionName(s, ja)} pct />
-            </Panel>
+            {scope ? (
+              <Panel title={w('subregions')}>
+                <RankList items={subregions} name={(s) => subregionName(s, ja)} pct />
+              </Panel>
+            ) : (
+              <Panel title={w('continentRank')}>
+                <RankList items={continents} name={(c) => `${isActive(c) ? '★' : '☆'} ${continentName(c, ja)}`} pct onClick={(c) => (play('tap'), choose(c as ContinentId))} />
+              </Panel>
+            )}
             <Panel title={w('difficult')}>
               <RankList items={difficult} name={name} onClick={pick} />
             </Panel>

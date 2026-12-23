@@ -127,6 +127,8 @@ export interface Settings {
   worldMode: boolean;
   /** world mode: also ask about countries too small to see on the continent (Vatican City, small island countries) */
   worldTiny: boolean;
+  /** world mode: continents set aside (all are studied otherwise) */
+  worldOff: string[];
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -283,6 +285,7 @@ export const DEFAULT_SETTINGS: Settings = {
   funFacts: true,
   worldMode: true,
   worldTiny: true,
+  worldOff: [],
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',
@@ -401,6 +404,7 @@ function merge(s: Partial<Settings>): Settings {
     savedThemes: Array.isArray(s.savedThemes) ? s.savedThemes : [],
     savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
+    worldOff: Array.isArray(s.worldOff) ? s.worldOff.filter((c) => typeof c === 'string') : [],
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },

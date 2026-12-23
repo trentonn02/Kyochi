@@ -5,14 +5,16 @@ import { useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
 import { onKeyboard } from '../app/keyboard';
 import type { Highlight } from '../components/AtlasMap';
-import type { QuizItem } from '../quiz/planner';
+import { setStudyIndicator } from '../app/studyIndicator';
+import { dailyCapProgress, type QuizItem } from '../quiz/planner';
+import { reviewFor } from '../settings/settings';
 import { play } from '../sound/sound';
 import { DEFAULT_OPTIONS, gradeAnswer } from '../srs/scheduler';
 import type { Direction } from '../srs/types';
 import { judgeCountry } from './answer';
-import { continentName, KM_PER_DEG, type Country, type World } from './data';
+import { continentName, KM_PER_DEG, loadContinentMap, type Country, type World } from './data';
 import { subregionName, useW } from './strings';
-import { Stat, worldPlanner } from './WorldStudy';
+import { Stat, useWorldVersion, worldPlanner, worldSource } from './WorldStudy';
 import { WorldMap } from './WorldMap';
 
 interface Answer {
@@ -32,14 +34,16 @@ const dirOf = (i: QuizItem): Direction => (i.kind === 'locate' ? 'locate' : 'rec
 const isTyping = (p: Phase) => p.item.kind === 'recognize' && p.item.typed && p.fallback == null && !p.answer;
 const isChoosing = (p: Phase) => p.item.kind === 'recognize' && (!p.item.typed || p.fallback != null) && !p.answer;
 
-export function WorldSession({ world, continent, random, onExit }: { world: World; continent: string; random: boolean; onExit: () => void }) {
+/** `continent` null: every studied continent, one after another. Random study asks about any studied country.
+ *  `active` false: kept in the background while Settings is open. */
+export function WorldSession({ world, continent, random, active, onExit }: { world: World; continent: string | null; random: boolean; active: boolean; onExit: () => void }) {
   const { settings } = useApp();
   const { progress } = world;
   const t = useT();
   const w = useW();
   const phone = usePhone();
   const ja = settings.lang === 'ja';
-  const planner = useMemo(() => worldPlanner(world, continent, settings), [world, continent]); // eslint-disable-line react-hooks/exhaustive-deps
+  const planner = useMemo(() => (random ? worldPlanner(world, null, settings) : worldSource(world, continent, settings)), [world, continent, random]); // eslint-disable-line react-hooks/exhaustive-deps
   const [phase, setPhase] = useState<Phase | null>(null);
   const [done, setDone] = useState(false);
   const [practice, setPractice] = useState(false);
@@ -47,6 +51,14 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
   const limitShown = useRef(planner.dailyLimitReached());
   const [count, setCount] = useState({ answered: 0, correct: 0 });
   const busy = useRef(false);
+  /** the question before this one, if it was answered wrong (Ctrl+Z on the next question still takes that answer back) */
+  const prev = useRef<Phase | null>(null);
+  /** random study: the question that was on screen when an answer was taken back comes next again; and how many
+   *  questions in a row came from one continent (the main mode's setting) */
+  const queued = useRef<QuizItem | null>(null);
+  const streak = useRef<{ continent: string; n: number } | null>(null);
+  const streakBefore = useRef<typeof streak.current>(null);
+  const perContinent = settings.randomPerPref;
 
   const advance = useCallback(
     (ahead: boolean) => {
@@ -54,7 +66,17 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
         limitShown.current = true;
         return setLimit(true);
       }
-      const item = random ? planner.randomNext() : planner.next(Date.now(), { practiceAhead: ahead });
+      let item: QuizItem | null;
+      if (random) {
+        const s = streak.current;
+        item = queued.current ?? planner.randomNext(Date.now(), s ? (s.n < perContinent ? { stay: s.continent } : { leave: s.continent }) : {});
+        queued.current = null;
+        if (item) {
+          const c = world.country(item.unit)!.pref;
+          streakBefore.current = s;
+          streak.current = { continent: c, n: s?.continent === c ? s.n + 1 : 1 };
+        }
+      } else item = planner.next(Date.now(), { practiceAhead: ahead });
       if (!item) {
         setPhase(null);
         setDone(true);
@@ -67,8 +89,12 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
       }
       setPhase({ item, shownAt: Date.now() });
     },
-    [planner, progress, random]
+    [planner, progress, random, perContinent, world]
   );
+  // several continents: their maps are fetched ahead, so moving on doesn't wait
+  useEffect(() => {
+    for (const c of new Set(planner.units.filter((u) => !random || progress.get(u.code, 'recognize')?.reps).map((u) => u.pref))) void loadContinentMap(c).catch(() => {});
+  }, [planner, progress, random]);
   const started = useRef(false);
   useEffect(() => {
     if (started.current) return;
@@ -82,10 +108,11 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
       busy.current = true;
       try {
         const { item } = phase;
+        const at = world.country(item.unit)!.pref;
         const correct = picked === item.unit;
         const grade = gradeAnswer(correct, { hinted: (item.kind === 'locate' && item.guided) || !!extra.viaOptions });
         const before = progress.level(item.unit);
-        await progress.answer(item.unit, dirOf(item), grade, { responseMs: Date.now() - phase.shownAt, scope: random ? 'random' : continent }, { ...DEFAULT_OPTIONS, desiredRetention: settings.desiredRetention });
+        await progress.answer(item.unit, dirOf(item), grade, { responseMs: Date.now() - phase.shownAt, scope: random ? 'random' : at }, { ...DEFAULT_OPTIONS, desiredRetention: reviewFor(settings, at).desiredRetention });
         planner.noteAnswered();
         const after = progress.level(item.unit);
         play(correct ? (after > before && after >= 3 ? 'levelUp' : 'correct') : 'incorrect');
@@ -95,7 +122,7 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
         busy.current = false;
       }
     },
-    [phase, progress, planner, random, continent, settings.desiredRetention]
+    [phase, progress, planner, random, world, settings]
   );
   /** an option or 分からない (after a missed typed answer: graded "hard" at best) */
   const choose = (code: string | null) => void answer(code, phase?.fallback != null ? { typed: phase.fallback, viaOptions: true } : {});
@@ -105,43 +132,59 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
     setPhase({ ...phase, fallback: typed });
   };
   const canUndo = !!phase && (phase.answer ? !phase.answer.correct && progress.canUndo(phase.item.unit, dirOf(phase.item)) : phase.fallback != null);
-  const undo = async () => {
-    if (!phase || !canUndo || busy.current) return;
-    if (!phase.answer) {
-      play('tap');
-      return setPhase({ item: phase.item, shownAt: Date.now() });
-    }
+  const canGoBack = !!phase && !phase.answer && phase.fallback == null && !!prev.current && progress.canUndo(prev.current.item.unit, dirOf(prev.current.item));
+  /** take a wrong answer back and ask the question again; `skipped`: the question on screen, when it was the one before */
+  const takeBack = async (p: Phase, skipped?: QuizItem) => {
+    if (busy.current) return;
     busy.current = true;
     try {
       if (!(await progress.undoLast())) return;
       planner.noteUndone();
       setCount((c) => ({ ...c, answered: c.answered - 1 }));
       play('tap');
-      setPhase({ item: phase.item, shownAt: Date.now(), fallback: phase.fallback });
+      prev.current = null;
+      if (skipped && random) {
+        queued.current = skipped;
+        streak.current = streakBefore.current;
+      }
+      setPhase({ item: p.item, shownAt: Date.now(), fallback: p.fallback });
     } finally {
       busy.current = false;
     }
   };
+  const undo = async () => {
+    if (!phase || !canUndo) return;
+    if (phase.answer) return takeBack(phase);
+    play('tap');
+    setPhase({ item: phase.item, shownAt: Date.now() });
+  };
   const next = () => {
     if (!phase) return;
+    prev.current = phase.answer && !phase.answer.correct ? phase : null;
     // an introduction is followed at once by a question about the same country
     if (phase.item.kind === 'intro') setPhase({ item: { kind: 'recognize', unit: phase.item.unit, options: planner.options(phase.item.unit), firstTime: true, typed: false }, shownAt: Date.now() });
     else advance(practice);
   };
 
-  // keyboard: 1–4 answers, Enter continues, Ctrl+Z takes a wrong answer back
-  const keys = useRef({ phase, limit, choose, next, undo });
-  keys.current = { phase, limit, choose, next, undo };
+  // keyboard: 1–4 answers, Enter continues, Ctrl+Z takes a wrong answer back (also from the next question)
+  const keys = useRef({ phase, limit, choose, next, undo, canUndo, canGoBack, takeBack });
+  keys.current = { phase, limit, choose, next, undo, canUndo, canGoBack, takeBack };
   useEffect(() => {
+    if (!active) return;
     const on = (e: KeyboardEvent) => {
       const k = keys.current;
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (!k.phase || k.limit || tag === 'INPUT') return;
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
-        e.preventDefault();
-        return void k.undo();
+      const el = e.target as HTMLElement | null;
+      const tag = el?.tagName;
+      if (!k.phase || k.limit) return;
+      if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'z') {
+        // text being typed keeps its own Ctrl+Z; an empty answer box has none
+        if (tag === 'INPUT' && !(k.canGoBack && !(el as HTMLInputElement).value)) return;
+        if (k.canUndo) void k.undo();
+        else if (k.canGoBack && prev.current) void k.takeBack(prev.current, k.phase.item);
+        else return;
+        return e.preventDefault();
       }
-      if (tag === 'BUTTON' || tag === 'SELECT') return;
+      if (tag === 'INPUT' || tag === 'BUTTON' || tag === 'SELECT') return;
       if ((e.key === 'Enter' || e.key === ' ') && (k.phase.answer || k.phase.item.kind === 'intro')) {
         e.preventDefault();
         k.next();
@@ -149,10 +192,23 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
     };
     window.addEventListener('keydown', on);
     return () => window.removeEventListener('keydown', on);
-  }, []);
+  }, [active]);
+
+  // the continent on screen, in the top bar; in extra study with how much of its daily progress cap is reached
+  const here = phase ? world.country(phase.item.unit)!.pref : null;
+  const version = useWorldVersion(world);
+  const cap = useMemo(
+    () => (practice && !random && here ? dailyCapProgress(planner.units.filter((u) => u.pref === here), progress) : undefined),
+    [practice, random, here, planner, progress, version] // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  useEffect(() => {
+    setStudyIndicator(active && here ? { pref: here, random: false, cap, name: continentName(here, ja), capNote: w('capNote') } : null);
+  }, [active, here, cap, ja, w]);
+  useEffect(() => () => setStudyIndicator(null), []);
 
   // study time: only while the window is in use (input within the last two minutes)
   useEffect(() => {
+    if (!active || !here) return;
     let last = Date.now(), input = last, unsaved = 0;
     const onInput = () => (input = Date.now());
     const evs = ['pointerdown', 'pointermove', 'keydown', 'wheel'] as const;
@@ -160,7 +216,7 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
     const tick = () => {
       const now = Date.now();
       if (document.visibilityState === 'visible' && document.hasFocus() && now - input < 120_000) {
-        progress.addTime(continent, Math.min(now - last, 5000), now);
+        progress.addTime(here, Math.min(now - last, 5000), now);
         if (++unsaved >= 15) {
           unsaved = 0;
           void progress.saveTime();
@@ -175,7 +231,7 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
       evs.forEach((e) => window.removeEventListener(e, onInput));
       void progress.saveTime();
     };
-  }, [progress, continent]);
+  }, [progress, active, here]);
 
   if (done)
     return (
@@ -210,10 +266,11 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
   if (!phase) return <div className="map-loading">{t('loading')}</div>;
   const left = planner.summary();
   const country = world.country(phase.item.unit)!;
+  const at = country.pref;
   return (
     <div className={`session world side-${settings.studySide}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`} onMouseDownCapture={phone ? keepFocus : undefined}>
       <div className="session-map">
-        <QuizMap world={world} continent={continent} phase={phase} country={country} onPick={(c) => void answer(c)} />
+        <QuizMap world={world} continent={at} phase={phase} country={country} onPick={(c) => void answer(c)} />
       </div>
       <aside className="session-panel">
         <div className="session-panel-body">
@@ -237,7 +294,7 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
           <Question
             key={phase.item.unit + phase.shownAt}
             world={world}
-            area={continentName(continent, ja)}
+            area={continentName(at, ja)}
             phase={phase}
             country={country}
             phone={phone}

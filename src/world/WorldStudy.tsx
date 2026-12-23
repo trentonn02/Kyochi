@@ -1,7 +1,9 @@
 // World mode's study screen: choose a continent, see what's left today, start. Same layout as the main study screen.
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
-import { useApp, useT } from '../app/context';
+import { Ctx, useApp, useT } from '../app/context';
 import { Heatmap } from '../components/Heatmap';
+import { ReviewLimits } from '../components/ReviewLimits';
+import { Course } from '../quiz/course';
 import { Planner } from '../quiz/planner';
 import type { Settings } from '../settings/settings';
 import { play } from '../sound/sound';
@@ -9,36 +11,45 @@ import { nextDayStart } from '../srs/day';
 import { metalTier } from '../srs/tiers';
 import type { ReviewLog } from '../srs/types';
 import { dueByDay, reviewsByDay } from '../stats/stats';
-import { CONTINENTS, continentName, type ContinentId, type World } from './data';
+import { CONTINENTS, continentName, studiedContinents, type ContinentId, type World } from './data';
 import { WorldSwitch } from './entry';
 import { useW } from './strings';
 import { WorldSession } from './WorldSession';
 
-/** The main mode's question picker on world mode's places and progress (default daily limit, per continent). */
-export function worldPlanner(world: World, continent: string, settings: Settings, seed = Date.now()): Planner {
-  return new Planner(world.db, { type: 'pref', code: continent }, { ...settings, categories: { ...settings.categories, city: true, town: settings.worldTiny }, prefReview: {} }, world.progress, seed, world.order);
+/** The main mode's question picker on world mode's places and progress: one continent, or every country (null). Continents
+ *  stand in for prefectures, with their own daily allowance and review settings. */
+export function worldPlanner(world: World, continent: string | null, settings: Settings, seed = Date.now()): Planner {
+  return new Planner(world.db, continent ? { type: 'pref', code: continent } : { type: 'japan' }, { ...settings, categories: { ...settings.categories, city: true, town: settings.worldTiny } }, world.progress, seed, world.order);
 }
+/** What a session asks: the chosen continent, or all studied continents one after another (most reviews due first). */
+export const worldSource = (world: World, continent: string | null, settings: Settings) =>
+  continent ? worldPlanner(world, continent, settings) : new Course(studiedContinents(settings.worldOff).map((c) => worldPlanner(world, c, settings)));
 export const useWorldVersion = (world: World) => useSyncExternalStore(world.progress.subscribe, () => world.progress.version);
-export const worldMastery = (world: World, continent: string, tiny: boolean) => {
-  const cs = world.countries(continent, tiny);
+export const worldMastery = (world: World, continent: string | null, tiny: boolean) => {
+  const cs = world.countries(continent ?? undefined, tiny);
   return cs.length ? cs.reduce((a, c) => a + world.progress.level(c.code), 0) / (cs.length * 5) : 0;
 };
 
-export function WorldStudy({ world, continent, onContinent }: { world: World; continent: ContinentId; onContinent: (c: ContinentId) => void }) {
+export function WorldStudy({ world, active }: { world: World; active: boolean }) {
+  // null: the whole world, like every active prefecture in the main mode
+  const [continent, setContinent] = useState<ContinentId | null>(null);
   const [running, setRunning] = useState<null | 'study' | 'random'>(null);
-  if (running) return <WorldSession world={world} continent={continent} random={running === 'random'} onExit={() => setRunning(null)} />;
-  return <Lobby world={world} continent={continent} onContinent={onContinent} onStart={setRunning} />;
+  if (running) return <WorldSession world={world} continent={continent} random={running === 'random'} active={active} onExit={() => setRunning(null)} />;
+  return <Lobby world={world} continent={continent} onContinent={setContinent} onStart={setRunning} />;
 }
 
-function Lobby({ world, continent, onContinent, onStart }: { world: World; continent: ContinentId; onContinent: (c: ContinentId) => void; onStart: (m: 'study' | 'random') => void }) {
-  const { settings } = useApp();
+function Lobby({ world, continent, onContinent, onStart }: { world: World; continent: ContinentId | null; onContinent: (c: ContinentId | null) => void; onStart: (m: 'study' | 'random') => void }) {
+  const app = useApp();
+  const { settings } = app;
   const t = useT();
   const w = useW();
   const ja = settings.lang === 'ja';
+  const areaName = continent ? continentName(continent, ja) : w('wholeWorld');
   const version = useWorldVersion(world);
-  const planner = useMemo(() => worldPlanner(world, continent, settings), [world, continent, settings]);
+  const planner = useMemo(() => worldSource(world, continent, settings), [world, continent, settings]);
   const s = planner.summary();
-  const studied = planner.studied().length;
+  // random study: any studied country, whatever is chosen here (as in the main mode)
+  const studied = worldPlanner(world, null, settings, 1).studied().length;
   const mastery = worldMastery(world, continent, settings.worldTiny);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   useEffect(() => {
@@ -57,22 +68,29 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
       <div className="lobby-inner">
         <h1 className="lobby-title">{w('mode')}</h1>
         <div className="scope-picker">
-          <span className="world-area">{continentName(continent, ja)}</span>
+          <span className="world-area">{areaName}</span>
           <WorldSwitch on />
         </div>
         <section className="active-prefs world-continents">
           <div className="label-small">{w('continents')}</div>
           <ul>
             {CONTINENTS.map((c) => {
-              const x = worldPlanner(world, c.id, settings, 1).summary();
+              const pl = worldPlanner(world, c.id, settings, 1);
+              const x = pl.summary();
+              const off = settings.worldOff.includes(c.id);
               const m = worldMastery(world, c.id, settings.worldTiny);
               const tier = metalTier(m);
               return (
                 <li key={c.id}>
-                  <button className={`active-pref ${tier ? 'metal ' + tier : ''} ${continent === c.id ? 'on' : ''}`} aria-pressed={continent === c.id} title={`${w('countries', { n: x.total })} · ${Math.round(m * 100)}%`} onClick={() => (play('tap'), onContinent(c.id))}>
+                  <button className={`active-pref ${tier ? 'metal ' + tier : ''} ${continent === c.id ? 'on' : ''} ${off ? 'aside' : ''}`} aria-pressed={continent === c.id} title={`${w('countries', { n: x.total })} · ${Math.round(m * 100)}%${off ? ` · ${w('aside')}` : ''}`} onClick={() => (play('tap'), onContinent(continent === c.id ? null : c.id))}>
                     <span className="ap-name">{ja ? c.ja : c.en}</span>
                     <span className={`ap-due ${x.due ? 'has' : ''}`}>{t('activeDue', { n: x.due })}</span>
                     {x.fresh > 0 && <span className="ap-new">{t('activeNew', { n: x.fresh })}</span>}
+                    {pl.dailyLimitReached() && (
+                      <span className="ap-maxed" title={t('dailyLimit')} aria-label={t('dailyLimit')}>
+                        ★
+                      </span>
+                    )}
                     <span className="ap-meter" aria-hidden>
                       <span style={{ width: `${m * 100}%` }} />
                     </span>
@@ -90,6 +108,13 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
         <div className="lobby-bar" title={`${Math.round(mastery * 100)}%`}>
           <span style={{ width: `${mastery * 100}%` }} />
         </div>
+        {continent && (
+          <div className="lobby-limits">
+            <Ctx.Provider value={{ ...app, db: world.db }}>
+              <ReviewLimits pref={continent} />
+            </Ctx.Provider>
+          </div>
+        )}
         <div className="lobby-actions">
           <button className="btn primary big" onClick={() => onStart('study')}>
             {t('start')}
@@ -100,7 +125,7 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
         </div>
         <section className="lobby-heatmap">
           <div className="label-small">
-            {t('heatmap')} · {continentName(continent, ja)}
+            {t('heatmap')} · {areaName}
           </div>
           <Heatmap counts={heat} due={due} center />
         </section>

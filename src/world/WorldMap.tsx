@@ -17,13 +17,12 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const t = useT();
   const w = useW();
   const phone = usePhone();
-  const [geo, setGeo] = useState<ContinentMap | null>(null);
+  const [geo, setGeo] = useState<(ContinentMap & { id: string }) | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let alive = true;
-    setGeo(null);
     setFailed(false);
-    loadContinentMap(continent).then((g) => alive && setGeo(g), () => alive && setFailed(true));
+    loadContinentMap(continent).then((g) => alive && setGeo({ ...g, id: continent }), () => alive && setFailed(true));
     return () => {
       alive = false;
     };
@@ -40,7 +39,7 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const [zoomed, setZoomed] = useState<string | null>(null);
   const inGroup = !!group && zoomed === continent + focus.key;
 
-  if (!geo) return <div className="map-loading">{failed ? t('loadFailed') : t('loading')}</div>;
+  if (geo?.id !== continent) return <div className="map-loading">{failed ? t('loadFailed') : t('loading')}</div>;
   const kindOf = (code: string) => map.highlights?.filter((h) => h.code === code).pop()?.kind;
   /** a circle to see and tap, never so big that it covers the next one; gone once the country itself is big enough */
   const circles = (proj: GeoProjection, k: number) => {
@@ -59,6 +58,7 @@ export function WorldMap({ world, continent, ...map }: Props) {
     <Ctx.Provider value={ctx}>
       <div className="world-map">
         <AtlasMap
+          key={continent}
           {...map}
           geometry={geo.geometry}
           context={geo.land}

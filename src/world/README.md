@@ -8,7 +8,9 @@ Learning the countries of the six continents, kept apart from the Japanese mode.
   existing Firestore rules cover it. "Erase progress" in Settings erases it too, on every device.
 - **Places** live in their own `AtlasDB` (`data.ts`), loaded only when world mode is opened.
 - Map, question picker, scheduling and statistics functions are the main mode's, used as they are.
-- Limits: new countries per day and target retention are the main mode's defaults, counted per continent.
+- **Continents stand in for prefectures.** Nothing chosen = the whole world: a `Course` over every continent, each with its
+  own daily allowance. A continent can have its own review settings (`prefReview`, keyed by continent) and be set aside
+  (`worldOff`). Without settings of its own it follows the main mode's defaults.
 
 ## Map data
 
@@ -24,10 +26,11 @@ together (`groups` in the build script: Europe's microstates, the Lesser Antille
 
 Delete `src/world`, `scripts/world` and `public/data/world`, then remove what the type checker reports:
 
-- `app/App.tsx`: the `WorldRoute` line, and `world` in `Nav` (active tab, back button)
+- `app/App.tsx`: the `WorldRoute` block, `keepWorld`, and `world` in `Nav` (active tab, back button, name in the bar)
+- `app/studyIndicator.ts`: `name` and `capNote`
 - `app/context.tsx`: the `world` route
 - `views/StudyView.tsx`: `<WorldSwitch />` · `views/StatsView.tsx`: `<WorldStatsButton />`
-- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`
+- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`
 - `views/SettingsView.tsx`: `worldStore.erase()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
 
 `Ctx` in `context.tsx` and a few parts of `StatsView.tsx` are exported for world mode; those exports are harmless.

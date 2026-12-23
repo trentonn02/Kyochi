@@ -70,7 +70,12 @@ export class Course implements QuizSource {
   }
 
   dailyLimitReached(now = Date.now()): boolean {
-    return this.planners.length > 0 && this.planners.every((p) => p.dailyLimitReached(now));
+    // (one with nothing studied and no new places allowed has nothing to reach)
+    const open = this.planners.filter((p) => {
+      const s = p.summary(now);
+      return s.seen > 0 || s.newLeft > 0;
+    });
+    return open.length > 0 && open.every((p) => p.dailyLimitReached(now));
   }
 
   randomNext(): QuizItem | null {

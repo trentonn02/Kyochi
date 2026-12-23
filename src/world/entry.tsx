@@ -64,10 +64,11 @@ class Guard extends Component<{ children: ReactNode; fallback: ReactNode }, { fa
   }
 }
 
-export function WorldRoute({ part }: { part: WorldPart }) {
+/** `active` false: kept in the background while Settings is open, so "back" returns to the same question */
+export function WorldRoute({ part, active }: { part: WorldPart; active: boolean }) {
   const { settings } = useApp();
   const w = useW();
-  const [View, setView] = useState<ComponentType<{ part: WorldPart }> | null>(null);
+  const [View, setView] = useState<ComponentType<{ part: WorldPart; active: boolean }> | null>(null);
   const [failed, setFailed] = useState(false);
   const enabled = settings.worldMode;
   const load = useCallback(() => {
@@ -76,9 +77,9 @@ export function WorldRoute({ part }: { part: WorldPart }) {
   }, []);
   useEffect(() => {
     // switched off (or an old link): the matching Japanese screen
-    if (!enabled) navigate({ name: part === 'stats' ? 'stats' : 'study' });
-    else load();
-  }, [enabled]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (enabled) load();
+    else if (active) navigate({ name: part === 'stats' ? 'stats' : 'study' });
+  }, [enabled, active]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!enabled) return null;
   if (failed)
     return (
@@ -91,7 +92,7 @@ export function WorldRoute({ part }: { part: WorldPart }) {
     );
   return View ? (
     <Guard fallback={<div className="map-loading">{w('failed')}</div>}>
-      <View part={part} />
+      <View part={part} active={active} />
     </Guard>
   ) : null;
 }

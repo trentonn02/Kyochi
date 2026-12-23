@@ -145,10 +145,11 @@ export class WorldProgress {
     syncSoon();
   }
 
-  /** study time per study day, all devices together */
-  timeByDay(continent: string): Map<string, number> {
+  /** study time per study day, all devices together (every continent without one) */
+  timeByDay(continent?: string): Map<string, number> {
     const m = new Map<string, number>();
-    for (const t of [this.time, ...Object.values(this.others)]) for (const [d, ms] of Object.entries(t[continent] ?? {})) m.set(d, (m.get(d) ?? 0) + ms);
+    for (const t of [this.time, ...Object.values(this.others)]) 
+      for (const [c, days] of Object.entries(t)) if (!continent || c === continent) for (const [d, ms] of Object.entries(days)) m.set(d, (m.get(d) ?? 0) + ms);
     return m;
   }
   addTime(continent: string, ms: number, now = Date.now()) {

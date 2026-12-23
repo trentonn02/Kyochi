@@ -36,6 +36,9 @@ export function App() {
     if (route.name === 'home') setHomeBuilt(true);
   }, [route.name]);
   const keepStudy =route.name === 'study' || (route.name === 'settings' && (settingsFrom?.name === 'study' || prevRef.current.name === 'study'));
+  // the same for a session in world mode
+  const cameFrom = settingsFrom ?? prevRef.current;
+  const keepWorld = route.name === 'settings' && cameFrom.name === 'world' && cameFrom.part === 'study';
   // one mastery snapshot per day (for the history chart), over all learning units
   useEffect(() => {
     const codes = db.units.filter((u) => u.kind !== 'unassigned').map((u) => u.code);
@@ -88,7 +91,11 @@ export function App() {
         {route.name === 'travel' && <TravelLogView />}
         {route.name === 'social' && <SocialView />}
         {route.name === 'friend' && <FriendView code={route.code} part={route.part} key={route.code} />}
-        {route.name === 'world' && <WorldRoute part={route.part} />}
+        {(route.name === 'world' || keepWorld) && (
+          <div className="view-keep" hidden={route.name !== 'world'}>
+            <WorldRoute part={route.name === 'world' ? route.part : 'study'} active={route.name === 'world'} />
+          </div>
+        )}
         {route.name === 'settings' && <SettingsView />}
       </main>
     </div>
@@ -227,7 +234,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
   const { db, settings } = useApp();
   // during a study session: the prefecture on screen, centered in the bar
   const ind = useStudyIndicator();
-  const indPref = route.name === 'study' && ind ? db.pref(ind.pref) : null;
+  const indPref = !ind ? null : ind.name ? (route.name === 'world' ? { name: ind.name, en: ind.name } : null) : route.name === 'study' ? db.pref(ind.pref) : null;
   const items: [Route['name'], string, Route][] = [
     ['home', t('navHome'), { name: 'home' }],
     ['study', t('navStudy'), { name: 'study' }],
@@ -250,7 +257,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
               {Math.floor(ind!.cap * 100)}%
               <span className="nav-cap-tip" id="nav-cap-tip" role="tooltip">
                 <strong>{t('dailyCapHead')}</strong>
-                <span>{t('dailyCapTitle')}</span>
+                <span>{ind!.capNote ?? t('dailyCapTitle')}</span>
               </span>
             </span>
           )}

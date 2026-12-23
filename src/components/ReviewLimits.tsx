@@ -89,7 +89,8 @@ export function PrefReviewList() {
   const codes = Object.keys(settings.prefReview).filter((c) => db.pref(c)).sort();
   const reset = (c?: string) => {
     play('tap');
-    if (!c) return setSettings({ ...settings, prefReview: {} });
+    // (world mode's continents keep theirs: they aren't in this list)
+    if (!c) return setSettings({ ...settings, prefReview: Object.fromEntries(Object.entries(settings.prefReview).filter(([k]) => !db.pref(k))) });
     const next = { ...settings.prefReview };
     delete next[c];
     setSettings({ ...settings, prefReview: next });

@@ -21,6 +21,11 @@ export const CONTINENTS: { id: ContinentId; ja: string; en: string }[] = [
 /** kilometers per degree of the maps' own flat coordinates (see scripts/world/build-world.mjs) */
 export const KM_PER_DEG = 500;
 export const DEFAULT_CONTINENT: ContinentId = 'africa';
+/** the continents being studied: all of them, or those not set aside on the progress screen */
+export function studiedContinents(off: string[]): ContinentId[] {
+  const on = CONTINENTS.filter((c) => !off.includes(c.id));
+  return (on.length ? on : CONTINENTS).map((c) => c.id);
+}
 export const continentName = (id: string, ja: boolean) => {
   const c = CONTINENTS.find((x) => x.id === id);
   return c ? (ja ? c.ja : c.en) : id;

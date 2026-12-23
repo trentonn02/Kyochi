@@ -150,3 +150,22 @@
     height: 36px;
   }
 }
+.world-continents .active-pref.aside:not(.on) {
+  opacity: 0.5;
+}
+/* whole-world figures: which continent the map shows */
+.world-map-tabs {
+  position: absolute;
+  left: 62px;
+  top: 14px;
+  max-width: calc(100% - 76px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--card);
+}
+.world-map-tabs button {
+  white-space: nowrap;
+  padding: 6px 9px;
+  font-size: 12px;
+  letter-spacing: 0;
+}

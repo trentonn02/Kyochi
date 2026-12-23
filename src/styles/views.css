@@ -3188,6 +3188,19 @@
     font-size: 16px;
     letter-spacing: 0.08em;
   }
+  /* extra practice: the percentage under the name (beside it, it fell off the screen) */
+  .nav.has-now .nav-now-cap {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+  .nav.has-now .nav-now-cap .nav-cap-tip {
+    left: 0;
+    transform: none;
+  }
   .nav.has-now .nav-now-mode {
     font-size: 9.5px;
     padding: 0 6px;

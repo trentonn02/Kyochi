@@ -295,13 +295,17 @@ export class Planner {
   private practiceAhead(now: number): QuizItem | null {
     const grow: { u: string; dir: Direction; r: number }[] = [];
     const rest: { u: string; dir: Direction; r: number }[] = [];
+    /** just shown, but able to grow: asked again only when nothing else is left (very few studied places) */
+    const again: { u: string; dir: Direction; r: number }[] = [];
     for (const u of this.units)
       for (const dir of ['recognize', 'locate'] as Direction[]) {
         const c = this.cards.get(u.code, dir);
-        if (!c || c.reps === 0 || !this.notRecent(u.code)) continue;
-        (canGrowToday(c, now) ? grow : rest).push({ u: u.code, dir, r: currentRetrievability(c, now) });
+        if (!c || c.reps === 0) continue;
+        const x = { u: u.code, dir, r: currentRetrievability(c, now) };
+        if (this.notRecent(u.code)) (canGrowToday(c, now) ? grow : rest).push(x);
+        else if (canGrowToday(c, now)) again.push(x);
       }
-    const cands = grow.length ? grow : rest;
+    const cands = grow.length ? grow : rest.length ? rest : again;
     cands.sort((a, b) => a.r - b.r);
     const top = cands.slice(0, 8);
     if (!top.length) return null;

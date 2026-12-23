@@ -19,12 +19,12 @@ function savedContinent(): ContinentId {
   return DEFAULT_CONTINENT;
 }
 
-export function WorldView({ part }: { part: WorldPart }) {
+export function WorldView({ part, active }: { part: WorldPart; active: boolean }) {
   const t = useT();
   const w = useW();
   const [world, setWorld] = useState<World | null>(null);
   const [failed, setFailed] = useState(false);
-  // the continent chosen last, on both screens
+  // the continent last shown on the progress screen's map
   const [continent, setContinent] = useState(savedContinent);
   const choose = (id: ContinentId) => {
     setContinent(id);
@@ -38,5 +38,5 @@ export function WorldView({ part }: { part: WorldPart }) {
     loadWorld().then(setWorld, (e) => (console.error(e), setFailed(true)));
   }, []);
   if (!world) return <div className="map-loading">{failed ? w('failed') : t('loading')}</div>;
-  return part === 'stats' ? <WorldStats world={world} continent={continent} onContinent={choose} /> : <WorldStudy world={world} continent={continent} onContinent={choose} />;
+  return part === 'stats' ? <WorldStats world={world} continent={continent} onContinent={choose} /> : <WorldStudy world={world} active={active} />;
 }
