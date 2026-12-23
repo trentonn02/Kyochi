@@ -16,6 +16,7 @@ import { PlaceNotes } from '../components/PlaceNotes';
 import { islandGroupOf } from '../geo/islands';
 import { addStudyTime, flushStudyTime } from '../stats/studyTime';
 import { play } from '../sound/sound';
+import { WorldSwitch } from '../world/entry';
 import { ReviewLimits } from '../components/ReviewLimits';
 import { SrsGuide } from '../components/SrsGuide';
 import { SIDE_WIDTH_RANGE, reviewFor } from '../settings/settings';
@@ -113,7 +114,10 @@ function StudyLobby({ scope, all, activeList, choose, onStart, onRandom }: { sco
     <div className="study-lobby enter">
       <div className="lobby-inner">
         <h1 className="lobby-title">{t('scope')}</h1>
-        <ScopePicker scope={scope} onChange={choose} all={activeList.length ? { on: all, label: t('scopeActive'), onPick: () => choose(null) } : undefined} />
+        <div className="scope-picker">
+          <ScopePicker scope={scope} onChange={choose} all={activeList.length ? { on: all, label: t('scopeActive'), onPick: () => choose(null) } : undefined} />
+          <WorldSwitch />
+        </div>
         <div className="lobby-stats">
           {/* Anki-style: only what is left for today */}
           <Stat n={s.newLeft} label={t('newToday')} />

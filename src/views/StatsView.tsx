@@ -38,6 +38,7 @@ import { flushStudyTime, formatDuration, loadStudyTime, studyTimeByDay, subscrib
 import type { ReviewLog } from '../srs/types';
 import { usePhone } from '../app/install';
 import type { ProgressStore } from '../srs/progress';
+import { WorldStatsButton } from '../world/entry';
 import type { SharedProgress } from '../social/profile';
 import { ProfileBadge, SocialIcon, TravelIcon } from '../social/ProfileBadge';
 import { TierMedal } from '../components/TierMedal';
@@ -342,6 +343,7 @@ export function StatsView({ shared }: { shared?: SharedStats } = {}) {
               <TravelIcon />
               <span>{t('progressTravel')}</span>
             </button>
+            <WorldStatsButton />
           </>
         )}
       </div>
@@ -527,7 +529,7 @@ function NextDue({ code, progress }: { code: string; progress: Pick<ProgressStor
   return <div className="tip-next">{t('nextDue', { d: date })}</div>;
 }
 
-function Kpi({ n, of, label, big }: { n: number | string; of?: number; label: string; big?: boolean }) {
+export function Kpi({ n, of, label, big }: { n: number | string; of?: number; label: string; big?: boolean }) {
   return (
     <div className={`kpi ${big ? 'big' : ''}`}>
       <div className="kpi-n">
@@ -539,7 +541,7 @@ function Kpi({ n, of, label, big }: { n: number | string; of?: number; label: st
   );
 }
 
-function LevelBar({ levels, total }: { levels: number[]; total: number }) {
+export function LevelBar({ levels, total }: { levels: number[]; total: number }) {
   const t = useT();
   return (
     <div className="level-bar" role="img" aria-label="distribution">
@@ -550,7 +552,7 @@ function LevelBar({ levels, total }: { levels: number[]; total: number }) {
   );
 }
 
-function Legend() {
+export function Legend() {
   const t = useT();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -659,7 +661,7 @@ function TierInfo() {
   );
 }
 
-function TrashIcon() {
+export function TrashIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
       <path d="M2.5 4h11M6.5 4V2.5h3V4M4 4l.7 9.2a1 1 0 0 0 1 .8h4.6a1 1 0 0 0 1-.8L12 4M6.8 6.8v4.4M9.2 6.8v4.4" />
@@ -668,7 +670,7 @@ function TrashIcon() {
 }
 
 /** "Are you sure you want to reset CHIBA?" — resetting a prefecture's progress (the review log is kept). */
-function ResetPrefDialog({ name, en, onCancel, onConfirm }: { name: string; en: string; onCancel: () => void; onConfirm: () => void }) {
+export function ResetPrefDialog({ name, en, note, onCancel, onConfirm }: { name: string; en: string; note?: string; onCancel: () => void; onConfirm: () => void }) {
   const { settings } = useApp();
   const t = useT();
   const ja = settings.lang === 'ja';
@@ -691,7 +693,7 @@ function ResetPrefDialog({ name, en, onCancel, onConfirm }: { name: string; en: 
             </>
           )}
         </h2>
-        <p className="muted small">{t('prefResetNote')}</p>
+        <p className="muted small">{note ?? t('prefResetNote')}</p>
         <div className="upd-actions">
           <button className="btn ghost" autoFocus onClick={onCancel}>
             {t('prefResetCancel')}
@@ -706,14 +708,14 @@ function ResetPrefDialog({ name, en, onCancel, onConfirm }: { name: string; en: 
   );
 }
 
-function HeatIcon() {
+export function HeatIcon() {
   return (
     <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden>
       {[0, 1, 2, 3].map((c) => [0, 1, 2].map((r) => <rect key={`${c}${r}`} x={c * 4} y={r * 4} width="3" height="3" rx="0.6" fill="currentColor" opacity={[0.35, 0.7, 1, 0.5][(c + r) % 4]} />))}
     </svg>
   );
 }
-function BarsIcon() {
+export function BarsIcon() {
   return (
     <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden>
       {[5, 9, 3, 11, 7].map((h, i) => <rect key={i} x={i * 3.2} y={12 - h} width="2.4" height={h} rx="0.5" fill="currentColor" />)}
@@ -721,7 +723,7 @@ function BarsIcon() {
   );
 }
 
-function Panel({ title, children, wide, actions, className }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode; className?: string }) {
+export function Panel({ title, children, wide, actions, className }: { title: string; children: React.ReactNode; wide?: boolean; actions?: React.ReactNode; className?: string }) {
   return (
     <section className={`panel ${wide ? 'wide' : ''} ${className ?? ''}`}>
       <div className="panel-head">
@@ -733,7 +735,7 @@ function Panel({ title, children, wide, actions, className }: { title: string; c
   );
 }
 
-function RankList({ items, name, pct, detailLabel, onClick }: { items: Ranked[]; name: (id: string) => string; pct?: boolean; detailLabel?: string; onClick?: (id: string) => void }) {
+export function RankList({ items, name, pct, detailLabel, onClick }: { items: Ranked[]; name: (id: string) => string; pct?: boolean; detailLabel?: string; onClick?: (id: string) => void }) {
   const t = useT();
   if (!items.length) return <p className="muted small">{t('none')}</p>;
   const max = Math.max(...items.map((i) => i.score), 0.0001);
@@ -753,7 +755,7 @@ function RankList({ items, name, pct, detailLabel, onClick }: { items: Ranked[];
 }
 
 /** Answers per day (last 30 days) or per month. Single series → no legend; hover tooltip per bar. */
-function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean }) {
+export function ActivityChart({ data, daily }: { data: ActivityBucket[]; daily: boolean }) {
   const { settings } = useApp();
   const t = useT();
   const [hov, setHov] = useState<number | null>(null);

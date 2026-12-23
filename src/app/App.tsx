@@ -7,6 +7,7 @@ import { StatsView } from '../views/StatsView';
 import { TravelLogView } from '../views/TravelLogView';
 import { SettingsView } from '../views/SettingsView';
 import { FriendView, SocialView } from '../views/SocialView';
+import { WorldRoute } from '../world/entry';
 import { play } from '../sound/sound';
 import { useStudyIndicator } from './studyIndicator';
 import { RANDOM_PER_PREF_RANGE, clampPerPref } from '../settings/settings';
@@ -87,6 +88,7 @@ export function App() {
         {route.name === 'travel' && <TravelLogView />}
         {route.name === 'social' && <SocialView />}
         {route.name === 'friend' && <FriendView code={route.code} part={route.part} key={route.code} />}
+        {route.name === 'world' && <WorldRoute part={route.part} />}
         {route.name === 'settings' && <SettingsView />}
       </main>
     </div>
@@ -232,7 +234,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
     ['stats', t('navStats'), { name: 'stats' }],
     ['settings', t('navSettings'), { name: 'settings' }],
   ];
-  const active = route.name === 'pref' ? 'home' : route.name === 'travel' || route.name === 'social' || route.name === 'friend' ? 'stats' : route.name;
+  const active = route.name === 'pref' ? 'home' : route.name === 'travel' || route.name === 'social' || route.name === 'friend' ? 'stats' : route.name === 'world' ? route.part : route.name;
   return (
     <header className={`nav${back ? ' has-back' : ''}${indPref ? ' has-now' : ''}`}>
       <a className="brand" href="#/" onClick={(e) => (e.preventDefault(), navigate({ name: 'home' }))}>
@@ -258,7 +260,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
         {/* Settings opened from another screen: a way back, always reachable however far down Settings is scrolled */}
         {back && (
           <button className="nav-back" onClick={() => (play('tap'), navigate(back))}>
-            ← {t(back.name === 'study' ? 'backToStudy' : back.name === 'stats' ? 'backToStats' : back.name === 'pref' ? 'backToMap' : 'backToHome')}
+            ← {t(back.name === 'study' || (back.name === 'world' && back.part === 'study') ? 'backToStudy' : back.name === 'stats' || back.name === 'world' ? 'backToStats' : back.name === 'pref' ? 'backToMap' : 'backToHome')}
           </button>
         )}
         {items.map(([k, label, r]) => (

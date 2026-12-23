@@ -123,6 +123,8 @@ export interface Settings {
   randomFormatsOff: string[];
   /** study: show a fun fact (ひとこと) with the answer */
   funFacts: boolean;
+  /** the optional world mode (src/world): its switches on the Study and Progress screens */
+  worldMode: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -277,6 +279,7 @@ export const DEFAULT_SETTINGS: Settings = {
   randomOff: [],
   randomFormatsOff: [],
   funFacts: true,
+  worldMode: true,
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',

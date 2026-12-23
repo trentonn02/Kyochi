@@ -14,6 +14,7 @@ import { ThemeEditor } from '../components/ThemeEditor';
 import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
+import { useW } from '../world/strings';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
 import { cleanName, formatCode, MAX_NAME, newProfileCode } from '../social/profile';
 import { copyText } from '../social/ProfileBadge';
@@ -29,6 +30,7 @@ export function SettingsView() {
   const fo = { script: settings.furiganaScript, longVowelMark: settings.longVowelMark };
   // the layout options (side, floating card, panel width) only apply to wide screens
   const narrow = useNarrow();
+  const w = useW();
 
   // collapsed sections (remembered on this device); the jump bar opens a section and scrolls to it
   const [collapsed, setCollapsed] = useState<Set<string>>(loadCollapsed);
@@ -131,6 +133,13 @@ export function SettingsView() {
             <Row label={t('funFactsSetting')}>
               <Toggle on={settings.funFacts} onChange={(v) => set('funFacts', v)} />
             </Row>
+          </Group>
+
+          <Group title={w('mode')}>
+            <Row label={w('setting')}>
+              <Toggle on={settings.worldMode} onChange={(v) => set('worldMode', v)} />
+            </Row>
+            <p className="muted small">{w('settingNote')}</p>
           </Group>
 
           <Group title={t('defaultScope')}>

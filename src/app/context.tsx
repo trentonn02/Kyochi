@@ -18,7 +18,7 @@ interface AppCtx {
   setSettings: (s: Settings) => void;
 }
 
-const Ctx = createContext<AppCtx | null>(null);
+export const Ctx = createContext<AppCtx | null>(null);
 
 export function AppProvider({ db, progress, facts, initialSettings, children }: { db: AtlasDB; progress: ProgressStore; facts: FactsDB; initialSettings: Settings; children: ReactNode }) {
   const [settings, setS] = useState(initialSettings);
@@ -90,6 +90,7 @@ export type Route =
   | { name: 'travel' }
   | { name: 'social' }
   | { name: 'friend'; code: string; part: 'progress' | 'travel' }
+  | { name: 'world'; part: 'study' | 'stats' }
   | { name: 'settings' };
 
 export function parseHash(h: string): Route {
@@ -107,6 +108,8 @@ export function parseHash(h: string): Route {
       return { name: 'social' };
     case 'friend':
       return /^[A-Z0-9]{8}$/.test(parts[1] ?? '') ? { name: 'friend', code: parts[1], part: parts[2] === 'travel' ? 'travel' : 'progress' } : { name: 'social' };
+    case 'world':
+      return { name: 'world', part: parts[1] === 'stats' ? 'stats' : 'study' };
     case 'settings':
       return { name: 'settings' };
     default:
@@ -121,6 +124,8 @@ export function routeHash(r: Route): string {
       return `#/study${r.scope ? '/' + r.scope : ''}`;
     case 'friend':
       return `#/friend/${r.code}${r.part === 'travel' ? '/travel' : ''}`;
+    case 'world':
+      return `#/world${r.part === 'stats' ? '/stats' : ''}`;
     default:
       return r.name === 'home' ? '#/' : `#/${r.name}`;
   }

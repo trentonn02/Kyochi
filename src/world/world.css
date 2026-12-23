@@ -1,0 +1,122 @@
+/* World mode only: everything else reuses the main mode's styles. */
+.world-area {
+  font-family: var(--serif-ja);
+  font-size: 20px;
+  letter-spacing: 0.06em;
+}
+.world-continents {
+  margin-top: 22px;
+}
+.world-continents .active-pref:disabled {
+  opacity: 0.5;
+  cursor: default;
+  border-color: var(--line);
+}
+.world-continents .active-pref:disabled .ap-due {
+  color: var(--ink-faint);
+}
+
+/* small island countries on the map (the overlay around them lets taps through; the circles don't) */
+.tiny-country {
+  pointer-events: all;
+  cursor: pointer;
+  fill: color-mix(in srgb, var(--card) 45%, transparent);
+  fill-opacity: 0.55;
+  stroke: var(--ink-soft);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+.tiny-country:hover {
+  stroke: var(--ai);
+  stroke-width: 2;
+}
+.tiny-country.target,
+.tiny-country.reveal,
+.tiny-country.selected,
+.tiny-country.correct,
+.tiny-country.wrong {
+  stroke-width: 2.4;
+  fill: color-mix(in srgb, var(--mark) 40%, transparent);
+  stroke: var(--mark);
+}
+.tiny-country.target {
+  --mark: var(--kin);
+}
+.tiny-country.reveal,
+.tiny-country.selected {
+  --mark: var(--ai);
+}
+.tiny-country.correct {
+  --mark: var(--matcha);
+}
+.tiny-country.wrong {
+  --mark: var(--shu);
+}
+
+/* country names stay in one piece where the panel is narrow */
+.session.world .opt-name,
+.session.world .pres-name,
+.session.world .answer-name {
+  overflow-wrap: anywhere;
+}
+.session.world .answer-name {
+  line-height: 1.35;
+}
+.world-info h2 {
+  font-family: var(--serif-ja);
+  font-weight: 500;
+  font-size: 26px;
+  margin: 0;
+}
+.world-info .world-info-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.world-info .swatch {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border: 1px solid var(--line);
+  margin-right: 5px;
+}
+.session.world.phone .world-type-hint {
+  display: none;
+}
+
+/* the map fills its place in the layout and never stretches it */
+.stats-view.world .stats-map {
+  position: absolute;
+  inset: 0;
+  height: auto;
+}
+/* squarer windows: the whole continent fits on the screen */
+@media not all and (min-width: 1100px) and (min-aspect-ratio: 3/2) {
+  .stats-view.world:not(.phone) .stats-dash > .stats-map-wrap {
+    max-height: min(76vh, 760px);
+  }
+}
+/* phones: continents still to come two to a row, so the start button stays near */
+@media (max-width: 720px) {
+  .world-continents ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .world-continents .active-pref {
+    padding-inline: 9px;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .world-continents li:has(.active-pref:not(:disabled)) {
+    grid-column: 1 / -1;
+  }
+}
+/* narrow screens: the calendar scrolls inside its own box instead of widening the page */
+@media (max-width: 720px) {
+  .study-lobby.world .heatmap-scroll {
+    overflow-x: auto;
+  }
+}
+.world-continents .active-pref:disabled .ap-name {
+  font-size: 14px;
+  white-space: nowrap;
+}
