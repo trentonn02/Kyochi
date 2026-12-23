@@ -1,5 +1,7 @@
 import 'fake-indexeddb/auto';
 import fs from 'node:fs';
+import { geoArea } from 'd3-geo';
+import { feature } from 'topojson-client';
 import { describe, expect, it } from 'vitest';
 import { AtlasDB } from '../data/db';
 import { Course } from '../quiz/course';
@@ -79,6 +81,26 @@ describe('tiny countries', () => {
 });
 
 describe('the whole world', () => {
+  it('has every outline the right way round (an inside-out one fills the whole map)', () => {
+    for (const id of [...Object.keys(COUNTS), 'world']) {
+      const topo = JSON.parse(fs.readFileSync(`public/data/world/${id}.topo.json`, 'utf8'));
+      for (const layer of ['units', 'land']) for (const f of (feature(topo, topo.objects[layer]) as any).features) expect(geoArea(f), `${id} ${f.properties.code}`).toBeLessThan(1);
+    }
+  });
+  it('has a map with every country at its place', () => {
+    const { places } = JSON.parse(fs.readFileSync('public/data/world/world.json', 'utf8'));
+    const topo = JSON.parse(fs.readFileSync('public/data/world/world.topo.json', 'utf8'));
+    const drawn = new Set(topo.objects.units.geometries.map((g: any) => g.properties.code));
+    for (const c of all) {
+      expect(drawn.has(c.code), c.code).toBe(true);
+      const { label, bbox } = places[c.code];
+      expect([...label, ...bbox].every(Number.isFinite), c.code).toBe(true);
+    }
+    const x = (c: string) => places[c].label[0], y = (c: string) => places[c].label[1];
+    // west to east, up to the cut in the Pacific, and north to south
+    for (const l of [['USA', 'BRA', 'FRA', 'EGY', 'IND', 'JPN', 'NZL', 'WSM']]) for (let i = 1; i < l.length; i++) expect(x(l[i]), l[i]).toBeGreaterThan(x(l[i - 1]));
+    for (const l of [['NOR', 'ITA', 'TCD', 'AGO', 'ZAF']]) for (let i = 1; i < l.length; i++) expect(y(l[i]), l[i]).toBeLessThan(y(l[i - 1]));
+  });
   const db = new AtlasDB({ meta: {} as any, regions: [], prefectures: files.map((f) => ({ code: f.id }) as any), units: all });
   const settings = { ...DEFAULT_SETTINGS, newPerDay: 3, prefReview: { asia: { newPerDay: 1, desiredRetention: 0.9 } } };
   const course = (p: WorldProgress) => new Course(CONTINENTS.map((c) => new Planner(db, { type: 'pref', code: c.id }, settings, p, 1)));

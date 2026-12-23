@@ -1,5 +1,5 @@
-// World mode's progress screen: the whole world's figures or one continent's, with the main progress screen's parts. The
-// map always shows a single continent.
+// World mode's progress screen: the whole world's figures or one continent's, with the main progress screen's parts and
+// a map of the same area.
 import { useEffect, useMemo, useState } from 'react';
 import { navigate, useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
@@ -14,7 +14,7 @@ import type { ReviewLog } from '../srs/types';
 import { formatDuration } from '../stats/studyTime';
 import { activitySeries, dueByDay, logsInPeriod, mostReviewedFromLogs, periodStart, periodSummary, reviewsByDay, summarize, type Period, type Ranked } from '../stats/stats';
 import { ActivityChart, BarsIcon, HeatIcon, Kpi, Legend, LevelBar, Panel, RankList, ResetPrefDialog, TrashIcon } from '../views/StatsView';
-import { CONTINENTS, continentName, type ContinentId, type World } from './data';
+import { CONTINENTS, continentName, WHOLE_WORLD, type ContinentId, type World } from './data';
 import { GlobeIcon } from './entry';
 import { subregionName, useW } from './strings';
 import { WorldMap } from './WorldMap';
@@ -23,7 +23,7 @@ import { useWorldVersion, worldMastery } from './WorldStudy';
 type Tab = 'map' | 'summary' | 'activity' | 'ranks';
 const TABS: Tab[] = ['map', 'summary', 'activity', 'ranks'];
 
-export function WorldStats({ world, continent, onContinent }: { world: World; continent: ContinentId; onContinent: (c: ContinentId) => void }) {
+export function WorldStats({ world }: { world: World }) {
   const { settings, setSettings } = useApp();
   const t = useT();
   const w = useW();
@@ -32,7 +32,7 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
   const choose = (c: ContinentId | null) => {
     setScope(c);
     setSelected(null);
-    if (c) onContinent(c);
+    setFocus(null);
   };
   const ja = settings.lang === 'ja';
   const phone = usePhone();
@@ -43,6 +43,8 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
   const show = (k: Tab) => !phone || tab === k;
   const [period, setPeriod] = useState<Period>('all');
   const [selected, setSelected] = useState<string | null>(null);
+  /** a country picked from a ranking: the map moves to it */
+  const [focus, setFocus] = useState<{ code: string; n: number } | null>(null);
   const [hover, setHover] = useState<{ code: string; x: number; y: number } | null>(null);
   const [bars, setBars] = useState(false);
   const [resetting, setResetting] = useState(false);
@@ -98,8 +100,11 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
   const pick = (c: string | null) => {
     if (c) play('select');
     setSelected(c);
-    if (c) onContinent(world.country(c)!.pref as ContinentId);
     if (c && phone) setTab('map');
+  };
+  const pickFromList = (c: string) => {
+    pick(c);
+    setFocus((f) => ({ code: c, n: (f?.n ?? 0) + 1 }));
   };
   const sel = selected ? world.country(selected) : null;
   const level = (c: string) => (
@@ -167,7 +172,7 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
   const hovered = hover ? world.country(hover.code) : null;
 
   return (
-    <div className={`stats-view world enter${phone ? ` phone tab-${tab}` : ''}`}>
+    <div className={`stats-view world enter${scope ? '' : ' whole'}${phone ? ` phone tab-${tab}` : ''}`}>
       <div className="stats-top">
         <button className="travel-open world-back" onClick={() => (play('tap'), navigate({ name: 'stats' }))}>
           ← {w('toJapanStats')}
@@ -235,7 +240,8 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
             <div className="stats-map">
               <WorldMap
                 world={world}
-                continent={continent}
+                continent={scope ?? WHOLE_WORLD}
+                focus={focus ? { codes: [focus.code], key: focus.code + focus.n, maxZoom: scope ? 4 : 8 } : undefined}
                 fill={(c) => LEVEL_COLORS[progress.level(c)]}
                 resolve={(c) => (codes.has(c) ? c : null)}
                 highlights={selected ? [{ code: selected, kind: 'selected' }] : []}
@@ -244,15 +250,6 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
                 labels="none"
                 className="theme-borders"
               />
-              {!scope && (
-                <div className="seg small world-map-tabs">
-                  {CONTINENTS.map((c) => (
-                    <button key={c.id} className={continent === c.id ? 'on' : ''} aria-pressed={continent === c.id} onClick={() => (play('tap'), setSelected(null), onContinent(c.id))}>
-                      {ja ? c.ja : c.en}
-                    </button>
-                  ))}
-                </div>
-              )}
               <Legend />
             </div>
             {hovered && hover && (
@@ -301,10 +298,10 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
               </Panel>
             )}
             <Panel title={w('difficult')}>
-              <RankList items={difficult} name={name} onClick={pick} />
+              <RankList items={difficult} name={name} onClick={pickFromList} />
             </Panel>
             <Panel title={w('reviewed')}>
-              <RankList items={mostReviewedFromLogs(plogs, 8)} name={name} detailLabel={t('accuracy')} onClick={pick} />
+              <RankList items={mostReviewedFromLogs(plogs, 8)} name={name} detailLabel={t('accuracy')} onClick={pickFromList} />
             </Panel>
           </div>
         )}

@@ -1,8 +1,9 @@
 // World mode (optional, see src/world/README.md): country data per continent, from Natural Earth.
-//   node scripts/world/build-world.mjs
+//   node scripts/world/build-world.mjs      (ONLY=europe: just that continent; ONLY=world: just the whole-world map)
 // Source (public domain): Natural Earth 1:10m "Admin 0 – Countries", Japan's viewpoint
 //   https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries_jpn.zip → unpack into data/raw/natural-earth/
-// Output: public/data/world/<continent>.json (countries) and <continent>.topo.json (borders, and the land around)
+// Output: public/data/world/<continent>.json (countries) and <continent>.topo.json (borders, and the land around);
+//   world.json and world.topo.json: every country on one map, for the progress screen
 //
 // Coordinates: the app's map draws lon/lat in the Mercator projection, which would blow up Canada and Russia and tear the
 // Pacific at 180°. So each continent is projected here (equal-area, centered on it) and the flat result is stored as
@@ -12,7 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mapshaper from 'mapshaper';
 import { neighbors, quantize } from 'topojson-client';
-import { geoAzimuthalEqualArea, geoDistance } from 'd3-geo';
+import { geoAzimuthalEqualArea, geoDistance, geoEqualEarthRaw } from 'd3-geo';
 import { NAMES } from './names.mjs';
 
 process.chdir(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'));
@@ -74,6 +75,7 @@ const round = (v) => v.map((x) => Math.round(x * 1e5) / 1e5);
 fs.mkdirSync(OUT, { recursive: true });
 let total = 0;
 for (const [id, c] of Object.entries(CONTINENTS)) {
+  if (process.env.ONLY && process.env.ONLY !== id) continue;
   const names = NAMES[id];
   const [lon0, lat0] = c.center;
   const laea = geoAzimuthalEqualArea().rotate([-lon0, -lat0]).scale(6371000).translate([0, 0]).clipAngle(null).precision(0);
@@ -173,3 +175,59 @@ for (const [id, c] of Object.entries(CONTINENTS)) {
   console.log(`${id}: ${asked.length} countries, ${Math.round(span / 1000)} km, ${Math.round(fs.statSync(`${OUT}/${id}.topo.json`).size / 1024)} KB; tiny: ${asked.filter((x) => x.tiny).map((x) => `${x.code} ${x.areaKm2}`).join(', ')}`);
 }
 console.log(total, 'countries');
+
+// ---------- every country on one map ----------
+{
+  // Equal Earth projection, cut along 169°W (the Bering Strait), so no country is torn apart but Kiribati
+  const CUT = -169, MID = CUT + 180;
+  const names = Object.assign({}, ...Object.values(NAMES));
+  const open = Object.values(CONTINENTS).flatMap((c) => c.open ?? []);
+  /** meters; `shift`: 360 for places west of the cut, which go to the right edge */
+  const flat = ([lon, lat], shift = lon < CUT ? 360 : 0) => geoEqualEarthRaw((lon + shift - MID) * RAD, lat * RAD).map((v) => v * 6371000);
+  const rings = {}, sizes = {};
+  const features = source
+    .filter((f) => f.properties.ADM0_A3 !== 'ATA')
+    .map((f) => {
+      const own = f.properties.ADM0_A3, code = PART_OF[own] ?? own;
+      // a whole piece of land goes to one side
+      const coordinates = polys(f.geometry).map((poly) => {
+        const shift = middle(poly[0])[0] < CUT ? 360 : 0;
+        return poly.map((ring) => densify(ring).map((p) => flat(p, shift)));
+      });
+      if (code in names) {
+        (rings[code] ??= []).push(...coordinates.map((poly) => poly[0]));
+        sizes[code] = (sizes[code] ?? 0) + coordinates.reduce((a, poly) => a + ringArea(poly[0]), 0) / 1e6;
+      }
+      return { type: 'Feature', properties: { code: code in names || open.includes(code) ? code : 'land' }, geometry: { type: 'MultiPolygon', coordinates } };
+    });
+  const detail = 6000;
+  // (nothing lies outside the clip box: clipping also puts every outline the right way round, or Fiji fills the world)
+  const out = await mapshaper.applyCommands(
+    `-i in.json snap snap-interval=20 name=units -dissolve2 code -clip bbox=-20000000,-10000000,20000000,10000000 ` +
+      `-simplify weighted variable interval="code == 'land' ? ${detail} : Math.max(60, Math.min(${detail}, Math.sqrt(this.area) / 40))" keep-shapes -clean ` +
+      `-filter "code == 'land'" + name=land -filter-islands min-area=${detail ** 2 * 4} -filter "code != 'land'" target=units -o world.json format=topojson no-quantization target=*`,
+    { 'in.json': JSON.stringify({ type: 'FeatureCollection', features }) }
+  );
+  const topo = JSON.parse(out['world.json']);
+  topo.arcs = topo.arcs.map((a) => a.map(toMap));
+  delete topo.bbox;
+  const props = Object.fromEntries(source.map((f) => [f.properties.ADM0_A3, f.properties]));
+  const places = {};
+  for (const g of topo.objects.units.geometries) {
+    const { code } = g.properties;
+    g.properties = { code };
+    const own = rings[code] ?? [];
+    let label = flat([props[code].LABEL_X, props[code].LABEL_Y]);
+    if (own.length && sizes[code] < 6000 && !own.some((x) => contains(x, label))) label = middle(own.reduce((a, b) => (ringArea(b) > ringArea(a) ? b : a)));
+    // the box to zoom to: without far-off parts (French Guiana, the Aleutians' far end)
+    const near = own.filter((r) => Math.hypot(...middle(r).map((v, k) => v - label[k])) < 5e6);
+    const b = near.length ? bounds(near.flat()) : [...label, ...label];
+    places[code] = { label: round(toMap(label)), bbox: round([...toMap(b.slice(0, 2)), ...toMap(b.slice(2))]) };
+  }
+  const lost = Object.keys(names).filter((k) => !places[k]);
+  if (lost.length) throw new Error(`world: lost ${lost}`);
+  for (const g of topo.objects.land.geometries) g.properties = { code: 'land' };
+  fs.writeFileSync(`${OUT}/world.json`, JSON.stringify({ places }));
+  fs.writeFileSync(`${OUT}/world.topo.json`, JSON.stringify(quantize(topo, 1e6)));
+  console.log(`world: ${Object.keys(places).length} places, ${Math.round(fs.statSync(`${OUT}/world.topo.json`).size / 1024)} KB`);
+}

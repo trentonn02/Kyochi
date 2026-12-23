@@ -20,7 +20,6 @@ export const CONTINENTS: { id: ContinentId; ja: string; en: string }[] = [
 ];
 /** kilometers per degree of the maps' own flat coordinates (see scripts/world/build-world.mjs) */
 export const KM_PER_DEG = 500;
-export const DEFAULT_CONTINENT: ContinentId = 'africa';
 /** the continents being studied: all of them, or those not set aside on the progress screen */
 export function studiedContinents(off: string[]): ContinentId[] {
   const on = CONTINENTS.filter((c) => !off.includes(c.id));
@@ -145,6 +144,18 @@ export function loadWorld(): Promise<World> {
   // a failed load (e.g. offline) may be tried again
   world.catch(() => (world = null));
   return world;
+}
+
+/** the map with every continent on it (a map id beside the continents') */
+export const WHOLE_WORLD = 'world';
+/** the countries placed on that map: same countries, but with its own coordinates for labels and boxes */
+let wholeDb: Promise<AtlasDB> | null = null;
+export function loadWholeDb(world: World): Promise<AtlasDB> {
+  wholeDb ??= get<{ places: Record<string, Pick<RawCountry, 'label' | 'bbox'>> }>(`data/world/${WHOLE_WORLD}.json`).then(
+    ({ places }) => new AtlasDB({ meta: world.db.meta, regions: [], prefectures: world.db.prefectures, units: world.db.units.map((u) => ({ ...u, ...places[u.code] })) })
+  );
+  wholeDb.catch(() => (wholeDb = null));
+  return wholeDb;
 }
 
 /** `land`: the other countries and territories around, drawn without names */

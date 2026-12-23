@@ -18,6 +18,9 @@ Learning the countries of the six continents, kept apart from the Japanese mode.
 are asked and on which continent. Each continent is stored already projected (equal-area) as flat "map degrees" of 500 km,
 so distances on these maps go through `KM_PER_DEG`, and labels and boxes are not real longitudes and latitudes.
 
+`world.json` / `world.topo.json` hold every country on one map (Equal Earth projection), shown on the progress screen for
+the whole world. Its labels and boxes differ from the continents', so it has a database of its own (`loadWholeDb`).
+
 **Tiny countries** (`tiny`: under 1000 km², or under 6000 km² without a land neighbor) work like Tokyo's islands: true place,
 a circle to see and tap, a ring in name questions, and the setting `worldTiny` to leave them out. Where many lie close
 together (`groups` in the build script: Europe's microstates, the Lesser Antilles) the map moves to the group.

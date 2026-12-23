@@ -6,10 +6,11 @@ import { Ctx, useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
 import { AtlasMap } from '../components/AtlasMap';
 import { play } from '../sound/sound';
-import { KM_PER_DEG, loadContinentMap, type ContinentMap, type World } from './data';
+import type { AtlasDB } from '../data/db';
+import { KM_PER_DEG, loadContinentMap, loadWholeDb, WHOLE_WORLD, type ContinentMap, type World } from './data';
 import { useW } from './strings';
 
-type Props = Omit<ComponentProps<typeof AtlasMap>, 'geometry' | 'prefCodes' | 'overlay' | 'noSatellite' | 'context'> & { world: World; continent: string };
+type Props = Omit<ComponentProps<typeof AtlasMap>, 'geometry' | 'prefCodes' | 'overlay' | 'noSatellite' | 'context'> & { world: World; /** or WHOLE_WORLD */ continent: string };
 const HOME = { codes: [] as string[], key: 'home', maxZoom: 1 };
 
 export function WorldMap({ world, continent, ...map }: Props) {
@@ -17,21 +18,22 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const t = useT();
   const w = useW();
   const phone = usePhone();
-  const [geo, setGeo] = useState<(ContinentMap & { id: string }) | null>(null);
+  const whole = continent === WHOLE_WORLD;
+  const [geo, setGeo] = useState<(ContinentMap & { id: string; db: AtlasDB }) | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
     let alive = true;
     setFailed(false);
-    loadContinentMap(continent).then((g) => alive && setGeo({ ...g, id: continent }), () => alive && setFailed(true));
+    Promise.all([loadContinentMap(continent), whole ? loadWholeDb(world) : world.db]).then(([g, db]) => alive && setGeo({ ...g, id: continent, db }), () => alive && setFailed(true));
     return () => {
       alive = false;
     };
-  }, [continent]);
+  }, [world, continent, whole]);
   const ctx = useMemo(
-    () => ({ ...app, db: world.db, settings: { ...app.settings, showRivers: false, satellite: false, subprefBorders: false, includeTokyoIslands: true }, setSettings: () => {} }),
-    [app, world]
+    () => ({ ...app, db: geo?.db ?? world.db, settings: { ...app.settings, showRivers: false, satellite: false, subprefBorders: false, includeTokyoIslands: true }, setSettings: () => {} }),
+    [app, world, geo]
   );
-  const tiny = useMemo(() => (app.settings.worldTiny ? world.countries(continent).filter((c) => c.tiny) : []), [world, continent, app.settings.worldTiny]);
+  const tiny = useMemo(() => (app.settings.worldTiny ? world.countries(whole ? undefined : continent).filter((c) => c.tiny) : []), [world, continent, whole, app.settings.worldTiny]);
 
   // the button for a crowded group of tiny countries; a new question (its own focus) takes over again
   const group = tiny.length ? world.groups(continent)[0] : undefined;
@@ -43,12 +45,14 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const kindOf = (code: string) => map.highlights?.filter((h) => h.code === code).pop()?.kind;
   /** a circle to see and tap, never so big that it covers the next one; gone once the country itself is big enough */
   const circles = (proj: GeoProjection, k: number) => {
-    const at = tiny.map((c) => ({ c, p: proj(c.label)! }));
+    const at = tiny.map((c) => ({ c, p: proj(geo.db.unit(c.code)!.label)! }));
     const pxPerKm = (Math.abs(proj([1, 0])![0] - proj([0, 0])![0]) / KM_PER_DEG) * k;
     return at.map(({ c, p }) => {
       if (Math.sqrt(c.areaKm2) * pxPerKm > 30) return null;
       const near = Math.min(...at.filter((o) => o.c !== c).map((o) => Math.hypot(o.p[0] - p[0], o.p[1] - p[1]) * k));
-      const r = Math.max(4, Math.min(phone ? 11 : 13, near * 0.48));
+      // the whole world: smaller, growing as the map is zoomed
+      const most = Math.min(phone ? 11 : 13, whole ? (phone ? 4 : 7) * Math.sqrt(k) : Infinity);
+      const r = Math.max(whole ? 2 : 4, Math.min(most, near * 0.48));
       const fill = map.fill?.(c.code);
       return <circle key={c.code} data-code={c.code} className={`tiny-country ${kindOf(c.code) ?? ''}`} cx={p[0]} cy={p[1]} r={r / k} style={fill ? { fill } : undefined} />;
     });
