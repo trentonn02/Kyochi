@@ -7,14 +7,6 @@
 .world-continents {
   margin-top: 22px;
 }
-.world-continents .active-pref:disabled {
-  opacity: 0.5;
-  cursor: default;
-  border-color: var(--line);
-}
-.world-continents .active-pref:disabled .ap-due {
-  color: var(--ink-faint);
-}
 
 /* small island countries on the map (the overlay around them lets taps through; the circles don't) */
 .tiny-country {
@@ -96,18 +88,18 @@
     max-height: min(76vh, 760px);
   }
 }
-/* phones: continents still to come two to a row, so the start button stays near */
+/* phones: two continents to a row, the numbers under the name, so the start button stays near */
 @media (max-width: 720px) {
   .world-continents ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .world-continents .active-pref {
     padding-inline: 9px;
-    gap: 6px;
-    white-space: nowrap;
+    flex-wrap: wrap;
+    gap: 2px 10px;
   }
-  .world-continents li:has(.active-pref:not(:disabled)) {
-    grid-column: 1 / -1;
+  .world-continents .ap-name {
+    flex: 1 0 100%;
   }
 }
 /* narrow screens: the calendar scrolls inside its own box instead of widening the page */
@@ -116,7 +108,45 @@
     overflow-x: auto;
   }
 }
-.world-continents .active-pref:disabled .ap-name {
-  font-size: 14px;
-  white-space: nowrap;
+
+/* the land around the continent: there, but quiet */
+.world .atlas-map .context-pref {
+  fill: color-mix(in srgb, var(--card) 55%, var(--sea));
+  fill-opacity: 1;
+  stroke: none;
+}
+/* zoom in on the tiny countries (like the main mode's 島 button, under the zoom buttons) */
+.world-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.world-tiny-btn {
+  position: absolute;
+  left: 14px;
+  top: 116px;
+  width: 34px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--ai);
+  cursor: pointer;
+}
+.world-tiny-btn:hover {
+  background: var(--paper-2);
+}
+.world-tiny-btn.on {
+  background: color-mix(in srgb, var(--ai) 12%, var(--card));
+}
+/* phones: the zoom buttons above it are bigger */
+@media (max-width: 720px) {
+  .world-tiny-btn {
+    top: 130px;
+    width: 38px;
+    height: 36px;
+  }
 }

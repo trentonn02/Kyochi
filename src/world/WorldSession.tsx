@@ -10,7 +10,7 @@ import { play } from '../sound/sound';
 import { DEFAULT_OPTIONS, gradeAnswer } from '../srs/scheduler';
 import type { Direction } from '../srs/types';
 import { judgeCountry } from './answer';
-import { continentName, type Country, type World } from './data';
+import { continentName, KM_PER_DEG, type Country, type World } from './data';
 import { subregionName, useW } from './strings';
 import { Stat, worldPlanner } from './WorldStudy';
 import { WorldMap } from './WorldMap';
@@ -251,7 +251,7 @@ export function WorldSession({ world, continent, random, onExit }: { world: Worl
               key="answer"
               phase={phase}
               country={country}
-              all={world.countries(continent)}
+              all={world.countries()}
               onRight={(typed) => void answer(phase.item.unit, { typed })}
               onMiss={toFallback}
               onOption={choose}
@@ -303,6 +303,9 @@ const keepFocus = (e: ReactMouseEvent) => {
   if (!(e.target as HTMLElement).closest('input')) e.preventDefault();
 };
 
+/** km as the map's circles count them (111 km to a degree) */
+const mapKm = (km: number) => (km * 111) / KM_PER_DEG;
+
 function QuizMap({ world, continent, phase, country, onPick }: { world: World; continent: string; phase: Phase; country: Country; onPick: (c: string) => void }) {
   const { settings } = useApp();
   const { item, answer } = phase;
@@ -318,17 +321,22 @@ function QuizMap({ world, continent, phase, country, onPick }: { world: World; c
   // first map question about a country: a circle marks the general area, not centered on the answer
   const hint = useMemo(() => {
     if (!asking || !item.guided) return null;
-    const rKm = Math.max(350, Math.sqrt(country.areaKm2) * 1.1);
+    const rKm = country.tiny ? 220 : Math.min(1500, Math.max(350, Math.sqrt(country.areaKm2) * 1.1));
     const a = ([...target].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 0) % 360) * (Math.PI / 180);
-    const d = (rKm * 0.4) / 111;
-    return { lon: country.label[0] + Math.cos(a) * d, lat: country.label[1] + Math.sin(a) * d, rKm };
+    const d = (rKm * 0.4) / KM_PER_DEG;
+    return { lon: country.label[0] + Math.cos(a) * d, lat: country.label[1] + Math.sin(a) * d, rKm: mapKm(rKm) };
   }, [asking, item, country, target]);
+  // Tiny countries are treated like Tokyo's islands: a ring marks the one meant, and where several lie close together the
+  // map moves to the whole group (so the answer isn't given away), then back for the next ordinary country.
+  const group = useMemo(() => world.groups(continent).find((g) => g.codes.includes(target)) ?? null, [world, continent, target]);
+  const ring = useMemo(() => (country.tiny && item.kind === 'recognize' ? { lon: country.label[0], lat: country.label[1], rKm: mapKm(Math.max(4, Math.sqrt(country.areaKm2 / Math.PI) * 2.6)) } : null), [country, item.kind]);
   const focus = useMemo(() => {
     const zoom = settings.reviewAutoZoom && !asking;
+    if (group && !zoom) return { codes: [] as string[], boxes: [group.box], key: 'group' + group.id + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 14 };
     if (!zoom) return { codes: [] as string[], key: 'all' + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 1 };
     const others = item.kind === 'locate' ? (answer?.picked && !answer.correct ? [answer.picked] : []) : country.neighbors;
-    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: 5 };
-  }, [settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target]);
+    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: country.tiny ? 14 : 5 };
+  }, [settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group]);
   // once the answer is out, only that country is named
   const named = !!answer || item.kind === 'intro';
   const labelFor = useCallback((c: string) => (c === target ? { text: ja ? country.name : country.en, lon: country.label[0], lat: country.label[1] } : null), [target, country, ja]);
@@ -344,6 +352,7 @@ function QuizMap({ world, continent, phase, country, onPick }: { world: World; c
       labelFor={labelFor}
       focus={focus}
       hint={hint}
+      ring={ring}
       minZoom={0.6}
       className={asking ? 'quiz-locate' : ''}
     />

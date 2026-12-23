@@ -47,13 +47,13 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
     };
   }, [world, version]);
 
-  const countries = useMemo(() => world.countries(continent), [world, continent]);
+  const countries = useMemo(() => world.countries(continent, settings.worldTiny), [world, continent, settings.worldTiny]);
   const codes = useMemo(() => new Set(countries.map((c) => c.code)), [countries]);
   const summary = useMemo(() => summarize(countries, progress), [countries, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
   const from = periodStart(period);
   const plogs = useMemo(() => logsInPeriod(logs, codes, from), [logs, codes, from]);
   const ps = periodSummary(plogs);
-  const timeByDay = new Map(Object.entries(world.progress.time[continent] ?? {}));
+  const timeByDay = world.progress.timeByDay(continent);
   const timeTotal = [...timeByDay].reduce((a, [d, ms]) => a + (!from || d >= from ? ms : 0), 0);
   const heat = useMemo(() => reviewsByDay(logs, codes), [logs, codes]);
   const due = useMemo(() => dueByDay(countries, progress), [countries, progress, version]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -152,9 +152,8 @@ export function WorldStats({ world, continent, onContinent }: { world: World; co
       <div className="stats-filters">
         <select className="select" value={continent} aria-label={w('continents')} onChange={(e) => (onContinent(e.target.value as ContinentId), setSelected(null))}>
           {CONTINENTS.map((c) => (
-            <option key={c.id} value={c.id} disabled={!c.ready}>
+            <option key={c.id} value={c.id}>
               {ja ? c.ja : c.en}
-              {c.ready ? '' : ` (${w('soon')})`}
             </option>
           ))}
         </select>

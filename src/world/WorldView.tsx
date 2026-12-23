@@ -11,7 +11,7 @@ const LS = 'kyouchi.world.continent';
 function savedContinent(): ContinentId {
   try {
     const id = localStorage.getItem(LS);
-    const c = CONTINENTS.find((x) => x.id === id && x.ready);
+    const c = CONTINENTS.find((x) => x.id === id);
     if (c) return c.id;
   } catch {
     /* ignore */

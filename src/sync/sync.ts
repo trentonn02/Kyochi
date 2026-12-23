@@ -215,11 +215,15 @@ export function syncNow(): Promise<void> {
     try {
       const eng = await import('./engine');
       const acc = loadAccount(user.uid);
+      const seenBefore = acc.resetSeen;
       await eng.syncOnce(user.uid, acc);
       acc.lastSync = Date.now();
       saveAccount(user.uid, acc);
+      // world mode (src/world) syncs apart: a problem there is reported, but leaves everything above done
+      const worldError = await import('../world/cloud').then((w) => w.syncWorldNow(user.uid, acc.resetSeen ?? 0, seenBefore)).then(() => null, (e) => e ?? new Error('world'));
       if (state.user?.uid === user.uid) setState({ phase: 'idle', lastSync: acc.lastSync });
       await publishProfileNow(user.uid);
+      if (worldError) throw worldError;
     } catch (e: any) {
       console.warn('Kyōchi sync failed', e);
       if (state.user) setState({ phase: 'error', error: navigator.onLine ? String(e?.message ?? e) : 'offline' });
@@ -251,9 +255,14 @@ async function publishProfileNow(uid: string): Promise<void> {
 export async function eraseCloudProgress(): Promise<void> {
   if (!state.user) return;
   const eng = await import('./engine');
-  const acc = loadAccount(state.user.uid);
-  await eng.eraseCloud(state.user.uid, acc);
-  saveAccount(state.user.uid, acc);
+  const uid = state.user.uid;
+  const acc = loadAccount(uid);
+  // world mode first: the main erase is what tells the other devices
+  const [{ firestoreWorld }, { markErased }] = await Promise.all([import('../world/cloud'), import('../world/sync')]);
+  await firestoreWorld(uid).clear();
+  await eng.eraseCloud(uid, acc);
+  saveAccount(uid, acc);
+  markErased(uid, acc.resetSeen!);
 }
 
 function onLocalWrite(e: WriteEvent) {

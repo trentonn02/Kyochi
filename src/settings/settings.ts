@@ -125,6 +125,8 @@ export interface Settings {
   funFacts: boolean;
   /** the optional world mode (src/world): its switches on the Study and Progress screens */
   worldMode: boolean;
+  /** world mode: also ask about countries too small to see on the continent (Vatican City, small island countries) */
+  worldTiny: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -280,6 +282,7 @@ export const DEFAULT_SETTINGS: Settings = {
   randomFormatsOff: [],
   funFacts: true,
   worldMode: true,
+  worldTiny: true,
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',

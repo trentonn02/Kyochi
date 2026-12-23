@@ -16,11 +16,11 @@ import { WorldSession } from './WorldSession';
 
 /** The main mode's question picker on world mode's places and progress (default daily limit, per continent). */
 export function worldPlanner(world: World, continent: string, settings: Settings, seed = Date.now()): Planner {
-  return new Planner(world.db, { type: 'pref', code: continent }, { ...settings, categories: { ...settings.categories, city: true }, prefReview: {} }, world.progress, seed, world.order);
+  return new Planner(world.db, { type: 'pref', code: continent }, { ...settings, categories: { ...settings.categories, city: true, town: settings.worldTiny }, prefReview: {} }, world.progress, seed, world.order);
 }
 export const useWorldVersion = (world: World) => useSyncExternalStore(world.progress.subscribe, () => world.progress.version);
-export const worldMastery = (world: World, continent: string) => {
-  const cs = world.countries(continent);
+export const worldMastery = (world: World, continent: string, tiny: boolean) => {
+  const cs = world.countries(continent, tiny);
   return cs.length ? cs.reduce((a, c) => a + world.progress.level(c.code), 0) / (cs.length * 5) : 0;
 };
 
@@ -39,7 +39,7 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
   const planner = useMemo(() => worldPlanner(world, continent, settings), [world, continent, settings]);
   const s = planner.summary();
   const studied = planner.studied().length;
-  const mastery = worldMastery(world, continent);
+  const mastery = worldMastery(world, continent, settings.worldTiny);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   useEffect(() => {
     let alive = true;
@@ -64,17 +64,8 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
           <div className="label-small">{w('continents')}</div>
           <ul>
             {CONTINENTS.map((c) => {
-              if (!c.ready)
-                return (
-                  <li key={c.id}>
-                    <button className="active-pref" disabled>
-                      <span className="ap-name">{ja ? c.ja : c.en}</span>
-                      <span className="ap-due">{w('soon')}</span>
-                    </button>
-                  </li>
-                );
               const x = worldPlanner(world, c.id, settings, 1).summary();
-              const m = worldMastery(world, c.id);
+              const m = worldMastery(world, c.id, settings.worldTiny);
               const tier = metalTier(m);
               return (
                 <li key={c.id}>

@@ -1,43 +1,57 @@
-// World mode's learning progress, in a database of its own ("kyouchi-world"). The Japanese progress database, cloud sync,
-// backups, tiers and the friend feed never see it. Scheduling and grading are the main mode's (srs/scheduler.ts).
-import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
+// World mode's learning progress, in a database of its own (store.ts). The Japanese progress database, backups, tiers and
+// the friend feed never see it; cloud sync keeps it in a collection of its own (sync.ts). Scheduling and grading are the
+// main mode's (srs/scheduler.ts).
 import { studyDay } from '../srs/day';
 import { unitLevel, unitScore, type Level } from '../srs/mastery';
 import { applyReview, newCard, type SchedulerOptions } from '../srs/scheduler';
 import { cardId, type Card, type Direction, type Grade, type ReviewLog } from '../srs/types';
+import { cardTime } from '../sync/merge';
+import { requestSync } from '../sync/sync';
+import { worldStore, type RemoteChange, type WorldStore, type WorldTime } from './store';
 
-interface Schema extends DBSchema {
-  cards: { key: string; value: Card };
-  log: { key: number; value: ReviewLog };
-  meta: { key: string; value: unknown };
-}
-let dbp: Promise<IDBPDatabase<Schema>> | null = null;
-const store = () =>
-  (dbp ??= openDB<Schema>('kyouchi-world', 1, {
-    upgrade(d) {
-      d.createObjectStore('cards', { keyPath: 'id' });
-      d.createObjectStore('log', { keyPath: 'id', autoIncrement: true });
-      d.createObjectStore('meta');
-    },
-  }));
-
-/** study time in ms: continent → study day → ms */
-export type WorldTime = Record<string, Record<string, number>>;
+/** a card put back to "never studied" by a reset (kept, dated, so sync carries the reset to other devices) */
+const isResetCard = (c: Card) => c.reps === 0 && !c.firstSeen;
+/** like the main mode: about a minute after studying */
+const syncSoon = () => requestSync(60_000);
 
 export class WorldProgress {
   private cards = new Map<string, Card>();
   private listeners = new Set<() => void>();
-  private last: { before: Card | undefined; log: ReviewLog } | null = null;
+  private last: { before: Card; log: ReviewLog } | null = null;
+  /** this device's study time, and the other devices' */
+  private time: WorldTime = {};
+  private others: Record<string, WorldTime> = {};
   version = 0;
-  time: WorldTime = {};
 
-  constructor(private continentOf: (unit: string) => string | undefined) {}
+  constructor(private continentOf: (unit: string) => string | undefined, private store: WorldStore = worldStore) {}
 
   async load(): Promise<void> {
-    const d = await store();
-    for (const c of await d.getAll('cards')) this.cards.set(c.id, c);
-    this.time = ((await d.get('meta', 'time')) as WorldTime | undefined) ?? {};
+    this.store.onRemote(this.onRemote);
+    const [cards, time, others] = await Promise.all([this.store.cards(), this.store.time(), this.store.others()]);
+    for (const c of cards) this.take(c);
+    this.time = time;
+    this.others = others;
   }
+  private take(c: Card) {
+    const mine = this.cards.get(c.id);
+    if (!mine || cardTime(c) >= cardTime(mine)) this.cards.set(c.id, c);
+  }
+  /** progress arrived from another device (or everything was erased) */
+  private onRemote = (r: RemoteChange) => {
+    if (r.erased) {
+      this.cards.clear();
+      this.last = null;
+      this.time = {};
+      this.others = {};
+    }
+    for (const c of r.cards ?? []) {
+      this.take(c);
+      if (this.last?.log.cardId === c.id) this.last = null; // studied elsewhere since: nothing to take back
+    }
+    if (r.others) this.others = r.others;
+    this.bump();
+  };
+
   subscribe = (l: () => void) => {
     this.listeners.add(l);
     return () => void this.listeners.delete(l);
@@ -62,22 +76,24 @@ export class WorldProgress {
     for (const c of this.cards.values()) if (c.dir === 'recognize' && studyDay(c.firstSeen) === today && (!continent || this.continentOf(c.unit) === continent)) n++;
     return n;
   }
-  async logs(): Promise<ReviewLog[]> {
-    return (await store()).getAll('log');
+  logs(): Promise<ReviewLog[]> {
+    return this.store.logs();
   }
 
   /** Create the card when a country is first introduced (not a review). */
   async ensureCard(unit: string, dir: Direction, now = Date.now()): Promise<void> {
-    if (this.get(unit, dir)) return;
-    const c = newCard(unit, dir, now);
+    const had = this.get(unit, dir);
+    if (had && !isResetCard(had)) return;
+    const c: Card = had ? { ...had, firstSeen: now, due: now, updatedAt: now } : newCard(unit, dir, now);
     this.cards.set(c.id, c);
-    await (await store()).put('cards', c);
+    await this.store.putCards([c]);
     this.bump();
+    syncSoon();
   }
 
   async answer(unit: string, dir: Direction, grade: Grade, meta: { responseMs: number; scope: string }, opts: SchedulerOptions, now = Date.now()): Promise<void> {
     const had = this.get(unit, dir);
-    const before = had ?? newCard(unit, dir, now);
+    const before = !had ? newCard(unit, dir, now) : isResetCard(had) ? { ...had, firstSeen: now } : had;
     const after = applyReview(before, grade, now, opts);
     this.cards.set(after.id, after);
     const log: ReviewLog = {
@@ -94,45 +110,53 @@ export class WorldProgress {
       responseMs: meta.responseMs,
       scope: meta.scope,
     };
-    const tx = (await store()).transaction(['cards', 'log'], 'readwrite');
-    const [, id] = await Promise.all([tx.objectStore('cards').put(after), tx.objectStore('log').add(log), tx.done]);
-    this.last = { before: had, log: { ...log, id: id as number } };
+    const id = await this.store.putAnswer(after, log);
+    this.last = { before, log: { ...log, id } };
     this.bump();
+    syncSoon();
   }
 
   canUndo(unit: string, dir: Direction): boolean {
     return this.last?.log.unit === unit && this.last.log.dir === dir;
   }
-  /** Take the latest answer back: the card as it was before, the log entry removed. */
-  async undoLast(): Promise<boolean> {
+  /** Take the latest answer back: the card as it was before (dated now, so sync sees it as the newest), the entry removed. */
+  async undoLast(now = Date.now()): Promise<boolean> {
     const l = this.last;
     if (!l) return false;
     this.last = null;
-    const id = l.log.cardId;
-    const tx = (await store()).transaction(['cards', 'log'], 'readwrite');
-    if (l.before) this.cards.set(id, l.before);
-    else this.cards.delete(id);
-    await Promise.all([l.before ? tx.objectStore('cards').put(l.before) : tx.objectStore('cards').delete(id), tx.objectStore('log').delete(l.log.id!), tx.done]);
+    const restored: Card = { ...l.before, updatedAt: now };
+    this.cards.set(restored.id, restored);
+    await this.store.undoAnswer(restored, l.log, now);
     this.bump();
+    syncSoon();
     return true;
   }
 
   /** Back to never studied; study time and the review log stay (like resetting a prefecture). */
-  async reset(continent: string): Promise<void> {
-    const ids = [...this.cards.values()].filter((c) => this.continentOf(c.unit) === continent).map((c) => c.id);
-    ids.forEach((id) => this.cards.delete(id));
+  async reset(continent: string, now = Date.now()): Promise<void> {
+    const fresh = [...this.cards.values()]
+      .filter((c) => this.continentOf(c.unit) === continent && !isResetCard(c))
+      .map((c): Card => ({ ...newCard(c.unit, c.dir, now), firstSeen: 0, updatedAt: now }));
+    if (!fresh.length) return;
+    for (const c of fresh) this.cards.set(c.id, c);
     this.last = null;
-    const tx = (await store()).transaction('cards', 'readwrite');
-    await Promise.all([...ids.map((id) => tx.store.delete(id)), tx.done]);
+    await this.store.putCards(fresh);
     this.bump();
+    syncSoon();
   }
 
+  /** study time per study day, all devices together */
+  timeByDay(continent: string): Map<string, number> {
+    const m = new Map<string, number>();
+    for (const t of [this.time, ...Object.values(this.others)]) for (const [d, ms] of Object.entries(t[continent] ?? {})) m.set(d, (m.get(d) ?? 0) + ms);
+    return m;
+  }
   addTime(continent: string, ms: number, now = Date.now()) {
     const days = (this.time[continent] ??= {});
     const d = studyDay(now);
     days[d] = (days[d] ?? 0) + ms;
   }
-  async saveTime(): Promise<void> {
-    await (await store()).put('meta', this.time, 'time');
+  saveTime(): Promise<void> {
+    return this.store.saveTime(this.time);
   }
 }

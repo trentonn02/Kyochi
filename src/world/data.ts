@@ -9,15 +9,17 @@ import type { GeoDB, Prefecture, Unit } from '../data/types';
 import { WorldProgress } from './progress';
 
 export type ContinentId = 'africa' | 'asia' | 'europe' | 'north-america' | 'south-america' | 'oceania';
-/** Every continent, in the order shown. To add one: build its data (scripts/world), then set `ready`. */
-export const CONTINENTS: { id: ContinentId; ja: string; en: string; ready: boolean }[] = [
-  { id: 'africa', ja: 'アフリカ', en: 'Africa', ready: true },
-  { id: 'asia', ja: 'アジア', en: 'Asia', ready: false },
-  { id: 'europe', ja: 'ヨーロッパ', en: 'Europe', ready: false },
-  { id: 'north-america', ja: '北アメリカ', en: 'North America', ready: false },
-  { id: 'south-america', ja: '南アメリカ', en: 'South America', ready: false },
-  { id: 'oceania', ja: 'オセアニア', en: 'Oceania', ready: false },
+/** Every continent with countries, in the order shown (their data: scripts/world). */
+export const CONTINENTS: { id: ContinentId; ja: string; en: string }[] = [
+  { id: 'africa', ja: 'アフリカ', en: 'Africa' },
+  { id: 'asia', ja: 'アジア', en: 'Asia' },
+  { id: 'europe', ja: 'ヨーロッパ', en: 'Europe' },
+  { id: 'north-america', ja: '北アメリカ', en: 'North America' },
+  { id: 'south-america', ja: '南アメリカ', en: 'South America' },
+  { id: 'oceania', ja: 'オセアニア', en: 'Oceania' },
 ];
+/** kilometers per degree of the maps' own flat coordinates (see scripts/world/build-world.mjs) */
+export const KM_PER_DEG = 500;
 export const DEFAULT_CONTINENT: ContinentId = 'africa';
 export const continentName = (id: string, ja: boolean) => {
   const c = CONTINENTS.find((x) => x.id === id);
@@ -30,8 +32,15 @@ export interface Country extends Unit {
   /** part of the continent (Natural Earth's subregion, e.g. "Western Africa") */
   sub: string;
   en: string;
-  /** an island country too small to see or tap on the continent's map: gets a circle */
+  /** too small to see or tap on the continent's map (Vatican City, small island countries): gets a circle */
   tiny: boolean;
+}
+
+/** tiny countries too close together on the whole continent: a question about one shows this box (map coordinates) */
+export interface TinyGroup {
+  id: string;
+  codes: string[];
+  box: [number, number, number, number];
 }
 
 interface RawCountry {
@@ -40,6 +49,7 @@ interface RawCountry {
   en: string | null;
   alt: string[];
   sub: string;
+  tiny: boolean;
   /** false: an area without an agreed status — drawn hatched, never asked */
   quiz: boolean;
   pop: number;
@@ -56,7 +66,9 @@ export interface World {
   /** country → population: better-known countries are introduced first */
   order: Record<string, number>;
   country: (code: string) => Country | undefined;
-  countries: (continent: string) => Country[];
+  /** a continent's countries (all without one); `tiny` false: without the tiny ones */
+  countries: (continent?: string, tiny?: boolean) => Country[];
+  groups: (continent: string) => TinyGroup[];
 }
 
 const get = <T>(p: string): Promise<T> =>
@@ -71,7 +83,9 @@ function toCountry(r: RawCountry, continent: string): Country {
     code: r.code,
     code6: null,
     pref: continent,
-    kind: r.quiz ? 'city' : 'unassigned',
+    // tiny countries are a category of their own (as towns are beside cities), so they can be left out and their answer
+    // options are other tiny countries
+    kind: !r.quiz ? 'unassigned' : r.tiny ? 'town' : 'city',
     name,
     fullName: name,
     kana: null,
@@ -89,27 +103,26 @@ function toCountry(r: RawCountry, continent: string): Country {
     neighbors: r.neighbors,
     alt: r.alt,
     sub: r.sub,
-    tiny: r.quiz && r.areaKm2 < 6000 && r.neighbors.length === 0,
+    tiny: r.tiny,
   };
 }
 
 let world: Promise<World> | null = null;
 export function loadWorld(): Promise<World> {
   world ??= (async () => {
-    const ready = CONTINENTS.filter((c) => c.ready);
-    const files = await Promise.all(ready.map((c) => get<{ source: string; countries: RawCountry[] }>(`data/world/${c.id}.json`)));
+    const files = await Promise.all(CONTINENTS.map((c) => get<{ source: string; groups: TinyGroup[]; countries: RawCountry[] }>(`data/world/${c.id}.json`)));
     const units: Country[] = [];
     const order: Record<string, number> = {};
     files.forEach((f, i) => {
       for (const r of f.countries) {
-        units.push(toCountry(r, ready[i].id));
+        units.push(toCountry(r, CONTINENTS[i].id));
         order[r.code] = r.pop;
       }
     });
     const raw: GeoDB = {
       meta: { source: files[0].source, sourceDate: '', readingsSource: '', builtAt: '' },
       regions: [],
-      prefectures: ready.map((c) => ({ code: c.id, name: c.ja, en: c.en }) as unknown as Prefecture),
+      prefectures: CONTINENTS.map((c) => ({ code: c.id, name: c.ja, en: c.en }) as unknown as Prefecture),
       units,
     };
     const db = new AtlasDB(raw);
@@ -120,7 +133,8 @@ export function loadWorld(): Promise<World> {
       progress,
       order,
       country: (code: string) => db.unit(code) as Country | undefined,
-      countries: (continent: string) => units.filter((u) => u.pref === continent && u.kind !== 'unassigned'),
+      countries: (continent?: string, tiny = true) => units.filter((u) => u.kind !== 'unassigned' && (!continent || u.pref === continent) && (tiny || !u.tiny)),
+      groups: (continent: string) => files[CONTINENTS.findIndex((c) => c.id === continent)]?.groups ?? [],
     };
   })();
   // a failed load (e.g. offline) may be tried again
@@ -128,14 +142,19 @@ export function loadWorld(): Promise<World> {
   return world;
 }
 
-const maps = new Map<string, Promise<UnitGeometry>>();
-export function loadContinentMap(id: string): Promise<UnitGeometry> {
+/** `land`: the other countries and territories around, drawn without names */
+export interface ContinentMap {
+  geometry: UnitGeometry;
+  land: Map<string, AreaFeature>;
+}
+const maps = new Map<string, Promise<ContinentMap>>();
+export function loadContinentMap(id: string): Promise<ContinentMap> {
   let p = maps.get(id);
   if (!p) {
-    p = get<Topology<{ units: GeometryCollection<{ code: string }> }>>(`data/world/${id}.topo.json`).then((topo) => {
-      const units = new Map<string, AreaFeature>();
-      for (const f of (feature(topo, topo.objects.units) as unknown as { features: AreaFeature[] }).features) units.set(f.properties.code, f);
-      return { units, aggregates: new Map(), prefs: new Map() };
+    type Layer = GeometryCollection<{ code: string }>;
+    p = get<Topology<{ units: Layer; land: Layer }>>(`data/world/${id}.topo.json`).then((topo) => {
+      const layer = (l: Layer) => new Map((feature(topo, l) as unknown as { features: AreaFeature[] }).features.map((f) => [f.properties.code, f] as const));
+      return { geometry: { units: layer(topo.objects.units), aggregates: new Map(), prefs: new Map() }, land: layer(topo.objects.land) };
     });
     p.catch(() => maps.delete(id));
     maps.set(id, p);

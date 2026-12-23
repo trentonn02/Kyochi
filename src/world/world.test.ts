@@ -10,15 +10,18 @@ import { judgeCountry, normName } from './answer';
 import type { Country } from './data';
 import { WorldProgress } from './progress';
 
-const raw = JSON.parse(fs.readFileSync('public/data/world/africa.json', 'utf8')).countries as any[];
-const all = raw.map((r) => ({ ...r, pref: 'africa', name: r.ja ?? r.code, fullName: r.ja ?? r.code, en: r.en ?? r.code, parent: null, kind: r.quiz ? 'city' : 'unassigned' })) as Country[];
+const COUNTS = { africa: 54, asia: 49, europe: 45, 'north-america': 23, 'south-america': 12, oceania: 16 };
+const files = Object.keys(COUNTS).map((id) => ({ id, ...JSON.parse(fs.readFileSync(`public/data/world/${id}.json`, 'utf8')) }));
+const raw = files.flatMap((f) => f.countries.map((r: any) => ({ ...r, pref: f.id }))) as any[];
+const all = raw.map((r) => ({ ...r, name: r.ja ?? r.code, fullName: r.ja ?? r.code, en: r.en ?? r.code, parent: null, kind: !r.quiz ? 'unassigned' : r.tiny ? 'town' : 'city' })) as Country[];
 const quiz = all.filter((c) => c.kind !== 'unassigned');
 const by = (code: string) => quiz.find((c) => c.code === code)!;
 const judge = (s: string, code: string) => judgeCountry(s, by(code), quiz);
 
 describe('country names', () => {
-  it('has 54 countries, and no two share an accepted name', () => {
-    expect(quiz).toHaveLength(54);
+  it('has every country once, and no two share an accepted name', () => {
+    for (const [id, n] of Object.entries(COUNTS)) expect(quiz.filter((c) => c.pref === id), id).toHaveLength(n);
+    expect(new Set(quiz.map((c) => c.code)).size).toBe(199);
     const seen = new Map<string, string>();
     for (const c of quiz)
       for (const f of [c.name, c.en, ...c.alt].map(normName)) {
@@ -34,9 +37,42 @@ describe('country names', () => {
     expect(judge('エチオビア', 'ETH')).toBe('close');
     expect(judge('Moroco', 'MAR')).toBe('close');
     expect(judge('コンゴ', 'COD')).toBe('close');
+    for (const [s, c] of [['ドミニカ', 'DMA'], ['ドミニカ', 'DOM'], ['Korea', 'KOR'], ['Korea', 'PRK']]) expect(judge(s, c), s).toBe('close');
+    expect(judge('ドミニカ国', 'DOM')).toBe('wrong');
+    expect(judge('Dominica', 'DOM')).toBe('wrong');
+    expect(judge('アイルランド', 'ISL')).toBe('wrong');
+    expect(judge('Slovakia', 'SVN')).toBe('wrong');
     expect(judge('ザンビア', 'GMB')).toBe('wrong');
     expect(judge('Niger', 'NGA')).toBe('wrong');
     expect(judge('ギニア', 'GNQ')).toBe('wrong');
+  });
+});
+
+describe('tiny countries', () => {
+  it('marks microstates and small island countries, and groups only those', () => {
+    for (const c of ['VAT', 'SMR', 'MCO', 'LIE', 'AND', 'MLT', 'SGP', 'MDV', 'BRB', 'NRU', 'TUV']) expect(by(c).kind, c).toBe('town');
+    for (const c of ['LUX', 'CYP', 'JAM', 'FJI', 'BRN', 'QAT']) expect(by(c).kind, c).toBe('city');
+    for (const f of files)
+      for (const g of f.groups)
+        for (const c of g.codes) {
+          const u = by(c);
+          expect(u.kind, c).toBe('town');
+          expect(u.label[0] > g.box[0] && u.label[0] < g.box[2] && u.label[1] > g.box[1] && u.label[1] < g.box[3], c).toBe(true);
+        }
+  });
+  it('can be left out, and their answer options come from their own continent', () => {
+    const db = new AtlasDB({ meta: {} as any, regions: [], prefectures: files.map((f) => ({ code: f.id }) as any), units: all });
+    const cats = { ...DEFAULT_SETTINGS.categories, city: true, town: false };
+    expect(db.learningUnits({ type: 'pref', code: 'europe' }, cats, true).map((u) => u.code)).not.toContain('VAT');
+    expect(db.learningUnits({ type: 'pref', code: 'europe' }, { ...cats, town: true }, true)).toHaveLength(45);
+    const p = new WorldProgress((c) => db.unit(c)?.pref);
+    const settings = { ...DEFAULT_SETTINGS, categories: { ...cats, town: true }, prefReview: {} };
+    for (const c of quiz) {
+      const options = new Planner(db, { type: 'pref', code: c.pref }, settings, p, 1).options(c.code);
+      expect(new Set(options).size, c.code).toBe(4);
+      expect(options, c.code).toContain(c.code);
+      expect(options.every((o) => by(o)?.pref === c.pref), c.code).toBe(true);
+    }
   });
 });
 

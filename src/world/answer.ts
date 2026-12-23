@@ -38,6 +38,9 @@ function distance(a: string, b: string): number {
 
 const forms = (c: Country) => [c.name, c.en, ...c.alt].map(normName);
 
+/** half a name shared by two countries: right as far as it goes, but which one? */
+const AMBIGUOUS = ['コンゴ', 'Congo', 'ドミニカ', 'Dominican', '朝鮮', 'Korea', 'コリア'].map(normName);
+
 export function judgeCountry(input: string, c: Country, all: Country[]): Verdict {
   const x = normName(input);
   if (!x) return 'wrong';
@@ -45,8 +48,7 @@ export function judgeCountry(input: string, c: Country, all: Country[]): Verdict
   if (own.includes(x)) return 'correct';
   // another country's name is never "almost right", however alike (ガンビア / ザンビア, Niger / Nigeria)
   if (all.some((o) => o.code !== c.code && forms(o).includes(x))) return 'wrong';
-  // just "Congo": right, but which one?
-  if ((x === 'コンゴ' || x === 'congo') && own.some((f) => f.includes(x))) return 'close';
+  if (AMBIGUOUS.includes(x) && own.some((f) => f.includes(x))) return 'close';
   const latin = /^[a-z]/.test(x);
   return own.some((f) => /^[a-z]/.test(f) === latin && f.length >= 3 && distance(x, f) <= (latin && f.length >= 8 ? 2 : 1)) ? 'close' : 'wrong';
 }

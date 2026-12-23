@@ -14,6 +14,7 @@ import { ThemeEditor } from '../components/ThemeEditor';
 import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
+import { worldStore } from '../world/store';
 import { useW } from '../world/strings';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
 import { cleanName, formatCode, MAX_NAME, newProfileCode } from '../social/profile';
@@ -138,6 +139,9 @@ export function SettingsView() {
           <Group title={w('mode')}>
             <Row label={w('setting')}>
               <Toggle on={settings.worldMode} onChange={(v) => set('worldMode', v)} />
+            </Row>
+            <Row label={w('tinySetting')}>
+              <Toggle on={settings.worldTiny} onChange={(v) => set('worldTiny', v)} />
             </Row>
             <p className="muted small">{w('settingNote')}</p>
           </Group>
@@ -396,6 +400,7 @@ export function SettingsView() {
                     }
                   }
                   await clearAll();
+                  await worldStore.erase();
                   await deleteMeta('studyTime'); // study time is part of the learning record (notes are kept)
                   await deleteMeta(OTHERS_KEY);
                   reloadStudyTime();

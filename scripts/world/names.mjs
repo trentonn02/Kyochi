@@ -1,7 +1,10 @@
 // Country names as shown in the app, and other accepted spellings (typed answers). Hiragana input, ・/ー/spaces,
 // accents and capitals are handled when the answer is judged (src/world/answer.ts), so they aren't listed here.
+//
+// This list also decides what is asked: the UN's 193 members, its two observers (Vatican City, Palestine), and Kosovo,
+// Taiwan, the Cook Islands and Niue. Continents follow the UN's regions (Turkey, Cyprus and the Caucasus: Asia).
 const n = (ja, en, ...alt) => ({ ja, en, alt });
-export const NAMES = {
+const africa = {
   // Northern Africa
   DZA: n('アルジェリア', 'Algeria'),
   EGY: n('エジプト', 'Egypt'),
@@ -62,3 +65,180 @@ export const NAMES = {
   NAM: n('ナミビア', 'Namibia'),
   ZAF: n('南アフリカ', 'South Africa', '南アフリカ共和国', 'みなみアフリカ', 'みなみアフリカきょうわこく', '南ア'),
 };
+
+const asia = {
+  // Eastern Asia
+  CHN: n('中国', 'China', 'ちゅうごく', '中華人民共和国', "People's Republic of China", 'PRC'),
+  JPN: n('日本', 'Japan', 'にほん', 'にっぽん', '日本国'),
+  KOR: n('韓国', 'South Korea', 'かんこく', '大韓民国', 'Republic of Korea'),
+  PRK: n('北朝鮮', 'North Korea', 'きたちょうせん', '朝鮮民主主義人民共和国', 'DPRK'),
+  MNG: n('モンゴル', 'Mongolia', 'モンゴル国'),
+  TWN: n('台湾', 'Taiwan', 'たいわん'),
+  // South-Eastern Asia
+  BRN: n('ブルネイ', 'Brunei', 'Brunei Darussalam'),
+  IDN: n('インドネシア', 'Indonesia'),
+  KHM: n('カンボジア', 'Cambodia'),
+  LAO: n('ラオス', 'Laos'),
+  MMR: n('ミャンマー', 'Myanmar', 'ビルマ', 'Burma'),
+  MYS: n('マレーシア', 'Malaysia'),
+  PHL: n('フィリピン', 'Philippines'),
+  SGP: n('シンガポール', 'Singapore'),
+  THA: n('タイ', 'Thailand', 'タイ王国', 'タイランド'),
+  TLS: n('東ティモール', 'Timor-Leste', 'ひがしティモール', '東チモール', 'ひがしチモール', 'East Timor'),
+  VNM: n('ベトナム', 'Vietnam', 'Viet Nam', 'ヴェトナム'),
+  // Southern Asia
+  AFG: n('アフガニスタン', 'Afghanistan'),
+  BGD: n('バングラデシュ', 'Bangladesh', 'バングラディシュ', 'バングラデッシュ'),
+  BTN: n('ブータン', 'Bhutan'),
+  IND: n('インド', 'India'),
+  IRN: n('イラン', 'Iran'),
+  LKA: n('スリランカ', 'Sri Lanka'),
+  MDV: n('モルディブ', 'Maldives', 'モルジブ'),
+  NPL: n('ネパール', 'Nepal'),
+  PAK: n('パキスタン', 'Pakistan'),
+  // Central Asia
+  KAZ: n('カザフスタン', 'Kazakhstan'),
+  KGZ: n('キルギス', 'Kyrgyzstan', 'キルギスタン', 'Kyrgyz Republic'),
+  TJK: n('タジキスタン', 'Tajikistan'),
+  TKM: n('トルクメニスタン', 'Turkmenistan'),
+  UZB: n('ウズベキスタン', 'Uzbekistan'),
+  // Western Asia
+  ARE: n('アラブ首長国連邦', 'United Arab Emirates', 'アラブしゅちょうこくれんぽう', 'UAE', 'Emirates'),
+  ARM: n('アルメニア', 'Armenia'),
+  AZE: n('アゼルバイジャン', 'Azerbaijan'),
+  BHR: n('バーレーン', 'Bahrain'),
+  CYP: n('キプロス', 'Cyprus', 'サイプラス'),
+  GEO: n('ジョージア', 'Georgia', 'グルジア'),
+  IRQ: n('イラク', 'Iraq'),
+  ISR: n('イスラエル', 'Israel'),
+  JOR: n('ヨルダン', 'Jordan'),
+  KWT: n('クウェート', 'Kuwait', 'クエート'),
+  LBN: n('レバノン', 'Lebanon'),
+  OMN: n('オマーン', 'Oman'),
+  PSX: n('パレスチナ', 'Palestine', 'State of Palestine'),
+  QAT: n('カタール', 'Qatar'),
+  SAU: n('サウジアラビア', 'Saudi Arabia', 'サウジ'),
+  SYR: n('シリア', 'Syria'),
+  TUR: n('トルコ', 'Turkey', 'Türkiye'),
+  YEM: n('イエメン', 'Yemen'),
+};
+
+const europe = {
+  // Northern Europe
+  DNK: n('デンマーク', 'Denmark'),
+  EST: n('エストニア', 'Estonia'),
+  FIN: n('フィンランド', 'Finland'),
+  GBR: n('イギリス', 'United Kingdom', '英国', 'えいこく', 'UK', 'Great Britain', 'Britain'),
+  IRL: n('アイルランド', 'Ireland'),
+  ISL: n('アイスランド', 'Iceland'),
+  LTU: n('リトアニア', 'Lithuania'),
+  LVA: n('ラトビア', 'Latvia'),
+  NOR: n('ノルウェー', 'Norway'),
+  SWE: n('スウェーデン', 'Sweden'),
+  // Western Europe
+  AUT: n('オーストリア', 'Austria'),
+  BEL: n('ベルギー', 'Belgium'),
+  CHE: n('スイス', 'Switzerland'),
+  DEU: n('ドイツ', 'Germany'),
+  FRA: n('フランス', 'France'),
+  LIE: n('リヒテンシュタイン', 'Liechtenstein'),
+  LUX: n('ルクセンブルク', 'Luxembourg', 'ルクセンブルグ'),
+  MCO: n('モナコ', 'Monaco'),
+  NLD: n('オランダ', 'Netherlands', 'Holland'),
+  // Eastern Europe
+  BGR: n('ブルガリア', 'Bulgaria'),
+  BLR: n('ベラルーシ', 'Belarus'),
+  CZE: n('チェコ', 'Czechia', 'チェコ共和国', 'Czech Republic'),
+  HUN: n('ハンガリー', 'Hungary'),
+  MDA: n('モルドバ', 'Moldova'),
+  POL: n('ポーランド', 'Poland'),
+  ROU: n('ルーマニア', 'Romania'),
+  RUS: n('ロシア', 'Russia', 'ロシア連邦', 'Russian Federation'),
+  SVK: n('スロバキア', 'Slovakia'),
+  UKR: n('ウクライナ', 'Ukraine'),
+  // Southern Europe
+  ALB: n('アルバニア', 'Albania'),
+  AND: n('アンドラ', 'Andorra'),
+  BIH: n('ボスニア・ヘルツェゴビナ', 'Bosnia and Herzegovina', 'ボスニア', 'Bosnia'),
+  ESP: n('スペイン', 'Spain'),
+  GRC: n('ギリシャ', 'Greece', 'ギリシア'),
+  HRV: n('クロアチア', 'Croatia'),
+  ITA: n('イタリア', 'Italy'),
+  KOS: n('コソボ', 'Kosovo'),
+  MKD: n('北マケドニア', 'North Macedonia', 'きたマケドニア', 'マケドニア', 'Macedonia'),
+  MLT: n('マルタ', 'Malta'),
+  MNE: n('モンテネグロ', 'Montenegro'),
+  PRT: n('ポルトガル', 'Portugal'),
+  SMR: n('サンマリノ', 'San Marino'),
+  SRB: n('セルビア', 'Serbia'),
+  SVN: n('スロベニア', 'Slovenia'),
+  VAT: n('バチカン', 'Vatican City', 'バチカン市国', 'ばちかんしこく', 'Vatican', 'Holy See'),
+};
+
+const northAmerica = {
+  // Northern America
+  CAN: n('カナダ', 'Canada'),
+  USA: n('アメリカ', 'United States', 'アメリカ合衆国', 'アメリカがっしゅうこく', '米国', 'べいこく', 'USA', 'US', 'United States of America', 'America'),
+  // Central America
+  BLZ: n('ベリーズ', 'Belize'),
+  CRI: n('コスタリカ', 'Costa Rica'),
+  GTM: n('グアテマラ', 'Guatemala'),
+  HND: n('ホンジュラス', 'Honduras'),
+  MEX: n('メキシコ', 'Mexico'),
+  NIC: n('ニカラグア', 'Nicaragua'),
+  PAN: n('パナマ', 'Panama'),
+  SLV: n('エルサルバドル', 'El Salvador'),
+  // Caribbean
+  ATG: n('アンティグア・バーブーダ', 'Antigua and Barbuda', 'アンティグア', 'Antigua'),
+  BHS: n('バハマ', 'Bahamas'),
+  BRB: n('バルバドス', 'Barbados'),
+  CUB: n('キューバ', 'Cuba'),
+  DMA: n('ドミニカ国', 'Dominica', 'ドミニカこく', 'Commonwealth of Dominica'),
+  DOM: n('ドミニカ共和国', 'Dominican Republic', 'ドミニカきょうわこく'),
+  GRD: n('グレナダ', 'Grenada'),
+  HTI: n('ハイチ', 'Haiti'),
+  JAM: n('ジャマイカ', 'Jamaica'),
+  KNA: n('セントクリストファー・ネービス', 'Saint Kitts and Nevis', 'セントクリストファーネイビス', 'セントキッツ・ネービス', 'セントキッツ・ネイビス', 'セントクリストファー', 'St Kitts and Nevis', 'St Kitts'),
+  LCA: n('セントルシア', 'Saint Lucia', 'St Lucia'),
+  TTO: n('トリニダード・トバゴ', 'Trinidad and Tobago', 'トリニダードドバゴ', 'Trinidad'),
+  VCT: n('セントビンセント・グレナディーン', 'Saint Vincent and the Grenadines', 'セントビンセント及びグレナディーン諸島', 'セントビンセント', 'St Vincent and the Grenadines', 'Saint Vincent', 'St Vincent'),
+};
+
+const southAmerica = {
+  ARG: n('アルゼンチン', 'Argentina'),
+  BOL: n('ボリビア', 'Bolivia'),
+  BRA: n('ブラジル', 'Brazil', 'Brasil'),
+  CHL: n('チリ', 'Chile'),
+  COL: n('コロンビア', 'Colombia'),
+  ECU: n('エクアドル', 'Ecuador'),
+  GUY: n('ガイアナ', 'Guyana'),
+  PER: n('ペルー', 'Peru'),
+  PRY: n('パラグアイ', 'Paraguay'),
+  SUR: n('スリナム', 'Suriname', 'Surinam'),
+  URY: n('ウルグアイ', 'Uruguay'),
+  VEN: n('ベネズエラ', 'Venezuela'),
+};
+
+const oceania = {
+  AUS: n('オーストラリア', 'Australia', '豪州', 'ごうしゅう'),
+  NZL: n('ニュージーランド', 'New Zealand', 'NZ'),
+  // Melanesia
+  FJI: n('フィジー', 'Fiji'),
+  PNG: n('パプアニューギニア', 'Papua New Guinea', 'PNG'),
+  SLB: n('ソロモン諸島', 'Solomon Islands', 'ソロモンしょとう', 'ソロモン', 'Solomons'),
+  VUT: n('バヌアツ', 'Vanuatu'),
+  // Micronesia
+  FSM: n('ミクロネシア連邦', 'Micronesia', 'ミクロネシア', 'ミクロネシアれんぽう', 'Federated States of Micronesia', 'FSM'),
+  KIR: n('キリバス', 'Kiribati'),
+  MHL: n('マーシャル諸島', 'Marshall Islands', 'マーシャルしょとう', 'マーシャル'),
+  NRU: n('ナウル', 'Nauru'),
+  PLW: n('パラオ', 'Palau'),
+  // Polynesia
+  COK: n('クック諸島', 'Cook Islands', 'クックしょとう', 'クック'),
+  NIU: n('ニウエ', 'Niue'),
+  TON: n('トンガ', 'Tonga'),
+  TUV: n('ツバル', 'Tuvalu'),
+  WSM: n('サモア', 'Samoa', '西サモア', 'Western Samoa'),
+};
+
+export const NAMES = { africa, asia, europe, 'north-america': northAmerica, 'south-america': southAmerica, oceania };

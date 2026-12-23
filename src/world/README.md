@@ -1,17 +1,24 @@
 # World mode
 
-Learning the countries of a continent, kept apart from the Japanese mode. Africa is the first continent.
+Learning the countries of the six continents, kept apart from the Japanese mode.
 
-- **Progress** lives in its own IndexedDB database, `kyouchi-world` (`progress.ts`). It isn't part of cloud sync, backups,
-  the desktop progress file, tiers, milestones or the friend feed.
+- **Progress** lives in its own IndexedDB database, `kyouchi-world` (`store.ts`, `progress.ts`). It isn't part of
+  backups, the desktop progress file, tiers, milestones or the friend feed.
+- **Cloud sync** (`sync.ts`, `cloud.ts`) runs after the main sync, into `users/{uid}/world`, a collection of its own. The
+  existing Firestore rules cover it. "Erase progress" in Settings erases it too, on every device.
 - **Places** live in their own `AtlasDB` (`data.ts`), loaded only when world mode is opened.
 - Map, question picker, scheduling and statistics functions are the main mode's, used as they are.
 - Limits: new countries per day and target retention are the main mode's defaults, counted per continent.
 
-## Adding a continent
+## Map data
 
-1. Add it to `CONTINENTS` in `scripts/world/build-world.mjs` and its names to `scripts/world/names.mjs`; run the script.
-2. Set `ready: true` in `data.ts` and add its subregions' Japanese names in `strings.ts`.
+`node scripts/world/build-world.mjs` builds `public/data/world`. `names.mjs` holds the names and decides which countries
+are asked and on which continent. Each continent is stored already projected (equal-area) as flat "map degrees" of 500 km,
+so distances on these maps go through `KM_PER_DEG`, and labels and boxes are not real longitudes and latitudes.
+
+**Tiny countries** (`tiny`: under 1000 km², or under 6000 km² without a land neighbor) work like Tokyo's islands: true place,
+a circle to see and tap, a ring in name questions, and the setting `worldTiny` to leave them out. Where many lie close
+together (`groups` in the build script: Europe's microstates, the Lesser Antilles) the map moves to the group.
 
 ## Removing world mode
 
@@ -20,6 +27,7 @@ Delete `src/world`, `scripts/world` and `public/data/world`, then remove what th
 - `app/App.tsx`: the `WorldRoute` line, and `world` in `Nav` (active tab, back button)
 - `app/context.tsx`: the `world` route
 - `views/StudyView.tsx`: `<WorldSwitch />` · `views/StatsView.tsx`: `<WorldStatsButton />`
-- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`
+- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`
+- `views/SettingsView.tsx`: `worldStore.erase()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
 
 `Ctx` in `context.tsx` and a few parts of `StatsView.tsx` are exported for world mode; those exports are harmless.
