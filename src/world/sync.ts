@@ -91,6 +91,16 @@ export async function syncWorld(cloud: WorldCloud, s: WorldSyncState, o: { devic
   s.removed = [...removed, ...toRemove.map(logKey)].filter((k) => still.has(k));
 }
 
+/** After importing a file: the next sync compares everything again (as the main sync does), for every account used here. */
+export function resyncAll(): void {
+  const prefix = lsKey('');
+  for (const k of Object.keys(localStorage)) {
+    if (!k.startsWith(prefix)) continue;
+    const uid = k.slice(prefix.length);
+    saveState(uid, { ...newState(), resetSeen: loadState(uid).resetSeen });
+  }
+}
+
 /** After this device erased the cloud: its own erase is already applied. */
 export function markErased(uid: string, resetAt: number): void {
   saveState(uid, { ...newState(), resetSeen: resetAt, pushedAt: resetAt });

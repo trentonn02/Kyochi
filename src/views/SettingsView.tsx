@@ -15,6 +15,7 @@ import { PrefReviewList, ReviewLimits } from '../components/ReviewLimits';
 import { AppearanceControls } from '../components/AppearanceControls';
 import { play } from '../sound/sound';
 import { worldStore } from '../world/store';
+import { resyncAll } from '../world/sync';
 import { useW } from '../world/strings';
 import { promptInstall, useInstall, useNarrow } from '../app/install';
 import { cleanName, formatCode, MAX_NAME, newProfileCode } from '../social/profile';
@@ -147,7 +148,6 @@ export function SettingsView() {
               <Toggle on={settings.worldSpelling} onChange={(v) => set('worldSpelling', v)} />
             </Row>
             <p className="muted small">{w('spellingNote')}</p>
-            <p className="muted small">{w('settingNote')}</p>
           </Group>
 
           <Group title={t('defaultScope')}>
@@ -358,7 +358,7 @@ export function SettingsView() {
               <button
                 className="btn"
                 onClick={async () => {
-                  const data = await exportAll();
+                  const data = { ...(await exportAll()), world: await worldStore.backup() };
                   const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
                   const a = document.createElement('a');
                   a.href = URL.createObjectURL(blob);
@@ -381,7 +381,13 @@ export function SettingsView() {
                   const f = e.target.files?.[0];
                   if (!f) return;
                   try {
-                    await importAll(JSON.parse(await f.text()));
+                    const data = JSON.parse(await f.text());
+                    // world mode first: importing the rest starts a sync. (Older files have no world mode data: it stays as it is.)
+                    if (data?.app === 'kyouchi' && data.world) {
+                      await worldStore.restore(data.world);
+                      resyncAll();
+                    }
+                    await importAll(data);
                     reloadStudyTime();
                     await progress.reload();
                     setMsg(t('importDone'));

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { navigate, useApp, useProgressVersion, useRoute, useT, type Route } from './context';
+import { navigate, routeHash, useApp, useProgressVersion, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
 import { StudyView } from '../views/StudyView';
@@ -235,10 +235,12 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
   // during a study session: the prefecture on screen, centered in the bar
   const ind = useStudyIndicator();
   const indPref = !ind ? null : ind.name ? (route.name === 'world' ? { name: ind.name, en: ind.name } : null) : route.name === 'study' ? db.pref(ind.pref) : null;
+  // in world mode (also from Settings opened there) the progress tab stays in world mode
+  const inWorld = settings.worldMode && (route.name === 'world' || back?.name === 'world');
   const items: [Route['name'], string, Route][] = [
     ['home', t('navHome'), { name: 'home' }],
     ['study', t('navStudy'), { name: 'study' }],
-    ['stats', t('navStats'), { name: 'stats' }],
+    ['stats', t('navStats'), inWorld ? { name: 'world', part: 'stats' } : { name: 'stats' }],
     ['settings', t('navSettings'), { name: 'settings' }],
   ];
   const active = route.name === 'pref' ? 'home' : route.name === 'travel' || route.name === 'social' || route.name === 'friend' ? 'stats' : route.name === 'world' ? route.part : route.name;
@@ -271,7 +273,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
           </button>
         )}
         {items.map(([k, label, r]) => (
-          <a key={k} href={'#/' + (k === 'home' ? '' : k)} className={active === k ? 'active' : ''} onClick={(e) => (e.preventDefault(), play('tap'), navigate(r))}>
+          <a key={k} href={routeHash(r)} className={active === k ? 'active' : ''} onClick={(e) => (e.preventDefault(), play('tap'), navigate(r))}>
             {label}
           </a>
         ))}

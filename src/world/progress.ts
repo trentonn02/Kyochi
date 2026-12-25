@@ -36,7 +36,7 @@ export class WorldProgress {
     const mine = this.cards.get(c.id);
     if (!mine || cardTime(c) >= cardTime(mine)) this.cards.set(c.id, c);
   }
-  /** progress arrived from another device (or everything was erased) */
+  /** progress arrived from another device or an imported file (or everything was erased) */
   private onRemote = (r: RemoteChange) => {
     if (r.erased) {
       this.cards.clear();
@@ -48,6 +48,7 @@ export class WorldProgress {
       this.take(c);
       if (this.last?.log.cardId === c.id) this.last = null; // studied elsewhere since: nothing to take back
     }
+    if (r.time) this.time = r.time;
     if (r.others) this.others = r.others;
     this.bump();
   };

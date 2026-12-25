@@ -987,6 +987,15 @@
     left: calc(var(--fg) + var(--fw));
     right: 0;
   }
+  /* zoomed in, the map goes on behind the card instead of ending at its side (aerial photos are only loaded for the
+     map's own area) */
+  .session.floating {
+    overflow: hidden;
+  }
+  .session.floating .atlas-map:not(.satellite),
+  .session.floating .atlas-map:not(.satellite) > svg {
+    overflow: visible;
+  }
   .session.floating .session-panel {
     position: absolute;
     right: var(--fg);
@@ -2633,6 +2642,32 @@
 /* study: subtle − / + panel scale buttons */
 .session-top {
   gap: 10px;
+}
+/* beside map ⇄ floating over it (left of − / +) */
+.box-toggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 22px;
+  margin-left: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+}
+.box-toggle:hover,
+.box-toggle:focus-visible {
+  opacity: 1;
+  color: var(--ai);
+  background: var(--paper-2);
+}
+.box-toggle + .ui-scale {
+  margin-left: 0;
 }
 .ui-scale {
   display: inline-flex;

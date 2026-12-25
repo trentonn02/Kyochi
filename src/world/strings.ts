@@ -18,6 +18,7 @@ const S = {
   continentRank: ['大陸別の習熟度', 'Continents'],
   countries: ['{n}か国', '{n} countries'],
   which: ['この国はどこでしょう？', 'Which country is this?'],
+  locate: ['この国の場所を拡大', 'Zoom in on this country'],
   newCountry: ['新しい国', 'New country'],
   typeHint: ['日本語でも英語でも答えられます', 'English or Japanese names are both accepted'],
   typeAnswer: ['国名を入力', 'Type the country'],
@@ -37,10 +38,6 @@ const S = {
   spellingNote: ['国名の入力で、つづりが少し違っていても、どの国のことか明らかなら正解にします（例：「lichtenstien」→ Liechtenstein）。ほかの国の名前にも近いときは正解になりません。', 'When typing a country’s name, a misspelling counts as correct if it’s clear which country you meant (e.g. “lichtenstien” for Liechtenstein). It doesn’t if it’s just as close to another country’s name.'],
   misspelled: ['入力：{s}（つづりが少し違います）', 'You typed “{s}”: close enough'],
   setting: ['世界モードを表示', 'Show world mode'],
-  settingNote: [
-    '学習画面と記録画面に、世界の国を覚える「世界モード」への切り替えを表示します。日本の記録とは完全に別に保存され、オフにしても消えません。サインインしていれば、ほかの端末とも同期されます（書き出し・読み込みの対象には、まだ含まれません）。地図：Natural Earth',
-    'Adds a switch to “world mode”, for learning the countries of the world, on the Study and Progress screens. Its progress is stored completely apart from Japan’s and is kept when this is off. It syncs to your other devices when you’re signed in, but isn’t part of exported files yet. Map: Natural Earth',
-  ],
   failed: ['世界モードを読み込めませんでした', 'World mode could not be loaded'],
   retry: ['もう一度', 'Try again'],
 } as const;

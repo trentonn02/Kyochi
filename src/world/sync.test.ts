@@ -177,6 +177,30 @@ describe('world sync', () => {
     expect(b.p.get('EGY', 'recognize')).toBeUndefined();
   });
 
+  it('an exported file restores everything, and the next sync uploads it', async () => {
+    const a = await device(cloud), b = await device(cloud), c = await device(cloud);
+    await a.good('KEN');
+    await a.good('EGY');
+    a.p.addTime('africa', 1000);
+    await a.p.saveTime();
+    const file = JSON.parse(JSON.stringify(await a.store.backup()));
+    await c.good('MAR'); // replaced by the import
+    await c.sync();
+    await c.store.restore(file);
+    Object.assign(c.state, newState(), { resetSeen: c.state.resetSeen }); // what resyncAll does
+    expect(c.p.get('KEN', 'recognize')!.reps).toBe(1); // an open world mode sees it at once
+    expect(c.p.get('MAR', 'recognize')).toBeUndefined();
+    expect([...c.p.timeByDay('africa').values()]).toEqual([1000]);
+    expect(await c.p.logs()).toHaveLength(2);
+    await c.sync();
+    await b.sync();
+    expect(b.p.get('EGY', 'recognize')!.reps).toBe(1);
+    // a damaged file changes nothing
+    await expect(c.store.restore({ ...file, log: [{}] })).rejects.toThrow('damaged');
+    expect(c.p.get('KEN', 'recognize')!.reps).toBe(1);
+    expect((await c.store.cards()).length).toBeGreaterThan(1);
+  });
+
   it('a failed upload is sent again next time', async () => {
     const a = await device(cloud), b = await device(cloud);
     await a.good('KEN');

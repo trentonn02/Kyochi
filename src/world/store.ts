@@ -13,7 +13,14 @@ interface Schema extends DBSchema {
   /** time: this device's study time · others: other devices' (device id → time) · undone: answers taken back */
   meta: { key: string; value: unknown };
 }
-export type RemoteChange = { cards?: Card[]; others?: Record<string, WorldTime>; erased?: boolean };
+export type RemoteChange = { cards?: Card[]; time?: WorldTime; others?: Record<string, WorldTime>; erased?: boolean };
+/** world mode's part of an exported file */
+export interface WorldBackup {
+  cards: Card[];
+  log: ReviewLog[];
+  time: WorldTime;
+  others: Record<string, WorldTime>;
+}
 
 /** answers taken back are remembered this long, so sync can remove them in the cloud and never brings them back */
 const UNDONE_MS = 30 * 86_400_000;
@@ -99,6 +106,31 @@ export class WorldStore {
     }
     await tx.done;
     if (apply.length || remote.logs.length || others) this.emit({ cards: apply, others });
+  }
+
+  /** everything for an exported file */
+  async backup(): Promise<WorldBackup> {
+    const [cards, log, time, others] = await Promise.all([this.cards(), this.logs(), this.time(), this.others()]);
+    return { cards, log, time, others };
+  }
+  /** Replace everything with an exported file's (all of it, or nothing if the file is damaged). */
+  async restore(b: WorldBackup): Promise<void> {
+    const ok = Array.isArray(b?.cards) && Array.isArray(b.log) && b.cards.every((c) => typeof c?.id === 'string') && b.log.every((l) => typeof l?.cardId === 'string' && typeof l.ts === 'number');
+    if (!ok) throw new Error('The world mode data in this file is damaged');
+    const time = b.time ?? {}, others = b.others ?? {};
+    const tx = (await this.db()).transaction(['cards', 'log', 'meta'], 'readwrite');
+    const cards = tx.objectStore('cards'), log = tx.objectStore('log'), meta = tx.objectStore('meta');
+    await Promise.all([
+      cards.clear(),
+      log.clear(),
+      meta.clear(),
+      ...b.cards.map((c) => cards.put(c)),
+      ...b.log.map(({ id: _omit, ...l }) => log.add(l as ReviewLog)),
+      meta.put(time, 'time'),
+      meta.put(others, 'others'),
+      tx.done,
+    ]);
+    this.emit({ erased: true, cards: b.cards, time, others });
   }
 
   /** "Erase progress": everything, study time and history included. */

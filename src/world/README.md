@@ -3,7 +3,8 @@
 Learning the countries of the six continents, kept apart from the Japanese mode.
 
 - **Progress** lives in its own IndexedDB database, `kyouchi-world` (`store.ts`, `progress.ts`). It isn't part of
-  backups, the desktop progress file, tiers, milestones or the friend feed.
+  the desktop progress file, tiers, milestones or the friend feed. An exported file holds it as `world` (`backup` /
+  `restore`); importing a file without it leaves it alone.
 - **Cloud sync** (`sync.ts`, `cloud.ts`) runs after the main sync, into `users/{uid}/world`, a collection of its own. The
   existing Firestore rules cover it. "Erase progress" in Settings erases it too, on every device.
 - **Places** live in their own `AtlasDB` (`data.ts`), loaded only when world mode is opened.
@@ -34,11 +35,11 @@ together (`groups` in the build script: Europe's microstates, the Lesser Antille
 
 Delete `src/world`, `scripts/world` and `public/data/world`, then remove what the type checker reports:
 
-- `app/App.tsx`: the `WorldRoute` block, `keepWorld`, and `world` in `Nav` (active tab, back button, name in the bar)
+- `app/App.tsx`: the `WorldRoute` block, `keepWorld`, and `world` in `Nav` (active tab, `inWorld`, back button, name in the bar)
 - `app/studyIndicator.ts`: `name` and `capNote` (and the `world` class in `Nav`)
 - `app/context.tsx`: the `world` route
 - `views/StudyView.tsx`: `<WorldSwitch />` · `views/StatsView.tsx`: `<WorldStatsButton />`
 - `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`, `worldSpelling`
-- `views/SettingsView.tsx`: `worldStore.erase()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
+- `views/SettingsView.tsx`: `worldStore.erase()`, `backup()`, `restore()` and `resyncAll()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
 
 `Ctx` in `context.tsx` and a few parts of `StatsView.tsx` are exported for world mode; those exports are harmless.

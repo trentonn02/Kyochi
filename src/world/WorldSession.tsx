@@ -5,6 +5,7 @@ import { useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
 import { onKeyboard } from '../app/keyboard';
 import type { Highlight } from '../components/AtlasMap';
+import { BoxToggle, FloatGrip, FloatResize, UiScale, useFloatCard } from '../components/QuestionBox';
 import { setStudyIndicator } from '../app/studyIndicator';
 import { dailyCapProgress, type QuizItem } from '../quiz/planner';
 import { reviewFor } from '../settings/settings';
@@ -53,6 +54,9 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
   const planner = useMemo(() => (random ? worldPlanner(world, null, settings) : worldSource(world, continent, settings)), [world, continent, random]); // eslint-disable-line react-hooks/exhaustive-deps
   const [phase, setPhase] = useState<Phase | null>(null);
   const [done, setDone] = useState(false);
+  const card = useFloatCard();
+  /** the location button: which question it was pressed for, and how often (each press moves the map there again) */
+  const [located, setLocated] = useState({ shownAt: 0, n: 0 });
   const [practice, setPractice] = useState(false);
   const [limit, setLimit] = useState(false);
   const limitShown = useRef(planner.dailyLimitReached());
@@ -283,16 +287,19 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
   const country = world.country(phase.item.unit)!;
   const at = country.pref;
   return (
-    <div className={`session world side-${settings.studySide}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`} onMouseDownCapture={phone ? keepFocus : undefined}>
+    <div ref={card.hostRef} className={`session world side-${settings.studySide}${card.floating ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`} onMouseDownCapture={phone ? keepFocus : undefined}>
       <div className="session-map">
-        <QuizMap world={world} places={places} continent={whole ? WHOLE_WORLD : at} phase={phase} country={whole ? { ...country, label: places!.unit(country.code)!.label } : country} onPick={(c) => void answer(c)} />
+        <QuizMap world={world} places={places} continent={whole ? WHOLE_WORLD : at} phase={phase} located={located.shownAt === phase.shownAt ? located.n : 0} country={whole ? { ...country, label: places!.unit(country.code)!.label } : country} onPick={(c) => void answer(c)} />
       </div>
-      <aside className="session-panel">
+      <aside className="session-panel" ref={card.panelRef} style={card.style}>
+        <FloatGrip card={card} />
         <div className="session-panel-body">
-          <div className="session-top">
+          <div className="session-top" onPointerDown={card.onMove} onDoubleClick={card.floating ? card.reset : undefined}>
             <button className="back-link" onClick={onExit}>
               ← {t('endSession')}
             </button>
+            <BoxToggle />
+            <UiScale />
             {practice || random ? (
               <div className="session-count">∞</div>
             ) : (
@@ -313,6 +320,7 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
             phase={phase}
             country={country}
             phone={phone}
+            onLocate={whole ? () => (play('tap'), setLocated((l) => ({ shownAt: phase.shownAt, n: l.shownAt === phase.shownAt ? l.n + 1 : 1 }))) : undefined}
             onChoose={choose}
             onGiveUp={() => (isTyping(phase) ? toFallback('') : choose(null))}
             onNext={next}
@@ -336,6 +344,7 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
             </button>
           )}
         </div>
+        <FloatResize card={card} />
       </aside>
       {limit && (
         <div className="limit-overlay" role="dialog" aria-modal="true" aria-label={t('dailyLimit')}>
@@ -378,8 +387,8 @@ const keepFocus = (e: ReactMouseEvent) => {
 /** km as the map's circles count them (111 km to a degree) */
 const mapKm = (km: number) => (km * 111) / KM_PER_DEG;
 
-/** `places`: where the countries are on the map of the whole world (null on a continent's map) */
-function QuizMap({ world, places, continent, phase, country, onPick }: { world: World; places: AtlasDB | null; continent: string; phase: Phase; country: Country; onPick: (c: string) => void }) {
+/** `located`: how often the location button was pressed for this question. `places`: where the countries are on the map of the whole world (null on a continent's map) */
+function QuizMap({ world, places, continent, phase, located, country, onPick }: { world: World; places: AtlasDB | null; continent: string; phase: Phase; located: number; country: Country; onPick: (c: string) => void }) {
   const { settings } = useApp();
   const { item, answer } = phase;
   const ja = settings.lang === 'ja';
@@ -412,12 +421,18 @@ function QuizMap({ world, places, continent, phase, country, onPick }: { world: 
   }, [world, places, country.pref, target, item.kind]);
   const ring = useMemo(() => (country.tiny && item.kind === 'recognize' ? { lon: country.label[0], lat: country.label[1], rKm: mapKm(Math.max(4, Math.sqrt(country.areaKm2 / Math.PI) * 2.6)) } : null), [country, item.kind]);
   const focus = useMemo(() => {
+    // the location button: the country with some of its surroundings, whatever its size
+    if (located && places) {
+      const [x0, y0, x1, y1] = places.unit(target)!.bbox;
+      const m = Math.max(x1 - x0, y1 - y0) * 1.25;
+      return { codes: [] as string[], boxes: [[x0 - m, y0 - m, x1 + m, y1 + m] as [number, number, number, number]], key: `located${phase.shownAt}-${located}`, maxZoom: 40 };
+    }
     const zoom = settings.reviewAutoZoom && !asking;
     if (group && !zoom) return { codes: [] as string[], boxes: [group.box], key: 'group' + group.id + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 14 };
     if (!zoom) return { codes: [] as string[], key: 'all' + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 1 };
     const others = item.kind === 'locate' ? (answer?.picked && !answer.correct ? [answer.picked] : []) : country.neighbors;
     return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: continent === WHOLE_WORLD ? (country.tiny ? 40 : 12) : country.tiny ? 14 : 5 };
-  }, [continent, settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group]);
+  }, [continent, settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group, located, places]);
   // once the answer is out, only that country is named
   const named = !!answer || item.kind === 'intro';
   const labelFor = useCallback((c: string) => (c === target ? { text: ja ? country.name : country.en, lon: country.label[0], lat: country.label[1] } : null), [target, country, ja]);
@@ -440,7 +455,7 @@ function QuizMap({ world, places, continent, phase, country, onPick }: { world: 
   );
 }
 
-function Question({ world, area, phase, country, phone, onChoose, onGiveUp, onNext, onUndo }: { world: World; area: string; phase: Phase; country: Country; phone: boolean; onChoose: (c: string) => void; onGiveUp: () => void; onNext: () => void; onUndo?: () => void }) {
+function Question({ world, area, phase, country, phone, onLocate, onChoose, onGiveUp, onNext, onUndo }: { world: World; area: string; phase: Phase; country: Country; phone: boolean; /** "Which country is this?" on the map of the whole world */ onLocate?: () => void; onChoose: (c: string) => void; onGiveUp: () => void; onNext: () => void; onUndo?: () => void }) {
   const { settings } = useApp();
   const t = useT();
   const w = useW();
@@ -516,7 +531,18 @@ function Question({ world, area, phase, country, phone, onChoose, onGiveUp, onNe
   );
   const question =
     item.kind === 'recognize' ? (
-      <h2 className="question">{w('which')}</h2>
+      <h2 className="question">
+        {w('which')}
+        {onLocate && (
+          // (the focus stays where it is, so the number keys and the answer box go on working)
+          <button className="locate-btn" title={w('locate')} aria-label={w('locate')} onMouseDown={(e) => e.preventDefault()} onClick={onLocate}>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden>
+              <path d="M12 21.5s-7-6.6-7-12a7 7 0 0 1 14 0c0 5.4-7 12-7 12Z" />
+              <circle cx="12" cy="9.5" r="2.6" />
+            </svg>
+          </button>
+        )}
+      </h2>
     ) : (
       <h2 className="question locate">
         {ja ? (
