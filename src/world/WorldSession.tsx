@@ -11,8 +11,9 @@ import { reviewFor } from '../settings/settings';
 import { play } from '../sound/sound';
 import { DEFAULT_OPTIONS, gradeAnswer } from '../srs/scheduler';
 import type { Direction } from '../srs/types';
-import { judgeCountry } from './answer';
-import { continentName, KM_PER_DEG, loadContinentMap, type Country, type World } from './data';
+import type { AtlasDB } from '../data/db';
+import { isMisspelling, judgeCountry } from './answer';
+import { continentName, KM_PER_DEG, loadContinentMap, loadWholeDb, WHOLE_WORLD, type Country, type World } from './data';
 import { subregionName, useW } from './strings';
 import { Stat, useWorldVersion, worldPlanner, worldSource } from './WorldStudy';
 import { WorldMap } from './WorldMap';
@@ -22,7 +23,11 @@ interface Answer {
   correct: boolean;
   typed?: string;
   viaOptions?: boolean;
+  /** accepted although the spelling was a little off */
+  misspelled?: boolean;
 }
+/** 'random': any studied country, on its continent's map; 'whole': the same on one map of the world */
+export type SessionMode = 'study' | 'random' | 'whole';
 /** fallback: a missed typed answer that goes on as multiple choice (what was typed; '' = 分からない) */
 interface Phase {
   item: QuizItem;
@@ -34,11 +39,13 @@ const dirOf = (i: QuizItem): Direction => (i.kind === 'locate' ? 'locate' : 'rec
 const isTyping = (p: Phase) => p.item.kind === 'recognize' && p.item.typed && p.fallback == null && !p.answer;
 const isChoosing = (p: Phase) => p.item.kind === 'recognize' && (!p.item.typed || p.fallback != null) && !p.answer;
 
-/** `continent` null: every studied continent, one after another. Random study asks about any studied country.
+/** `continent` null: every studied continent, one after another. The random modes ask about any studied country.
  *  `active` false: kept in the background while Settings is open. */
-export function WorldSession({ world, continent, random, active, onExit }: { world: World; continent: string | null; random: boolean; active: boolean; onExit: () => void }) {
+export function WorldSession({ world, continent, mode, active, onExit }: { world: World; continent: string | null; mode: SessionMode; active: boolean; onExit: () => void }) {
   const { settings } = useApp();
   const { progress } = world;
+  const random = mode !== 'study';
+  const whole = mode === 'whole';
   const t = useT();
   const w = useW();
   const phone = usePhone();
@@ -55,6 +62,7 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
   const prev = useRef<Phase | null>(null);
   /** random study: the question that was on screen when an answer was taken back comes next again; and how many
    *  questions in a row came from one continent (the main mode's setting) */
+  // (one map of the world: no staying on a continent)
   const queued = useRef<QuizItem | null>(null);
   const streak = useRef<{ continent: string; n: number } | null>(null);
   const streakBefore = useRef<typeof streak.current>(null);
@@ -69,7 +77,7 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
       let item: QuizItem | null;
       if (random) {
         const s = streak.current;
-        item = queued.current ?? planner.randomNext(Date.now(), s ? (s.n < perContinent ? { stay: s.continent } : { leave: s.continent }) : {});
+        item = queued.current ?? planner.randomNext(Date.now(), whole ? { mix: true } : s ? (s.n < perContinent ? { stay: s.continent } : { leave: s.continent }) : {});
         queued.current = null;
         if (item) {
           const c = world.country(item.unit)!.pref;
@@ -89,12 +97,19 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
       }
       setPhase({ item, shownAt: Date.now() });
     },
-    [planner, progress, random, perContinent, world]
+    [planner, progress, random, whole, perContinent, world]
   );
   // several continents: their maps are fetched ahead, so moving on doesn't wait
   useEffect(() => {
+    if (whole) return;
     for (const c of new Set(planner.units.filter((u) => !random || progress.get(u.code, 'recognize')?.reps).map((u) => u.pref))) void loadContinentMap(c).catch(() => {});
-  }, [planner, progress, random]);
+  }, [planner, progress, random, whole]);
+  // the countries' places on the map of the world
+  const [places, setPlaces] = useState<AtlasDB | null>(null);
+  useEffect(() => {
+    // (if it can't be loaded, the map itself says so)
+    if (whole) loadWholeDb(world).then(setPlaces, () => setPlaces(world.db));
+  }, [whole, world]);
   const started = useRef(false);
   useEffect(() => {
     if (started.current) return;
@@ -103,7 +118,7 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
   }, [advance]);
 
   const answer = useCallback(
-    async (picked: string | null, extra: { typed?: string; viaOptions?: boolean } = {}) => {
+    async (picked: string | null, extra: Omit<Answer, 'picked' | 'correct'> = {}) => {
       if (!phase || phase.answer || phase.item.kind === 'intro' || busy.current) return;
       busy.current = true;
       try {
@@ -194,7 +209,7 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
     return () => window.removeEventListener('keydown', on);
   }, [active]);
 
-  // the continent on screen, in the top bar; in extra study with how much of its daily progress cap is reached
+  // the continent on screen, in the top bar (on the map of the world it would give the answer away); in extra study with how much of its daily progress cap is reached
   const here = phase ? world.country(phase.item.unit)!.pref : null;
   const version = useWorldVersion(world);
   const cap = useMemo(
@@ -202,8 +217,8 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
     [practice, random, here, planner, progress, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
   useEffect(() => {
-    setStudyIndicator(active && here ? { pref: here, random: false, cap, name: continentName(here, ja), capNote: w('capNote') } : null);
-  }, [active, here, cap, ja, w]);
+    setStudyIndicator(active && here ? { pref: here, random: false, cap, name: whole ? w('wholeWorld') : continentName(here, ja), capNote: w('capNote') } : null);
+  }, [active, here, cap, ja, w, whole]);
   useEffect(() => () => setStudyIndicator(null), []);
 
   // study time: only while the window is in use (input within the last two minutes)
@@ -263,14 +278,14 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
         </div>
       </div>
     );
-  if (!phase) return <div className="map-loading">{t('loading')}</div>;
+  if (!phase || (whole && !places)) return <div className="map-loading">{t('loading')}</div>;
   const left = planner.summary();
   const country = world.country(phase.item.unit)!;
   const at = country.pref;
   return (
     <div className={`session world side-${settings.studySide}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`} onMouseDownCapture={phone ? keepFocus : undefined}>
       <div className="session-map">
-        <QuizMap world={world} continent={at} phase={phase} country={country} onPick={(c) => void answer(c)} />
+        <QuizMap world={world} places={places} continent={whole ? WHOLE_WORLD : at} phase={phase} country={whole ? { ...country, label: places!.unit(country.code)!.label } : country} onPick={(c) => void answer(c)} />
       </div>
       <aside className="session-panel">
         <div className="session-panel-body">
@@ -309,7 +324,7 @@ export function WorldSession({ world, continent, random, active, onExit }: { wor
               phase={phase}
               country={country}
               all={world.countries()}
-              onRight={(typed) => void answer(phase.item.unit, { typed })}
+              onRight={(typed, misspelled) => void answer(phase.item.unit, { typed, misspelled })}
               onMiss={toFallback}
               onOption={choose}
               onNext={next}
@@ -363,7 +378,8 @@ const keepFocus = (e: ReactMouseEvent) => {
 /** km as the map's circles count them (111 km to a degree) */
 const mapKm = (km: number) => (km * 111) / KM_PER_DEG;
 
-function QuizMap({ world, continent, phase, country, onPick }: { world: World; continent: string; phase: Phase; country: Country; onPick: (c: string) => void }) {
+/** `places`: where the countries are on the map of the whole world (null on a continent's map) */
+function QuizMap({ world, places, continent, phase, country, onPick }: { world: World; places: AtlasDB | null; continent: string; phase: Phase; country: Country; onPick: (c: string) => void }) {
   const { settings } = useApp();
   const { item, answer } = phase;
   const ja = settings.lang === 'ja';
@@ -385,15 +401,23 @@ function QuizMap({ world, continent, phase, country, onPick }: { world: World; c
   }, [asking, item, country, target]);
   // Tiny countries are treated like Tokyo's islands: a ring marks the one meant, and where several lie close together the
   // map moves to the whole group (so the answer isn't given away), then back for the next ordinary country.
-  const group = useMemo(() => world.groups(continent).find((g) => g.codes.includes(target)) ?? null, [world, continent, target]);
+  // On the map of the whole world only for naming: moving there would show where to look.
+  const group = useMemo(() => {
+    const g = world.groups(country.pref).find((x) => x.codes.includes(target));
+    if (!g || !places) return g ?? null;
+    if (item.kind === 'locate') return null;
+    const at = g.codes.map((c) => places.unit(c)!.label);
+    const xs = at.map((p) => p[0]), ys = at.map((p) => p[1]);
+    return { ...g, box: [Math.min(...xs) - 1, Math.min(...ys) - 1, Math.max(...xs) + 1, Math.max(...ys) + 1] as typeof g.box };
+  }, [world, places, country.pref, target, item.kind]);
   const ring = useMemo(() => (country.tiny && item.kind === 'recognize' ? { lon: country.label[0], lat: country.label[1], rKm: mapKm(Math.max(4, Math.sqrt(country.areaKm2 / Math.PI) * 2.6)) } : null), [country, item.kind]);
   const focus = useMemo(() => {
     const zoom = settings.reviewAutoZoom && !asking;
     if (group && !zoom) return { codes: [] as string[], boxes: [group.box], key: 'group' + group.id + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 14 };
     if (!zoom) return { codes: [] as string[], key: 'all' + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 1 };
     const others = item.kind === 'locate' ? (answer?.picked && !answer.correct ? [answer.picked] : []) : country.neighbors;
-    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: country.tiny ? 14 : 5 };
-  }, [settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group]);
+    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: continent === WHOLE_WORLD ? (country.tiny ? 40 : 12) : country.tiny ? 14 : 5 };
+  }, [continent, settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group]);
   // once the answer is out, only that country is named
   const named = !!answer || item.kind === 'intro';
   const labelFor = useCallback((c: string) => (c === target ? { text: ja ? country.name : country.en, lon: country.label[0], lat: country.label[1] } : null), [target, country, ja]);
@@ -459,7 +483,7 @@ function Question({ world, area, phase, country, phone, onChoose, onGiveUp, onNe
               {settings.showEnglish && <span className="pres-kind">{other}</span>}
             </div>
             <div className="pres-sub">
-              <span className="pres-yours">{yours ? `${t('yourAnswer')}: ${yours}` : sub}</span>
+              <span className="pres-yours">{yours ? `${t('yourAnswer')}: ${yours}` : answer?.misspelled ? w('misspelled', { s: answer.typed! }) : sub}</span>
               {answer && undoBtn}
             </div>
           </div>
@@ -548,6 +572,7 @@ function Question({ world, area, phase, country, phone, onChoose, onGiveUp, onNe
             {undoBtn}
           </div>
           {answer.correct && answer.viaOptions && <div className="muted small fb-via">{t('fallbackCorrect')}</div>}
+          {answer.misspelled && <div className="muted small fb-via">{w('misspelled', { s: answer.typed! })}</div>}
           {yours && (
             <div className="fb-yours">
               {t('yourAnswer')}: <span className="place-name">{yours}</span>
@@ -565,7 +590,7 @@ function Question({ world, area, phase, country, phone, onChoose, onGiveUp, onNe
  * The typed answer. On phones it stays for the whole session: out of sight but focused on other questions, so the
  * keyboard stays up between questions until the user closes it (as in the main mode).
  */
-function AnswerBox({ phase, country, all, onRight, onMiss, onOption, onNext }: { phase: Phase; country: Country; all: Country[]; onRight: (typed: string) => void; onMiss: (typed: string) => void; onOption: (c: string) => void; onNext: () => void }) {
+function AnswerBox({ phase, country, all, onRight, onMiss, onOption, onNext }: { phase: Phase; country: Country; all: Country[]; onRight: (typed: string, misspelled?: boolean) => void; onMiss: (typed: string) => void; onOption: (c: string) => void; onNext: () => void }) {
   const t = useT();
   const w = useW();
   const { settings } = useApp();
@@ -589,6 +614,7 @@ function AnswerBox({ phase, country, all, onRight, onMiss, onOption, onNext }: {
     if (!typing || !text.trim()) return;
     const v = judgeCountry(text, country, all);
     if (v === 'correct') return onRight(text);
+    if (settings.worldSpelling && isMisspelling(text, country, all)) return onRight(text.trim(), true);
     // one letter off: a second try, keeping the text for a quick fix
     if (v === 'close' && !close) {
       setClose(true);

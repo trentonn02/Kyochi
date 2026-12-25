@@ -194,3 +194,16 @@
     min-height: min(52vw, 70vh);
   }
 }
+.study-lobby.world .whole-btn svg {
+  vertical-align: -2px;
+}
+/* phones: a name of two words ("Whole world", "North America") stands on two lines, leaving room for the tabs */
+@media (max-width: 720px) {
+  .nav-now-pref.world:lang(en) {
+    width: min-content;
+    font-size: 14px;
+    line-height: 1.15;
+    letter-spacing: 0.04em;
+    white-space: normal;
+  }
+}

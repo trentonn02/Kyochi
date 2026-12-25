@@ -9,7 +9,7 @@ import { dailyCapProgress, Planner } from '../quiz/planner';
 import { DEFAULT_SETTINGS } from '../settings/settings';
 import { DEFAULT_OPTIONS } from '../srs/scheduler';
 import { getAllCards, getAllLogs } from '../storage/store';
-import { judgeCountry, normName } from './answer';
+import { isMisspelling, judgeCountry, normName } from './answer';
 import { CONTINENTS, studiedContinents, type Country } from './data';
 import { WorldProgress } from './progress';
 import { WorldStore } from './store';
@@ -35,7 +35,21 @@ describe('country names', () => {
       }
   });
   it('accepts Japanese and English spellings', () => {
-    for (const [s, c] of [['えじぷと', 'EGY'], ['カーボ・ヴェルデ', 'CPV'], ['Ivory coast', 'CIV'], ["cote d'ivoire", 'CIV'], ['The Gambia', 'GMB'], ['みなみあふりか', 'ZAF'], ['sao tome & principe', 'STP'], ['guinea bissau', 'GNB']]) expect(judge(s, c), s).toBe('correct');
+    for (const [s, c] of [['えじぷと', 'EGY'], ['カーボ・ヴェルデ', 'CPV'], ['Ivory coast', 'CIV'], ["cote d'ivoire", 'CIV'], ['The Gambia', 'GMB'], ['みなみあふりか', 'ZAF'], ['sao tome & principe', 'STP'], ['guinea bissau', 'GNB'], ['Sao Tome and Principe', 'STP'], ['Cote dIvoire', 'CIV'], ['Turkiye', 'TUR'], ['timor leste', 'TLS']]) expect(judge(s, c), s).toBe('correct');
+  });
+  it('needs no special characters for any name', () => {
+    for (const c of quiz)
+      for (const f of [c.en, ...c.alt].filter((n) => /^[a-z]/i.test(n))) {
+        const plain = f.normalize('NFD').replace(/&/g, 'and').replace(/[^a-z ]/gi, '');
+        expect(judge(plain, c.code), plain).toBe('correct');
+      }
+  });
+  it('recognizes misspellings that can only mean one country (optional setting)', () => {
+    const ok = (s: string, code: string) => isMisspelling(s, by(code), quiz);
+    for (const [s, c] of [['lichtenstien', 'LIE'], ['Lichtenstein', 'LIE'], ['Kirgistan', 'KGZ'], ['Kazakstan', 'KAZ'], ['Phillipines', 'PHL'], ['Morroco', 'MAR'], ['Columbia', 'COL'], ['Equador', 'ECU'], ['Azerbijan', 'AZE'], ['Mauritainia', 'MRT'], ['Egipt', 'EGY'], ['Lybia', 'LBY'], ['sao tomey and principe', 'STP'], ['Madagasgar', 'MDG'], ['Venezuala', 'VEN'], ['エチオビア', 'ETH'], ['リヒテンシタイン', 'LIE']]) expect(ok(s, c), s).toBe(true);
+    for (const [s, c] of [['Nigera', 'NGA'], ['Nigera', 'NER'], ['North Sudan', 'SDS'], ['West Timor', 'TLS'], ['Siberia', 'SRB'], ['England', 'FIN'], ['Persia', 'RUS'], ['Iberia', 'LBR'], ['Tasmania', 'TZA'], ['Korea', 'KOR'], ['スロベキア', 'SVN'], ['Java', 'CUB'], ['', 'FRA'], ['x', 'FRA'], ['Europe', 'PER']]) expect(ok(s, c), s).toBe(false);
+    // no country's name is ever a misspelling of another's
+    for (const c of quiz) for (const o of quiz) if (o !== c) for (const n of [o.name, o.en]) expect(isMisspelling(n, c, quiz), `${n} for ${c.en}`).toBe(false);
   });
   it('gives a near miss a second try, but never for another country', () => {
     expect(judge('エチオビア', 'ETH')).toBe('close');
@@ -121,6 +135,17 @@ describe('the whole world', () => {
     while (dailyCapProgress(units, p, now) < 1 && n++ < 20) for (const u of units) await p.answer(u.code, 'recognize', 3, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now + n * 1000);
     expect(dailyCapProgress(units, p, now)).toBe(1);
     expect(n).toBeGreaterThan(1);
+  });
+  it('whole world study asks about every studied country and no other, without repeating a missed one', async () => {
+    const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('whole-world-test'));
+    const now = Date.now();
+    const codes = ['FRA', 'JPN', 'BRA', 'AUS', 'EGY', 'USA', 'VAT', 'KEN'];
+    for (const c of codes) for (let i = 0; i < 5; i++) await p.answer(c, 'recognize', 3, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now - (40 - i * 9) * 86_400_000);
+    await p.answer('FRA', 'recognize', 1, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now); // the only one that can still grow
+    const planner = new Planner(db, { type: 'japan' }, settings, p, 1);
+    const asked = Array.from({ length: 80 }, () => planner.randomNext(now, { mix: true })!.unit);
+    expect([...new Set(asked)].sort()).toEqual([...codes].sort());
+    asked.forEach((c, i) => i && expect(c).not.toBe(asked[i - 1]));
   });
   it('keeps asking until the cap even with a single studied country', async () => {
     const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('one-country-test'));

@@ -58,6 +58,8 @@ export interface RandomOpts {
   leave?: string;
   /** question formats switched off: 'choice' (pick the name from options), 'typed' (type the name), 'locate' (find it on the map) */
   formatsOff?: Set<RandomFormat>;
+  /** when every place that can still grow was just shown, ask about another studied place instead of repeating one */
+  mix?: boolean;
 }
 export type RandomFormat = 'choice' | 'typed' | 'locate';
 export const RANDOM_FORMATS: RandomFormat[] = ['choice', 'typed', 'locate'];
@@ -273,9 +275,11 @@ export class Planner {
     const growing = pool.filter((u) => growDirs(u.code).length > 0);
     const base = growing.length ? growing : pool;
     const fresh = base.filter((u) => !this.recent.includes(u.code));
-    const from = fresh.length ? fresh : base;
+    const others = !fresh.length && opts.mix ? pool.filter((u) => !this.recent.includes(u.code)) : [];
+    const from = fresh.length ? fresh : others.length ? others : base;
     const u = from[Math.floor(this.rng() * from.length)];
-    const dirs = growing.length ? growDirs(u.code) : (['recognize', 'locate'] as Direction[]).filter((d) => okDir(d) && (this.cards.get(u.code, d)?.reps ?? 0) > 0);
+    const grow = growDirs(u.code);
+    const dirs = grow.length ? grow : (['recognize', 'locate'] as Direction[]).filter((d) => okDir(d) && (this.cards.get(u.code, d)?.reps ?? 0) > 0);
     const dir = dirs[Math.floor(this.rng() * dirs.length)] ?? 'recognize';
     const item = this.make(u.code, dir, now);
     // naming: the place's own format (options until it's well known, then typing) unless that one is switched off

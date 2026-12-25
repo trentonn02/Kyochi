@@ -250,7 +250,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
       </a>
       {indPref && (
         <div className="nav-now" aria-live="polite">
-          <span className="nav-now-pref" lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
+          <span className={`nav-now-pref${ind!.name ? ' world' : ''}`} lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
           {ind!.random && <RandomControls />}
           {ind!.cap != null && (
             <span className="nav-now-cap" tabIndex={0} aria-describedby="nav-cap-tip">

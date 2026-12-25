@@ -12,14 +12,19 @@ Learning the countries of the six continents, kept apart from the Japanese mode.
   own daily allowance. A continent can have its own review settings (`prefReview`, keyed by continent) and be set aside
   (`worldOff`). Without settings of its own it follows the main mode's defaults.
 
+- **Three kinds of session** (`SessionMode`): the course, random study on each continent's map, and "Whole world", random
+  study on the single world map. Reviews and time always count for the country's own continent.
+- **Typed names** (`answer.ts`) ignore accents, punctuation and capitals. With `worldSpelling` on, a misspelling that can
+  only mean the right country counts as correct too.
+
 ## Map data
 
 `node scripts/world/build-world.mjs` builds `public/data/world`. `names.mjs` holds the names and decides which countries
 are asked and on which continent. Each continent is stored already projected (equal-area) as flat "map degrees" of 500 km,
 so distances on these maps go through `KM_PER_DEG`, and labels and boxes are not real longitudes and latitudes.
 
-`world.json` / `world.topo.json` hold every country on one map (Equal Earth projection), shown on the progress screen for
-the whole world. Its labels and boxes differ from the continents', so it has a database of its own (`loadWholeDb`).
+`world.json` / `world.topo.json` hold every country on one map (Equal Earth projection), shown on the progress screen and
+in Whole world study. Its labels and boxes differ from the continents', so it has a database of its own (`loadWholeDb`).
 
 **Tiny countries** (`tiny`: under 1000 km², or under 6000 km² without a land neighbor) work like Tokyo's islands: true place,
 a circle to see and tap, a ring in name questions, and the setting `worldTiny` to leave them out. Where many lie close
@@ -30,10 +35,10 @@ together (`groups` in the build script: Europe's microstates, the Lesser Antille
 Delete `src/world`, `scripts/world` and `public/data/world`, then remove what the type checker reports:
 
 - `app/App.tsx`: the `WorldRoute` block, `keepWorld`, and `world` in `Nav` (active tab, back button, name in the bar)
-- `app/studyIndicator.ts`: `name` and `capNote`
+- `app/studyIndicator.ts`: `name` and `capNote` (and the `world` class in `Nav`)
 - `app/context.tsx`: the `world` route
 - `views/StudyView.tsx`: `<WorldSwitch />` · `views/StatsView.tsx`: `<WorldStatsButton />`
-- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`
+- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`, `worldSpelling`
 - `views/SettingsView.tsx`: `worldStore.erase()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
 
 `Ctx` in `context.tsx` and a few parts of `StatsView.tsx` are exported for world mode; those exports are harmless.

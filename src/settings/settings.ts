@@ -129,6 +129,8 @@ export interface Settings {
   worldTiny: boolean;
   /** world mode: continents set aside (all are studied otherwise) */
   worldOff: string[];
+  /** world mode: a typed name that is misspelled but clearly means the right country counts as correct */
+  worldSpelling: boolean;
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -286,6 +288,7 @@ export const DEFAULT_SETTINGS: Settings = {
   worldMode: true,
   worldTiny: true,
   worldOff: [],
+  worldSpelling: false,
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',

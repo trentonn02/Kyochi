@@ -10,6 +10,8 @@ const S = {
   toStudy: ['世界の学習', 'Study'],
   toJapanStats: ['日本の記録に戻る', 'Back to Japan'],
   wholeWorld: ['世界全体', 'Whole world'],
+  allContinents: ['すべての大陸', 'All continents'],
+  wholeNote: ['世界全体の地図で、学習済みの国（{n}か国）からランダムに出題します。結果はそれぞれの大陸の記録に入ります。', 'One map of the whole world, with random questions from every country you have studied ({n}). Results count toward each country’s continent.'],
   capNote: ['この大陸で、今日これ以上段階が上がらない国の割合です。練習段階を終えた国が追加練習で上がるのは1日1回までです。100%になると、今日の追加練習では上達しません（復習としては記録されます）。', 'The share of studied countries on this continent that can’t level up any more today. Each learned country can level up once a day from extra practice. At 100%, more practice today won’t raise levels (answers are still recorded).'],
   aside: ['学習対象外', 'Set aside'],
   tiers: ['大陸のランク', 'Continent tiers'],
@@ -31,6 +33,9 @@ const S = {
   zoomTiny: ['小さな国を拡大', 'Zoom in on the small countries'],
   zoomBack: ['大陸全体に戻る', 'Back to the whole continent'],
   tinySetting: ['とても小さな国（バチカン、小さな島国など）を含める', 'Include very small countries (Vatican City, small island countries)'],
+  spellingSetting: ['つづりの間違いを許容する', 'Accept misspelled names'],
+  spellingNote: ['国名の入力で、つづりが少し違っていても、どの国のことか明らかなら正解にします（例：「lichtenstien」→ Liechtenstein）。ほかの国の名前にも近いときは正解になりません。', 'When typing a country’s name, a misspelling counts as correct if it’s clear which country you meant (e.g. “lichtenstien” for Liechtenstein). It doesn’t if it’s just as close to another country’s name.'],
+  misspelled: ['入力：{s}（つづりが少し違います）', 'You typed “{s}”: close enough'],
   setting: ['世界モードを表示', 'Show world mode'],
   settingNote: [
     '学習画面と記録画面に、世界の国を覚える「世界モード」への切り替えを表示します。日本の記録とは完全に別に保存され、オフにしても消えません。サインインしていれば、ほかの端末とも同期されます（書き出し・読み込みの対象には、まだ含まれません）。地図：Natural Earth',

@@ -12,9 +12,9 @@ import { metalTier } from '../srs/tiers';
 import type { ReviewLog } from '../srs/types';
 import { dueByDay, reviewsByDay } from '../stats/stats';
 import { CONTINENTS, continentName, studiedContinents, type ContinentId, type World } from './data';
-import { WorldSwitch } from './entry';
+import { GlobeIcon, WorldSwitch } from './entry';
 import { useW } from './strings';
-import { WorldSession } from './WorldSession';
+import { WorldSession, type SessionMode } from './WorldSession';
 
 /** The main mode's question picker on world mode's places and progress: one continent, or every country (null). Continents
  *  stand in for prefectures, with their own daily allowance and review settings. */
@@ -33,22 +33,22 @@ export const worldMastery = (world: World, continent: string | null, tiny: boole
 export function WorldStudy({ world, active }: { world: World; active: boolean }) {
   // null: the whole world, like every active prefecture in the main mode
   const [continent, setContinent] = useState<ContinentId | null>(null);
-  const [running, setRunning] = useState<null | 'study' | 'random'>(null);
-  if (running) return <WorldSession world={world} continent={continent} random={running === 'random'} active={active} onExit={() => setRunning(null)} />;
+  const [running, setRunning] = useState<null | SessionMode>(null);
+  if (running) return <WorldSession world={world} continent={continent} mode={running} active={active} onExit={() => setRunning(null)} />;
   return <Lobby world={world} continent={continent} onContinent={setContinent} onStart={setRunning} />;
 }
 
-function Lobby({ world, continent, onContinent, onStart }: { world: World; continent: ContinentId | null; onContinent: (c: ContinentId | null) => void; onStart: (m: 'study' | 'random') => void }) {
+function Lobby({ world, continent, onContinent, onStart }: { world: World; continent: ContinentId | null; onContinent: (c: ContinentId | null) => void; onStart: (m: SessionMode) => void }) {
   const app = useApp();
   const { settings } = app;
   const t = useT();
   const w = useW();
   const ja = settings.lang === 'ja';
-  const areaName = continent ? continentName(continent, ja) : w('wholeWorld');
+  const areaName = continent ? continentName(continent, ja) : w('allContinents');
   const version = useWorldVersion(world);
   const planner = useMemo(() => worldSource(world, continent, settings), [world, continent, settings]);
   const s = planner.summary();
-  // random study: any studied country, whatever is chosen here (as in the main mode)
+  // random study, on each continent's map or on the whole world's: any studied country, whatever is chosen here (as in the main mode)
   const studied = worldPlanner(world, null, settings, 1).studied().length;
   const mastery = worldMastery(world, continent, settings.worldTiny);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
@@ -121,6 +121,12 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
           </button>
           <button className="btn big random-btn" onClick={() => onStart('random')} disabled={!studied} title={studied ? w('randomNote', { n: studied }) : w('randomEmpty')}>
             <span aria-hidden>⤨</span> {t('randomStudy')}
+          </button>
+          <button className="btn big random-btn whole-btn" onClick={() => onStart('whole')} disabled={!studied} title={studied ? w('wholeNote', { n: studied }) : w('randomEmpty')}>
+            <span>
+              <GlobeIcon size={17} />
+            </span>{' '}
+            {w('wholeWorld')}
           </button>
         </div>
         <section className="lobby-heatmap">

@@ -143,6 +143,10 @@ export function SettingsView() {
             <Row label={w('tinySetting')}>
               <Toggle on={settings.worldTiny} onChange={(v) => set('worldTiny', v)} />
             </Row>
+            <Row label={w('spellingSetting')}>
+              <Toggle on={settings.worldSpelling} onChange={(v) => set('worldSpelling', v)} />
+            </Row>
+            <p className="muted small">{w('spellingNote')}</p>
             <p className="muted small">{w('settingNote')}</p>
           </Group>
 
