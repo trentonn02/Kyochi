@@ -144,6 +144,10 @@ export function SettingsView() {
             <Row label={w('tinySetting')}>
               <Toggle on={settings.worldTiny} onChange={(v) => set('worldTiny', v)} />
             </Row>
+            <Row label={w('projection')}>
+              <Seg value={settings.worldProjection} options={[['equal', w('equalArea')], ['mercator', w('mercator')]]} onChange={(v) => set('worldProjection', v)} />
+            </Row>
+            <p className="muted small">{w('projectionNote')}</p>
             <Row label={w('spellingSetting')}>
               <Toggle on={settings.worldSpelling} onChange={(v) => set('worldSpelling', v)} />
             </Row>

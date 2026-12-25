@@ -2,7 +2,8 @@
 // accents and capitals are handled when the answer is judged (src/world/answer.ts), so they aren't listed here.
 //
 // This list also decides what is asked: the UN's 193 members, its two observers (Vatican City, Palestine), and Kosovo,
-// Taiwan, the Cook Islands and Niue. Continents follow the UN's regions (Turkey, Cyprus and the Caucasus: Asia).
+// Taiwan, the Cook Islands and Niue; also Greenland (part of Denmark, on the North American continent).
+// Continents follow the UN's regions (Turkey, Cyprus and the Caucasus: Asia).
 const n = (ja, en, ...alt) => ({ ja, en, alt });
 const africa = {
   // Northern Africa
@@ -178,6 +179,7 @@ const europe = {
 const northAmerica = {
   // Northern America
   CAN: n('カナダ', 'Canada'),
+  GRL: n('グリーンランド', 'Greenland', 'グリーンランド自治領', 'Kalaallit Nunaat'),
   USA: n('アメリカ', 'United States', 'アメリカ合衆国', 'アメリカがっしゅうこく', '米国', 'べいこく', 'USA', 'US', 'United States of America', 'America'),
   // Central America
   BLZ: n('ベリーズ', 'Belize'),

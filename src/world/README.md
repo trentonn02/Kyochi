@@ -22,7 +22,11 @@ Learning the countries of the six continents, kept apart from the Japanese mode.
 
 `node scripts/world/build-world.mjs` builds `public/data/world`. `names.mjs` holds the names and decides which countries
 are asked and on which continent. Each continent is stored already projected (equal-area) as flat "map degrees" of 500 km,
-so distances on these maps go through `KM_PER_DEG`, and labels and boxes are not real longitudes and latitudes.
+so labels and boxes are not real longitudes and latitudes.
+
+**Projection** (`worldProjection`): equal-area by default. For Mercator, `loadMap` turns the same data back into real
+coordinates in the app (`projection.ts`, `toMercator`); there are no extra files. A map's own labels, boxes and groups are
+in its `PlacedMap`, and distances on it go through `kmPerUnit`, `moved` and `circleKm`.
 
 `world.json` / `world.topo.json` hold every country on one map (Equal Earth projection), shown on the progress screen and
 in Whole world study. Its labels and boxes differ from the continents', so it has a database of its own (`loadWholeDb`).
@@ -39,7 +43,7 @@ Delete `src/world`, `scripts/world` and `public/data/world`, then remove what th
 - `app/studyIndicator.ts`: `name` and `capNote` (and the `world` class in `Nav`)
 - `app/context.tsx`: the `world` route
 - `views/StudyView.tsx`: `<WorldSwitch />` · `views/StatsView.tsx`: `<WorldStatsButton />`
-- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`, `worldSpelling`
+- `views/SettingsView.tsx`: the world mode group · `settings/settings.ts`: `worldMode`, `worldTiny`, `worldOff`, `worldSpelling`, `worldProjection`
 - `views/SettingsView.tsx`: `worldStore.erase()`, `backup()`, `restore()` and `resyncAll()` · `sync/sync.ts`: the world step in `syncNow` and `eraseCloudProgress`
 
 `Ctx` in `context.tsx` and a few parts of `StatsView.tsx` are exported for world mode; those exports are harmless.

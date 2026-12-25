@@ -19,7 +19,7 @@ import { NAMES } from './names.mjs';
 process.chdir(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'));
 const SRC = 'data/raw/natural-earth/ne_10m_admin_0_countries_jpn.shp';
 const OUT = 'public/data/world';
-const KM_PER_DEG = 500; // keep in step with src/world/data.ts
+const KM_PER_DEG = 500; // keep in step with src/world/projection.ts (the centers below too)
 const RAD = Math.PI / 180;
 
 /**

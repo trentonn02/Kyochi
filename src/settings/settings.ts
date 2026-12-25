@@ -131,6 +131,8 @@ export interface Settings {
   worldOff: string[];
   /** world mode: a typed name that is misspelled but clearly means the right country counts as correct */
   worldSpelling: boolean;
+  /** world mode: how the maps are drawn — sizes compared truly, or Mercator (larger away from the equator) */
+  worldProjection: 'equal' | 'mercator';
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -289,6 +291,7 @@ export const DEFAULT_SETTINGS: Settings = {
   worldTiny: true,
   worldOff: [],
   worldSpelling: false,
+  worldProjection: 'equal',
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',
@@ -408,6 +411,7 @@ function merge(s: Partial<Settings>): Settings {
     savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
     worldOff: Array.isArray(s.worldOff) ? s.worldOff.filter((c) => typeof c === 'string') : [],
+    worldProjection: s.worldProjection === 'mercator' ? 'mercator' : 'equal',
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
     travelColors: { ...DEFAULT_TRAVEL_COLORS, ...(s.travelColors && typeof s.travelColors === 'object' ? s.travelColors : {}) },

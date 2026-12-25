@@ -12,12 +12,12 @@ import { reviewFor } from '../settings/settings';
 import { play } from '../sound/sound';
 import { DEFAULT_OPTIONS, gradeAnswer } from '../srs/scheduler';
 import type { Direction } from '../srs/types';
-import type { AtlasDB } from '../data/db';
 import { isMisspelling, judgeCountry } from './answer';
-import { continentName, KM_PER_DEG, loadContinentMap, loadWholeDb, WHOLE_WORLD, type Country, type World } from './data';
+import { continentName, loadMap, WHOLE_WORLD, type Country, type PlacedMap, type World } from './data';
+import { circleKm, kmPerUnit, longSide, moved, padded, type Box } from './projection';
 import { subregionName, useW } from './strings';
 import { Stat, useWorldVersion, worldPlanner, worldSource } from './WorldStudy';
-import { WorldMap } from './WorldMap';
+import { useWorldMap, WorldMap } from './WorldMap';
 
 interface Answer {
   picked: string | null;
@@ -106,14 +106,8 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
   // several continents: their maps are fetched ahead, so moving on doesn't wait
   useEffect(() => {
     if (whole) return;
-    for (const c of new Set(planner.units.filter((u) => !random || progress.get(u.code, 'recognize')?.reps).map((u) => u.pref))) void loadContinentMap(c).catch(() => {});
-  }, [planner, progress, random, whole]);
-  // the countries' places on the map of the world
-  const [places, setPlaces] = useState<AtlasDB | null>(null);
-  useEffect(() => {
-    // (if it can't be loaded, the map itself says so)
-    if (whole) loadWholeDb(world).then(setPlaces, () => setPlaces(world.db));
-  }, [whole, world]);
+    for (const c of new Set(planner.units.filter((u) => !random || progress.get(u.code, 'recognize')?.reps).map((u) => u.pref))) void loadMap(world, c, settings.worldProjection).catch(() => {});
+  }, [world, planner, progress, random, whole, settings.worldProjection]);
   const started = useRef(false);
   useEffect(() => {
     if (started.current) return;
@@ -282,14 +276,14 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
         </div>
       </div>
     );
-  if (!phase || (whole && !places)) return <div className="map-loading">{t('loading')}</div>;
+  if (!phase) return <div className="map-loading">{t('loading')}</div>;
   const left = planner.summary();
   const country = world.country(phase.item.unit)!;
   const at = country.pref;
   return (
     <div ref={card.hostRef} className={`session world side-${settings.studySide}${card.floating ? ' floating' : ''}${card.custom ? ' custom-box' : ''}${phase.answer ? ' answered' : ''}${phone ? ' phone' : ''}`} onMouseDownCapture={phone ? keepFocus : undefined}>
       <div className="session-map">
-        <QuizMap world={world} places={places} continent={whole ? WHOLE_WORLD : at} phase={phase} located={located.shownAt === phase.shownAt ? located.n : 0} country={whole ? { ...country, label: places!.unit(country.code)!.label } : country} onPick={(c) => void answer(c)} />
+        <QuizMap world={world} continent={whole ? WHOLE_WORLD : at} phase={phase} located={located.shownAt === phase.shownAt ? located.n : 0} country={country} onPick={(c) => void answer(c)} />
       </div>
       <aside className="session-panel" ref={card.panelRef} style={card.style}>
         <FloatGrip card={card} />
@@ -384,11 +378,27 @@ const keepFocus = (e: ReactMouseEvent) => {
   if (!(e.target as HTMLElement).closest('input')) e.preventDefault();
 };
 
-/** km as the map's circles count them (111 km to a degree) */
-const mapKm = (km: number) => (km * 111) / KM_PER_DEG;
-
-/** `located`: how often the location button was pressed for this question. `places`: where the countries are on the map of the whole world (null on a continent's map) */
-function QuizMap({ world, places, continent, phase, located, country, onPick }: { world: World; places: AtlasDB | null; continent: string; phase: Phase; located: number; country: Country; onPick: (c: string) => void }) {
+interface QuizMapProps {
+  world: World;
+  /** or WHOLE_WORLD */
+  continent: string;
+  phase: Phase;
+  /** how often the location button was pressed for this question */
+  located: number;
+  country: Country;
+  onPick: (c: string) => void;
+}
+function QuizMap(p: QuizMapProps) {
+  const t = useT();
+  const { map, failed } = useWorldMap(p.world, p.continent);
+  if (!map) return <div className="map-loading">{failed ? t('loadFailed') : t('loading')}</div>;
+  return <PlacedQuizMap {...p} map={map} />;
+}
+function PlacedQuizMap({ world, continent, phase, located, country, onPick, map }: QuizMapProps & { map: PlacedMap }) {
+  const whole = continent === WHOLE_WORLD;
+  const { projection } = map;
+  /** where the country is on this map */
+  const { label, bbox } = map.db.unit(country.code)!;
   const { settings } = useApp();
   const { item, answer } = phase;
   const ja = settings.lang === 'ja';
@@ -405,37 +415,36 @@ function QuizMap({ world, places, continent, phase, located, country, onPick }: 
     if (!asking || !item.guided) return null;
     const rKm = country.tiny ? 220 : Math.min(1500, Math.max(350, Math.sqrt(country.areaKm2) * 1.1));
     const a = ([...target].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 0) % 360) * (Math.PI / 180);
-    const d = (rKm * 0.4) / KM_PER_DEG;
-    return { lon: country.label[0] + Math.cos(a) * d, lat: country.label[1] + Math.sin(a) * d, rKm: mapKm(rKm) };
-  }, [asking, item, country, target]);
+    const [lon, lat] = moved(projection, label, Math.cos(a) * rKm * 0.4, Math.sin(a) * rKm * 0.4);
+    return { lon, lat, rKm: circleKm(projection, [lon, lat], rKm) };
+  }, [asking, item, country, target, projection, label]);
   // Tiny countries are treated like Tokyo's islands: a ring marks the one meant, and where several lie close together the
   // map moves to the whole group (so the answer isn't given away), then back for the next ordinary country.
   // On the map of the whole world only for naming: moving there would show where to look.
   const group = useMemo(() => {
+    if (!whole) return map.groups.find((x) => x.codes.includes(target)) ?? null;
     const g = world.groups(country.pref).find((x) => x.codes.includes(target));
-    if (!g || !places) return g ?? null;
-    if (item.kind === 'locate') return null;
-    const at = g.codes.map((c) => places.unit(c)!.label);
+    if (!g || item.kind === 'locate') return null;
+    const at = g.codes.map((c) => map.db.unit(c)!.label);
     const xs = at.map((p) => p[0]), ys = at.map((p) => p[1]);
-    return { ...g, box: [Math.min(...xs) - 1, Math.min(...ys) - 1, Math.max(...xs) + 1, Math.max(...ys) + 1] as typeof g.box };
-  }, [world, places, country.pref, target, item.kind]);
-  const ring = useMemo(() => (country.tiny && item.kind === 'recognize' ? { lon: country.label[0], lat: country.label[1], rKm: mapKm(Math.max(4, Math.sqrt(country.areaKm2 / Math.PI) * 2.6)) } : null), [country, item.kind]);
+    return { ...g, box: padded([Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], 500 / kmPerUnit(projection, ys[0])) };
+  }, [world, whole, map, projection, country.pref, target, item.kind]);
+  const ring = useMemo(() => (country.tiny && item.kind === 'recognize' ? { lon: label[0], lat: label[1], rKm: circleKm(projection, label, Math.max(4, Math.sqrt(country.areaKm2 / Math.PI) * 2.6)) } : null), [country, item.kind, projection, label]);
   const focus = useMemo(() => {
-    // the location button: the country with some of its surroundings, whatever its size
-    if (located && places) {
-      const [x0, y0, x1, y1] = places.unit(target)!.bbox;
-      const m = Math.max(x1 - x0, y1 - y0) * 1.25;
-      return { codes: [] as string[], boxes: [[x0 - m, y0 - m, x1 + m, y1 + m] as [number, number, number, number]], key: `located${phase.shownAt}-${located}`, maxZoom: 40 };
+    // the location button: the country with some of its surroundings, whatever its size (less of them around a huge one)
+    if (located) {
+      const b = bbox as Box;
+      return { codes: [] as string[], boxes: [padded(b, Math.min(longSide(b) * 1.25, projection === 'mercator' ? 25 : 5))], key: `located${phase.shownAt}-${located}`, maxZoom: 40 };
     }
     const zoom = settings.reviewAutoZoom && !asking;
     if (group && !zoom) return { codes: [] as string[], boxes: [group.box], key: 'group' + group.id + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 14 };
     if (!zoom) return { codes: [] as string[], key: 'all' + (settings.reviewAutoZoom ? phase.shownAt : ''), maxZoom: 1 };
     const others = item.kind === 'locate' ? (answer?.picked && !answer.correct ? [answer.picked] : []) : country.neighbors;
-    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: continent === WHOLE_WORLD ? (country.tiny ? 40 : 12) : country.tiny ? 14 : 5 };
-  }, [continent, settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group, located, places]);
+    return { codes: [target, ...others], key: `${item.kind}${phase.shownAt}`, maxZoom: whole ? (country.tiny ? 40 : 12) : country.tiny ? 14 : 5 };
+  }, [whole, settings.reviewAutoZoom, asking, phase.shownAt, item, answer, country, target, group, located, bbox, projection]);
   // once the answer is out, only that country is named
   const named = !!answer || item.kind === 'intro';
-  const labelFor = useCallback((c: string) => (c === target ? { text: ja ? country.name : country.en, lon: country.label[0], lat: country.label[1] } : null), [target, country, ja]);
+  const labelFor = useCallback((c: string) => (c === target ? { text: ja ? country.name : country.en, lon: label[0], lat: label[1] } : null), [target, country, ja, label]);
   return (
     <WorldMap
       world={world}

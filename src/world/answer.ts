@@ -48,7 +48,7 @@ const forms = (c: Country) => [c.name, c.en, ...c.alt].map(normName);
 const AMBIGUOUS = ['コンゴ', 'Congo', 'ドミニカ', 'Dominican', '朝鮮', 'Korea', 'コリア'].map(normName);
 
 /** real places that are not a misspelling of the country they look like (Serbia, Finland, Tanzania, …) */
-const OTHER_PLACES = ['Siberia', 'シベリア', 'England', 'Lapland', 'Greenland', 'Tasmania', 'Chechnya', 'Polynesia', 'Melanesia', 'Persia', 'Prussia', 'Iberia'].map(normName);
+const OTHER_PLACES = ['Siberia', 'シベリア', 'England', 'Lapland', 'Tasmania', 'Chechnya', 'Polynesia', 'Melanesia', 'Persia', 'Prussia', 'Iberia'].map(normName);
 const DIRECTIONS = ['north', 'south', 'east', 'west', '北', '南', '東', '西'];
 /** how many mistakes a name of this length may have */
 const allowance = (n: number, latin: boolean) => (latin ? (n < 4 ? 0 : n < 6 ? 1 : n < 9 ? 2 : n < 13 ? 3 : 4) : n < 3 ? 0 : n < 7 ? 1 : 2);

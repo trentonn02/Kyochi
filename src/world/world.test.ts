@@ -10,11 +10,12 @@ import { DEFAULT_SETTINGS } from '../settings/settings';
 import { DEFAULT_OPTIONS } from '../srs/scheduler';
 import { getAllCards, getAllLogs } from '../storage/store';
 import { isMisspelling, judgeCountry, normName } from './answer';
-import { CONTINENTS, studiedContinents, type Country } from './data';
+import { CONTINENTS, studiedContinents, toMercator, WHOLE_WORLD, type Country, type PlacedMap } from './data';
+import { circleKm, moved, padded, toPlane } from './projection';
 import { WorldProgress } from './progress';
 import { WorldStore } from './store';
 
-const COUNTS = { africa: 54, asia: 49, europe: 45, 'north-america': 23, 'south-america': 12, oceania: 16 };
+const COUNTS = { africa: 54, asia: 49, europe: 45, 'north-america': 24, 'south-america': 12, oceania: 16 };
 const files = Object.keys(COUNTS).map((id) => ({ id, ...JSON.parse(fs.readFileSync(`public/data/world/${id}.json`, 'utf8')) }));
 const raw = files.flatMap((f) => f.countries.map((r: any) => ({ ...r, pref: f.id }))) as any[];
 const all = raw.map((r) => ({ ...r, name: r.ja ?? r.code, fullName: r.ja ?? r.code, en: r.en ?? r.code, parent: null, kind: !r.quiz ? 'unassigned' : r.tiny ? 'town' : 'city' })) as Country[];
@@ -25,7 +26,7 @@ const judge = (s: string, code: string) => judgeCountry(s, by(code), quiz);
 describe('country names', () => {
   it('has every country once, and no two share an accepted name', () => {
     for (const [id, n] of Object.entries(COUNTS)) expect(quiz.filter((c) => c.pref === id), id).toHaveLength(n);
-    expect(new Set(quiz.map((c) => c.code)).size).toBe(199);
+    expect(new Set(quiz.map((c) => c.code)).size).toBe(200);
     const seen = new Map<string, string>();
     for (const c of quiz)
       for (const f of [c.name, c.en, ...c.alt].map(normName)) {
@@ -94,6 +95,57 @@ describe('tiny countries', () => {
   });
 });
 
+describe('Mercator', () => {
+  const layer = (topo: any, l: string) => new Map((feature(topo, topo.objects[l]) as any).features.map((f: any) => [f.properties.code, f]));
+  const load = (id: string): PlacedMap => {
+    const topo = JSON.parse(fs.readFileSync(`public/data/world/${id}.topo.json`, 'utf8'));
+    const places = id === WHOLE_WORLD ? JSON.parse(fs.readFileSync('public/data/world/world.json', 'utf8')).places : {};
+    const db = new AtlasDB({ meta: {} as any, regions: [], prefectures: [], units: all.map((c) => ({ ...c, ...places[c.code] })) });
+    return { id, projection: 'equal', db, groups: files.find((f) => f.id === id)?.groups ?? [], geometry: { units: layer(topo, 'units'), aggregates: new Map(), prefs: new Map() } as any, land: layer(topo, 'land') as any };
+  };
+  const wrap = (x: number) => ((((x + 180) % 360) + 360) % 360) - 180;
+  it('puts every map back at real places', () => {
+    const middles: Record<string, number> = { africa: 18, asia: 90, europe: 14, 'north-america': -92, 'south-america': -60, oceania: 165, world: 11 };
+    const real: Record<string, [string, number, number][]> = {
+      africa: [['EGY', 30, 27], ['ZAF', 24, -29]], asia: [['JPN', 138, 36], ['IND', 79, 22]], europe: [['FRA', 2.5, 46.7], ['ISL', -18.7, 65]],
+      'north-america': [['GRL', -40, 73], ['CUB', -78, 21.5]], 'south-america': [['CHL', -71, -36], ['BRA', -52, -11]], oceania: [['WSM', -172.3, -13.7], ['AUS', 134, -25]],
+      world: [['JPN', 138, 36], ['WSM', -172.3, -13.7], ['GRL', -40, 73], ['CHL', -71, -36]],
+    };
+    for (const [id, mid] of Object.entries(middles)) {
+      const m = toMercator(load(id));
+      for (const [c, lon, lat] of real[id]) {
+        const [x, y] = m.db.unit(c)!.label;
+        expect(Math.abs(wrap(x + mid - lon)), `${id} ${c}`).toBeLessThan(5);
+        expect(Math.abs(y - lat), `${id} ${c}`).toBeLessThan(5);
+      }
+      for (const c of quiz.filter((q) => id === WHOLE_WORLD || q.pref === id)) {
+        const { label, bbox: b } = m.db.unit(c.code)!;
+        expect([...label, ...b].every(Number.isFinite) && b[2] > b[0] && b[3] > b[1] && b[3] < 84, `${id} ${c.code}`).toBe(true);
+      }
+      for (const l of [m.geometry.units, m.land]) for (const [c, f] of l) expect(geoArea(f as any), `${id} ${c}`).toBeLessThan(3);
+      for (const g of m.groups) for (const c of g.codes) {
+        const { label } = m.db.unit(c)!;
+        expect(label[0] > g.box[0] && label[0] < g.box[2] && label[1] > g.box[1] && label[1] < g.box[3], c).toBe(true);
+      }
+    }
+  });
+  it('keeps the 49th parallel straight', () => {
+    const f = toMercator(load(WHOLE_WORLD)).geometry.units.get('USA') as any;
+    const border = f.geometry.coordinates.flat(2).filter(([x, y]: number[]) => x + 11 > -122 && x + 11 < -96 && y > 48);
+    expect(border.length).toBeGreaterThan(20);
+    for (const [, y] of border) expect(Math.abs(y - 49)).toBeLessThan(0.15);
+  });
+  it('measures distances where they are', () => {
+    // 1000 km north of 60°N is about 9° of latitude; on the equal-area maps it is 2 units anywhere
+    expect(moved('mercator', [0, 0], 1112, 0)[0]).toBeCloseTo(10, 1);
+    expect(moved('mercator', [0, 60], 556, 0)[0]).toBeCloseTo(10, 1);
+    expect(moved('equal', [0, 5], 1000, 0)[0]).toBeCloseTo(2);
+    expect(toPlane(moved('equal', [0, 5], 0, 1000)[1]) - toPlane(5)).toBeCloseTo(2);
+    expect(padded([-120, 60, -60, 83], 100)[0]).toBeGreaterThan(-180); // never past the map's edge
+    expect(75 + circleKm('mercator', [0, 75], 1500) / 111).toBeLessThan(90);
+  });
+});
+
 describe('the whole world', () => {
   it('has every outline the right way round (an inside-out one fills the whole map)', () => {
     for (const id of [...Object.keys(COUNTS), 'world']) {
@@ -120,7 +172,7 @@ describe('the whole world', () => {
   const course = (p: WorldProgress) => new Course(CONTINENTS.map((c) => new Planner(db, { type: 'pref', code: c.id }, settings, p, 1)));
   it('covers every country, each continent with its own daily allowance', () => {
     const s = course(new WorldProgress((c) => db.unit(c)?.pref)).summary();
-    expect(s.total).toBe(199);
+    expect(s.total).toBe(200);
     expect(s.newLeft).toBe(5 * 3 + 1);
     expect(studiedContinents(['asia'])).toHaveLength(5);
     expect(studiedContinents(CONTINENTS.map((c) => c.id))).toHaveLength(6);

@@ -6,12 +6,29 @@ import { Ctx, useApp, useT } from '../app/context';
 import { usePhone } from '../app/install';
 import { AtlasMap } from '../components/AtlasMap';
 import { play } from '../sound/sound';
-import type { AtlasDB } from '../data/db';
-import { KM_PER_DEG, loadContinentMap, loadWholeDb, WHOLE_WORLD, type ContinentMap, type World } from './data';
+import { loadMap, readyMap, WHOLE_WORLD, type PlacedMap, type World } from './data';
+import { kmPerUnit } from './projection';
 import { useW } from './strings';
 
 type Props = Omit<ComponentProps<typeof AtlasMap>, 'geometry' | 'prefCodes' | 'overlay' | 'noSatellite' | 'context'> & { world: World; /** or WHOLE_WORLD */ continent: string };
 const HOME = { codes: [] as string[], key: 'home', maxZoom: 1 };
+
+/** A map in the projection chosen in Settings; null while it is loading. */
+export function useWorldMap(world: World, id: string): { map: PlacedMap | null; failed: boolean } {
+  const { worldProjection } = useApp().settings;
+  const [loaded, setLoaded] = useState<PlacedMap | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    setFailed(false);
+    loadMap(world, id, worldProjection).then((m) => alive && setLoaded(m), () => alive && setFailed(true));
+    return () => {
+      alive = false;
+    };
+  }, [world, id, worldProjection]);
+  const map = readyMap(id, worldProjection) ?? (loaded?.id === id && loaded.projection === worldProjection ? loaded : null);
+  return { map, failed };
+}
 
 export function WorldMap({ world, continent, ...map }: Props) {
   const app = useApp();
@@ -19,16 +36,7 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const w = useW();
   const phone = usePhone();
   const whole = continent === WHOLE_WORLD;
-  const [geo, setGeo] = useState<(ContinentMap & { id: string; db: AtlasDB }) | null>(null);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    let alive = true;
-    setFailed(false);
-    Promise.all([loadContinentMap(continent), whole ? loadWholeDb(world) : world.db]).then(([g, db]) => alive && setGeo({ ...g, id: continent, db }), () => alive && setFailed(true));
-    return () => {
-      alive = false;
-    };
-  }, [world, continent, whole]);
+  const { map: geo, failed } = useWorldMap(world, continent);
   const ctx = useMemo(
     () => ({ ...app, db: geo?.db ?? world.db, settings: { ...app.settings, showRivers: false, satellite: false, subprefBorders: false, includeTokyoIslands: true }, setSettings: () => {} }),
     [app, world, geo]
@@ -36,18 +44,21 @@ export function WorldMap({ world, continent, ...map }: Props) {
   const tiny = useMemo(() => (app.settings.worldTiny ? world.countries(whole ? undefined : continent).filter((c) => c.tiny) : []), [world, continent, whole, app.settings.worldTiny]);
 
   // the button for a crowded group of tiny countries; a new question (its own focus) takes over again
-  const group = tiny.length ? world.groups(continent)[0] : undefined;
+  const group = tiny.length ? geo?.groups[0] : undefined;
   const focus = map.focus ?? HOME;
   const [zoomed, setZoomed] = useState<string | null>(null);
   const inGroup = !!group && zoomed === continent + focus.key;
 
-  if (geo?.id !== continent) return <div className="map-loading">{failed ? t('loadFailed') : t('loading')}</div>;
+  if (!geo) return <div className="map-loading">{failed ? t('loadFailed') : t('loading')}</div>;
   const kindOf = (code: string) => map.highlights?.filter((h) => h.code === code).pop()?.kind;
   /** a circle to see and tap, never so big that it covers the next one; gone once the country itself is big enough */
   const circles = (proj: GeoProjection, k: number) => {
-    const at = tiny.map((c) => ({ c, p: proj(geo.db.unit(c.code)!.label)! }));
-    const pxPerKm = (Math.abs(proj([1, 0])![0] - proj([0, 0])![0]) / KM_PER_DEG) * k;
-    return at.map(({ c, p }) => {
+    const pxPerUnit = Math.abs(proj([1, 0])![0] - proj([0, 0])![0]) * k;
+    const at = tiny.map((c) => {
+      const { label } = geo.db.unit(c.code)!;
+      return { c, p: proj(label)!, pxPerKm: pxPerUnit / kmPerUnit(geo.projection, label[1]) };
+    });
+    return at.map(({ c, p, pxPerKm }) => {
       if (Math.sqrt(c.areaKm2) * pxPerKm > 30) return null;
       const near = Math.min(...at.filter((o) => o.c !== c).map((o) => Math.hypot(o.p[0] - p[0], o.p[1] - p[1]) * k));
       // the whole world: smaller, growing as the map is zoomed
@@ -62,7 +73,7 @@ export function WorldMap({ world, continent, ...map }: Props) {
     <Ctx.Provider value={ctx}>
       <div className="world-map">
         <AtlasMap
-          key={continent}
+          key={continent + geo.projection}
           {...map}
           geometry={geo.geometry}
           context={geo.land}
