@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { navigate, routeHash, useApp, useProgressVersion, useRoute, useT, type Route } from './context';
 import { HomeView } from '../views/HomeView';
 import { PrefectureView } from '../views/PrefectureView';
@@ -103,8 +103,8 @@ export function App() {
 }
 
 /** Random study: a cog next to the prefecture's name opens its settings — the map (all of Japan or each question's
- *  prefecture), questions in a row per prefecture, and which studied prefectures may come up. */
-function RandomControls() {
+ *  prefecture), questions in a row per prefecture, and which studied prefectures may come up. `menu`: world mode's own. */
+function RandomControls({ menu }: { menu?: ReactNode }) {
   const t = useT();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
@@ -133,7 +133,7 @@ function RandomControls() {
           />
         </svg>
       </button>
-      {open && <RandomMenu />}
+      {open && (menu ?? <RandomMenu />)}
     </span>
   );
 }
@@ -253,7 +253,7 @@ function Nav({ route, back }: { route: Route; back: Route | null }) {
       {indPref && (
         <div className="nav-now" aria-live="polite">
           <span className={`nav-now-pref${ind!.name ? ' world' : ''}`} lang={settings.lang}>{settings.lang === 'ja' ? indPref.name : indPref.en}</span>
-          {ind!.random && <RandomControls />}
+          {ind!.random && <RandomControls menu={ind!.menu} />}
           {ind!.cap != null && (
             <span className="nav-now-cap" tabIndex={0} aria-describedby="nav-cap-tip">
               {Math.floor(ind!.cap * 100)}%

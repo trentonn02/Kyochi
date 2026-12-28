@@ -15,6 +15,8 @@ Learning the countries of the six continents, kept apart from the Japanese mode.
 
 - **Three kinds of session** (`SessionMode`): the course, random study on each continent's map, and "Whole world", random
   study on the single world map. Reviews and time always count for the country's own continent.
+  The last two share the settings behind the cog at the top (`RandomMenu.tsx`: map, questions in a row, formats,
+  continents), kept apart from the main mode's (`worldPerContinent`, `worldRandomOff`, `worldFormatsOff`).
 - **Typed names** (`answer.ts`) ignore accents, punctuation and capitals. With `worldSpelling` on, a misspelling that can
   only mean the right country counts as correct too.
 

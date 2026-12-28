@@ -953,7 +953,6 @@ function QuestionPanel({ phase, unit, scope, phone, onPick, onNext, onUndo, onUn
             <EnName unit={unit} />
           </div>
         )}
-        {item.kind === 'locate' && item.guided && !answer && <p className="muted small q-hint">{t('guided')}</p>}
         {answer ? (
           <PhoneResult unit={unit} answer={answer} onNext={onNext} onUndo={onUndo} />
         ) : (
@@ -991,7 +990,7 @@ function QuestionPanel({ phase, unit, scope, phone, onPick, onNext, onUndo, onUn
               <EnName unit={unit} />
             </div>
           )}
-          {!answer && <p className="muted small">{item.guided ? t('guided') : isTouch() ? t('qLocateHintTouch') : t('qLocateHint')}</p>}
+          {!answer && !item.guided && <p className="muted small">{isTouch() ? t('qLocateHintTouch') : t('qLocateHint')}</p>}
         </>
       )}
       {dontKnow}

@@ -34,7 +34,7 @@ export function WorldStudy({ world, active }: { world: World; active: boolean })
   // null: the whole world, like every active prefecture in the main mode
   const [continent, setContinent] = useState<ContinentId | null>(null);
   const [running, setRunning] = useState<null | SessionMode>(null);
-  if (running) return <WorldSession world={world} continent={continent} mode={running} active={active} onExit={() => setRunning(null)} />;
+  if (running) return <WorldSession world={world} continent={continent} mode={running} active={active} onMode={setRunning} onExit={() => setRunning(null)} />;
   return <Lobby world={world} continent={continent} onContinent={setContinent} onStart={setRunning} />;
 }
 
@@ -49,7 +49,9 @@ function Lobby({ world, continent, onContinent, onStart }: { world: World; conti
   const planner = useMemo(() => worldSource(world, continent, settings), [world, continent, settings]);
   const s = planner.summary();
   // random study, on each continent's map or on the whole world's: any studied country, whatever is chosen here (as in the main mode)
-  const studied = worldPlanner(world, null, settings, 1).studied().length;
+  // (without the continents switched off in its settings, unless that leaves none)
+  const places = worldPlanner(world, null, settings, 1).studied();
+  const studied = places.filter((u) => !settings.worldRandomOff.includes(u.pref)).length || places.length;
   const mastery = worldMastery(world, continent, settings.worldTiny);
   const [logs, setLogs] = useState<ReviewLog[]>([]);
   useEffect(() => {

@@ -199,6 +199,24 @@ describe('the whole world', () => {
     expect([...new Set(asked)].sort()).toEqual([...codes].sort());
     asked.forEach((c, i) => i && expect(c).not.toBe(asked[i - 1]));
   });
+  it('random study follows its continents, formats and questions in a row', async () => {
+    const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('world-random-settings-test'));
+    const now = Date.now();
+    for (const c of ['FRA', 'DEU', 'ITA', 'JPN', 'CHN', 'IND', 'BRA', 'PER', 'CHL'])
+      for (const d of ['recognize', 'locate'] as const) for (let i = 0; i < 5; i++) await p.answer(c, d, 3, { responseMs: 1, scope: 'x' }, DEFAULT_OPTIONS, now - (40 - i * 9) * 86_400_000);
+    const planner = new Planner(db, { type: 'japan' }, settings, p, 1);
+    const only = new Set(['europe', 'asia']);
+    let run: { stay: string; n: number } | null = null;
+    for (let i = 0; i < 30; i++) {
+      const turn = !run ? {} : run.n < 3 ? { stay: run.stay } : { leave: run.stay };
+      const item = planner.randomNext(now, { only, formatsOff: new Set(['locate', 'typed'] as const), mix: true, ...turn })!;
+      expect(item).toMatchObject({ kind: 'recognize', typed: false });
+      const at = db.unit(item.unit)!.pref;
+      expect(only.has(at)).toBe(true);
+      if (run) expect(at === run.stay).toBe(run.n < 3);
+      run = run?.stay === at ? { stay: at, n: run.n + 1 } : { stay: at, n: 1 };
+    }
+  });
   it('keeps asking until the cap even with a single studied country', async () => {
     const p = new WorldProgress((c) => db.unit(c)?.pref, new WorldStore('one-country-test'));
     const now = Date.now();

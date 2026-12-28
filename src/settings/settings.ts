@@ -133,6 +133,10 @@ export interface Settings {
   worldSpelling: boolean;
   /** world mode: how the maps are drawn — sizes compared truly, or Mercator (larger away from the equator) */
   worldProjection: 'equal' | 'mercator';
+  /** world mode, random study and "Whole world": as randomPerPref / randomOff / randomFormatsOff, for continents */
+  worldPerContinent: number;
+  worldRandomOff: string[];
+  worldFormatsOff: string[];
   /** time zone the study day is counted in (IANA name, e.g. "Asia/Tokyo"; '' = this device's time zone) */
   dayTimeZone: string;
   /** hour (0–23) at which a new study day starts: daily limits reset, "today" moves on (see srs/day.ts) */
@@ -292,6 +296,9 @@ export const DEFAULT_SETTINGS: Settings = {
   worldOff: [],
   worldSpelling: false,
   worldProjection: 'equal',
+  worldPerContinent: 1,
+  worldRandomOff: [],
+  worldFormatsOff: [],
   dayTimeZone: '',
   dayStartHour: 0,
   profileName: '',
@@ -400,6 +407,10 @@ export const RANDOM_PER_PREF_RANGE: [number, number] = [1, 10];
 export const clampPerPref = (n: unknown): number =>
   typeof n === 'number' && isFinite(n) ? Math.min(RANDOM_PER_PREF_RANGE[1], Math.max(RANDOM_PER_PREF_RANGE[0], Math.round(n))) : 1;
 
+const codeList = (v: unknown): string[] => (Array.isArray(v) ? v.filter((c) => typeof c === 'string') : []);
+/** question formats switched off: at most two of the three */
+const formatList = (v: unknown): string[] => [...new Set(codeList(v).filter((c) => c === 'choice' || c === 'typed' || c === 'locate'))].slice(0, 2);
+
 function merge(s: Partial<Settings>): Settings {
   const out: Settings = {
     ...DEFAULT_SETTINGS,
@@ -410,7 +421,10 @@ function merge(s: Partial<Settings>): Settings {
     savedThemes: Array.isArray(s.savedThemes) ? s.savedThemes : [],
     savedMenuLooks: Array.isArray(s.savedMenuLooks) ? s.savedMenuLooks : [],
     activePrefs: Array.isArray(s.activePrefs) ? s.activePrefs : [],
-    worldOff: Array.isArray(s.worldOff) ? s.worldOff.filter((c) => typeof c === 'string') : [],
+    worldOff: codeList(s.worldOff),
+    worldPerContinent: clampPerPref(s.worldPerContinent),
+    worldRandomOff: codeList(s.worldRandomOff),
+    worldFormatsOff: formatList(s.worldFormatsOff),
     worldProjection: s.worldProjection === 'mercator' ? 'mercator' : 'equal',
     prefReview: s.prefReview && typeof s.prefReview === 'object' ? { ...s.prefReview } : {},
     heatPalette: s.heatPalette && s.heatPalette in HEAT_PALETTES ? s.heatPalette : DEFAULT_SETTINGS.heatPalette,
@@ -423,8 +437,8 @@ function merge(s: Partial<Settings>): Settings {
     riverOpacity: typeof s.riverOpacity === 'number' && isFinite(s.riverOpacity) ? Math.min(1, Math.max(0.1, s.riverOpacity)) : 1,
     randomLayout: s.randomLayout === 'combined' ? 'combined' : 'separate',
     randomPerPref: clampPerPref(s.randomPerPref),
-    randomOff: Array.isArray(s.randomOff) ? s.randomOff.filter((c) => typeof c === 'string') : [],
-    randomFormatsOff: Array.isArray(s.randomFormatsOff) ? [...new Set(s.randomFormatsOff.filter((c) => c === 'choice' || c === 'typed' || c === 'locate'))].slice(0, 2) : [],
+    randomOff: codeList(s.randomOff),
+    randomFormatsOff: formatList(s.randomFormatsOff),
     dayTimeZone: typeof s.dayTimeZone === 'string' ? s.dayTimeZone : '',
     dayStartHour: typeof s.dayStartHour === 'number' && s.dayStartHour >= 0 && s.dayStartHour <= 23 ? Math.floor(s.dayStartHour) : 0,
     profileName: typeof s.profileName === 'string' ? s.profileName.slice(0, 40) : '',

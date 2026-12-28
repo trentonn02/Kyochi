@@ -206,6 +206,16 @@
     letter-spacing: 0.04em;
     white-space: normal;
   }
+  /* with the random study cog: beside the two lines, not under them (the bar is too low for three) */
+  .nav.has-now .nav-now:has(> .nav-now-pref.world:lang(en) + .nav-now-random) {
+    flex-direction: row;
+    align-items: center;
+    gap: 1px;
+  }
+  .nav.has-now .nav-now-pref.world:lang(en):has(+ .nav-now-random) {
+    font-size: 12.5px;
+    letter-spacing: 0;
+  }
 }
 /* whole world: zoom to the country asked about */
 .locate-btn {

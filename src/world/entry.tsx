@@ -26,7 +26,7 @@ export function WorldSwitch({ on = false }: { on?: boolean }) {
   return (
     <button
       className="btn"
-      style={{ display: 'inline-flex', alignItems: 'center', padding: '5px 10px', ...(on ? { background: 'var(--ai)', borderColor: 'var(--ai)', color: 'var(--card)' } : {}) }}
+      style={{ display: 'inline-flex', alignItems: 'center', alignSelf: 'stretch', minHeight: 36, padding: '0 10px', /* as tall as the boxes beside it */ ...(on ? { background: 'var(--ai)', borderColor: 'var(--ai)', color: 'var(--card)' } : {}) }}
       aria-pressed={on}
       title={label}
       aria-label={label}

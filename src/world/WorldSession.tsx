@@ -7,14 +7,15 @@ import { onKeyboard } from '../app/keyboard';
 import type { Highlight } from '../components/AtlasMap';
 import { BoxToggle, FloatGrip, FloatResize, UiScale, useFloatCard } from '../components/QuestionBox';
 import { setStudyIndicator } from '../app/studyIndicator';
-import { dailyCapProgress, type QuizItem } from '../quiz/planner';
+import { dailyCapProgress, type QuizItem, type RandomFormat } from '../quiz/planner';
 import { reviewFor } from '../settings/settings';
 import { play } from '../sound/sound';
 import { DEFAULT_OPTIONS, gradeAnswer } from '../srs/scheduler';
 import type { Direction } from '../srs/types';
 import { isMisspelling, judgeCountry } from './answer';
-import { continentName, loadMap, WHOLE_WORLD, type Country, type PlacedMap, type World } from './data';
+import { CONTINENTS, continentName, loadMap, WHOLE_WORLD, type Country, type PlacedMap, type World } from './data';
 import { circleKm, kmPerUnit, longSide, moved, padded, type Box } from './projection';
+import { WorldRandomMenu } from './RandomMenu';
 import { subregionName, useW } from './strings';
 import { Stat, useWorldVersion, worldPlanner, worldSource } from './WorldStudy';
 import { useWorldMap, WorldMap } from './WorldMap';
@@ -41,8 +42,8 @@ const isTyping = (p: Phase) => p.item.kind === 'recognize' && p.item.typed && p.
 const isChoosing = (p: Phase) => p.item.kind === 'recognize' && (!p.item.typed || p.fallback != null) && !p.answer;
 
 /** `continent` null: every studied continent, one after another. The random modes ask about any studied country.
- *  `active` false: kept in the background while Settings is open. */
-export function WorldSession({ world, continent, mode, active, onExit }: { world: World; continent: string | null; mode: SessionMode; active: boolean; onExit: () => void }) {
+ *  `active` false: kept in the background while Settings is open. `onMode`: the random modes switch maps while running. */
+export function WorldSession({ world, continent, mode, active, onMode, onExit }: { world: World; continent: string | null; mode: SessionMode; active: boolean; onMode: (m: SessionMode) => void; onExit: () => void }) {
   const { settings } = useApp();
   const { progress } = world;
   const random = mode !== 'study';
@@ -65,12 +66,23 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
   /** the question before this one, if it was answered wrong (Ctrl+Z on the next question still takes that answer back) */
   const prev = useRef<Phase | null>(null);
   /** random study: the question that was on screen when an answer was taken back comes next again; and how many
-   *  questions in a row came from one continent (the main mode's setting) */
-  // (one map of the world: no staying on a continent)
+   *  questions in a row came from one continent */
   const queued = useRef<QuizItem | null>(null);
   const streak = useRef<{ continent: string; n: number } | null>(null);
   const streakBefore = useRef<typeof streak.current>(null);
-  const perContinent = settings.randomPerPref;
+  // random study's settings (the cog at the top), as in the main mode: they apply from the next question
+  const perContinent = settings.worldPerContinent;
+  const { worldRandomOff, worldFormatsOff } = settings;
+  const pickRandom = useCallback(() => {
+    const now = Date.now();
+    const s = streak.current;
+    const only = new Set<string>(CONTINENTS.map((c) => c.id).filter((c) => !worldRandomOff.includes(c)));
+    const formatsOff = new Set(worldFormatsOff as RandomFormat[]);
+    // on the map of the whole world, one question at a time may come from anywhere, also the same continent again
+    const turn = { mix: whole, ...(!s || (whole && perContinent === 1) ? {} : s.n < perContinent ? { stay: s.continent } : { leave: s.continent }) };
+    // nothing to ask with these settings: without the formats, or the continents, rather than an empty session
+    return planner.randomNext(now, { only, formatsOff, ...turn }) ?? planner.randomNext(now, { formatsOff, ...turn }) ?? planner.randomNext(now, { only, ...turn }) ?? planner.randomNext(now, turn);
+  }, [planner, whole, perContinent, worldRandomOff, worldFormatsOff]);
 
   const advance = useCallback(
     (ahead: boolean) => {
@@ -81,7 +93,7 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
       let item: QuizItem | null;
       if (random) {
         const s = streak.current;
-        item = queued.current ?? planner.randomNext(Date.now(), whole ? { mix: true } : s ? (s.n < perContinent ? { stay: s.continent } : { leave: s.continent }) : {});
+        item = queued.current ?? pickRandom();
         queued.current = null;
         if (item) {
           const c = world.country(item.unit)!.pref;
@@ -101,7 +113,7 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
       }
       setPhase({ item, shownAt: Date.now() });
     },
-    [planner, progress, random, whole, perContinent, world]
+    [planner, progress, random, pickRandom, world]
   );
   // several continents: their maps are fetched ahead, so moving on doesn't wait
   useEffect(() => {
@@ -214,9 +226,10 @@ export function WorldSession({ world, continent, mode, active, onExit }: { world
     () => (practice && !random && here ? dailyCapProgress(planner.units.filter((u) => u.pref === here), progress) : undefined),
     [practice, random, here, planner, progress, version] // eslint-disable-line react-hooks/exhaustive-deps
   );
+  const menu = useMemo(() => (random ? <WorldRandomMenu world={world} mode={mode} onMode={onMode} /> : undefined), [random, world, mode, onMode]);
   useEffect(() => {
-    setStudyIndicator(active && here ? { pref: here, random: false, cap, name: whole ? w('wholeWorld') : continentName(here, ja), capNote: w('capNote') } : null);
-  }, [active, here, cap, ja, w, whole]);
+    setStudyIndicator(active && here ? { pref: here, random, cap, name: whole ? w('wholeWorld') : continentName(here, ja), capNote: w('capNote'), menu } : null);
+  }, [active, here, random, cap, ja, w, whole, menu]);
   useEffect(() => () => setStudyIndicator(null), []);
 
   // study time: only while the window is in use (input within the last two minutes)
@@ -576,7 +589,7 @@ function Question({ world, area, phase, country, phone, onLocate, onChoose, onGi
       ) : (
         question
       )}
-      {item.kind === 'locate' && !answer && (item.guided || !phone) && <p className="muted small q-hint">{item.guided ? t('guided') : t('qLocateHint')}</p>}
+      {item.kind === 'locate' && !answer && !item.guided && !phone && <p className="muted small">{t('qLocateHint')}</p>}
       {fallback != null && !answer && (
         <div className="fallback-note" role="status">
           <div className={'typed-wrong' + (fallback ? '' : ' gave-up')}>

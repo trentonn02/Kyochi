@@ -3382,9 +3382,6 @@
     margin: -6px 0 6px;
     font-size: 14px;
   }
-  .session.phone .q-hint {
-    margin: 0 0 6px;
-  }
   .session.phone .dont-know {
     flex: none;
     margin: 0;
